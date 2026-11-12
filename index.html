@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tirages</title>
+<style>
+:root{--bg:#0f1115;--panel:#171a21;--panel2:#1f2430;--line:#2a3040;--txt:#eceef3;--dim:#a2abbd;--faint:#667085;--ok:#4ade80;--ko:#f87171;--accent:#8ab4ff;--or:#fbbf24}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:28px 16px 80px;max-width:860px;margin:0 auto}
+h1{font-size:15px;color:var(--dim);font-weight:600;letter-spacing:.3px}
+h2{font-size:20px;margin:36px 0 12px}
+.dim{color:var(--dim)} .small{font-size:14px;color:var(--dim)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:14px}
+button{background:var(--accent);color:#0b1220;border:0;border-radius:12px;padding:12px 20px;font-weight:700;font-size:16px;cursor:pointer}
+button.sec{background:var(--panel2);color:var(--txt);font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.boules{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+.b{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;background:#e9edf7;color:#10141c}
+.b.e{background:var(--or);color:#2a1d00}
+.mini{font-size:18px;font-weight:700;padding:7px 0;border-bottom:1px solid var(--line)} .mini span{color:var(--or)} .mini:last-child{border:0}
+.pos{display:grid;grid-template-columns:54px 60px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}
+.pos:last-child{border:0}
+.pn{font-weight:800;color:var(--accent);padding-top:10px}
+.pb{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:800;background:#e9edf7;color:#10141c}
+.pb.e{background:var(--or)}
+.jauge{height:6px;border-radius:3px;background:var(--panel2);margin:8px 0 4px;overflow:hidden} .jauge i{display:block;height:100%;background:var(--accent)}
+.ok{color:var(--ok)} .ko{color:var(--ko)} .or{color:var(--or)}
+ul{padding-left:20px} li{margin:5px 0}
+table{border-collapse:collapse;width:100%} td,th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;vertical-align:top} th{color:var(--dim);font-weight:600}
+details{margin-bottom:10px} summary{cursor:pointer;color:var(--accent);font-weight:600;padding:8px 0}
+.barre{height:8px;border-radius:4px;background:var(--panel2);overflow:hidden;margin-top:10px} .barre i{display:block;height:100%;background:var(--ok);transition:width .5s}
+.erreur{padding:10px 0;border-bottom:1px solid var(--line)} .erreur:last-child{border:0}
+</style>
+</head>
+<body>
+<h1 id="sub">Tirages</h1>
+
+<h2 id="titre">Prochain tirage</h2>
+<div class="panel" id="principal"><span class="dim">Pas encore de résultat. Appuie sur « Mettre à jour ».</span></div>
+
+<div class="panel">
+  <div class="row">
+    <button id="bMaj" onclick="maj('complet')">Mettre à jour</button>
+    <button class="sec" id="bRapide" onclick="maj('rapide')">Version rapide</button>
+    <span class="small" id="etatTxt"></span>
+  </div>
+  <div class="barre" id="barre" style="display:none"><i id="barreI" style="width:0"></i></div>
+  <div class="small" style="margin-top:8px">« Mettre à jour » : va chercher le dernier tirage, note mes erreurs, puis refait tous les tests (2 à 3 h). « Version rapide » : environ 40 min. Le résultat s'affiche et s'améliore pendant le calcul.</div>
+</div>
+
+<h2>Pourquoi ces numéros</h2>
+<div class="panel" id="pourquoi"><span class="dim">…</span></div>
+
+<h2>5 autres séquences</h2>
+<div class="panel" id="autres"><span class="dim">…</span></div>
+
+<div id="bilan"></div>
+
+<h2>Mon cerveau</h2>
+<div class="panel" id="cerveau"></div>
+<div class="panel" id="lecons"></div>
+
+<div class="panel"><b>Ce que Moon et moi avons appris ensemble</b><ul id="carnet"></ul></div>
+<div class="panel"><b>Je travaille tout seul</b><div class="small">Toutes les heures, quand le Mac est allumé, je rejoue des tirages plus anciens et j'essaie d'autres réglages. Je garde un réglage seulement s'il me fait gagner des points sur toute ma mémoire (1 point : bon chiffre dans mon top 4 ; 2 : numéro exact dans mes 3 premiers ; 3 : numéro exact en 1er).</div><div id="auto" style="margin-top:10px"></div></div>
+
+<h2>Détails</h2>
+<details><summary>Ce que dit chaque test (top 4)</summary><div class="panel" id="tests"></div></details>
+<details><summary>Séries LOTERIE</summary><div id="series"></div></details>
+<details><summary>Mes derniers essais sur le passé</summary><div class="panel" id="derniers"></div></details>
+
+<script>
+const $=id=>document.getElementById(id);
+const POS=["n1","n2","n3","n4","n5","e1","e2"];
+const txt=t=>t.slice(0,5).join(" ")+" - "+t.slice(5).join(" ");
+async function api(u,o){const r=await fetch(u,o);return r.json()}
+async function maj(mode){const r=await api("/api/maj",{method:"POST",body:JSON.stringify({mode})});if(!r.lance)alert("Un calcul est déjà en cours.");etat()}
+async function entrainer(){await api("/api/entrainer",{method:"POST",body:JSON.stringify({n:100})});cerveau()}
+async function etat(){
+  const e=await api("/api/etat");const ec=e.en_cours;$("bMaj").disabled=ec;$("bRapide").disabled=ec;
+  const et=Object.values(e.etapes||{});const fait=et.filter(s=>s==="fini").length;
+  $("barre").style.display=ec?"block":"none";if(et.length)$("barreI").style.width=Math.round(100*fait/et.length)+"%";
+  let t="";
+  if(ec){const m=Math.round((Date.now()/1000-e.debut)/60);t=`En cours : ${e.etape||"…"} (étape ${Math.min(fait+1,et.length)} sur ${et.length}, depuis ${m} min)`}
+  else if(e.erreur)t="Erreur : "+e.erreur.split("\n")[0];
+  else if(e.fin){const d=new Date(e.fin*1000);t=`Dernière mise à jour : ${d.toLocaleDateString("fr-FR")} à ${d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})}`}
+  $("etatTxt").textContent=t;
+}
+function resultat(r){
+  if(!r.sequence)return;
+  $("titre").textContent="Prochain tirage, après "+txt(r.apres);
+  const s=r.sequence;
+  $("principal").innerHTML=`<div class="dim">Ma séquence</div><div class="boules">${s.slice(0,5).map(x=>`<div class="b">${x}</div>`).join("")}${s.slice(5).map(x=>`<div class="b e">${x}</div>`).join("")}</div><div class="small">Calculée le ${r.date}. Entraîné sur ${r.cerveau.entrees} tirages passés.</div>`;
+  $("pourquoi").innerHTML=r.positions.map((p,i)=>`<div class="pos"><div class="pn">${p.pos}</div><div class="pb ${i>4?"e":""}">${p.numero}</div><div>
+    <div>${p.pourquoi}</div>
+    <div class="jauge"><i style="width:${Math.round(p.force*100)}%"></i></div>
+    ${(p.memes||[]).length?`<div class="small">Même chiffre, autre dizaine possible : ${p.memes.join(", ")}</div>`:""}<div class="small">${p.tests_pour} tests sur ${p.tests_total} ont ce chiffre dans leur top 4 · mes 4 chiffres : ${p.chiffres.join(" ")} · sinon : ${p.autres.join(", ")}${p.bulletin?" · "+p.bulletin:""}</div></div></div>`).join("");
+  $("autres").innerHTML=(r.autres||[]).map((q,i)=>`<div class="mini">${i+2}. ${q.slice(0,5).join(" ")} <span>– ${q[5]} ${q[6]}</span></div>`).join("")||"<span class='dim'>…</span>";
+  const T=r.tests||{};
+  $("tests").innerHTML=`<table><tr><th></th>${POS.map(p=>`<th>${p}</th>`).join("")}</tr>${Object.keys(T).map(s=>`<tr><td>${s}</td>${POS.map(p=>`<td>${(T[s][p]||[]).join(" ")}</td>`).join("")}</tr>`).join("")}</table>`;
+}
+function bilan(b){
+  if(!b.tirage){$("bilan").innerHTML="";return}
+  const best=Math.max(...b.sequences.map(s=>s.numeros+s.etoiles));
+  $("bilan").innerHTML=`<h2>Mon dernier résultat : ${txt(b.tirage)}</h2><div class="panel">${b.positions.map(l=>{
+    const bon=l.verdict==="numéro exact",mi=l.verdict!=="raté"&&!bon;
+    return `<div class="erreur"><b>${l.pos}</b> : j'avais mis ${l.propose}, c'était <b>${l.sorti}</b> → <span class="${bon?"ok":mi?"or":"ko"}">${l.verdict}</span>.${l.avaient_raison.length?` <span class="small">Avaient raison : ${l.avaient_raison.join(", ")}.</span>`:""}${l.m_ont_trompe.length?` <span class="small">M'ont trompé : ${l.m_ont_trompe.join(", ")}.</span>`:""}</div>`}).join("")}
+    <div class="small" style="margin-top:10px">Ma meilleure séquence avait ${best} bon(s). J'ai retenu ce tirage : les tests qui avaient raison comptent plus, ceux qui m'ont trompé comptent moins.</div></div>`;
+}
+async function cerveau(){
+  const c=await api("/api/cerveau");const e=c.etat||{};
+  let h=`<div>J'ai rejoué <b>${c.entrees}</b> tirages passés. Pour chacun, je n'avais le droit de regarder que les tirages d'avant, puis j'ai comparé avec ce qui est sorti.</div>`;
+  if(e.en_cours)h+=`<div class="or" style="margin-top:8px">Entraînement en cours : ${e.fait||0} tirages rejoués sur ${e.total||"…"}.</div><div class="barre"><i style="width:${e.total?Math.round(100*e.fait/e.total):3}%"></i></div>`;
+  else h+=`<div style="margin-top:12px"><button class="sec" onclick="entrainer()">M'entraîner sur 100 tirages (plusieurs heures)</button></div>`;
+  const B=c.bulletin||{};
+  if(B.n1&&B.n1.n)h+=`<table style="margin-top:14px"><tr><th>Mon bulletin sur ${B.n1.n} tirages</th>${POS.map(p=>`<th>${p}</th>`).join("")}</tr>
+    <tr><td>Bon chiffre dans mon top 4</td>${POS.map(p=>`<td>${B[p].top4}</td>`).join("")}</tr>
+    <tr><td>Bon chiffre en 1er</td>${POS.map(p=>`<td>${B[p].top1}</td>`).join("")}</tr>
+    <tr><td>Numéro exact dans mes 3 premiers</td>${POS.map(p=>`<td>${B[p].exact3}</td>`).join("")}</tr>
+    <tr><td>Numéro exact en 1er</td>${POS.map(p=>`<td>${B[p].exact}</td>`).join("")}</tr></table>`;
+  const E=c.erreurs||{};
+  if(E.n1&&B.n1&&B.n1.n)h+=`<table style="margin-top:14px"><tr><th>Mes erreurs, par type</th>${POS.map(p=>`<th>${p}</th>`).join("")}</tr>
+    <tr><td class="ok">Numéro exact</td>${POS.map(p=>`<td>${E[p].exact}</td>`).join("")}</tr>
+    <tr><td class="or">Bon chiffre, mauvaise dizaine</td>${POS.map(p=>`<td>${E[p].dizaine}</td>`).join("")}</tr>
+    <tr><td class="or">Bon chiffre seulement dans mon top 4</td>${POS.map(p=>`<td>${E[p].top4}</td>`).join("")}</tr>
+    <tr><td class="ko">Raté</td>${POS.map(p=>`<td>${E[p].rate}</td>`).join("")}</tr></table>`;
+  const S=c.sequence||{};
+  if(S.n)h+=`<div class="small" style="margin-top:10px">Sur ces ${S.n} tirages : ma séquence principale a eu ${S.numeros} numéros et ${S.etoiles} étoiles justes en tout ; la meilleure de mes 6 séquences a eu ${S.meilleur} bons en tout.</div>`;
+  $("cerveau").innerHTML=h;
+  $("lecons").innerHTML=`<b>Ce que j'ai appris de mes erreurs</b><ul>${(c.lecons||[]).map(x=>`<li>${x}</li>`).join("")||"<li class='dim'>Pas encore assez d'expérience.</li>"}</ul>
+   <b>Mes règles</b><ul><li>Un bon chiffre n'est pas encore un bon numéro : je choisis le numéro d'après sa place habituelle et les numéros LOTERIE.</li><li>Beaucoup de tests d'accord comptent plus qu'un seul très sûr de lui.</li><li>Mes séquences ne se ressemblent jamais toutes : au moins 2 numéros changent entre deux séquences.</li><li>Au plus 1 élément recopié du dernier tirage.</li><li>Je ne pars jamais d'une supposition : tout est vérifié sur les tirages réels, sans regarder après.</li></ul>`;
+  $("derniers").innerHTML=(c.derniers||[]).slice().reverse().map(l=>`<div class="erreur"><b>${txt(l.tirage)}</b><div class="small">${POS.map(p=>`${p} : ${l.pos[p].top4.join(" ")} <span class="${l.pos[p].ok?"ok":"ko"}">${l.pos[p].ok?"bon":"raté"}</span>`).join(" · ")}</div></div>`).join("")||"<span class='dim'>…</span>";
+}
+function groupe(d){const par={};for(const [k,e] of Object.entries(d||{}))(par[e.n_max]=par[e.n_max]||[]).push([k,e.methodes]);
+  return Object.keys(par).sort((a,b)=>b-a).map(n=>`<div><b>${n} d'affilée</b> : ${par[n].sort((a,b)=>b[1]-a[1]||a[0]-b[0]).map(([k,m])=>`${k}${m>1?` (${m} méthodes)`:""}`).join(", ")}</div>`).join("")}
+function series(S){$("series").innerHTML=S.map(s=>{const r=s.resume;let h=`<div class="panel"><b>Série ${s.numero}, après ${txt(s.apres)}</b><div class="small">${s.nb_methodes} méthodes à numéro exact, 5 d'affilée ou plus</div><table>`;
+  for(const p of POS){const d=r.exact[p];if(d&&Object.keys(d).length)h+=`<tr><td><b>${p}</b></td><td>${groupe(d)}</td></tr>`}
+  if(Object.keys(r.libre||{}).length)h+=`<tr><td><b>sans place</b></td><td>${groupe(r.libre)}</td></tr>`;h+="</table>";
+  if(s.bilan)h+=`<div style="margin-top:8px"><b class="ok">Bons sur ${txt(s.bilan.tirage)} (${s.bilan.bons.length})</b><ul>${s.bilan.bons.map(x=>`<li>${x}</li>`).join("")}</ul><span class="small">${s.bilan.rates.length} ratés.</span></div>`;
+  return h+"</div>"}).join("")||"<div class='panel dim'>Aucune série.</div>"}
+async function tout(){
+  const [r,b,t,S]=await Promise.all([api("/api/resultat"),api("/api/bilan"),api("/api/tirages"),api("/api/series")]);
+  if(t.length)$("sub").textContent=`Dernier tirage connu : ${txt(t[0].tirage)} (${t[0].date})`;
+  resultat(r);bilan(b);series(S);cerveau();api("/api/carnet").then(c=>{$("carnet").innerHTML=(c.notes||[]).map(x=>`<li>${x}</li>`).join("")});api("/api/auto").then(a=>{$("auto").innerHTML=`<div>${a.essais} essais · ${a.points??"…"} points · idées nouvelles : ${a.idees.essayees} essayées sur ${a.idees.total}, ${a.idees.adoptees.length} adoptées, ${a.idees.inventees||0} inventées par moi</div>${a.idees.adoptees.length?`<ul>${a.idees.adoptees.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}<div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.progres||[]).join("\n")}</div><div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.lignes||[]).slice(-4).join("\n")}</div>`});
+}
+etat();tout();setInterval(etat,3000);setInterval(tout,20000);
+</script>
+</body>
+</html>

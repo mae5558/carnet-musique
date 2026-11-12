@@ -1,0 +1,31 @@
+name: Le cerveau travaille
+on:
+  schedule:
+    - cron: "23 3 * * *"
+    - cron: "23 15 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cerveau
+  cancel-in-progress: false
+jobs:
+  cerveau:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      TIRAGES_PROGRAMMES: programmes
+      TIRAGES_LIEU: G
+      TIRAGES_PYTHON: python
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Un passage du cerveau
+        run: python -m moteur.auto
+      - name: Garder ce qu'il a appris
+        run: |
+          git config user.name "cerveau"
+          git config user.email "cerveau@users.noreply.github.com"
+          python -m moteur.synchro envoyer

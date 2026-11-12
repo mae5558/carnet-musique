@@ -1,0 +1,8 @@
+__pycache__/
+donnees/runs/
+donnees/*.log
+donnees/etat.json
+donnees/etat_cerveau.json
+donnees/*.tmp
+donnees/test_*
+.DS_Store

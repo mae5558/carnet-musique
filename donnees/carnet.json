@@ -1,0 +1,19 @@
+{
+ "titre": "Ce que Moon et moi avons appris ensemble",
+ "notes": [
+  "Sur 15 18 31 37 41 - 1 5 : le TEST TRUC, les niches non carrées et le tirage d'après avaient 3 positions bonnes chacun ; SURVIE, LOTERIE, EXPLORER et la place habituelle 2 ; les niches carrées 1.",
+  "Le n4 est la position la plus facile : presque tous les tests avaient le 7 de 37.",
+  "Le n2 est la plus difficile : aucun test n'avait le 8 de 18.",
+  "Un bon chiffre n'est pas un bon numéro : « finit par 5 » en n1 était 15, pas 5. Il faut chercher la tranche (1-9, 10-19, 20-29, 30-39, 40-50) à part.",
+  "Les intuitions de Moon comptent : il avait vu le 41 en n5 et une unité 8 quelque part (18) alors qu'aucun test ne les mettait en tête.",
+  "Une seule très longue série ne suffit pas : e2 = 12 tenait 7 fois d'affilée et a raté ; e2 = 5 avait beaucoup de méthodes et est sorti.",
+  "Ne jamais partir d'une supposition (« si e2 = 12 », « si n5 = 49 ») : tout ce qui en dépendait était faux.",
+  "Ne pas mettre le même cœur dans toutes les séquences : avec 35 42 49 partout, un seul raté a tout fait tomber.",
+  "SURVIE et EXPLORER mettaient l'unité 2 presque partout : ils m'ont trompé.",
+  "Les numéros LOTERIE sans place fixe sont utiles pour passer du chiffre au numéro : 37, 41 et 31 y étaient.",
+  "Après une étoile 11, le numéro le plus souvent recopié au tirage suivant est le n5, à la même place.",
+  "Trois numéros avec la même unité dans un tirage, c'est rare : éviter 22 32 42 ensemble.",
+  "Tous les tests sont validés après coup, d'affilée, sans sauter de cible, et jamais avec le tirage cherché.",
+  "Les cases des grilles ne sont pas des numéros de tirage : les niches ne donnent que des unités."
+ ]
+}

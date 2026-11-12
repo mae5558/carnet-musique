@@ -1,0 +1,463 @@
+{
+ "tirage": [
+  15,
+  18,
+  31,
+  37,
+  41,
+  1,
+  5
+ ],
+ "apres": [
+  7,
+  13,
+  37,
+  47,
+  49,
+  7,
+  11
+ ],
+ "bons": [
+  "TEST TRUC · n1 : 5 3 2 4",
+  "TEST TRUC · n4 : 7 2 8 6",
+  "TEST TRUC · n5 : 9 2 4 1",
+  "SURVIE · n1 : 5 2 3 4",
+  "SURVIE · n4 : 2 7 1 4",
+  "EXPLORER · n1 : 2 3 7 5",
+  "EXPLORER · e1 : 2 7 4 1",
+  "Niches carrées 3/3 · n1 : 6 3 1 5",
+  "Niches non carrées 3/3 · n1 : 1 7 4 5",
+  "Niches non carrées 3/3 · n4 : 7 1 2 4",
+  "Niches non carrées 3/3 · n5 : 5 1 8 9",
+  "LOTERIE unité · n1 : 5 9 2 6",
+  "LOTERIE unité · n2 : 7 5 8 9",
+  "LOTERIE unité · n5 : 1 5 9 7",
+  "LOTERIE unité · e2 : 4 5 7 2",
+  "LOTERIE · e1 = 1 (5 d'affilée, 4 méthodes)",
+  "LOTERIE · e2 = 5 (6 d'affilée, 11 méthodes)",
+  "LOTERIE · 37 sort (5 d'affilée, 12 méthodes)",
+  "LOTERIE · 41 sort (5 d'affilée, 3 méthodes)",
+  "LOTERIE · 31 sort (5 d'affilée, 3 méthodes)"
+ ],
+ "rates": [
+  "TEST TRUC · n2 : 4 2 5 3",
+  "TEST TRUC · n3 : 5 3 7 2",
+  "TEST TRUC · e1 : 7 8 4 9",
+  "TEST TRUC · e2 : 3 1 7 6",
+  "SURVIE · n2 : 3 4 5 2",
+  "SURVIE · n3 : 2 5 3 7",
+  "SURVIE · n5 : 3 8 7 2",
+  "SURVIE · e1 : 2 5 4 3",
+  "SURVIE · e2 : 3 7 1 6",
+  "EXPLORER · n2 : 2 3 1 4",
+  "EXPLORER · n3 : 4 7 3 2",
+  "EXPLORER · n4 : 3 2 5 9",
+  "EXPLORER · n5 : 7 5 9 6",
+  "EXPLORER · e2 : 7 2 1 3",
+  "Niches carrées 3/3 · n2 : 2 3 5 4",
+  "Niches carrées 3/3 · n3 : 3 2 7 5",
+  "Niches carrées 3/3 · n4 : 1 4 6 2",
+  "Niches carrées 3/3 · n5 : 4 2 9 3",
+  "Niches carrées 3/3 · e1 : 2 7 3 5",
+  "Niches carrées 3/3 · e2 : 2 7 8 1",
+  "Niches non carrées 3/3 · n2 : 2 3 5 1",
+  "Niches non carrées 3/3 · n3 : 6 2 5 4",
+  "Niches non carrées 3/3 · e1 : 7 2 5 3",
+  "Niches non carrées 3/3 · e2 : 1 2 0 8",
+  "LOTERIE unité · n3 : 2 5 8 6",
+  "LOTERIE unité · n4 : 9 0 6 1",
+  "LOTERIE unité · e1 : 9 3 6 5",
+  "LOTERIE · n5 = 49 (5 d'affilée, 2 méthodes)",
+  "LOTERIE · n5 = 42 (6 d'affilée, 1 méthodes)",
+  "LOTERIE · n5 = 33 (5 d'affilée, 1 méthodes)",
+  "LOTERIE · n5 = 44 (5 d'affilée, 1 méthodes)",
+  "LOTERIE · e1 = 2 (7 d'affilée, 11 méthodes)",
+  "LOTERIE · e1 = 3 (5 d'affilée, 7 méthodes)",
+  "LOTERIE · e1 = 4 (5 d'affilée, 6 méthodes)",
+  "LOTERIE · e1 = 5 (5 d'affilée, 4 méthodes)",
+  "LOTERIE · e1 = 6 (5 d'affilée, 3 méthodes)",
+  "LOTERIE · e2 = 12 (7 d'affilée, 18 méthodes)",
+  "LOTERIE · e2 = 6 (6 d'affilée, 11 méthodes)",
+  "LOTERIE · e2 = 11 (5 d'affilée, 9 méthodes)",
+  "LOTERIE · e2 = 10 (6 d'affilée, 8 méthodes)",
+  "LOTERIE · e2 = 7 (6 d'affilée, 6 méthodes)",
+  "LOTERIE · e2 = 3 (5 d'affilée, 1 méthodes)",
+  "LOTERIE · 45 sort (6 d'affilée, 15 méthodes)",
+  "LOTERIE · 49 sort (6 d'affilée, 12 méthodes)",
+  "LOTERIE · 47 sort (5 d'affilée, 10 méthodes)",
+  "LOTERIE · 48 sort (6 d'affilée, 8 méthodes)",
+  "LOTERIE · 44 sort (6 d'affilée, 8 méthodes)",
+  "LOTERIE · 35 sort (5 d'affilée, 7 méthodes)",
+  "LOTERIE · 34 sort (5 d'affilée, 6 méthodes)",
+  "LOTERIE · 46 sort (6 d'affilée, 6 méthodes)",
+  "LOTERIE · 42 sort (6 d'affilée, 6 méthodes)",
+  "LOTERIE · 39 sort (5 d'affilée, 6 méthodes)",
+  "LOTERIE · 36 sort (6 d'affilée, 5 méthodes)",
+  "LOTERIE · 38 sort (5 d'affilée, 5 méthodes)",
+  "LOTERIE · 19 sort (6 d'affilée, 4 méthodes)",
+  "LOTERIE · 30 sort (6 d'affilée, 4 méthodes)",
+  "LOTERIE · 32 sort (5 d'affilée, 3 méthodes)",
+  "LOTERIE · 20 sort (5 d'affilée, 2 méthodes)",
+  "LOTERIE · 25 sort (5 d'affilée, 2 méthodes)",
+  "LOTERIE · 28 sort (5 d'affilée, 2 méthodes)",
+  "LOTERIE · 24 sort (5 d'affilée, 2 méthodes)",
+  "LOTERIE · 33 sort (5 d'affilée, 2 méthodes)",
+  "LOTERIE · 26 sort (5 d'affilée, 2 méthodes)",
+  "LOTERIE · 27 sort (5 d'affilée, 2 méthodes)",
+  "LOTERIE · 29 sort (5 d'affilée, 2 méthodes)",
+  "LOTERIE · 22 sort (5 d'affilée, 2 méthodes)"
+ ],
+ "par_source": {
+  "TEST TRUC": {
+   "n1": true,
+   "n2": false,
+   "n3": false,
+   "n4": true,
+   "n5": true,
+   "e1": false,
+   "e2": false
+  },
+  "SURVIE": {
+   "n1": true,
+   "n2": false,
+   "n3": false,
+   "n4": true,
+   "n5": false,
+   "e1": false,
+   "e2": false
+  },
+  "EXPLORER": {
+   "n1": true,
+   "n2": false,
+   "n3": false,
+   "n4": false,
+   "n5": false,
+   "e1": true,
+   "e2": false
+  },
+  "Niches carrées 3/3": {
+   "n1": true,
+   "n2": false,
+   "n3": false,
+   "n4": false,
+   "n5": false,
+   "e1": false,
+   "e2": false
+  },
+  "Niches non carrées 3/3": {
+   "n1": true,
+   "n2": false,
+   "n3": false,
+   "n4": true,
+   "n5": true,
+   "e1": false,
+   "e2": false
+  },
+  "LOTERIE unité": {
+   "n1": true,
+   "n2": true,
+   "n3": false,
+   "n4": false,
+   "n5": true,
+   "e1": false,
+   "e2": true
+  },
+  "LOTERIE exact": {
+   "n5": false,
+   "e1": true,
+   "e2": true
+  },
+  "LOTERIE sans place": {
+   "n1": true,
+   "n2": true,
+   "n3": true,
+   "n4": true,
+   "n5": true
+  }
+ },
+ "sequences": [
+  {
+   "sequence": [
+    5,
+    17,
+    35,
+    42,
+    49,
+    3,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    14,
+    35,
+    42,
+    49,
+    3,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    17,
+    35,
+    42,
+    49,
+    2,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    14,
+    35,
+    42,
+    49,
+    2,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    17,
+    35,
+    42,
+    48,
+    3,
+    7
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    14,
+    35,
+    42,
+    48,
+    3,
+    7
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    17,
+    32,
+    42,
+    49,
+    3,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    14,
+    32,
+    42,
+    49,
+    3,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    17,
+    35,
+    44,
+    49,
+    3,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    14,
+    35,
+    44,
+    49,
+    3,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    12,
+    35,
+    42,
+    49,
+    3,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    5,
+    14,
+    35,
+    42,
+    45,
+    3,
+    11
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    3,
+    17,
+    35,
+    42,
+    49,
+    3,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    2,
+    14,
+    35,
+    42,
+    49,
+    3,
+    12
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  }
+ ],
+ "unites_top4": {
+  "n1": true,
+  "n2": false,
+  "n3": false,
+  "n4": true,
+  "n5": false,
+  "e1": false,
+  "e2": true
+ },
+ "poids_apres": {
+  "TEST TRUC": {
+   "n1": 0.79,
+   "n2": 0.245,
+   "n3": 0.245,
+   "n4": 0.79,
+   "n5": 0.79,
+   "e1": 0.35,
+   "e2": 0.21
+  },
+  "Niches carrées 3/3": {
+   "n1": 0.72,
+   "n2": 0.245,
+   "n3": 0.245,
+   "n4": 0.42,
+   "n5": 0.35,
+   "e1": 0.35,
+   "e2": 0.21
+  },
+  "Niches non carrées 3/3": {
+   "n1": 0.72,
+   "n2": 0.245,
+   "n3": 0.245,
+   "n4": 0.72,
+   "n5": 0.65,
+   "e1": 0.35,
+   "e2": 0.21
+  },
+  "SURVIE": {
+   "n1": 0.51,
+   "n2": 0.21,
+   "n3": 0.21,
+   "n4": 0.51,
+   "n5": 0.21,
+   "e1": 0.21,
+   "e2": 0.21
+  },
+  "EXPLORER": {
+   "n1": 0.51,
+   "n2": 0.21,
+   "n3": 0.21,
+   "n4": 0.21,
+   "n5": 0.21,
+   "e1": 0.51,
+   "e2": 0.21
+  },
+  "LOTERIE unité": {
+   "n1": 0.65,
+   "n2": 0.65,
+   "n3": 0.35,
+   "n4": 0.35,
+   "n5": 0.65,
+   "e1": 0.28,
+   "e2": 0.58
+  },
+  "LOTERIE exact": {
+   "n1": 0.5,
+   "n2": 0.5,
+   "n3": 0.5,
+   "n4": 0.5,
+   "n5": 0.42,
+   "e1": 0.65,
+   "e2": 0.79
+  },
+  "LOTERIE sans place": {
+   "n1": 0.72,
+   "n2": 0.72,
+   "n3": 0.72,
+   "n4": 0.72,
+   "n5": 0.72,
+   "e1": 0.6,
+   "e2": 0.6
+  },
+  "Historique place": {
+   "n1": 0.3,
+   "n2": 0.3,
+   "n3": 0.3,
+   "n4": 0.3,
+   "n5": 0.3,
+   "e1": 0.3,
+   "e2": 0.3
+  },
+  "Tirage d'après": {
+   "n1": 0.3,
+   "n2": 0.3,
+   "n3": 0.3,
+   "n4": 0.3,
+   "n5": 0.3,
+   "e1": 0.3,
+   "e2": 0.3
+  }
+ }
+}
