@@ -9,193 +9,193 @@
   5
  ],
  "apres_cle": "15-18-31-37-41-1-5",
- "date": "12/11/2026 02:53",
+ "date": "12/11/2026 19:17",
  "sequence": [
-  7,
-  23,
-  32,
-  44,
-  48,
+  3,
+  27,
+  30,
+  38,
+  49,
   1,
   10
  ],
  "autres": [
   [
-   7,
-   23,
-   42,
-   44,
-   48,
-   1,
-   10
-  ],
-  [
-   7,
+   13,
    17,
-   32,
-   39,
-   48,
-   2,
-   10
-  ],
-  [
-   6,
-   23,
-   32,
-   39,
-   48,
-   1,
-   11
-  ],
-  [
-   6,
-   17,
-   32,
-   44,
-   48,
-   1,
-   10
-  ],
-  [
-   7,
-   23,
    32,
    38,
    49,
    2,
+   10
+  ],
+  [
+   3,
+   17,
+   32,
+   39,
+   49,
+   3,
+   10
+  ],
+  [
+   3,
+   17,
+   20,
+   38,
+   49,
+   1,
+   10
+  ],
+  [
+   13,
+   17,
+   32,
+   39,
+   46,
+   2,
+   10
+  ],
+  [
+   3,
+   7,
+   32,
+   38,
+   49,
+   3,
    10
   ]
  ],
  "positions": [
   {
    "pos": "n1",
-   "numero": 7,
+   "numero": 3,
    "memes": [
-    17,
-    27,
-    37
+    13,
+    23,
+    33
    ],
    "chiffres": [
-    6,
-    2,
-    7,
-    3
+    3,
+    1,
+    4,
+    6
    ],
    "autres": [
-    6,
-    2,
-    3,
-    4
+    13,
+    1,
+    4,
+    11
    ],
-   "tests_pour": 5,
-   "tests_total": 20,
-   "force": 0.173,
-   "pourquoi": "Chiffre 7. LOTERIE le met 1er (dans ce cas il est sorti 8 fois sur 52). Idée : formule 2x-2y+1 le met 1er (dans ce cas il est sorti 7 fois sur 52). Numéro 7 : choisi par les méthodes de recherche de la dizaine (6 d'affilée ou plus) (bonne dizaine 39 fois sur 52 en n1).",
-   "bulletin": "Sur les 42 derniers tirages rejoués, le bon chiffre était dans mon top 4 15 fois."
+   "tests_pour": 13,
+   "tests_total": 32,
+   "force": 0.333,
+   "pourquoi": "Chiffre 3. Les niches le mettent 1er (dans ce cas il est sorti 11 fois sur 64). Idée : jumeaux 1 numéro(s) le met 2e (dans ce cas il est sorti 10 fois sur 64). Numéro 3 : choisi par la place habituelle (bonne dizaine 45 fois sur 64 en n1).",
+   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 25 fois."
   },
   {
    "pos": "n2",
-   "numero": 23,
+   "numero": 27,
    "memes": [
-    13,
-    33,
-    3
+    17,
+    7,
+    37
    ],
    "chiffres": [
     7,
     3,
-    8,
-    0
+    4,
+    6
    ],
    "autres": [
     17,
     7,
-    13,
-    27
+    23,
+    13
    ],
-   "tests_pour": 9,
-   "tests_total": 20,
-   "force": 0.178,
-   "pourquoi": "Chiffre 3. Idée : après e1 deux fois le met 1er (dans ce cas il est sorti 7 fois sur 50). Idée : jumeaux 1 numéro(s) le met 2e (dans ce cas il est sorti 7 fois sur 52). Numéro 23 : choisi par la place habituelle (bonne dizaine 26 fois sur 52 en n2). LOTERIE le donne aussi (5 d'affilée, 2 méthodes).",
-   "bulletin": "Sur les 42 derniers tirages rejoués, le bon chiffre était dans mon top 4 14 fois."
+   "tests_pour": 12,
+   "tests_total": 32,
+   "force": 0.323,
+   "pourquoi": "Chiffre 7. Ce qui suit d'habitude ce tirage le met 1er (dans ce cas il est sorti 11 fois sur 64). Idée : cycle 16 le met 1er (dans ce cas il est sorti 10 fois sur 64). Numéro 27 : choisi par les méthodes de recherche de la dizaine (6 d'affilée ou plus) (bonne dizaine 24 fois sur 64 en n2). LOTERIE le donne aussi (6 d'affilée, 6 méthodes).",
+   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 21 fois."
   },
   {
    "pos": "n3",
-   "numero": 32,
+   "numero": 30,
    "memes": [
-    22,
-    12,
-    42
+    20,
+    10,
+    40
    ],
    "chiffres": [
     2,
-    7,
     0,
+    7,
     5
    ],
    "autres": [
+    32,
     22,
-    12,
-    27,
-    30
+    20,
+    12
    ],
-   "tests_pour": 4,
-   "tests_total": 20,
-   "force": 0.344,
-   "pourquoi": "Chiffre 2. Idée : jumeaux 1 numéro(s) le met 3e (dans ce cas il est sorti 8 fois sur 52). Ce qui suit d'habitude ce tirage le met 3e (dans ce cas il est sorti 7 fois sur 52). Numéro 32 : choisi par les méthodes de recherche de la dizaine (6 d'affilée ou plus) (bonne dizaine 16 fois sur 50 en n3). LOTERIE le donne aussi (5 d'affilée).",
-   "bulletin": "Sur les 42 derniers tirages rejoués, le bon chiffre était dans mon top 4 22 fois."
+   "tests_pour": 5,
+   "tests_total": 32,
+   "force": 0.196,
+   "pourquoi": "Chiffre 0. Idée : contraire de suite du numéro le met 2e (dans ce cas il est sorti 8 fois sur 64). LOTERIE le met 4e (dans ce cas il est sorti 7 fois sur 64). Numéro 30 : choisi par la place habituelle (bonne dizaine 19 fois sur 64 en n3). LOTERIE le donne aussi (5 d'affilée, 2 méthodes).",
+   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 23 fois."
   },
   {
    "pos": "n4",
-   "numero": 44,
+   "numero": 38,
    "memes": [
-    34,
-    24,
-    14
-   ],
-   "chiffres": [
-    4,
-    9,
-    8,
-    1
-   ],
-   "autres": [
-    34,
-    39,
-    38,
-    29
-   ],
-   "tests_pour": 6,
-   "tests_total": 20,
-   "force": 0.225,
-   "pourquoi": "Chiffre 4. Les niches le mettent 4e (dans ce cas il est sorti 9 fois sur 52). Ce qui suit d'habitude ce tirage le met 2e (dans ce cas il est sorti 8 fois sur 52). Numéro 44 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine. LOTERIE le donne aussi (6 d'affilée, 6 méthodes).",
-   "bulletin": "Sur les 42 derniers tirages rejoués, le bon chiffre était dans mon top 4 16 fois."
-  },
-  {
-   "pos": "n5",
-   "numero": 48,
-   "memes": [
-    38,
     28,
+    48,
     18
    ],
    "chiffres": [
-    8,
     9,
+    8,
     4,
-    0
+    1
    ],
    "autres": [
-    49,
-    44,
     39,
-    38
+    29,
+    34,
+    28
    ],
-   "tests_pour": 5,
-   "tests_total": 20,
-   "force": 0.237,
-   "pourquoi": "Chiffre 8. Ce qui suit d'habitude ce tirage le met 3e (dans ce cas il est sorti 9 fois sur 52). Idée : après e1 deux fois le met 1er (dans ce cas il est sorti 10 fois sur 50). Numéro 48 : choisi par la place habituelle (bonne dizaine 39 fois sur 52 en n5). LOTERIE le donne aussi (5 d'affilée, 5 méthodes).",
-   "bulletin": "Sur les 42 derniers tirages rejoués, le bon chiffre était dans mon top 4 24 fois."
+   "tests_pour": 13,
+   "tests_total": 32,
+   "force": 0.211,
+   "pourquoi": "Chiffre 8. Ce qui suit d'habitude ce tirage le met 4e (dans ce cas il est sorti 11 fois sur 64). Idée : glisse +1 lag 3 le met 1er (dans ce cas il est sorti 10 fois sur 64). Numéro 38 : choisi par la place habituelle (bonne dizaine 29 fois sur 64 en n4). LOTERIE le donne aussi (6 d'affilée, 5 méthodes).",
+   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 24 fois."
+  },
+  {
+   "pos": "n5",
+   "numero": 49,
+   "memes": [
+    39,
+    29,
+    19
+   ],
+   "chiffres": [
+    9,
+    7,
+    6,
+    5
+   ],
+   "autres": [
+    39,
+    45,
+    47,
+    46
+   ],
+   "tests_pour": 8,
+   "tests_total": 32,
+   "force": 0.306,
+   "pourquoi": "Chiffre 9. Idée : jumeaux 1 numéro(s) le met 2e (dans ce cas il est sorti 13 fois sur 64). Ce qui suit d'habitude ce tirage le met 2e (dans ce cas il est sorti 10 fois sur 64). Numéro 49 : choisi par la place habituelle (bonne dizaine 48 fois sur 64 en n5). LOTERIE le donne aussi (6 d'affilée, 7 méthodes).",
+   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 25 fois."
   },
   {
    "pos": "e1",
@@ -206,20 +206,20 @@
    "chiffres": [
     1,
     2,
-    4,
-    3
+    3,
+    4
    ],
    "autres": [
     2,
-    4,
     3,
-    7
+    4,
+    6
    ],
-   "tests_pour": 9,
-   "tests_total": 20,
-   "force": 0.434,
-   "pourquoi": "Chiffre 1. Ce qui suit d'habitude ce tirage le met 1er (dans ce cas il est sorti 13 fois sur 52). La répétition du dernier tirage le met 1er (dans ce cas il est sorti 9 fois sur 52). Numéro 1 : choisi par la place habituelle (bonne dizaine 17 fois sur 18 en e1). LOTERIE le donne exactement ici (5 d'affilée, 8 méthodes).",
-   "bulletin": "Sur les 42 derniers tirages rejoués, le bon chiffre était dans mon top 4 21 fois."
+   "tests_pour": 12,
+   "tests_total": 31,
+   "force": 0.464,
+   "pourquoi": "Chiffre 1. Ce qui suit d'habitude ce tirage le met 1er (dans ce cas il est sorti 15 fois sur 64). Idée : jumeaux 1 numéro(s) le met 2e (dans ce cas il est sorti 13 fois sur 64). Numéro 1 : choisi par la place habituelle (bonne dizaine 20 fois sur 21 en e1). LOTERIE le donne exactement ici (5 d'affilée, 8 méthodes).",
+   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 27 fois."
   },
   {
    "pos": "e2",
@@ -227,21 +227,21 @@
    "memes": [],
    "chiffres": [
     0,
-    2,
-    1,
-    7
+    7,
+    8,
+    2
    ],
    "autres": [
-    11,
-    12,
     7,
-    6
+    8,
+    12,
+    9
    ],
-   "tests_pour": 8,
-   "tests_total": 19,
-   "force": 0.336,
-   "pourquoi": "Chiffre 0. Ce qui suit d'habitude ce tirage le met 3e (dans ce cas il est sorti 8 fois sur 52). Idée : formule 2x-1y+1 le met 1er (dans ce cas il est sorti 8 fois sur 52). LOTERIE le donne exactement ici (6 d'affilée, 9 méthodes).",
-   "bulletin": "Sur les 42 derniers tirages rejoués, le bon chiffre était dans mon top 4 22 fois."
+   "tests_pour": 9,
+   "tests_total": 31,
+   "force": 0.568,
+   "pourquoi": "Chiffre 0. Ce qui suit d'habitude ce tirage le met 3e (dans ce cas il est sorti 11 fois sur 64). Idée : il y a 11 tirages le met 1er (dans ce cas il est sorti 11 fois sur 64). LOTERIE le donne exactement ici (6 d'affilée, 9 méthodes).",
+   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 32 fois."
   }
  ],
  "tests": {
@@ -827,6 +827,420 @@
     3
    ]
   },
+  "Idée : formule 3x-2y+2": {
+   "n1": [
+    3
+   ],
+   "n2": [
+    0
+   ],
+   "n3": [
+    1
+   ],
+   "n4": [
+    9
+   ],
+   "n5": [
+    7
+   ],
+   "e1": [
+    1
+   ],
+   "e2": [
+    5
+   ]
+  },
+  "Idée : plus e1": {
+   "n1": [
+    6
+   ],
+   "n2": [
+    9
+   ],
+   "n3": [
+    2
+   ],
+   "n4": [
+    8
+   ],
+   "n5": [
+    2
+   ],
+   "e1": [],
+   "e2": [
+    6
+   ]
+  },
+  "Idée : contraire de après les chiffres de n4 et n5": {
+   "n1": [
+    0,
+    5,
+    7,
+    9
+   ],
+   "n2": [
+    4,
+    3,
+    5,
+    1
+   ],
+   "n3": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "n4": [
+    4,
+    7,
+    8,
+    5
+   ],
+   "n5": [
+    1,
+    2,
+    5,
+    3
+   ],
+   "e1": [
+    0,
+    6,
+    5,
+    9
+   ],
+   "e2": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "Idée : cycle 13": {
+   "n1": [
+    8,
+    3,
+    1,
+    5
+   ],
+   "n2": [
+    8,
+    7,
+    6,
+    0
+   ],
+   "n3": [
+    9,
+    8,
+    1,
+    5
+   ],
+   "n4": [
+    6,
+    4,
+    5,
+    1
+   ],
+   "n5": [
+    8,
+    0,
+    9,
+    4
+   ],
+   "e1": [
+    2,
+    3,
+    1,
+    6
+   ],
+   "e2": [
+    8,
+    6,
+    2,
+    9
+   ]
+  },
+  "Idée : chiffres seuls": {
+   "n1": [
+    5,
+    8,
+    7
+   ],
+   "n2": [
+    5,
+    8,
+    7
+   ],
+   "n3": [
+    5,
+    8,
+    7
+   ],
+   "n4": [
+    5,
+    8,
+    7
+   ],
+   "n5": [
+    5,
+    8,
+    7
+   ],
+   "e1": [
+    5,
+    8,
+    7
+   ],
+   "e2": [
+    5,
+    8,
+    7
+   ]
+  },
+  "Idée : contraire de même parité place par place": {
+   "n1": [
+    5,
+    0,
+    9,
+    8
+   ],
+   "n2": [
+    7,
+    5,
+    0,
+    4
+   ],
+   "n3": [
+    8,
+    1,
+    9,
+    6
+   ],
+   "n4": [
+    1,
+    8,
+    3,
+    6
+   ],
+   "n5": [
+    3,
+    2,
+    5,
+    8
+   ],
+   "e1": [
+    9,
+    0,
+    6,
+    8
+   ],
+   "e2": [
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  "Idée : il y a 11 tirages": {
+   "n1": [
+    8
+   ],
+   "n2": [
+    2
+   ],
+   "n3": [
+    2
+   ],
+   "n4": [
+    1
+   ],
+   "n5": [
+    8
+   ],
+   "e1": [
+    8
+   ],
+   "e2": [
+    0
+   ]
+  },
+  "Idée : glisse +1 lag 2": {
+   "n1": [
+    3
+   ],
+   "n2": [
+    7
+   ],
+   "n3": [
+    7
+   ],
+   "n4": [
+    9
+   ],
+   "n5": [
+    7
+   ],
+   "e1": [
+    1
+   ],
+   "e2": [
+    7
+   ]
+  },
+  "Idée : contraire de suite du numéro": {
+   "n1": [
+    0,
+    4,
+    6,
+    2
+   ],
+   "n2": [
+    1,
+    4,
+    6,
+    8
+   ],
+   "n3": [
+    1,
+    0,
+    5,
+    4
+   ],
+   "n4": [
+    2,
+    9,
+    0,
+    8
+   ],
+   "n5": [
+    3,
+    2,
+    5,
+    4
+   ],
+   "e1": [
+    0,
+    9,
+    7,
+    8
+   ],
+   "e2": [
+    3,
+    5,
+    4,
+    1
+   ]
+  },
+  "Idée : contraire de après les chiffres de n2 et n4": {
+   "n1": [
+    5,
+    8,
+    9,
+    0
+   ],
+   "n2": [
+    5,
+    8,
+    0,
+    9
+   ],
+   "n3": [
+    0,
+    3,
+    7,
+    6
+   ],
+   "n4": [
+    8,
+    6,
+    9,
+    1
+   ],
+   "n5": [
+    2,
+    4,
+    5,
+    3
+   ],
+   "e1": [
+    0,
+    5,
+    8,
+    9
+   ],
+   "e2": [
+    4,
+    5,
+    7,
+    3
+   ]
+  },
+  "Idée : contraire de cycle 26": {
+   "n1": [
+    1,
+    6,
+    0,
+    7
+   ],
+   "n2": [
+    2,
+    0,
+    1,
+    5
+   ],
+   "n3": [
+    0,
+    6,
+    2,
+    4
+   ],
+   "n4": [
+    9,
+    0,
+    3,
+    1
+   ],
+   "n5": [
+    2,
+    4,
+    1,
+    7
+   ],
+   "e1": [
+    0,
+    7,
+    5,
+    8
+   ],
+   "e2": [
+    3,
+    4,
+    5,
+    8
+   ]
+  },
+  "Idée : glisse -2 lag 3": {
+   "n1": [
+    5
+   ],
+   "n2": [
+    8
+   ],
+   "n3": [
+    3
+   ],
+   "n4": [
+    3
+   ],
+   "n5": [
+    8
+   ],
+   "e1": [
+    9
+   ],
+   "e2": [
+    8
+   ]
+  },
   "Niches": {
    "n1": [
     3,
@@ -844,13 +1258,13 @@
     7,
     4,
     8,
-    5
+    2
    ],
    "n4": [
     7,
     9,
-    2,
-    4
+    4,
+    2
    ],
    "n5": [
     3,
@@ -873,138 +1287,137 @@
   }
  },
  "cerveau": {
-  "entrees": 52,
+  "entrees": 64,
   "erreurs": {
    "n1": {
     "exact": 4,
-    "dizaine": 3,
-    "top4": 8,
-    "rate": 27
+    "dizaine": 2,
+    "top4": 19,
+    "rate": 29
    },
    "n2": {
-    "exact": 4,
-    "dizaine": 0,
-    "top4": 10,
-    "rate": 28
+    "exact": 3,
+    "dizaine": 2,
+    "top4": 16,
+    "rate": 33
    },
    "n3": {
-    "exact": 0,
-    "dizaine": 5,
-    "top4": 17,
-    "rate": 20
+    "exact": 1,
+    "dizaine": 4,
+    "top4": 18,
+    "rate": 31
    },
    "n4": {
-    "exact": 2,
-    "dizaine": 2,
-    "top4": 12,
-    "rate": 26
+    "exact": 6,
+    "dizaine": 3,
+    "top4": 15,
+    "rate": 30
    },
    "n5": {
-    "exact": 6,
-    "dizaine": 1,
-    "top4": 17,
-    "rate": 18
+    "exact": 8,
+    "dizaine": 2,
+    "top4": 15,
+    "rate": 29
    },
    "e1": {
-    "exact": 5,
-    "dizaine": 0,
-    "top4": 16,
-    "rate": 21
-   },
-   "e2": {
-    "exact": 7,
+    "exact": 12,
     "dizaine": 0,
     "top4": 15,
-    "rate": 20
+    "rate": 27
+   },
+   "e2": {
+    "exact": 12,
+    "dizaine": 0,
+    "top4": 20,
+    "rate": 22
    }
   },
   "bulletin": {
    "n1": {
-    "n": 42,
-    "top1": 7,
-    "top4": 15,
+    "n": 54,
+    "top1": 6,
+    "top4": 25,
     "exact": 4,
-    "exact3": 9
+    "exact3": 12
    },
    "n2": {
-    "n": 42,
-    "top1": 4,
-    "top4": 14,
-    "exact": 4,
+    "n": 54,
+    "top1": 5,
+    "top4": 21,
+    "exact": 3,
     "exact3": 7
    },
    "n3": {
-    "n": 42,
-    "top1": 4,
-    "top4": 22,
-    "exact": 0,
+    "n": 54,
+    "top1": 5,
+    "top4": 23,
+    "exact": 1,
     "exact3": 5
    },
    "n4": {
-    "n": 42,
-    "top1": 3,
-    "top4": 16,
-    "exact": 2,
-    "exact3": 7
-   },
-   "n5": {
-    "n": 42,
-    "top1": 7,
+    "n": 54,
+    "top1": 9,
     "top4": 24,
     "exact": 6,
     "exact3": 16
    },
+   "n5": {
+    "n": 54,
+    "top1": 9,
+    "top4": 25,
+    "exact": 8,
+    "exact3": 18
+   },
    "e1": {
-    "n": 42,
-    "top1": 6,
-    "top4": 21,
-    "exact": 5,
-    "exact3": 15
+    "n": 54,
+    "top1": 12,
+    "top4": 27,
+    "exact": 12,
+    "exact3": 22
    },
    "e2": {
-    "n": 42,
-    "top1": 8,
-    "top4": 22,
-    "exact": 7,
-    "exact3": 14
+    "n": 54,
+    "top1": 10,
+    "top4": 32,
+    "exact": 12,
+    "exact3": 27
    }
   },
   "sequence": {
-   "n": 42,
-   "numeros": 31,
-   "etoiles": 15,
-   "meilleur": 72
+   "n": 54,
+   "numeros": 30,
+   "etoiles": 23,
+   "meilleur": 93
   },
   "lecons": [
-   "En n1, j'écoute surtout EXPLORER : le bon chiffre était dans son top 4 26 fois sur 52.",
-   "En n1, je me méfie de Idée : formule 2x-2y+2 : seulement 2 fois sur 52.",
-   "En n1, la niche la plus fiable est « 4 cases, 9 bons, 2 cibles » : 8 fois sur 13.",
-   "En n2, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 22 fois sur 52.",
-   "En n2, je me méfie de Idée : diagonale gauche : seulement 3 fois sur 52.",
-   "En n2, la niche la plus fiable est « 6 cases, 5 bons, 3 cibles » : 28 fois sur 52.",
-   "En n3, j'écoute surtout LOTERIE : le bon chiffre était dans son top 4 25 fois sur 52.",
-   "En n3, je me méfie de Idée : formule 2x-2y+1 : seulement 2 fois sur 52.",
-   "En n3, la niche la plus fiable est « 4 cases, 10 bons, 2 cibles » : 8 fois sur 13.",
-   "En n4, j'écoute surtout les niches : le bon chiffre était dans son top 4 28 fois sur 52.",
-   "En n4, je me méfie de Idée : diagonale gauche : seulement 2 fois sur 52.",
-   "En n4, la niche la plus fiable est « 12 cases, 9 bons, 3 cibles » : 31 fois sur 52.",
-   "En n5, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 31 fois sur 52.",
-   "En n5, je me méfie de Idée : formule 2x-1y+1 : seulement 1 fois sur 52.",
-   "En n5, la niche la plus fiable est « 4 cases, 5 bons, 3 cibles » : 29 fois sur 52.",
-   "En e1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 30 fois sur 52.",
-   "En e1, je me méfie de Idée : dizaine devient unité : seulement 2 fois sur 52.",
+   "En n1, j'écoute surtout Idée : jumeaux 1 numéro(s) : le bon chiffre était dans son top 4 33 fois sur 64.",
+   "En n1, je me méfie de Idée : formule 3x-2y+2 : seulement 3 fois sur 64.",
+   "En n1, la niche la plus fiable est « 4 cases, 9 bons, 2 cibles » : 10 fois sur 17.",
+   "En n2, j'écoute surtout Idée : cycle 13 : le bon chiffre était dans son top 4 30 fois sur 64.",
+   "En n2, je me méfie de Idée : glisse -2 lag 3 : seulement 2 fois sur 64.",
+   "En n2, la niche la plus fiable est « 4 cases, 5 bons, 2 cibles » : 34 fois sur 64.",
+   "En n3, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 30 fois sur 64.",
+   "En n3, je me méfie de Idée : dizaine devient unité : seulement 3 fois sur 64.",
+   "En n3, la niche la plus fiable est « 5 cases, 10 bons, 2 cibles » : 8 fois sur 13.",
+   "En n4, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 31 fois sur 64.",
+   "En n4, je me méfie de Idée : diagonale gauche : seulement 2 fois sur 64.",
+   "En n4, la niche la plus fiable est « 9 cases, 10 bons, 3 cibles » : 36 fois sur 64.",
+   "En n5, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 38 fois sur 64.",
+   "En n5, je me méfie de Idée : formule 3x-2y+2 : seulement 2 fois sur 64.",
+   "En n5, la niche la plus fiable est « 5 cases, 7 bons, 4 cibles » : 7 fois sur 12.",
+   "En e1, j'écoute surtout Idée : après e1 deux fois : le bon chiffre était dans son top 4 37 fois sur 62.",
+   "En e1, je me méfie de Idée : dizaine devient unité : seulement 2 fois sur 64.",
    "En e1, la niche la plus fiable est « 5 cases, 8 bons, 4 cibles » : 8 fois sur 10.",
-   "En e2, j'écoute surtout Idée : cycle 16 : le bon chiffre était dans son top 4 30 fois sur 52.",
-   "En e2, je me méfie de Idée : formule 2x-2y-3 : seulement 1 fois sur 52.",
-   "En e2, la niche la plus fiable est « 6 cases, 12 bons, 2 cibles » : 10 fois sur 17.",
-   "Mon erreur en n3 : j'ai eu le bon chiffre mais la mauvaise dizaine 5 fois (numéro exact 0 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
-   "Mon erreur en n4 : j'ai eu le bon chiffre mais la mauvaise dizaine 2 fois (numéro exact 2 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
-   "Ma position la plus difficile est n2 : raté 28 fois sur 42. J'y mets moins de poids quand je classe mes séquences.",
-   "Pour la dizaine en n1, je me fie d'abord aux méthodes de recherche de la dizaine (6 d'affilée ou plus) : bon numéro 39 fois sur 52 (contre 38 sur 52 pour Idée : tranche après jumeaux).",
-   "Pour la dizaine en n2, je me fie d'abord à la place habituelle : bon numéro 26 fois sur 52 (contre 21 sur 52 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
-   "Pour la dizaine en n3, je me fie d'abord aux méthodes de recherche de la dizaine (6 d'affilée ou plus) : bon numéro 16 fois sur 50 (contre 13 sur 52 pour les numéros qui suivent d'habitude ce tirage).",
-   "Pour la dizaine en n4, je me fie d'abord aux méthodes de recherche de la dizaine (6 d'affilée ou plus) : bon numéro 24 fois sur 52 (contre 21 sur 52 pour Idée : tranche après jumeaux).",
-   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 39 fois sur 52 (contre 32 sur 48 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
+   "En e2, j'écoute surtout Idée : cycle 16 : le bon chiffre était dans son top 4 37 fois sur 64.",
+   "En e2, je me méfie de Idée : formule 2x-2y-3 : seulement 3 fois sur 64.",
+   "En e2, la niche la plus fiable est « 5 cases, 9 bons, 2 cibles » : 6 fois sur 10.",
+   "Mon erreur en n3 : j'ai eu le bon chiffre mais la mauvaise dizaine 4 fois (numéro exact 1 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "Ma position la plus difficile est n2 : raté 33 fois sur 54. J'y mets moins de poids quand je classe mes séquences.",
+   "Pour la dizaine en n1, je me fie d'abord à la place habituelle : bon numéro 45 fois sur 64 (contre 43 sur 64 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
+   "Pour la dizaine en n2, je me fie d'abord à la place habituelle : bon numéro 31 fois sur 64 (contre 24 sur 64 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
+   "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 19 fois sur 64 (contre 17 sur 64 pour Idée : tranche après jumeaux).",
+   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 29 fois sur 64 (contre 26 sur 64 pour Idée : tranche après jumeaux).",
+   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 48 fois sur 64 (contre 41 sur 60 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
    "Idée que j'ai adoptée : le chiffre de la place d'à côté (droite) au dernier tirage.",
    "Idée que j'ai adoptée : le chiffre des dizaines du dernier numéro de cette place.",
    "Idée que j'ai adoptée : le dernier chiffre de 2 × dernier numéro -2 × avant-dernier +2.",
@@ -1018,11 +1431,23 @@
    "Idée que j'ai adoptée : le dernier chiffre de 2 × dernier numéro -2 × avant-dernier +1.",
    "Idée que j'ai adoptée : le chiffre de la place de gauche il y a 2 tirages.",
    "Idée que j'ai adoptée : le chiffre de la place à droite (1 cran) il y a 3 tirage(s).",
-   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 8 fois sur 67.",
-   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 13 fois sur 82.",
-   "Les numéros LOTERIE « sans place fixe » sont sortis 57 fois sur 600.",
-   "Les numéros LOTERIE exacts en e1 sont sortis 15 fois sur 140.",
-   "Les numéros LOTERIE exacts en e2 sont sortis 23 fois sur 191.",
+   "Idée que j'ai adoptée : le dernier chiffre de 3 × dernier numéro -2 × avant-dernier +2.",
+   "Idée que j'ai adoptée : le dernier chiffre de (numéro de cette place + e1) du dernier tirage.",
+   "Idée que j'ai adoptée : le contraire : le chiffre le plus sorti ici après les tirages où n4 et n5 finissaient comme au dernier tirage (les moins sortis d'abord).",
+   "Idée que j'ai adoptée : le chiffre le plus sorti à cette place tous les 13 tirages.",
+   "Idée que j'ai adoptée : les chiffres présents une seule fois dans le dernier tirage.",
+   "Idée que j'ai adoptée : le contraire : après les tirages pairs et impairs aux mêmes places (les moins sortis d'abord).",
+   "Idée que j'ai adoptée : le chiffre sorti à cette place il y a 11 tirages.",
+   "Idée que j'ai adoptée : le chiffre de la place à droite (1 cran) il y a 2 tirage(s).",
+   "Idée que j'ai adoptée : le contraire : le chiffre qui suit le plus souvent, à cette place, le numéro entier du dernier tirage (les moins sortis d'abord).",
+   "Idée que j'ai adoptée : le contraire : le chiffre le plus sorti ici après les tirages où n2 et n4 finissaient comme au dernier tirage (les moins sortis d'abord).",
+   "Idée que j'ai adoptée : le contraire : le chiffre le plus sorti à cette place tous les 26 tirages (les moins sortis d'abord).",
+   "Idée que j'ai adoptée : le chiffre de la place à gauche (2 cran) il y a 3 tirage(s).",
+   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 10 fois sur 57.",
+   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 31 fois sur 215.",
+   "Les numéros LOTERIE « sans place fixe » sont sortis 66 fois sur 715.",
+   "Les numéros LOTERIE exacts en e1 sont sortis 23 fois sur 194.",
+   "Les numéros LOTERIE exacts en e2 sont sortis 26 fois sur 215.",
    "Les numéros LOTERIE exacts en n5 sont sortis 0 fois sur 8."
   ]
  },
