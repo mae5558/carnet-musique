@@ -1,8 +1,10 @@
 name: Le cerveau travaille
 on:
   schedule:
-    - cron: "23 3 * * *"
-    - cron: "23 15 * * *"
+    - cron: "23 1 * * *"
+    - cron: "23 7 * * *"
+    - cron: "23 13 * * *"
+    - cron: "23 19 * * *"
   workflow_dispatch:
 permissions:
   contents: write
