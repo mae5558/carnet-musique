@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 6,
+  "nom": "invention G1"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x-2y+1",
+   "cycle 29"
+  ],
+  "nom": "invention G2"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "jumeaux 1 numéro(s)",
+   "contraire de jumeaux numéro et étoile"
+  ],
+  "nom": "invention G3"
+ },
+ {
+  "type": "filtre",
+  "idee": "contraire de cycle 26",
+  "garde": "retard",
+  "nom": "invention G4"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x-2y+1",
+   "après le chiffre de n2"
+  ],
+  "nom": "invention G5"
+ }
+]
