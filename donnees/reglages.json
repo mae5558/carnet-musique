@@ -1,8 +1,8 @@
 {
  "meilleur": {
-  "A": 1.44,
+  "A": 2.02,
   "conf": 10.98,
-  "clip": 0.58,
+  "clip": 0.35,
   "rel": 1.5,
   "suite": 0.5,
   "ecarte": [
@@ -38,15 +38,13 @@
    "glisse -2 lag 3"
   ],
   "tranches": [
-   "tranche après jumeaux"
+   "tranche après jumeaux",
+   "tranche du voisin"
   ]
  },
- "points": 517,
- "essais": 4664,
+ "points": 583,
+ "essais": 9448,
  "journal": [
-  "12/11 02:06 essai 13 : 240 → 245 points (réglage A changé)",
-  "12/11 02:06 essai 15 : 245 → 246 points (réglage rel changé)",
-  "12/11 02:07 essai 17 : 246 → 257 points (réglage ecarte changé)",
   "12/11 02:07 essai 24 : 257 → 259 points (réglage clip changé)",
   "12/11 02:08 essai 35 : 259 → 263 points (réglage conf changé)",
   "12/11 02:08 idée « voisin de droite » : 263 → 265 points, je garde",
@@ -83,7 +81,10 @@
   "12/11 19:10 idée « contraire de après les chiffres de n2 et n4 » : 517 → 520 points, je garde",
   "12/11 19:11 idée « contraire de cycle 26 » : 520 → 527 points, je garde",
   "12/11 19:12 idée « glisse -2 lag 3 » : 527 → 529 points, je garde",
-  "13/11 00:39 A : 516 → 517 points, je garde"
+  "13/11 00:39 A : 516 → 517 points, je garde",
+  "13/11 08:12 clip : 555 → 572 points, je garde",
+  "13/11 08:13 idée de tranche « tranche du voisin » : 572 → 581 points, je garde",
+  "13/11 08:13 A : 581 → 583 points, je garde"
  ],
  "idees": {
   "voisin de droite": {
@@ -211,7 +212,7 @@
    "adoptee": false
   },
   "T:tranche en retard": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "T:tranche après même somme": {
@@ -355,7 +356,7 @@
    "adoptee": false
   },
   "T:tranche après étoile": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "contraire de cycle 3": {
@@ -1311,7 +1312,7 @@
    "adoptee": false
   },
   "T:tranche d'il y a 2 tirages": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "moyenne 8": {
@@ -1319,7 +1320,7 @@
    "adoptee": false
   },
   "T:tranche après celle de n1": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "glisse -1 lag 2": {
@@ -1475,7 +1476,7 @@
    "adoptee": false
   },
   "T:tranche fréquente 100": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "T:tranche après celle de n3": {
@@ -1599,8 +1600,8 @@
    "adoptee": false
   },
   "T:tranche du voisin": {
-   "essais": 1,
-   "adoptee": false
+   "essais": 2,
+   "adoptee": true
   },
   "après la tranche de e2": {
    "essais": 1,
@@ -1615,7 +1616,7 @@
    "adoptee": false
   },
   "T:tranche cycle 5": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "les 60 plus proches": {
@@ -1651,6 +1652,306 @@
    "adoptee": false
   },
   "contraire de après les chiffres de n2 et e1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 3x+1y+1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 2x+0y-2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "mêmes étoiles paires": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après les chiffres de n1 et n2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "racine du numéro": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de même n5": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après n4 d'il y a 2 tirages": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "voisinage 2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après e1 d'il y a 2 tirages": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 3x+0y-1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 1x+0y-1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "tendance 3": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "il y a 78 tirages": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après les chiffres de n2 et n3": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de cycle 10": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de mémoire courte 32": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après la tranche de n1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "cycle 27": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "même somme par 10": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après les chiffres de e1 et e2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 2x+0y-1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 1x-2y-2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "il y a 6 tirages": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 1x-2y+1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "même écart d'étoiles": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "après les chiffres de n1 et n2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 3x-1y-2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "tendance 6": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "médiane 12": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 2x+2y+3": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "après le chiffre de n2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "dû": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "même e2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "les 10 plus proches": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "fois n2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de même nombre de petits": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "rang du tirage": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après le numéro de e2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de cycle 16": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 1x-1y+1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 1x+1y-3": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "en hausse 5/20": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après la tranche de e2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "après les chiffres de n2 et n5": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "cycle 156": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "cycle 9": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "glisse +1 lag 1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "le plus fréquent 5": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après les chiffres de n1 et n3": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "il y a 208 tirages": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "plus n3": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 2x-1y-3": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "moyenne récente": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de même nombre de suites": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après les chiffres de n2 et e2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de même e2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de même écart d'étoiles": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "après n3 d'il y a 2 tirages": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "il y a 2 tirages": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "absent 4": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "rare 15": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 2x+2y+0": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de mêmes chiffres": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "jumeaux même place": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "après les chiffres de n2 et e2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de même e1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de après les chiffres de n5 et e1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "suite de e1": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "formule 1x+2y-3": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "moins e2": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "en baisse 10/40": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "il y a 14 tirages": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "contraire de cycle 12": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "moins n4": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "après le numéro de n2": {
    "essais": 1,
    "adoptee": false
   }
