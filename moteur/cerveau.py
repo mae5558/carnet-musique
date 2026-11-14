@@ -563,6 +563,7 @@ def lecons(m):
         if k in m["accord"] and m["accord"][k][1] >= 5:
             h, n = m["accord"][k]
             out.append(f"Quand {k}{' tests ou plus' if k == '4' else ' tests'} mettent le même chiffre en 1er que moi, ce chiffre est sorti {h} fois sur {n}.")
+    for k in C.charger(C.DONNEES / "conclusions.json", []): out.append("En relisant mes notes : " + k["texte"])
     M = C.charger(C.DONNEES / "bons_choix.json", None)
     if M and (M["retires"] or M["gardes"]):
         out.append(f"Sur les vrais tirages, j'ai trouvé {M['retires'] + M['gardes']} bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé {M['gardes']} et retiré {M['retires']}. Je ne dois pas lâcher un numéro sans une preuve plus forte.")
@@ -625,6 +626,8 @@ def penser(e, D):
     sig, PU, AP, PN, aff = predire(m, e, D, m.get("plan_final"))
     seqs = sequences(D, PN, 6)
     principal = seqs[0] if seqs else [max(PN[i], key=lambda x: PN[i][x]) for i in range(7)]
+    corrige, faits = appliquer_conclusions(principal)        # il relit ses notes avant de décider
+    if faits and corrige not in seqs: seqs = [corrige] + seqs[:5]; principal = corrige
     # correction apprise de ses erreurs : là où il se trompe souvent de dizaine, la 2e séquence la change
     er = m.get("erreurs", {})
     faibles = sorted((p for p in C.POS[:5] if er.get(p, {}).get("dizaine", 0) >= max(2, er.get(p, {}).get("exact", 0))),
@@ -661,6 +664,7 @@ def penser(e, D):
     except Exception: pass
     return {"apres": D[0], "apres_cle": C.cle(D[0]), "date": time.strftime("%d/%m/%Y %H:%M"),
             "sequence": principal, "autres": seqs[1:], "positions": positions,
+            "relecture": faits,
             "tests": {(_nom(s) if s.startswith("Idée : ") else s): {p: (d.get(p) or [])[:4] for p in C.POS} for s, d in aff.items()},
             "cerveau": {"entrees": m["entrees"], "erreurs": m.get("erreurs", {}), "bulletin": m["bulletin"], "sequence": m["sequence"], "lecons": m.get("lecons", [])},
             "entree": e}
@@ -756,6 +760,74 @@ def repenser():
         C.ecrire(C.RESULTAT, n)
 
 
+# ------------------------------------------------------------------ ses notes, datées, qu'il relit à chaque fois
+NOTES = C.DONNEES / "notes.json"
+
+
+def noter(resultat, tirage, date):
+    """Une note par place pour chaque vrai tirage : ce qui s'est passé exactement, et avec quels avis."""
+    N = C.charger(NOTES, []); pour = (C.charger(C.DONNEES / "decisions" / (C.cle(resultat["apres"]) + ".json"), [{}]) or [{}])[-1].get("pour") or [[]] * 7
+    obs = []
+    for i, pos in enumerate(resultat.get("positions", [])):
+        x, v = pos["numero"], tirage[i]
+        if x == v: t = "exact"
+        elif i < 5 and x in tirage[:5]: t = f"decale:{tirage.index(x) - i:+d}"
+        elif abs(x - v) == 1: t = f"a1:{x - v:+d}"
+        elif x % 10 == v % 10: t = "bon chiffre"
+        elif min(x // 10, 4) == min(v // 10, 4): t = "bonne tranche"
+        else: t = "haut" if x > v else "bas"
+        obs.append({"pos": pos["pos"], "propose": x, "sorti": v, "type": t, "pour": pour[i][:6]})
+    N = [n for n in N if n["tirage"] != tirage] + [{"date": date, "tirage": tirage, "obs": obs}]
+    C.ecrire(NOTES, N[-200:])
+
+
+TXT = {"exact": "j'ai eu le numéro exact", "bon chiffre": "j'ai eu le bon chiffre mais pas le bon numéro", "bonne tranche": "j'étais dans la bonne tranche",
+       "haut": "j'étais trop haut", "bas": "j'étais trop bas"}
+
+
+def relire():
+    """Il relit toutes ses notes et cherche ce qui se répète : même chose à la même place au moins 3 fois sur
+    les 4 derniers tirages, ou même chose chaque fois que le même avis le soutenait. Rend ses conclusions."""
+    N = C.charger(NOTES, []); out = []
+    for i, p in enumerate(C.POS):
+        L = [(n["date"], n["obs"][i]) for n in N if len(n.get("obs", [])) > i]
+        der = L[-4:]
+        for t in {o["type"] for _, o in der}:
+            fois = [d for d, o in der if o["type"] == t]
+            if len(fois) >= 3:
+                if t.startswith("decale"): quoi = f"mon numéro est sorti {abs(int(t[7:]))} place(s) {'plus loin' if int(t[7:]) > 0 else 'plus tôt'}"
+                elif t.startswith("a1"): quoi = f"j'étais 1 {'trop haut' if int(t[3:]) > 0 else 'trop bas'}"
+                else: quoi = TXT.get(t, t)
+                out.append({"pos": p, "type": t, "fois": len(fois), "dates": fois, "texte": f"En {p}, {quoi} les {', '.join(fois)} : ça se répète, j'en tiens compte."})
+        par = {}                       # même résultat chaque fois qu'un même avis soutenait mon choix
+        for d, o in L[-12:]:
+            for s in o.get("pour", []): par.setdefault((s, o["type"].split(":")[0] if o["type"][:2] != "a1" else o["type"]), []).append(d)
+        for (s, t), ds in par.items():
+            tot = sum(1 for d, o in L[-12:] if s in o.get("pour", []))
+            if len(ds) >= 3 and len(ds) >= 0.75 * tot and t != "exact":
+                out.append({"pos": p, "type": "avis", "fois": len(ds), "dates": ds, "texte": f"En {p}, quand {_nom(s)} soutient mon choix, le résultat est presque toujours « {TXT.get(t, t)} » ({len(ds)} fois sur {tot})."})
+    C.ecrire(C.DONNEES / "conclusions.json", out)
+    return out
+
+
+def appliquer_conclusions(seq):
+    """Corrige sa séquence d'après ce qu'il a conclu en relisant ses notes (1 trop haut, 1 trop bas, décalé d'une place)."""
+    seq = list(seq); faits = []
+    for k in C.charger(C.DONNEES / "conclusions.json", []):
+        i = C.POS.index(k["pos"]); t = k["type"]
+        if t.startswith("a1"):
+            n = seq[i] - int(t[3:])
+            if n in C.DOMAINES[i] and n not in seq[:5]:
+                a = seq[:i] + [n] + seq[i + 1:]
+                if i >= 5 or a[:5] == sorted(a[:5]): faits.append(f"{k['pos']} : {seq[i]} → {n}"); seq = a
+        elif t.startswith("decale") and i < 5:
+            j = i + int(t[7:])
+            if 0 <= j < 5:
+                a = seq[:5]; a[j] = seq[i]; a = sorted(set(a))
+                if len(a) == 5: faits.append(f"{k['pos']} : le {seq[i]} passe en {C.POS[a.index(seq[i])]}"); seq = a + seq[5:]
+    return seq, faits
+
+
 # ------------------------------------------------------------------ quand le tirage sort
 def retenir(resultat, tirage):
     """Ajoute le tirage sorti à la mémoire, écrit le bilan (erreurs, qui avait raison), réapprend."""
@@ -820,6 +892,10 @@ def retenir(resultat, tirage):
     if juge and juge[0]["note"] > max(note(s) for s in [resultat["sequence"]] + resultat.get("autres", [])):
         R = C.charger(REGLAGES, {}); R.setdefault("candidats", []).append(juge[0]["reglages"]); R["candidats"] = R["candidats"][-5:]; C.ecrire(REGLAGES, R)
         b["lecon"] = f"Ma décision du {juge[0]['date']} était meilleure que la dernière : je réessaie ses réglages."
+    try:
+        dates = {C.cle(t): d for d, t in C.lire_tirages()[:10]}
+        noter(resultat, tirage, dates.get(C.cle(tirage), time.strftime("%d-%m-%Y"))); b["conclusions"] = [k["texte"] for k in relire()]
+    except Exception as ex: b["conclusions"] = [f"relecture impossible : {ex}"]
     C.ecrire(BILAN, b); _VECU.clear()
     apprendre()
     return b

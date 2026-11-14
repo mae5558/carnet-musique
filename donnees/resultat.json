@@ -9,7 +9,7 @@
   12
  ],
  "apres_cle": "16-27-32-41-45-2-12",
- "date": "14/11/2026 13:17",
+ "date": "14/11/2026 13:20",
  "sequence": [
   5,
   17,
@@ -246,6 +246,7 @@
    "bulletin": "Sur les 91 derniers tirages rejoués, le bon chiffre était dans mon top 4 54 fois."
   }
  ],
+ "relecture": [],
  "tests": {
   "Place habituelle": {
    "n1": [

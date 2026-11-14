@@ -1,0 +1,65 @@
+[
+ {
+  "date": "13-11-2026",
+  "tirage": [
+   16,
+   27,
+   32,
+   41,
+   45,
+   2,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 13,
+    "sorti": 16,
+    "type": "bonne tranche",
+    "pour": []
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 27,
+    "type": "bon chiffre",
+    "pour": []
+   },
+   {
+    "pos": "n3",
+    "propose": 35,
+    "sorti": 32,
+    "type": "bonne tranche",
+    "pour": []
+   },
+   {
+    "pos": "n4",
+    "propose": 47,
+    "sorti": 41,
+    "type": "bonne tranche",
+    "pour": []
+   },
+   {
+    "pos": "n5",
+    "propose": 49,
+    "sorti": 45,
+    "type": "bonne tranche",
+    "pour": []
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 2,
+    "type": "a1:-1",
+    "pour": []
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 12,
+    "type": "a1:-1",
+    "pour": []
+   }
+  ]
+ }
+]
