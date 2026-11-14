@@ -679,6 +679,78 @@ _num("Numéros oubliés du tirage", "les numéros entiers jamais sortis (toutes 
 
 
 # =====================================================================================
+#  LA CARTE (idée de Moon, 14/11/2026) : un tirage est vu comme des coordonnées sur une carte.
+#  Pour la place i, le point est (numéro de la place i, numéro d'une place voisine j) ; la carte est
+#  recouverte d'un quadrillage de carrés de côté G. On regarde de combien de carrés et dans quelle
+#  direction le point se déplace d'un tirage au suivant, puis on lit le numéro là où il arrive.
+# =====================================================================================
+import math as _m
+
+
+def _pt(H, t, i, j): return (H[t][i], H[t][j])
+
+
+def _lire(x, i):
+    lo, hi = (1, 50) if i < 5 else (1, 12)
+    x = int(round(x)); x = lo + (x - lo) % (hi - lo + 1)
+    return [x % 10, (x + 1) % 10, (x - 1) % 10]
+
+
+def _carte(i):
+    return [j for j in ((i - 1, i + 1) if i < 5 else (11 - i,)) if 0 <= j < 7 and (j < 5) == (i < 5)] or [0 if i else 1]
+
+
+for G in (1, 2, 5):
+    for V in (0, 1):
+        def _trajet(H, i, G=G, V=V):
+            j = _carte(i)[V % len(_carte(i))]
+            return _lire(H[0][i] + round((H[0][i] - H[1][i]) / G) * G, i)
+        idee(f"Carte même trajet {G}-{V}", f"sur la carte (carrés de {G}), le point refait le même déplacement que la dernière fois")(_trajet)
+
+        def _habituel(H, i, G=G, V=V):
+            j = _carte(i)[V % len(_carte(i))]; q = lambda a, b: (round((a[0] - b[0]) / G), round((a[1] - b[1]) / G))
+            der = q(_pt(H, 0, i, j), _pt(H, 1, i, j)); c = collections.Counter()
+            for t in range(1, min(len(H), 1500) - 1):
+                if q(_pt(H, t, i, j), _pt(H, t + 1, i, j)) == der: c[q(_pt(H, t - 1, i, j), _pt(H, t, i, j))[0]] += 1
+            out = []
+            for dx, _ in c.most_common(3): out += _lire(H[0][i] + dx * G, i)[:1]
+            return out
+        idee(f"Carte trajet habituel {G}-{V}", f"sur la carte (carrés de {G}), le déplacement qui suit le plus souvent un déplacement comme le dernier")(_habituel)
+
+        def _distance(H, i, G=G, V=V):
+            j = _carte(i)[V % len(_carte(i))]; sect = lambda a, b: round(_m.atan2(a[1] - b[1], a[0] - b[0]) / (_m.pi / 4)) % 8
+            p0, p1 = _pt(H, 0, i, j), _pt(H, 1, i, j); d = _m.dist(p0, p1); s0 = sect(p0, p1); c = collections.Counter()
+            for t in range(1, min(len(H), 1500) - 1):
+                if sect(_pt(H, t, i, j), _pt(H, t + 1, i, j)) == s0: c[sect(_pt(H, t - 1, i, j), _pt(H, t, i, j))] += 1
+            out = []
+            for s, _ in c.most_common(3): out += _lire(p0[0] + round(d * _m.cos(s * _m.pi / 4) / G) * G, i)[:1]
+            return out
+        idee(f"Carte même distance {G}-{V}", f"sur la carte (carrés de {G}), le point repart de la même distance, dans la direction qui suit le plus souvent la dernière")(_distance)
+
+        def _case(H, i, G=G, V=V):
+            j = _carte(i)[V % len(_carte(i))]; case = lambda t: (H[t][i] // (G * 3), H[t][j] // (G * 3)); c = collections.Counter()
+            for t in range(1, min(len(H), 1500)):
+                if case(t) == case(0): c[H[t - 1][i]] += 1
+            return [x % 10 for x, _ in c.most_common(5)]
+        idee(f"Carte case chaude {G}-{V}", f"sur la carte, les numéros où le point va le plus souvent quand il part de la même case (carrés de {G * 3})")(_case)
+for K in (2, 3, 5, 8):
+    idee(f"Carte trajet moyen {K}", f"sur la carte, le point continue du déplacement moyen de ses {K} derniers trajets")(
+        lambda H, i, K=K: _lire(H[0][i] + (H[0][i] - H[K][i]) / K, i))
+    idee(f"Carte retour au centre {K}", f"sur la carte, le point revient vers le centre de ses {K * 3} dernières positions, de la même distance que son dernier trajet")(
+        lambda H, i, K=K: (lambda c, d: _lire(H[0][i] + (d if c > H[0][i] else -d), i))(sum(H[t][i] for t in range(K * 3)) / (K * 3), abs(H[0][i] - H[1][i])))
+    idee(f"Carte distance habituelle {K}", f"sur la carte, le point bouge de sa distance la plus fréquente sur {K * 40} tirages, dans le sens du dernier trajet puis dans l'autre")(
+        lambda H, i, K=K: (lambda d, s: _lire(H[0][i] + s * d, i)[:1] + _lire(H[0][i] - s * d, i)[:1])(
+            collections.Counter(abs(H[t][i] - H[t + 1][i]) for t in range(min(len(H) - 1, K * 40))).most_common(1)[0][0], 1 if H[0][i] >= H[1][i] else -1))
+idee("Carte rebond", "sur la carte, le point repart en sens inverse de la même distance (il rebondit)")(lambda H, i: _lire(H[1][i], i))
+idee("Carte triangle", "sur la carte, le point ferme le triangle formé par ses 3 dernières positions")(lambda H, i: _lire(H[0][i] + H[2][i] - H[1][i], i))
+idee("Carte milieu", "sur la carte, le point va au milieu de ses 2 dernières positions")(lambda H, i: _lire((H[0][i] + H[1][i]) / 2, i))
+idee("Carte spirale", "sur la carte, le déplacement tourne : il devient celui de la place voisine au tirage d'avant")(
+    lambda H, i: _lire(H[0][i] + (H[0][_carte(i)[0]] - H[1][_carte(i)[0]]), i))
+idee("Carte voyage entier", "sur la carte, la place refait le déplacement moyen de tout le tirage (les 5 numéros ensemble)")(
+    lambda H, i: _lire(H[0][i] + sum(H[0][q] - H[1][q] for q in range(5)) / 5, i))
+
+
+# =====================================================================================
 #  SES PROPRES IDÉES : quand la réserve est finie, le cerveau en invente lui-même.
 #  Chaque invention est une recette (gardée dans donnees/idees_inventees.json) qu'il fabrique en
 #  mélangeant ou en transformant ce qui existe : fusion de 2 ou 3 idées (surtout celles qu'il a
