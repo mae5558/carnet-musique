@@ -183,3 +183,23 @@ def verifier(resume, tirage):
         for u, e in d.items():
             (bons if int(u) == tirage[i] % 10 else rates).append(f"{p} finit par {u} ({e['methodes']} méthodes)")
     return bons, rates
+
+
+def _classe(d):
+    return [k for k, e in sorted(d.items(), key=lambda x: (-x[1]["n_max"], -x[1]["methodes"]))]
+
+
+def rang_stats(D):
+    """Ce que les séries passées ont vraiment donné, selon le rang du numéro dans la série
+    (1er = plus longue série d'affilée, puis le plus de méthodes). [bons, total] par tranche de rang."""
+    cles = [C.cle(t) for t in D]
+    st = {"exact": [[0, 0] for _ in range(4)], "libre": [[0, 0] for _ in range(4)]}
+    for s in series():
+        if s["apres_cle"] not in cles or cles.index(s["apres_cle"]) == 0: continue
+        v = D[cles.index(s["apres_cle"]) - 1]
+        for i, p in enumerate(C.POS):
+            for r, k in enumerate(_classe(s["resume"]["exact"][p])):
+                b = st["exact"][min(r, 3)]; b[1] += 1; b[0] += int(k) == v[i]
+        for r, k in enumerate(_classe(s["resume"]["libre"])):
+            b = st["libre"][min(r // 3, 3)]; b[1] += 1; b[0] += int(k) in v[:5]
+    return st

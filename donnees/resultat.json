@@ -9,71 +9,71 @@
   12
  ],
  "apres_cle": "16-27-32-41-45-2-12",
- "date": "14/11/2026 01:51",
+ "date": "14/11/2026 01:57",
  "sequence": [
-  5,
-  17,
-  34,
+  13,
+  27,
+  30,
   42,
-  47,
+  44,
   1,
   10
  ],
  "autres": [
   [
-   5,
-   7,
-   24,
-   42,
-   47,
-   1,
-   10
-  ],
-  [
-   7,
+   13,
    17,
-   34,
+   40,
    42,
-   46,
+   44,
    1,
-   11
-  ],
-  [
-   7,
-   17,
-   34,
-   37,
-   47,
-   2,
    10
   ],
   [
    13,
    17,
    34,
-   47,
-   48,
+   42,
+   44,
    1,
+   12
+  ],
+  [
+   7,
+   17,
+   30,
+   42,
+   44,
+   2,
+   11
+  ],
+  [
+   13,
+   17,
+   30,
+   36,
+   44,
+   2,
    10
   ],
   [
-   5,
+   13,
    17,
-   34,
-   37,
-   46,
+   24,
+   39,
+   44,
    1,
-   11
+   12
   ]
  ],
  "positions": [
   {
    "pos": "n1",
-   "numero": 5,
+   "numero": 13,
    "memes": [
-    15,
-    25,
-    35
+    3,
+    23,
+    33
    ],
    "chiffres": [
     5,
@@ -83,21 +83,21 @@
    ],
    "autres": [
     7,
-    1,
     3,
-    2
+    5,
+    17
    ],
-   "tests_pour": 5,
+   "tests_pour": 3,
    "tests_total": 7,
-   "force": 0.177,
-   "pourquoi": "Chiffre 5 : 5 avis pour, 2 contre. EXPLORER le met 1er : dans ce cas, il est sorti 13 fois sur 95. LOTERIE le met 2e : dans ce cas, il est sorti 13 fois sur 95. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 8 fois sur 85, et le bon était dans mes 4 premiers 37 fois. Numéro 5 : choisi par la place habituelle (bonne dizaine 63 fois sur 95 en n1).",
+   "force": 0.12,
+   "pourquoi": "Chiffre 3 : 3 avis pour, 4 contre. Ce qui suit d'habitude ce tirage le met 3e : dans ce cas, il est sorti 14 fois sur 95. L'historique de cette place le met 3e : dans ce cas, il est sorti 13 fois sur 95. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 8 fois sur 85, et le bon était dans mes 4 premiers 37 fois. Numéro 13 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine. LOTERIE le donne exactement ici (5 d'affilée).",
    "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 37 fois."
   },
   {
    "pos": "n2",
-   "numero": 17,
+   "numero": 27,
    "memes": [
-    27,
+    17,
     7,
     37
    ],
@@ -108,24 +108,24 @@
     0
    ],
    "autres": [
-    27,
-    15,
-    25,
-    7
+    17,
+    24,
+    7,
+    18
    ],
    "tests_pour": 3,
    "tests_total": 7,
    "force": 0.233,
-   "pourquoi": "Chiffre 7 : 3 avis pour, 4 contre. Ce qui suit d'habitude ce tirage le met 1er : dans ce cas, il est sorti 20 fois sur 95. L'historique de cette place le met 1er : dans ce cas, il est sorti 19 fois sur 95. Ma confiance à cette place : mon 1er chiffre est sorti 13 fois sur 85, et le bon était dans mes 4 premiers 39 fois. Numéro 17 : choisi par l'idée « la tranche la plus sortie ici après les tirages qui avaient 2 numéros du dernier » (bonne dizaine 44 fois sur 95 en n2). LOTERIE le donne aussi (5 d'affilée, 5 méthodes).",
+   "pourquoi": "Chiffre 7 : 3 avis pour, 4 contre. Ce qui suit d'habitude ce tirage le met 1er : dans ce cas, il est sorti 20 fois sur 95. L'historique de cette place le met 1er : dans ce cas, il est sorti 19 fois sur 95. Ma confiance à cette place : mon 1er chiffre est sorti 13 fois sur 85, et le bon était dans mes 4 premiers 39 fois. Numéro 27 : choisi par l'idée « une tranche au-dessus de celle du numéro de gauche déjà choisi au dernier tirage » (bonne dizaine 39 fois sur 95 en n2). LOTERIE le donne aussi (6 d'affilée, 3 méthodes).",
    "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 39 fois."
   },
   {
    "pos": "n3",
-   "numero": 34,
+   "numero": 30,
    "memes": [
-    24,
-    14,
-    44
+    20,
+    10,
+    40
    ],
    "chiffres": [
     4,
@@ -135,14 +135,14 @@
    ],
    "autres": [
     24,
-    30,
+    34,
     20,
-    14
+    36
    ],
-   "tests_pour": 4,
+   "tests_pour": 2,
    "tests_total": 7,
-   "force": 0.258,
-   "pourquoi": "Chiffre 4 : 4 avis pour, 3 contre. L'historique de cette place le met 4e : dans ce cas, il est sorti 15 fois sur 95. LOTERIE le met 4e : dans ce cas, il est sorti 12 fois sur 95. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 14 fois sur 85, et le bon était dans mes 4 premiers 45 fois. Numéro 34 : choisi par les numéros qui suivent d'habitude ce tirage (bonne dizaine 31 fois sur 95 en n3). LOTERIE le donne aussi (5 d'affilée, 5 méthodes).",
+   "force": 0.195,
+   "pourquoi": "Chiffre 0 : 2 avis pour, 5 contre. LOTERIE le met 3e : dans ce cas, il est sorti 12 fois sur 95. Ce qui suit d'habitude ce tirage le met 4e : dans ce cas, il est sorti 11 fois sur 95. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 14 fois sur 85, et le bon était dans mes 4 premiers 45 fois. Numéro 30 : choisi par la place habituelle (bonne dizaine 31 fois sur 95 en n3). LOTERIE le donne aussi (7 d'affilée, 3 méthodes).",
    "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 45 fois."
   },
   {
@@ -161,9 +161,9 @@
    ],
    "autres": [
     32,
-    37,
-    47,
-    44
+    36,
+    45,
+    37
    ],
    "tests_pour": 2,
    "tests_total": 7,
@@ -173,11 +173,11 @@
   },
   {
    "pos": "n5",
-   "numero": 47,
+   "numero": 44,
    "memes": [
-    37,
-    27,
-    17
+    34,
+    24,
+    14
    ],
    "chiffres": [
     7,
@@ -186,15 +186,15 @@
     0
    ],
    "autres": [
-    46,
     48,
-    44,
-    49
+    36,
+    47,
+    46
    ],
-   "tests_pour": 2,
+   "tests_pour": 1,
    "tests_total": 7,
-   "force": 0.164,
-   "pourquoi": "Chiffre 7 : 2 avis pour, 5 contre. L'historique de cette place le met 4e : dans ce cas, il est sorti 20 fois sur 95. Ce qui suit d'habitude ce tirage le met 3e : dans ce cas, il est sorti 14 fois sur 95. Ma confiance à cette place : mon 1er chiffre est sorti 11 fois sur 85, et le bon était dans mes 4 premiers 37 fois. Numéro 47 : choisi par la place habituelle (bonne dizaine 70 fois sur 95 en n5). LOTERIE le donne aussi (5 d'affilée, 2 méthodes).",
+   "force": 0.114,
+   "pourquoi": "Chiffre 4 : 1 avis pour, 6 contre. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 11 fois sur 85, et le bon était dans mes 4 premiers 37 fois. Numéro 44 : choisi par la place habituelle (bonne dizaine 70 fois sur 95 en n5). LOTERIE le donne exactement ici (5 d'affilée).",
    "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 37 fois."
   },
   {
@@ -211,9 +211,9 @@
    ],
    "autres": [
     2,
-    3,
     4,
-    5
+    5,
+    3
    ],
    "tests_pour": 5,
    "tests_total": 7,
@@ -232,9 +232,9 @@
     9
    ],
    "autres": [
+    12,
     11,
     9,
-    12,
     6
    ],
    "tests_pour": 2,
@@ -12041,6 +12041,284 @@
     5,
     1
    ]
+  },
+  "lot_grand": {
+   "exact": {
+    "n1": {
+     "13": {
+      "n_max": 5,
+      "methodes": 1
+     }
+    },
+    "n2": {
+     "32": {
+      "n_max": 5,
+      "methodes": 1
+     }
+    },
+    "n3": {},
+    "n4": {},
+    "n5": {
+     "36": {
+      "n_max": 6,
+      "methodes": 1
+     },
+     "44": {
+      "n_max": 5,
+      "methodes": 1
+     }
+    },
+    "e1": {
+     "6": {
+      "n_max": 6,
+      "methodes": 8
+     },
+     "3": {
+      "n_max": 6,
+      "methodes": 9
+     },
+     "2": {
+      "n_max": 6,
+      "methodes": 12
+     },
+     "11": {
+      "n_max": 5,
+      "methodes": 2
+     },
+     "1": {
+      "n_max": 6,
+      "methodes": 18
+     },
+     "5": {
+      "n_max": 5,
+      "methodes": 9
+     },
+     "8": {
+      "n_max": 5,
+      "methodes": 5
+     },
+     "4": {
+      "n_max": 6,
+      "methodes": 7
+     },
+     "10": {
+      "n_max": 5,
+      "methodes": 3
+     },
+     "7": {
+      "n_max": 6,
+      "methodes": 9
+     },
+     "9": {
+      "n_max": 5,
+      "methodes": 3
+     }
+    },
+    "e2": {
+     "9": {
+      "n_max": 8,
+      "methodes": 11
+     },
+     "8": {
+      "n_max": 5,
+      "methodes": 4
+     },
+     "11": {
+      "n_max": 5,
+      "methodes": 3
+     },
+     "10": {
+      "n_max": 5,
+      "methodes": 7
+     },
+     "5": {
+      "n_max": 5,
+      "methodes": 6
+     },
+     "7": {
+      "n_max": 5,
+      "methodes": 1
+     },
+     "4": {
+      "n_max": 5,
+      "methodes": 2
+     },
+     "6": {
+      "n_max": 5,
+      "methodes": 3
+     },
+     "3": {
+      "n_max": 5,
+      "methodes": 2
+     },
+     "12": {
+      "n_max": 7,
+      "methodes": 2
+     }
+    }
+   },
+   "libre": {
+    "23": {
+     "n_max": 6,
+     "methodes": 3
+    },
+    "26": {
+     "n_max": 6,
+     "methodes": 5
+    },
+    "33": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "47": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "17": {
+     "n_max": 5,
+     "methodes": 5
+    },
+    "37": {
+     "n_max": 5,
+     "methodes": 8
+    },
+    "32": {
+     "n_max": 5,
+     "methodes": 5
+    },
+    "9": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "29": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "41": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "45": {
+     "n_max": 6,
+     "methodes": 3
+    },
+    "14": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "24": {
+     "n_max": 6,
+     "methodes": 3
+    },
+    "48": {
+     "n_max": 7,
+     "methodes": 4
+    },
+    "16": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "42": {
+     "n_max": 6,
+     "methodes": 3
+    },
+    "49": {
+     "n_max": 5,
+     "methodes": 4
+    },
+    "30": {
+     "n_max": 7,
+     "methodes": 3
+    },
+    "28": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "50": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "46": {
+     "n_max": 6,
+     "methodes": 5
+    },
+    "36": {
+     "n_max": 7,
+     "methodes": 6
+    },
+    "34": {
+     "n_max": 5,
+     "methodes": 5
+    },
+    "3": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "35": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "44": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "22": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "21": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "39": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "43": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "27": {
+     "n_max": 6,
+     "methodes": 3
+    },
+    "12": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "19": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "31": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "18": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "13": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "7": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "38": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "11": {
+     "n_max": 6,
+     "methodes": 2
+    },
+    "20": {
+     "n_max": 5,
+     "methodes": 1
+    }
+   }
   }
  },
  "mode": "complet",
@@ -12089,5 +12367,6 @@
    "n1 : 110+1750, places 4 5 6 → 6 3 4 5 7 1 2 (7 d'affilée)"
   ],
   "truc_retirees": 0
- }
+ },
+ "complet": false
 }

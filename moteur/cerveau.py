@@ -333,6 +333,16 @@ def numeros(m, H, i, PU, e):
         if str(x) in lot_exact.get(p, {}): v *= 1 + ge * min(lot_exact[p][str(x)][1], 3)
         if i < 5 and str(x) in lot_libre: v *= 1 + gl * min(lot_libre[str(x)][1], 4) / 2
         out[x] = v
+    lg = e.get("lot_grand")
+    if lg:        # la grande recherche LOTERIE pèse selon ce que ses séries passées ont vraiment donné, rang par rang
+        from . import loterie
+        st = m.get("serie_rangs") or {"exact": [[0, 0]] * 4, "libre": [[0, 0]] * 4}
+        taux = lambda b, base: (b[0] + base * 3) / (b[1] + 3)
+        for r, k in enumerate(loterie._classe(lg["exact"].get(p, {}))):
+            if int(k) in out: out[int(k)] *= 1 + 10 * taux(st["exact"][min(r, 3)], 0.15)
+        if i < 5:
+            for r, k in enumerate(loterie._classe(lg["libre"])):
+                if int(k) in out: out[int(k)] *= 1 + 10 * taux(st["libre"][min(r // 3, 3)], 0.1)
     z = sum(out.values())
     return {x: v / z for x, v in out.items()}
 
@@ -450,6 +460,8 @@ def apprendre(ecrire=True, sequences_aussi=True):
         for x in e.get("lot_libre", {}):
             m["lot"]["libre"][1] += 1; m["lot"]["libre"][0] += int(x) in vrai[:5]
     m["plan_final"] = plan[-1] if plan else {}
+    from . import loterie as _L
+    m["serie_rangs"] = _L.rang_stats(D)
     m["lecons"] = [x.replace("de les ", "des ").replace("à les ", "aux ").replace("de le ", "du ").replace("à le ", "au ") for x in lecons(m)]
     if ecrire: C.ecrire(MODELE, m)
     return m
@@ -680,6 +692,9 @@ def retenir(resultat, tirage):
         elif v % 10 in pos["chiffres"]: verdict = "le bon chiffre était dans mon top 4"
         else: verdict = "raté"
         raison = [s for s, d in resultat.get("tests", {}).items() if v % 10 in (d.get(p) or [])[:2]]
+        lg = resultat.get("entree", {}).get("lot_grand") or {}
+        if str(v) in lg.get("exact", {}).get(p, {}) or (i < 5 and str(v) in lg.get("libre", {})):
+            raison.append("la série LOTERIE (elle avait ce numéro entier : je dois plus l'écouter)")
         tort = [s for s, d in resultat.get("tests", {}).items() if (d.get(p) or [None])[0] == pos["numero"] % 10 and pos["numero"] % 10 != v % 10]
         lignes.append({"pos": p, "propose": pos["numero"], "sorti": v, "verdict": verdict,
                        "avaient_raison": raison, "m_ont_trompe": tort})

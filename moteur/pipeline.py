@@ -110,6 +110,7 @@ def _pipeline(mode):
     for k, e in lo["libre"].items():
         a = entree["lot_libre"].get(k, [0, 0]); entree["lot_libre"][k] = [max(a[0], e["n_max"]), max(a[1], e["methodes"])]
     details["serie"] = lo.get("serie")
+    entree["lot_grand"] = {"exact": lo["exact"], "libre": lo["libre"]}
     _etape("LOTERIE", "fini"); decider()
 
     if mode == "leger":      # en ligne : pas les tests très longs (TEST TRUC, niches non carrées, SURVIE)

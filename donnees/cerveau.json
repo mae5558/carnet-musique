@@ -12456,6 +12456,44 @@
    ]
   ]
  },
+ "serie_rangs": {
+  "exact": [
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    13
+   ]
+  ],
+  "libre": [
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    30
+   ]
+  ]
+ },
  "lecons": [
   "En n1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 47 fois sur 95.",
   "En n1, je me méfie de EXPLORER : seulement 43 fois sur 95.",
