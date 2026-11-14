@@ -16,10 +16,11 @@
   "k_idees": 3,
   "seuil": 0.2,
   "serie": 0.2,
-  "serie_n": 0.0
+  "serie_n": 0.0,
+  "flou": 0.0
  },
  "points": 792,
- "essais": 1483890,
+ "essais": 2225865,
  "journal": [
   "12/11 11:31 idée « formule 3x-2y+2 » : 398 → 411 points, je garde",
   "12/11 11:32 clip : 411 → 419 points, je garde",

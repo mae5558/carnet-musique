@@ -23,14 +23,14 @@ ETAT = C.DONNEES / "etat_cerveau.json"
 BILAN = C.DONNEES / "bilan_cerveau.json"
 
 REGLAGES = C.DONNEES / "reglages.json"
-DEPART = {"A": 6.0, "conf": 8.0, "clip": 1.2, "rel": 2.0, "suite": 0.5, "ecarte": [], "idees": [], "tranches": [], "k_idees": 6, "seuil": 0.2, "serie": 0.0, "serie_n": 0.0}
+DEPART = {"A": 6.0, "conf": 8.0, "clip": 1.2, "rel": 2.0, "suite": 0.5, "ecarte": [], "idees": [], "tranches": [], "k_idees": 6, "seuil": 0.2, "serie": 0.0, "serie_n": 0.0, "flou": 0.0}
 #  serie / serie_n : bonus pour un test / une niche qui a eu bon plusieurs fois D'AFFILÉE à cette place
 _CACHE = {}
 #  A      : prudence (un test peu vu pèse peu)      conf : expérience qu'il faut pour faire confiance
 #  clip   : poids maximum d'un seul test            rel  : préférence pour les niches les plus fiables
 #  suite  : importance des numéros qui se suivent   ecarte : tests que le cerveau a décidé de ne plus écouter
 P = dict(DEPART); P.update(C.charger(REGLAGES, {}).get("meilleur", {}))
-P.setdefault("tranches", []); P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0)
+P.setdefault("tranches", []); P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0); P.setdefault("flou", 0.0)
 P["ecarte"] = []; P["idees"] = []      # nos tests ne sont plus jamais écartés ; les idées passent par la preuve
 RANGS = C.DONNEES / "idees_rangs.json"
 _PLAN = {}
@@ -396,7 +396,17 @@ def predire(m, e, H, plan=None):
             aff.setdefault("Idée : " + nom, {})[p] = o
         pu, ap = scores_unites(m, sig, p, extras)
         PU.append(pu); AP.append(ap)
-        PN.append(numeros(m, H, i, pu, e))
+        pn = numeros(m, H, i, pu, e)
+        ec = m.get("diag", {}).get(p, {}).get("ecarts", {}); tot = sum(v for k, v in ec.items() if abs(int(k)) <= 3)
+        if P.get("flou", 0) > 0 and tot >= 15:      # il se sert de ses écarts passés : s'il est souvent 1 trop haut, il redescend
+            f = P["flou"]; nv = {x: (1 - f) * v for x, v in pn.items()}
+            for k, v in ec.items():
+                d_ = int(k)
+                if abs(d_) > 3: continue
+                for x, px in pn.items():
+                    if x - d_ in nv: nv[x - d_] += f * px * v / tot
+            z = sum(nv.values()); pn = {x: v / z for x, v in nv.items()}
+        PN.append(pn)
     return sig, PU, AP, PN, aff
 
 
@@ -425,6 +435,13 @@ def apprendre(ecrire=True, sequences_aussi=True):
                 na = sum(1 for d in aff.values() if (d.get(p) or [None])[0] == o[0])
                 a = m["accord"].setdefault(str(min(na, 4)), [0, 0]); a[1] += 1; a[0] += vrai[i] % 10 == o[0]
                 ligne["pos"][p] = {"top4": o[:4], "numero": on[0], "ok": vrai[i] % 10 in o[:4]}
+                dg = m.setdefault("diag", {}).setdefault(p, {"n": 0, "a1": 0, "tranche": 0, "autre_place": 0, "chiffre_ailleurs": 0, "biais": 0, "ecarts": {}})
+                dg["n"] += 1; d_ = on[0] - vrai[i]
+                dg["a1"] += abs(d_) == 1; dg["tranche"] += min(on[0] // 10, 4) == min(vrai[i] // 10, 4)
+                dg["biais"] += d_; dg["ecarts"][str(d_)] = dg["ecarts"].get(str(d_), 0) + 1
+                if i < 5:
+                    dg["autre_place"] += on[0] != vrai[i] and on[0] in vrai[:5]
+                    dg["chiffre_ailleurs"] += o[0] != vrai[i] % 10 and o[0] in [x % 10 for x in vrai[:5]]
                 er = m["erreurs"][p]      # le type d'erreur : c'est ce qui décide comment il se corrige
                 if on[0] == vrai[i]: er["exact"] += 1
                 elif on[0] % 10 == vrai[i] % 10: er["dizaine"] += 1
@@ -502,6 +519,15 @@ def lecons(m):
         er = m.get("erreurs", {}).get(p, {})
         if er and er["dizaine"] >= max(2, er["exact"]):
             out.append(f"Mon erreur en {p} : j'ai eu le bon chiffre mais la mauvaise dizaine {er['dizaine']} fois (numéro exact {er['exact']} fois). Je me corrige : ma 2e séquence change la dizaine à cette place.")
+    for p in C.POS:
+        dg = m.get("diag", {}).get(p)
+        if not dg or dg["n"] < 15: continue
+        b_ = dg["biais"] / dg["n"]
+        if abs(b_) >= 2: out.append(f"En {p}, je propose en moyenne {abs(b_):.0f} {'trop haut' if b_ > 0 else 'trop bas'} : j'en tiens compte.")
+        if dg["a1"] * 6 >= dg["n"]: out.append(f"En {p}, je suis tombé à 1 près {dg['a1']} fois sur {dg['n']} : je regarde aussi les voisins de mon numéro.")
+        if dg.get("autre_place", 0) * 8 >= dg["n"]: out.append(f"En {p}, mon numéro est sorti mais à une autre place {dg['autre_place']} fois sur {dg['n']}.")
+        if dg.get("chiffre_ailleurs", 0) * 3 >= dg["n"]: out.append(f"En {p}, mon 1er chiffre est sorti à une autre place {dg['chiffre_ailleurs']} fois sur {dg['n']} : le chiffre est bon, c'est la place qui est fausse.")
+        out.append(f"En {p}, bonne tranche {dg['tranche']} fois sur {dg['n']}.")
     pire = max(C.POS, key=lambda p: m["erreurs"][p]["rate"]) if m.get("erreurs") else None
     if pire and m["erreurs"][pire]["rate"]:
         n = sum(m["erreurs"][pire].values())
@@ -639,7 +665,7 @@ def ameliorer(essais=20, inventions=10):
         adoptees = [nom for p in C.POS for nom, t, n in (C.charger(MODELE, {}) or {}).get("plan_final", {}).get(p, [])[:6]]
         for _ in range(inventions): idees.inventer(rng, adoptees)
     maj_rangs(); _PLAN.clear()
-    P = dict(DEPART); P.update(R["meilleur"]); P["ecarte"] = []; P["idees"] = []; P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0)
+    P = dict(DEPART); P.update(R["meilleur"]); P["ecarte"] = []; P["idees"] = []; P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0); P.setdefault("flou", 0.0)
     base = _points(apprendre(ecrire=False, sequences_aussi=False))
     R["points"] = base[0]; R["meilleur"] = dict(P)
     candidats = R.pop("candidats", [])        # réglages d'anciennes décisions qui avaient mieux réussi sur un vrai tirage
@@ -654,12 +680,14 @@ def ameliorer(essais=20, inventions=10):
                 base = pts; R["points"] = pts[0]; R["meilleur"] = q
             else: P = ancien
             C.ecrire(REGLAGES, R); continue
-        k = rng.choice(["A", "conf", "clip", "rel", "k_idees", "tranche", "serie", "serie", "serie_n", "serie_n"])
+        k = rng.choice(["A", "conf", "clip", "rel", "k_idees", "tranche", "serie", "serie_n", "flou", "flou", "flou"])
         quoi = {"A": "prudence", "conf": "expérience demandée", "clip": "poids maximum d'un avis", "rel": "préférence pour les niches fiables"}.get(k, k)
         if k == "A": q["A"] = round(max(1.0, P["A"] * rng.choice([0.5, 0.7, 1.4, 2.0])), 2)
         elif k == "conf": q["conf"] = round(max(1.0, P["conf"] * rng.choice([0.5, 0.7, 1.4, 2.0])), 2)
         elif k == "clip": q["clip"] = round(min(3.0, max(0.3, P["clip"] * rng.choice([0.6, 0.8, 1.25, 1.6]))), 2)
         elif k == "rel": q["rel"] = round(min(8.0, max(0.5, P["rel"] * rng.choice([0.5, 0.75, 1.5, 2.0]))), 2)
+        elif k == "flou":
+            q[k] = rng.choice([x for x in (0.0, 0.1, 0.2, 0.35, 0.5) if x != P.get(k, 0)]); quoi = f"correction par mes écarts habituels = {q[k]}"
         elif k in ("serie", "serie_n"):
             q[k] = rng.choice([x for x in (0.0, 0.1, 0.2, 0.4, 0.8) if x != P.get(k, 0)]); quoi = f"bonus d'affilée ({k}) = {q[k]}"
         elif k == "k_idees":
@@ -722,6 +750,15 @@ def retenir(resultat, tirage):
         if str(v) in lg.get("exact", {}).get(p, {}) or (i < 5 and str(v) in lg.get("libre", {})):
             raison.append("la série LOTERIE (elle avait ce numéro entier : je dois plus l'écouter)")
         tort = [s for s, d in resultat.get("tests", {}).items() if (d.get(p) or [None])[0] == pos["numero"] % 10 and pos["numero"] % 10 != v % 10]
+        if verdict != "numéro exact":
+            det = []
+            if abs(pos["numero"] - v) == 1: det.append("à 1 près")
+            if min(pos["numero"] // 10, 4) == min(v // 10, 4): det.append("bonne tranche")
+            if i < 5 and pos["numero"] in tirage[:5]: det.append(f"mon {pos['numero']} est sorti en {C.POS[tirage.index(pos['numero'])]}")
+            if v in pos.get("autres", []) or v in pos.get("memes", []): det.append(f"le {v} était dans mes autres choix")
+            ou = [C.POS[j] for j, q in enumerate(resultat.get("positions", [])) if j != i and j < 5 and i < 5 and q["numero"] == v]
+            if ou: det.append(f"j'avais mis le {v} en {ou[0]}")
+            if det: verdict += " (" + ", ".join(det) + ")"
         lignes.append({"pos": p, "propose": pos["numero"], "sorti": v, "verdict": verdict,
                        "avaient_raison": raison, "m_ont_trompe": tort})
     seqs = [resultat["sequence"]] + resultat.get("autres", [])

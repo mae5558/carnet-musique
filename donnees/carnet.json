@@ -23,5 +23,15 @@
   "PISTE 6 : croiser la tranche donnée par les méthodes de dizaine avec le numéro LOTERIE : s'ils sont d'accord, le numéro monte.",
   "PISTE 7 : pour n2 et n3 (mes places les plus faibles), ne pas chercher le chiffre : prendre directement les numéros LOTERIE qui tombent d'habitude à ces places.",
   "PISTE 8 : après chaque tirage, compter quel rang avaient les bons numéros dans la série, et ne proposer que les rangs qui sortent le plus."
+ ],
+ "methode": [
+  "Je mesure tout avant de croire : chaque test, chaque idée, sur tous les tirages que j'ai rejoués, place par place.",
+  "Je ne me juge jamais avec ce que je viens d'apprendre : je choisis sur une moitié de ma mémoire et je prouve sur l'autre.",
+  "Je ne regarde pas seulement si j'ai eu bon : je regarde COMMENT j'ai eu faux (à 1 près, bonne tranche, bon numéro mais autre place, bon chiffre ailleurs, trop haut, trop bas).",
+  "Je juge toutes mes décisions pour un tirage, pas seulement la dernière : si une ancienne était meilleure, je reprends ses réglages.",
+  "Beaucoup de preuves modestes valent mieux qu'une seule série spectaculaire.",
+  "Je ne garde un changement que s'il me fait gagner des points sans en perdre ni sur mes vieux tirages ni sur mes récents.",
+  "Je ne pars jamais d'une supposition, et je ne regarde jamais le tirage que je cherche.",
+  "Quand rien n'est fort, je le dis au lieu de faire semblant."
  ]
 }
