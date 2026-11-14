@@ -464,6 +464,221 @@ tranche("tranche du voisin", "une tranche au-dessus de celle du numéro de gauch
 
 
 # =====================================================================================
+#  TROISIÈME RÉSERVE (14/11/2026) : familles nouvelles, jamais essayées. Chaque idée a un nom.
+# =====================================================================================
+import datetime as _dt
+_DATES = {}
+
+
+def _date_suivante(H):
+    """Date du tirage cherché (mardi → vendredi, vendredi → mardi), retrouvée d'après le dernier tirage connu."""
+    if not _DATES:
+        try:
+            from . import config as _C
+            for d, t in _C.lire_tirages(): _DATES[tuple(t)] = _dt.datetime.strptime(d, "%d-%m-%Y").date()
+        except Exception: pass
+    d = _DATES.get(tuple(H[0]))
+    if d is None: return None
+    return d + _dt.timedelta(days=3 if d.weekday() == 1 else 4 if d.weekday() == 4 else 3)
+
+
+def _date_de(H, t):
+    _date_suivante(H); return _DATES.get(tuple(H[t]))
+
+
+# ---------- A. LE CALENDRIER
+def _cal(nom, texte, f):
+    idee(nom, texte)(lambda H, i: (lambda d: f(d, H, i) if d else [])(_date_suivante(H)))
+
+
+_cal("Almanach", "le dernier chiffre du jour du mois du tirage cherché", lambda d, H, i: [d.day % 10])
+_cal("Almanach du mois", "le dernier chiffre du mois du tirage cherché", lambda d, H, i: [d.month % 10])
+_cal("Almanach jour plus mois", "le dernier chiffre de (jour + mois) du tirage cherché", lambda d, H, i: [(d.day + d.month) % 10])
+_cal("Almanach racine", "la date du tirage cherché réduite à un seul chiffre", lambda d, H, i: [(d.day + d.month + d.year - 1) % 9 + 1])
+_cal("Almanach semaine", "le dernier chiffre du numéro de la semaine du tirage cherché", lambda d, H, i: [d.isocalendar()[1] % 10])
+_cal("Almanach jour de l'année", "le dernier chiffre du numéro du jour dans l'année", lambda d, H, i: [d.timetuple().tm_yday % 10])
+_cal("Almanach plus place", "le dernier chiffre de (jour du mois + numéro de la place)", lambda d, H, i: [(d.day + i + 1) % 10])
+_cal("Anniversaire du jour", "le chiffre le plus sorti à cette place les mêmes jours du mois",
+     lambda d, H, i: _ordre(collections.Counter(_u(H, t, i) for t in range(len(H)) if (_date_de(H, t) or d.replace(day=1)).day == d.day and _date_de(H, t))))
+_cal("Anniversaire du mois", "le chiffre le plus sorti à cette place pendant le même mois, toutes années",
+     lambda d, H, i: _ordre(collections.Counter(_u(H, t, i) for t in range(len(H)) if _date_de(H, t) and _date_de(H, t).month == d.month)))
+_cal("Anniversaire de la saison", "le chiffre le plus sorti à cette place à 10 jours près de la même date, toutes années",
+     lambda d, H, i: _ordre(collections.Counter(_u(H, t, i) for t in range(len(H)) if _date_de(H, t) and abs((_date_de(H, t).timetuple().tm_yday - d.timetuple().tm_yday + 182) % 365 - 182) <= 10)))
+_cal("Anniversaire de la quinzaine", "le chiffre le plus sorti à cette place dans la même moitié du mois et le même jour de la semaine",
+     lambda d, H, i: _ordre(collections.Counter(_u(H, t, i) for t in range(min(len(H), 600)) if _date_de(H, t) and (_date_de(H, t).day <= 15) == (d.day <= 15) and _date_de(H, t).weekday() == d.weekday())))
+_cal("Anniversaire du début de mois", "le chiffre le plus sorti à cette place au même rang de tirage dans le mois (1er, 2e, 3e…)",
+     lambda d, H, i: _ordre(collections.Counter(_u(H, t, i) for t in range(min(len(H), 800)) if _date_de(H, t) and (_date_de(H, t).day - 1) // 4 == (d.day - 1) // 4)))
+_cal("Anniversaire de l'année", "le chiffre sorti à cette place au tirage le plus proche de la même date, un an avant puis deux ans avant",
+     lambda d, H, i: [_u(H, t, i) for y in (1, 2, 3) for t in [min(range(len(H)), key=lambda t: abs(((_date_de(H, t) or d) - d.replace(year=d.year - y)).days) if _date_de(H, t) else 9999)]])
+
+
+# ---------- B. LES RYTHMES (pair/impair, haut/bas, aller-retour)
+def _rythme(nom, texte, cle, L=3):
+    def f(H, i):
+        motif = tuple(cle(H[t][i]) for t in range(L)); c = collections.Counter()
+        for t in range(1, len(H) - L):
+            if tuple(cle(H[t + k][i]) for k in range(L)) == motif: c[_u(H, t - 1, i)] += 1
+        return _ordre(c)
+    idee(nom, texte)(f)
+
+
+for L_ in (2, 3, 4, 5):
+    _rythme(f"Métronome {L_}", f"après le même enchaînement pair/impair des {L_} derniers numéros de cette place", lambda x: x % 2, L_)
+    _rythme(f"Balance {L_}", f"après le même enchaînement petit chiffre / grand chiffre (0-4 ou 5-9) des {L_} derniers", lambda x: (x % 10) >= 5, L_)
+    _rythme(f"Marée {L_}", f"après le même enchaînement de tranches des {L_} derniers numéros de cette place", _tr, L_)
+_rythme("Tiers", "après le même enchaînement de tiers de chiffre (0-3, 4-6, 7-9) des 3 derniers", lambda x: (x % 10 > 3) + (x % 10 > 6), 3)
+
+
+@idee("Boomerang", "le chiffre parti au dernier tirage qui revient le plus souvent juste après (aller-retour)")
+def _(H, i):
+    c = collections.Counter(_u(H, t - 1, i) for t in range(1, len(H) - 1) if _u(H, t - 1, i) == _u(H, t + 1, i) != _u(H, t, i))
+    return [_u(H, 1, i)] + [u for u in _ordre(c) if u != _u(H, 1, i)][:3]
+
+
+@idee("Escalier", "si les 3 derniers chiffres montent ou descendent du même pas, la marche suivante")
+def _(H, i):
+    a, b, c = _u(H, 0, i), _u(H, 1, i), _u(H, 2, i)
+    return [(a + (a - b)) % 10] if (a - b) % 10 == (b - c) % 10 else []
+
+
+@idee("Ressort", "plus un chiffre a été répété à cette place, plus il doit lâcher : les autres d'abord, du plus en retard au moins")
+def _(H, i):
+    n = 1
+    while n < 6 and _u(H, n, i) == _u(H, 0, i): n += 1
+    return [u for u in _retard(H, i) if u != _u(H, 0, i)] if n >= 2 else []
+
+
+@idee("Pendule", "le chiffre à égale distance, de l'autre côté de la moyenne des 10 derniers chiffres de cette place")
+def _(H, i):
+    m = sum(_u(H, t, i) for t in range(10)) / 10
+    return [round(2 * m - _u(H, 0, i)) % 10]
+
+
+@idee("Sablier", "le chiffre dont l'attente actuelle est la plus fréquente dans son histoire à cette place")
+def _(H, i):
+    att = {}; hist = collections.defaultdict(collections.Counter); der = {}
+    for t in range(min(len(H), 800) - 1, -1, -1):
+        u = _u(H, t, i)
+        if u in der: hist[u][der[u] - t] += 1
+        der[u] = t
+    for u in range(10): att[u] = der.get(u, 999) + 1
+    return sorted(range(10), key=lambda u: -hist[u][att[u]] / (sum(hist[u].values()) or 1))
+
+
+# ---------- C. LES EMPREINTES (tirages qui se ressemblent par leur forme)
+def _empreinte(nom, texte, vec, K=30):
+    def f(H, i):
+        v0 = vec(H, 0); proches = sorted(range(1, min(len(H), 1500)), key=lambda t: sum(abs(a - b) for a, b in zip(vec(H, t), v0)))[:K]
+        return _ordre(collections.Counter(_u(H, t - 1, i) for t in proches))
+    idee(nom, texte)(f)
+
+
+for K_ in (15, 40, 100):
+    _empreinte(f"Empreinte des écarts {K_}", f"après les {K_} tirages dont les écarts entre numéros ressemblent le plus à ceux du dernier", lambda H, t: [H[t][k + 1] - H[t][k] for k in range(4)], K_)
+    _empreinte(f"Empreinte des chiffres {K_}", f"après les {K_} tirages dont les derniers chiffres ressemblent le plus à ceux du dernier", lambda H, t: [x % 10 for x in H[t][:5]], K_)
+    _empreinte(f"Empreinte complète {K_}", f"après les {K_} tirages les plus proches du dernier, numéros et étoiles", lambda H, t: list(H[t][:5]) + [3 * x for x in H[t][5:]], K_)
+    _empreinte(f"Empreinte du mouvement {K_}", f"après les {K_} moments où chaque place a bougé comme au dernier tirage", lambda H, t: [H[t][k] - H[t + 1][k] for k in range(5)] if t + 1 < len(H) else [0] * 5, K_)
+_empreinte("Empreinte de la place 20", "après les 20 fois où les 3 derniers numéros de cette place seule ressemblaient le plus aux 3 derniers", lambda H, t: [0], 20)
+
+
+def _f_place(H, i, K=25):
+    v0 = [H[k][i] for k in range(3)]
+    proches = sorted(range(1, min(len(H), 1500) - 3), key=lambda t: sum(abs(H[t + k][i] - v0[k]) for k in range(3)))[:K]
+    return _ordre(collections.Counter(_u(H, t - 1, i) for t in proches))
+
+
+idee("Trace de la place", "après les 25 fois où les 3 derniers numéros de cette place ressemblaient le plus aux 3 derniers")(_f_place)
+idee("Trace longue de la place", "après les 60 fois où les 3 derniers numéros de cette place ressemblaient le plus aux 3 derniers")(lambda H, i: _f_place(H, i, 60))
+
+# ---------- D. LES PORTRAITS (ce que le dernier tirage avait de spécial)
+_forme("Portrait somme haute", "après les tirages dont la somme était du même côté de 127 que le dernier", lambda d: sum(d[:5]) > 127)
+_forme("Portrait petit départ", "après les tirages dont le n1 était petit (moins de 8) ou non, comme le dernier", lambda d: d[0] < 8)
+_forme("Portrait grande arrivée", "après les tirages dont le n5 dépassait 44 ou non, comme le dernier", lambda d: d[4] > 44)
+_forme("Portrait grande étoile", "après les tirages dont e2 dépassait 9 ou non, comme le dernier", lambda d: d[6] > 9)
+_forme("Portrait étoiles collées", "après les tirages dont les 2 étoiles se suivaient ou non, comme le dernier", lambda d: d[6] - d[5] == 1)
+_forme("Portrait serré", "après les tirages dont 3 numéros tenaient dans 10 ou non, comme le dernier", lambda d: any(d[k + 2] - d[k] <= 10 for k in range(3)))
+_forme("Portrait trou", "après les tirages qui avaient un trou de plus de 18 entre deux numéros ou non, comme le dernier", lambda d: max(d[k + 1] - d[k] for k in range(4)) > 18)
+_forme("Portrait tranche vide", "après les tirages où les mêmes tranches étaient vides", lambda d: tuple(sorted(set(range(5)) - {_tr(x) for x in d[:5]})))
+_forme("Portrait chiffres hauts", "après les tirages qui avaient autant de numéros finissant par 5 à 9", lambda d: sum(x % 10 >= 5 for x in d[:5]))
+_forme("Portrait étoile dans les numéros", "après les tirages où une étoile était aussi un numéro ou non, comme le dernier", lambda d: bool(set(d[5:]) & set(d[:5])))
+_forme("Portrait milieu", "après les tirages dont le n3 était dans la même tranche et de même parité", lambda d: (_tr(d[2]), d[2] % 2))
+_forme("Portrait des extrêmes", "après les tirages dont n1 et n5 finissaient par les mêmes chiffres", lambda d: (d[0] % 10, d[4] % 10))
+_forme("Portrait étoiles et départ", "après les tirages qui avaient la même e1 et le même chiffre de n1", lambda d: (d[5], d[0] % 10))
+_forme("Portrait double tranche", "après les tirages qui avaient la même tranche en double", lambda d: collections.Counter(_tr(x) for x in d[:5]).most_common(1)[0])
+idee("Portrait recopié", "après les tirages qui reprenaient autant de numéros du tirage d'avant que le dernier")(
+    lambda H, i: _apres(H[:-1], i, lambda d, t: len(set(d[:5]) & set(H[t + 1][:5])) == len(set(H[0][:5]) & set(H[1][:5]))))
+idee("Portrait étoile recopiée", "après les tirages qui reprenaient autant d'étoiles du tirage d'avant que le dernier")(
+    lambda H, i: _apres(H[:-1], i, lambda d, t: len(set(d[5:]) & set(H[t + 1][5:])) == len(set(H[0][5:]) & set(H[1][5:]))))
+idee("Portrait de la montée", "après les tirages où la somme avait monté ou baissé comme entre les 2 derniers")(
+    lambda H, i: _apres(H[:-1], i, lambda d, t: (sum(d[:5]) > sum(H[t + 1][:5])) == (sum(H[0][:5]) > sum(H[1][:5]))))
+
+# ---------- E. LES PONTS (une place en explique une autre)
+for Q in range(7):
+    idee(f"Pont depuis {NP[Q]}", f"le chiffre le plus sorti ici quand {NP[Q]} du tirage d'avant avait le même numéro exact qu'au dernier tirage, à 2 près")(
+        lambda H, i, Q=Q: _apres(H, i, lambda d, t: abs(d[Q] - H[0][Q]) <= 2))
+    idee(f"Pont de l'écart avec {NP[Q]}", f"le dernier numéro de cette place plus son écart le plus fréquent avec {NP[Q]} du tirage d'avant")(
+        lambda H, i, Q=Q: [(H[0][Q] + e) % 10 for e, _ in collections.Counter(H[t - 1][i] - H[t][Q] for t in range(1, min(len(H), 400))).most_common(4)])
+
+
+@idee("Milieu des voisins", "le dernier chiffre du milieu entre les deux numéros voisins au dernier tirage")
+def _(H, i):
+    return [round((H[0][i - 1] + H[0][i + 1]) / 2) % 10] if 0 < i < 4 else []
+
+
+@idee("Écart le plus fidèle", "le numéro de gauche au dernier tirage plus l'écart le plus fréquent entre ces deux places")
+def _(H, i):
+    if not 0 < i < 5: return []
+    return [(H[0][i - 1] + e) % 10 for e, _ in collections.Counter(H[t][i] - H[t][i - 1] for t in range(min(len(H), 500))).most_common(4)]
+
+
+@idee("Écart récent", "le numéro de gauche au dernier tirage plus l'écart moyen des 6 derniers tirages entre ces deux places")
+def _(H, i):
+    if not 0 < i < 5: return []
+    m = round(sum(H[t][i] - H[t][i - 1] for t in range(6)) / 6); return [(H[0][i - 1] + m) % 10, (H[0][i - 1] + m + 1) % 10, (H[0][i - 1] + m - 1) % 10]
+
+
+@idee("Somme constante", "le chiffre qui garderait la somme des derniers chiffres du tirage à sa valeur la plus fréquente")
+def _(H, i):
+    if i >= 5: return []
+    cible = [s for s, _ in collections.Counter(sum(x % 10 for x in d[:5]) for d in H[:600]).most_common(3)]
+    reste = sum(H[0][q] % 10 for q in range(5) if q != i)
+    return [(s - reste) % 10 for s in cible]
+
+
+@idee("Étoile guide", "le chiffre le plus sorti ici quand les deux étoiles du tirage d'avant avaient la même somme qu'au dernier")
+def _(H, i): return _apres(H, i, lambda d, t: d[5] + d[6] == H[0][5] + H[0][6])
+
+
+@idee("Étoile miroir", "pour une étoile : 13 moins l'autre étoile du dernier tirage ; pour un numéro : le chiffre de 51 moins son voisin d'en face")
+def _(H, i): return [(13 - H[0][11 - i]) % 10] if i >= 5 else [(51 - H[0][4 - i]) % 10]
+
+
+# ---------- F. LES NUMÉROS ENTIERS (on raisonne sur le numéro, puis on garde son chiffre)
+def _num(nom, texte, f):
+    idee(nom, texte)(lambda H, i: [x % 10 for x in f(H, i)][:8])
+
+
+_num("Numéros dus", "les numéros entiers pas sortis depuis le plus longtemps à cette place, parmi ceux qui y viennent souvent",
+     lambda H, i: (lambda c, vu: sorted([x for x, n in c.most_common(18)], key=lambda x: -vu.get(x, 999)))(
+         collections.Counter(d[i] for d in H), {H[t][i]: t for t in range(min(len(H), 600) - 1, -1, -1)}))
+_num("Numéros chauds", "les numéros entiers les plus sortis à cette place sur les 40 derniers tirages",
+     lambda H, i: [x for x, _ in collections.Counter(H[t][i] for t in range(40)).most_common(8)])
+_num("Numéros fidèles", "les numéros entiers qui suivent le plus souvent, à cette place, le dernier numéro de la place",
+     lambda H, i: [x for x, _ in collections.Counter(H[t - 1][i] for t in range(1, len(H)) if H[t][i] == H[0][i]).most_common(8)])
+_num("Numéros voisins fidèles", "les numéros entiers qui suivent le plus souvent un numéro à 1 près du dernier de cette place",
+     lambda H, i: [x for x, _ in collections.Counter(H[t - 1][i] for t in range(1, len(H)) if abs(H[t][i] - H[0][i]) <= 1).most_common(8)])
+_num("Numéros compagnons", "les numéros entiers sortis le plus souvent à cette place au tirage d'après un numéro du dernier tirage",
+     lambda H, i: [x for x, _ in collections.Counter(H[t - 1][i] for t in range(1, len(H)) if set(H[t][:5]) & set(H[0][:5])).most_common(8)])
+_num("Numéros du même jour", "les numéros entiers les plus sortis à cette place un tirage sur deux, sur 300 tirages",
+     lambda H, i: [x for x, _ in collections.Counter(H[t][i] for t in range(1, min(len(H), 300), 2)).most_common(8)])
+_num("Numéros en retour", "les numéros entiers sortis à cette place il y a 2 à 6 tirages, le plus récent d'abord",
+     lambda H, i: [H[t][i] for t in range(1, 6)])
+_num("Numéros oubliés du tirage", "les numéros entiers jamais sortis (toutes places) depuis le plus longtemps, qui peuvent tomber à cette place",
+     lambda H, i: (lambda vu, c: sorted([x for x in range(1, 51 if i < 5 else 13) if c[x] >= 5], key=lambda x: -vu.get(x, 999)))(
+         {x: t for t in range(min(len(H), 200) - 1, -1, -1) for x in (H[t][:5] if i < 5 else H[t][5:])}, collections.Counter(d[i] for d in H)))
+
+
+# =====================================================================================
 #  SES PROPRES IDÉES : quand la réserve est finie, le cerveau en invente lui-même.
 #  Chaque invention est une recette (gardée dans donnees/idees_inventees.json) qu'il fabrique en
 #  mélangeant ou en transformant ce qui existe : fusion de 2 ou 3 idées (surtout celles qu'il a
