@@ -9,43 +9,25 @@
   12
  ],
  "apres_cle": "16-27-32-41-45-2-12",
- "date": "14/11/2026 13:27",
+ "date": "14/11/2026 14:30",
  "sequence": [
   15,
-  27,
+  25,
   40,
-  47,
-  48,
-  2,
+  43,
+  46,
+  3,
   11
  ],
  "autres": [
   [
    15,
-   27,
+   25,
    30,
-   37,
-   48,
-   2,
-   11
-  ],
-  [
-   5,
-   17,
-   34,
-   47,
-   48,
-   1,
-   11
-  ],
-  [
-   5,
-   17,
-   34,
-   42,
+   33,
    46,
-   1,
-   10
+   3,
+   11
   ],
   [
    5,
@@ -58,11 +40,29 @@
   ],
   [
    15,
-   17,
-   34,
-   37,
-   47,
+   25,
+   30,
+   42,
+   48,
    1,
+   11
+  ],
+  [
+   5,
+   25,
+   30,
+   32,
+   48,
+   1,
+   9
+  ],
+  [
+   5,
+   17,
+   20,
+   42,
+   46,
+   2,
    11
   ]
  ],
@@ -83,41 +83,41 @@
    ],
    "autres": [
     5,
-    1,
     7,
-    6
+    3,
+    1
    ],
    "tests_pour": 7,
    "tests_total": 9,
-   "force": 0.191,
-   "pourquoi": "Chiffre 5 : 7 avis pour, 2 contre. EXPLORER le met 1er : dans ce cas, il est sorti 14 fois sur 101. LOTERIE le met 2e : dans ce cas, il est sorti 14 fois sur 101. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 9 fois sur 91, et le bon était dans mes 4 premiers 35 fois. Numéro 15 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine.",
-   "bulletin": "Sur les 91 derniers tirages rejoués, le bon chiffre était dans mon top 4 35 fois."
+   "force": 0.207,
+   "pourquoi": "Chiffre 5 : 7 avis pour, 2 contre. EXPLORER le met 1er : dans ce cas, il est sorti 15 fois sur 107. LOTERIE le met 2e : dans ce cas, il est sorti 14 fois sur 107. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 8 fois sur 97, et le bon était dans mes 4 premiers 38 fois. Numéro 15 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine.",
+   "bulletin": "Sur les 97 derniers tirages rejoués, le bon chiffre était dans mon top 4 38 fois."
   },
   {
    "pos": "n2",
-   "numero": 27,
+   "numero": 25,
    "memes": [
-    17,
-    7,
-    37
+    15,
+    5,
+    35
    ],
    "chiffres": [
     7,
     5,
-    8,
-    4
+    4,
+    8
    ],
    "autres": [
     17,
     15,
-    25,
-    7
+    27,
+    14
    ],
    "tests_pour": 4,
    "tests_total": 9,
-   "force": 0.22,
-   "pourquoi": "Chiffre 7 : 4 avis pour, 5 contre. Ce qui suit d'habitude ce tirage le met 1er : dans ce cas, il est sorti 20 fois sur 101. L'historique de cette place le met 1er : dans ce cas, il est sorti 19 fois sur 101. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 14 fois sur 91, et le bon était dans mes 4 premiers 43 fois. Numéro 27 : choisi par l'idée « une tranche au-dessus de celle du numéro de gauche déjà choisi au dernier tirage » (bonne dizaine 42 fois sur 101 en n2). LOTERIE le donne aussi (6 d'affilée, 3 méthodes).",
-   "bulletin": "Sur les 91 derniers tirages rejoués, le bon chiffre était dans mon top 4 43 fois."
+   "force": 0.224,
+   "pourquoi": "Chiffre 5 : 4 avis pour, 5 contre. LOTERIE le met 1er : dans ce cas, il est sorti 13 fois sur 107. Les niches le mettent 3e : dans ce cas, il est sorti 12 fois sur 107. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 10 fois sur 97, et le bon était dans mes 4 premiers 44 fois. Numéro 25 : choisi par l'idée « une tranche au-dessus de celle du numéro de gauche déjà choisi au dernier tirage » (bonne dizaine 44 fois sur 107 en n2).",
+   "bulletin": "Sur les 97 derniers tirages rejoués, le bon chiffre était dans mon top 4 44 fois."
   },
   {
    "pos": "n3",
@@ -128,30 +128,30 @@
     10
    ],
    "chiffres": [
-    4,
     0,
+    4,
     8,
     9
    ],
    "autres": [
-    34,
-    24,
     30,
-    20
+    20,
+    34,
+    24
    ],
    "tests_pour": 2,
    "tests_total": 9,
-   "force": 0.21,
-   "pourquoi": "Chiffre 0 : 2 avis pour, 7 contre. Ce qui suit d'habitude ce tirage le met 4e : dans ce cas, il est sorti 12 fois sur 101. LOTERIE le met 3e : dans ce cas, il est sorti 12 fois sur 101. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 14 fois sur 91, et le bon était dans mes 4 premiers 46 fois. Numéro 40 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine.",
-   "bulletin": "Sur les 91 derniers tirages rejoués, le bon chiffre était dans mon top 4 46 fois."
+   "force": 0.343,
+   "pourquoi": "Chiffre 0 : 2 avis pour, 7 contre. Ce qui suit d'habitude ce tirage le met 4e : dans ce cas, il est sorti 13 fois sur 107. LOTERIE le met 3e : dans ce cas, il est sorti 12 fois sur 107. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 18 fois sur 97, et le bon était dans mes 4 premiers 50 fois. Numéro 40 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine.",
+   "bulletin": "Sur les 97 derniers tirages rejoués, le bon chiffre était dans mon top 4 50 fois."
   },
   {
    "pos": "n4",
-   "numero": 47,
+   "numero": 43,
    "memes": [
-    37,
-    27,
-    17
+    33,
+    23,
+    13
    ],
    "chiffres": [
     2,
@@ -163,63 +163,61 @@
     42,
     32,
     37,
-    33
+    22
    ],
-   "tests_pour": 6,
+   "tests_pour": 4,
    "tests_total": 9,
-   "force": 0.175,
-   "pourquoi": "Chiffre 7 : 6 avis pour, 3 contre. Ce qui suit d'habitude ce tirage le met 4e : dans ce cas, il est sorti 15 fois sur 101. L'historique de cette place le met 2e : dans ce cas, il est sorti 12 fois sur 101. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 10 fois sur 91, et le bon était dans mes 4 premiers 37 fois. Numéro 47 : choisi par l'idée « la tranche la plus sortie à cette place tous les 4 tirages » (bonne dizaine 44 fois sur 101 en n4). LOTERIE le donne aussi (5 d'affilée, 2 méthodes).",
-   "bulletin": "Sur les 91 derniers tirages rejoués, le bon chiffre était dans mon top 4 37 fois."
+   "force": 0.113,
+   "pourquoi": "Chiffre 3 : 4 avis pour, 5 contre. Ce qui suit d'habitude ce tirage le met 3e : dans ce cas, il est sorti 16 fois sur 107. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 9 fois sur 97, et le bon était dans mes 4 premiers 43 fois. Numéro 43 : choisi par l'idée « la tranche la plus sortie à cette place tous les 4 tirages » (bonne dizaine 47 fois sur 107 en n4). LOTERIE le donne aussi (5 d'affilée, 2 méthodes).",
+   "bulletin": "Sur les 97 derniers tirages rejoués, le bon chiffre était dans mon top 4 43 fois."
   },
   {
    "pos": "n5",
-   "numero": 48,
+   "numero": 46,
    "memes": [
-    38,
-    28,
-    18
+    36,
+    26,
+    16
    ],
    "chiffres": [
-    6,
-    7,
     8,
-    0
+    6,
+    1,
+    7
    ],
    "autres": [
-    46,
+    48,
     47,
     44,
-    43
+    41
    ],
-   "tests_pour": 2,
+   "tests_pour": 1,
    "tests_total": 9,
-   "force": 0.115,
-   "pourquoi": "Chiffre 8 : 2 avis pour, 7 contre. Ce qui suit d'habitude ce tirage le met 4e : dans ce cas, il est sorti 13 fois sur 101. L'historique de cette place le met 3e : dans ce cas, il est sorti 12 fois sur 101. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 14 fois sur 91, et le bon était dans mes 4 premiers 41 fois. Numéro 48 : choisi par la place habituelle (bonne dizaine 76 fois sur 101 en n5). LOTERIE le donne aussi (7 d'affilée, 4 méthodes).",
-   "bulletin": "Sur les 91 derniers tirages rejoués, le bon chiffre était dans mon top 4 41 fois."
+   "force": 0.152,
+   "pourquoi": "Chiffre 6 : 1 avis pour, 8 contre. LOTERIE le met 2e : dans ce cas, il est sorti 13 fois sur 107. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 12 fois sur 97, et le bon était dans mes 4 premiers 43 fois. Numéro 46 : choisi par la place habituelle (bonne dizaine 82 fois sur 107 en n5). LOTERIE le donne aussi (6 d'affilée, 5 méthodes).",
+   "bulletin": "Sur les 97 derniers tirages rejoués, le bon chiffre était dans mon top 4 43 fois."
   },
   {
    "pos": "e1",
-   "numero": 2,
-   "memes": [
-    12
-   ],
+   "numero": 3,
+   "memes": [],
    "chiffres": [
-    1,
     2,
-    3,
-    5
+    1,
+    5,
+    3
    ],
    "autres": [
+    2,
     1,
-    3,
-    5,
-    4
+    4,
+    5
    ],
-   "tests_pour": 6,
+   "tests_pour": 5,
    "tests_total": 9,
-   "force": 0.176,
-   "pourquoi": "Chiffre 2 : 6 avis pour, 3 contre. La répétition du dernier tirage le met 1er : dans ce cas, il est sorti 20 fois sur 101. L'historique de cette place le met 1er : dans ce cas, il est sorti 17 fois sur 101. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 15 fois sur 91, et le bon était dans mes 4 premiers 44 fois. Numéro 2 : choisi par la place habituelle (bonne dizaine 32 fois sur 34 en e1). LOTERIE le donne exactement ici (6 d'affilée, 12 méthodes).",
-   "bulletin": "Sur les 91 derniers tirages rejoués, le bon chiffre était dans mon top 4 44 fois."
+   "force": 0.09,
+   "pourquoi": "Chiffre 3 : 5 avis pour, 4 contre. Ce qui suit d'habitude ce tirage le met 3e : dans ce cas, il est sorti 13 fois sur 107. Les niches le mettent 1er : dans ce cas, il est sorti 12 fois sur 107. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 14 fois sur 97, et le bon était dans mes 4 premiers 52 fois. LOTERIE le donne exactement ici (6 d'affilée, 9 méthodes).",
+   "bulletin": "Sur les 97 derniers tirages rejoués, le bon chiffre était dans mon top 4 52 fois."
   },
   {
    "pos": "e2",
@@ -237,20 +235,20 @@
     10,
     12,
     9,
-    6
+    8
    ],
    "tests_pour": 7,
    "tests_total": 9,
-   "force": 0.218,
-   "pourquoi": "Chiffre 1 : 7 avis pour, 2 contre. Les niches le mettent 1er : dans ce cas, il est sorti 20 fois sur 101. L'historique de cette place le met 3e : dans ce cas, il est sorti 13 fois sur 101. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 13 fois sur 91, et le bon était dans mes 4 premiers 54 fois. Numéro 11 : choisi par la place habituelle (bonne dizaine 35 fois sur 38 en e2). LOTERIE le donne exactement ici (5 d'affilée, 3 méthodes).",
-   "bulletin": "Sur les 91 derniers tirages rejoués, le bon chiffre était dans mon top 4 54 fois."
+   "force": 0.281,
+   "pourquoi": "Chiffre 1 : 7 avis pour, 2 contre. Les niches le mettent 1er : dans ce cas, il est sorti 19 fois sur 107. L'historique de cette place le met 3e : dans ce cas, il est sorti 13 fois sur 107. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 15 fois sur 97, et le bon était dans mes 4 premiers 50 fois. Numéro 11 : choisi par la place habituelle (bonne dizaine 36 fois sur 39 en e2). LOTERIE le donne exactement ici (5 d'affilée, 3 méthodes).",
+   "bulletin": "Sur les 97 derniers tirages rejoués, le bon chiffre était dans mon top 4 50 fois."
   }
  ],
  "relecture": [
   "n1 : 5 → 15 (j'étais 1 tranche(s) trop bas)",
-  "n2 : 17 → 27 (j'étais trop bas)",
-  "n3 : 34 → 40 (j'étais 1 tranche(s) trop bas)",
-  "e1 : 1 → 2 (j'étais trop bas)"
+  "n3 : 30 → 40 (j'étais 1 tranche(s) trop bas)",
+  "n4 : 42 → 43 (j'étais trop bas)",
+  "e1 : 2 → 3 (j'étais trop bas)"
  ],
  "tests": {
   "Place habituelle": {
@@ -597,8 +595,8 @@
    "e1": [
     3,
     2,
-    1,
-    4
+    4,
+    1
    ],
    "e2": [
     1,
@@ -609,179 +607,179 @@
   }
  },
  "cerveau": {
-  "entrees": 101,
+  "entrees": 107,
   "erreurs": {
    "n1": {
-    "exact": 5,
-    "dizaine": 3,
-    "top4": 27,
-    "rate": 56
+    "exact": 4,
+    "dizaine": 2,
+    "top4": 32,
+    "rate": 59
    },
    "n2": {
-    "exact": 9,
-    "dizaine": 6,
-    "top4": 28,
-    "rate": 48
+    "exact": 4,
+    "dizaine": 5,
+    "top4": 35,
+    "rate": 53
    },
    "n3": {
     "exact": 8,
-    "dizaine": 8,
-    "top4": 30,
-    "rate": 45
+    "dizaine": 9,
+    "top4": 33,
+    "rate": 47
    },
    "n4": {
     "exact": 3,
-    "dizaine": 8,
-    "top4": 26,
+    "dizaine": 7,
+    "top4": 33,
     "rate": 54
    },
    "n5": {
-    "exact": 7,
-    "dizaine": 8,
-    "top4": 26,
-    "rate": 50
+    "exact": 8,
+    "dizaine": 6,
+    "top4": 29,
+    "rate": 54
    },
    "e1": {
-    "exact": 14,
+    "exact": 17,
     "dizaine": 0,
-    "top4": 30,
-    "rate": 47
+    "top4": 35,
+    "rate": 45
    },
    "e2": {
-    "exact": 12,
+    "exact": 14,
     "dizaine": 1,
-    "top4": 41,
-    "rate": 37
+    "top4": 35,
+    "rate": 47
    }
   },
   "bulletin": {
    "n1": {
-    "n": 91,
-    "top1": 9,
-    "top4": 35,
-    "exact": 5,
-    "exact3": 13
+    "n": 97,
+    "top1": 8,
+    "top4": 38,
+    "exact": 4,
+    "exact3": 17
    },
    "n2": {
-    "n": 91,
-    "top1": 14,
-    "top4": 43,
-    "exact": 9,
-    "exact3": 18
+    "n": 97,
+    "top1": 10,
+    "top4": 44,
+    "exact": 4,
+    "exact3": 17
    },
    "n3": {
-    "n": 91,
-    "top1": 14,
-    "top4": 46,
+    "n": 97,
+    "top1": 18,
+    "top4": 50,
     "exact": 8,
-    "exact3": 16
+    "exact3": 17
    },
    "n4": {
-    "n": 91,
-    "top1": 10,
-    "top4": 37,
+    "n": 97,
+    "top1": 9,
+    "top4": 43,
     "exact": 3,
-    "exact3": 10
+    "exact3": 11
    },
    "n5": {
-    "n": 91,
-    "top1": 14,
-    "top4": 41,
-    "exact": 7,
-    "exact3": 24
+    "n": 97,
+    "top1": 12,
+    "top4": 43,
+    "exact": 8,
+    "exact3": 18
    },
    "e1": {
-    "n": 91,
-    "top1": 15,
-    "top4": 44,
-    "exact": 14,
-    "exact3": 36
+    "n": 97,
+    "top1": 14,
+    "top4": 52,
+    "exact": 17,
+    "exact3": 42
    },
    "e2": {
-    "n": 91,
-    "top1": 13,
-    "top4": 54,
-    "exact": 12,
-    "exact3": 42
+    "n": 97,
+    "top1": 15,
+    "top4": 50,
+    "exact": 14,
+    "exact3": 43
    }
   },
   "sequence": {
-   "n": 91,
-   "numeros": 33,
-   "etoiles": 28,
-   "meilleur": 139
+   "n": 97,
+   "numeros": 45,
+   "etoiles": 34,
+   "meilleur": 132
   },
   "lecons": [
-   "En n1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 50 fois sur 101.",
-   "En n1, je me méfie de EXPLORER : seulement 45 fois sur 101.",
-   "En n1, la niche la plus fiable est « 6 cases, 12 bons, 4 cibles » : 8 fois sur 13.",
-   "En n2, j'écoute surtout EXPLORER : le bon chiffre était dans son top 4 46 fois sur 101.",
-   "En n2, je me méfie des niches : seulement 40 fois sur 101.",
-   "En n2, la niche la plus fiable est « 4 cases, 11 bons, 2 cibles » : 6 fois sur 11.",
-   "En n3, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 43 fois sur 101.",
-   "En n3, je me méfie des niches : seulement 27 fois sur 101.",
+   "En n1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 53 fois sur 107.",
+   "En n1, je me méfie des niches : seulement 46 fois sur 107.",
+   "En n1, la niche la plus fiable est « 2 cases, 6 bons, 2 cibles » : 6 fois sur 11.",
+   "En n2, j'écoute surtout EXPLORER : le bon chiffre était dans son top 4 48 fois sur 107.",
+   "En n2, je me méfie des niches : seulement 42 fois sur 107.",
+   "En n2, la niche la plus fiable est « 4 cases, 5 bons, 2 cibles » : 56 fois sur 107.",
+   "En n3, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 48 fois sur 107.",
+   "En n3, je me méfie des niches : seulement 31 fois sur 107.",
    "En n3, la niche la plus fiable est « 4 cases, 10 bons, 2 cibles » : 10 fois sur 17.",
-   "En n4, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 54 fois sur 101.",
-   "En n4, je me méfie de LOTERIE : seulement 38 fois sur 101.",
-   "En n4, la niche la plus fiable est « 12 cases, 8 bons, 4 cibles » : 55 fois sur 101.",
-   "En n5, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 54 fois sur 101.",
-   "En n5, je me méfie de LOTERIE : seulement 36 fois sur 101.",
+   "En n4, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 57 fois sur 107.",
+   "En n4, je me méfie de LOTERIE : seulement 38 fois sur 107.",
+   "En n4, la niche la plus fiable est « 6 cases, 12 bons, 3 cibles » : 14 fois sur 25.",
+   "En n5, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 58 fois sur 107.",
+   "En n5, je me méfie de LOTERIE : seulement 37 fois sur 107.",
    "En n5, la niche la plus fiable est « 4 cases, 9 bons, 3 cibles » : 8 fois sur 13.",
-   "En e1, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 57 fois sur 101.",
-   "En e1, je me méfie de EXPLORER : seulement 38 fois sur 101.",
+   "En e1, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 60 fois sur 107.",
+   "En e1, je me méfie de EXPLORER : seulement 40 fois sur 107.",
    "En e1, la niche la plus fiable est « 5 cases, 8 bons, 4 cibles » : 13 fois sur 17.",
-   "En e2, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 55 fois sur 101.",
-   "En e2, je me méfie de LOTERIE : seulement 13 fois sur 36.",
+   "En e2, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 59 fois sur 107.",
+   "En e2, je me méfie de LOTERIE : seulement 13 fois sur 37.",
    "En e2, la niche la plus fiable est « 5 cases, 7 bons, 4 cibles » : 9 fois sur 14.",
-   "Mon erreur en n3 : j'ai eu le bon chiffre mais la mauvaise dizaine 8 fois (numéro exact 8 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
-   "Mon erreur en n4 : j'ai eu le bon chiffre mais la mauvaise dizaine 8 fois (numéro exact 3 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
-   "Mon erreur en n5 : j'ai eu le bon chiffre mais la mauvaise dizaine 8 fois (numéro exact 7 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
-   "En n1, je propose en moyenne 6 trop bas : j'en tiens compte.",
-   "En n1, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (1 fois).",
-   "En n1, bonne tranche 53 fois sur 91.",
-   "En n2, mon 1er chiffre est sorti à une autre place 32 fois sur 91 : le chiffre est bon, c'est la place qui est fausse.",
-   "En n2, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (1 fois).",
-   "En n2, bonne tranche 41 fois sur 91.",
-   "En n3, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus tôt (3 fois).",
-   "En n3, bonne tranche 26 fois sur 91.",
-   "En n4, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus tôt (1 fois).",
-   "En n4, bonne tranche 33 fois sur 91.",
+   "Mon erreur en n2 : j'ai eu le bon chiffre mais la mauvaise dizaine 5 fois (numéro exact 4 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "Mon erreur en n3 : j'ai eu le bon chiffre mais la mauvaise dizaine 9 fois (numéro exact 8 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "Mon erreur en n4 : j'ai eu le bon chiffre mais la mauvaise dizaine 7 fois (numéro exact 3 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "En n1, je propose en moyenne 5 trop bas : j'en tiens compte.",
+   "En n1, bonne tranche 55 fois sur 97.",
+   "En n2, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus tôt (2 fois).",
+   "En n2, bonne tranche 43 fois sur 97.",
+   "En n3, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus tôt (4 fois).",
+   "En n3, bonne tranche 29 fois sur 97.",
+   "En n4, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (2 fois).",
+   "En n4, bonne tranche 37 fois sur 97.",
    "En n5, je propose en moyenne 3 trop haut : j'en tiens compte.",
-   "En n5, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus tôt (3 fois).",
-   "En n5, bonne tranche 68 fois sur 91.",
+   "En n5, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus tôt (4 fois).",
+   "En n5, bonne tranche 74 fois sur 97.",
    "En e1, je propose en moyenne 2 trop bas : j'en tiens compte.",
-   "En e1, je suis tombé à 1 près 25 fois sur 91 : je regarde aussi les voisins de mon numéro.",
-   "En e1, bonne tranche 86 fois sur 91.",
-   "En e2, je suis tombé à 1 près 26 fois sur 91 : je regarde aussi les voisins de mon numéro.",
-   "En e2, bonne tranche 44 fois sur 91.",
-   "Ma position la plus difficile est n1 : raté 56 fois sur 91. J'y mets moins de poids quand je classe mes séquences.",
-   "Pour la dizaine en n1, je me fie d'abord à la place habituelle : bon numéro 68 fois sur 101 (contre 65 sur 101 pour Idée : tranche cycle 4).",
-   "Pour la dizaine en n2, je me fie d'abord à Idée : tranche après jumeaux : bon numéro 47 fois sur 101 (contre 37 sur 101 pour Idée : tranche cycle 4).",
-   "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 32 fois sur 101 (contre 28 sur 98 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
-   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 47 fois sur 101 (contre 30 sur 101 pour Idée : tranche du voisin).",
-   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 76 fois sur 101 (contre 53 sur 101 pour Idée : tranche du voisin).",
-   "En n1, mon idée la mieux prouvée : le dernier chiffre de 51 moins le dernier numéro de cette place. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 9 fois sur 50.",
-   "En n2, mon idée la mieux prouvée : le dernier chiffre de 2 × dernier numéro +0 × avant-dernier -1. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 50.",
-   "En n3, mon idée la mieux prouvée : le dernier chiffre de 13 moins le dernier numéro de cette place (pour les étoiles). Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 50.",
-   "En n4, mon idée la mieux prouvée : le dernier chiffre de 3 × dernier numéro +0 × avant-dernier +0. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 8 fois sur 50.",
-   "En n5, mon idée la mieux prouvée : le dernier chiffre de la moyenne des 5 derniers numéros de cette place. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 8 fois sur 50.",
-   "En e1, mon idée la mieux prouvée : si le numéro de cette place a monté 2 fois de suite, les chiffres plus petits d'abord ; sinon les plus grands. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 11.",
-   "En e2, mon idée la mieux prouvée : le chiffre sorti récemment mais dont l'écart moyen est court (il revient vite). Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 9 fois sur 50.",
-   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 18 fois sur 92.",
-   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 11 fois sur 67.",
+   "En e1, je suis tombé à 1 près 25 fois sur 97 : je regarde aussi les voisins de mon numéro.",
+   "En e1, bonne tranche 91 fois sur 97.",
+   "En e2, je suis tombé à 1 près 31 fois sur 97 : je regarde aussi les voisins de mon numéro.",
+   "En e2, bonne tranche 52 fois sur 97.",
+   "Ma position la plus difficile est n1 : raté 59 fois sur 97. J'y mets moins de poids quand je classe mes séquences.",
+   "Pour la dizaine en n1, je me fie d'abord à la place habituelle : bon numéro 72 fois sur 107 (contre 69 sur 107 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
+   "Pour la dizaine en n2, je me fie d'abord à Idée : tranche après jumeaux : bon numéro 49 fois sur 107 (contre 38 sur 107 pour Idée : tranche cycle 4).",
+   "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 35 fois sur 107 (contre 29 sur 104 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
+   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 51 fois sur 107 (contre 32 sur 107 pour Idée : tranche du voisin).",
+   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 82 fois sur 107 (contre 57 sur 107 pour Idée : tranche du voisin).",
+   "En n1, mon idée la mieux prouvée : le dernier chiffre de 3 × dernier numéro +0 × avant-dernier -3. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 8 fois sur 53.",
+   "En n2, mon idée la mieux prouvée : le dernier chiffre de (numéro de cette place + n1) du dernier tirage. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 53.",
+   "En n3, mon idée la mieux prouvée : le dernier chiffre de 13 moins le dernier numéro de cette place (pour les étoiles). Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 53.",
+   "En n4, mon idée la mieux prouvée : le dernier chiffre de 3 × dernier numéro +0 × avant-dernier +0. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 9 fois sur 53.",
+   "En n5, mon idée la mieux prouvée : le dernier chiffre de la moyenne des 5 derniers numéros de cette place. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 8 fois sur 53.",
+   "En e1, mon idée la mieux prouvée : l'écart le plus fréquent après une montée de même taille que la dernière à cette place. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 8 fois sur 53.",
+   "En e2, mon idée la mieux prouvée : le chiffre le plus sorti à cette place tous les 5 tirages. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 53.",
+   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 12 fois sur 88.",
+   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 8 fois sur 58.",
+   "En relisant mes notes : En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 29 fois et perdre 8 fois : j'en tiens compte.",
    "En relisant mes notes : En n1, j'étais 1 tranche(s) trop bas les 03-11-2026, 10-11-2026, 13-11-2026. c'est la première fois : j'en tiens compte, à vérifier.",
-   "En relisant mes notes : En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 30 fois et perdre 8 fois : j'en tiens compte.",
-   "En relisant mes notes : En n2, j'étais trop bas les 03-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 8 fois et perdre 7 fois : j'en tiens compte.",
-   "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 3 fois : j'en tiens compte.",
-   "En relisant mes notes : En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 10 fois et perdre 5 fois : j'en tiens compte.",
-   "En relisant mes notes : En n4, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
+   "En relisant mes notes : En n2, j'étais trop bas les 03-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 9 fois : je le retire ici, seulement à cette place.",
+   "En relisant mes notes : En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 8 fois et perdre 6 fois : j'en tiens compte.",
+   "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 3 fois : j'en tiens compte.",
+   "En relisant mes notes : En n4, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 6 fois : j'en tiens compte.",
    "En relisant mes notes : En n5, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 3 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : En e1, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 22 fois et perdre 5 fois : j'en tiens compte.",
+   "En relisant mes notes : En e1, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 15 fois et perdre 5 fois : j'en tiens compte.",
    "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026 : j'en tiens compte.",
-   "Les numéros LOTERIE « sans place fixe » sont sortis 109 fois sur 1132.",
-   "Les numéros LOTERIE exacts en e1 sont sortis 31 fois sur 297.",
-   "Les numéros LOTERIE exacts en e2 sont sortis 49 fois sur 413.",
-   "Les numéros LOTERIE exacts en n5 sont sortis 1 fois sur 21."
+   "Mon registre : 79 changements essayés et notés, 9 m'ont aidé, 70 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+   "Mes idées : 731 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+   "Les numéros LOTERIE « sans place fixe » sont sortis 113 fois sur 1181.",
+   "Les numéros LOTERIE exacts en e1 sont sortis 32 fois sur 318.",
+   "Les numéros LOTERIE exacts en e2 sont sortis 51 fois sur 429.",
+   "Les numéros LOTERIE exacts en n5 sont sortis 1 fois sur 27."
   ]
  },
  "entree": {
