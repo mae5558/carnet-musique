@@ -893,6 +893,61 @@ _atlas("pays le plus visité", "le point va dans le carré de 5° le plus visit�
            lambda p: (int(p[0] // 5), int(p[1] // 5))))
 
 
+# ---------- LA CARTE : LES DIRECTIONS (haut = nord, bas = sud, droite = est, gauche = ouest)
+def _d4(v): return ("H" if v[0] > 0 else "B") if abs(v[0]) >= abs(v[1]) else ("D" if v[1] > 0 else "G")
+
+
+def _pas(P, d):
+    """déplacement habituel (médiane) quand le point part dans la direction d."""
+    L = [_vec(P[t - 1], P[t]) for t in range(1, min(len(P), 600)) if _d4(_vec(P[t - 1], P[t])) == d]
+    if not L: return (0.0, 0.0)
+    return (sorted(v[0] for v in L)[len(L) // 2], sorted(v[1] for v in L)[len(L) // 2])
+
+
+def _suite_dir(P, n):
+    """les directions qui suivent le plus souvent les n dernières directions, de la plus fréquente à la moins."""
+    D_ = [_d4(_vec(P[t], P[t + 1])) for t in range(len(P) - 1)]; motif = D_[:n]; c = collections.Counter()
+    for t in range(1, len(D_) - n):
+        if D_[t:t + n] == motif: c[D_[t - 1]] += 1
+    return [d for d, _ in c.most_common()]
+
+
+for N_ in (1, 2, 3, 4):
+    _atlas(f"boussole {N_}", f"la direction (haut, bas, gauche, droite) qui suit le plus souvent ses {N_} dernière(s) direction(s), avec le pas habituel de cette direction",
+           lambda P, H, i, N_=N_: [_add(P[0], _pas(P, d)) for d in _suite_dir(P, N_)[:2]])
+    _atlas(f"boussole même distance {N_}", f"la direction qui suit le plus souvent ses {N_} dernière(s) direction(s), avec la distance de son dernier trajet",
+           lambda P, H, i, N_=N_: (lambda L: [_add(P[0], {"H": (L, 0), "B": (-L, 0), "D": (0, L), "G": (0, -L)}[d]) for d in _suite_dir(P, N_)[:2]])(_m.hypot(*_vec(P[0], P[1]))))
+
+
+def _axe(P, axe, n):
+    """sur un seul axe (0 = haut/bas, 1 = gauche/droite) : le sens qui suit le plus souvent les n derniers sens."""
+    S = [1 if P[t][axe] > P[t + 1][axe] else -1 for t in range(len(P) - 1)]; motif = S[:n]; c = collections.Counter()
+    for t in range(1, len(S) - n):
+        if S[t:t + n] == motif: c[S[t - 1]] += 1
+    L = sorted(abs(P[t][axe] - P[t + 1][axe]) for t in range(min(len(P) - 1, 300)))
+    return [(s, L[len(L) // 2]) for s, _ in c.most_common()]
+
+
+for N_ in (1, 2, 3):
+    _atlas(f"girouette haut-bas {N_}", f"le point monte ou descend selon ce qui suit le plus souvent ses {N_} dernier(s) mouvement(s) haut/bas, sans changer de longitude",
+           lambda P, H, i, N_=N_: [(P[0][0] + s * d, P[0][1]) for s, d in _axe(P, 0, N_)[:1]])
+    _atlas(f"girouette gauche-droite {N_}", f"le point va à gauche ou à droite selon ce qui suit le plus souvent ses {N_} dernier(s) mouvement(s), sans changer de latitude",
+           lambda P, H, i, N_=N_: [(P[0][0], P[0][1] + s * d) for s, d in _axe(P, 1, N_)[:1]])
+    _atlas(f"girouette double {N_}", f"haut/bas et gauche/droite décidés chacun de son côté d'après les {N_} dernier(s) mouvement(s)",
+           lambda P, H, i, N_=N_: (lambda a, b: [(P[0][0] + a[0][0] * a[0][1], P[0][1] + b[0][0] * b[0][1])] if a and b else [])(_axe(P, 0, N_), _axe(P, 1, N_)))
+_atlas("vent dominant", "le point repart dans la direction la plus fréquente de ses 10 derniers trajets",
+       lambda P, H, i: (lambda d: [_add(P[0], _pas(P, d))])(collections.Counter(_d4(_vec(P[t], P[t + 1])) for t in range(10)).most_common(1)[0][0]))
+_atlas("contre-vent", "le point repart dans la direction la moins prise de ses 10 derniers trajets",
+       lambda P, H, i: (lambda c: [_add(P[0], _pas(P, min("HBDG", key=lambda d: c[d])))])(collections.Counter(_d4(_vec(P[t], P[t + 1])) for t in range(10))))
+_atlas("quadrant", "le point va dans le quart de carte où il va le plus souvent quand il part du quart où il est",
+       lambda P, H, i: (lambda q: [(12.5 + 25 * a, 12.5 + 25 * b) for (a, b), _ in collections.Counter(q(P[t - 1]) for t in range(1, len(P)) if q(P[t]) == q(P[0])).most_common(2)])(
+           lambda p: (int(p[0] > 25.5), int(p[1] > 25.5))))
+_atlas("longue marche", "si le point va dans la même direction depuis plusieurs trajets : ce qu'il a fait le plus souvent après une marche aussi longue",
+       lambda P, H, i: (lambda D_: (lambda n: [_add(P[0], _pas(P, d)) for d, _ in collections.Counter(
+           D_[t - 1] for t in range(1, len(D_) - n) if len(set(D_[t:t + n])) == 1 and D_[t] == D_[0]).most_common(2)])(
+           next((k for k in range(1, 6) if D_[k] != D_[0]), 6)))([_d4(_vec(P[t], P[t + 1])) for t in range(len(P) - 1)]))
+
+
 # =====================================================================================
 #  SES PROPRES IDÉES : quand la réserve est finie, le cerveau en invente lui-même.
 #  Chaque invention est une recette (gardée dans donnees/idees_inventees.json) qu'il fabrique en
