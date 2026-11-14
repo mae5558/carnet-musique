@@ -441,6 +441,8 @@ def apprendre(ecrire=True, sequences_aussi=True):
                 dg["biais"] += d_; dg["ecarts"][str(d_)] = dg["ecarts"].get(str(d_), 0) + 1
                 if i < 5:
                     dg["autre_place"] += on[0] != vrai[i] and on[0] in vrai[:5]
+                    if on[0] != vrai[i] and on[0] in vrai[:5]:
+                        k_ = str(vrai.index(on[0]) - i); dg.setdefault("decal", {}); dg["decal"][k_] = dg["decal"].get(k_, 0) + 1
                     dg["chiffre_ailleurs"] += o[0] != vrai[i] % 10 and o[0] in [x % 10 for x in vrai[:5]]
                 er = m["erreurs"][p]      # le type d'erreur : c'est ce qui décide comment il se corrige
                 if on[0] == vrai[i]: er["exact"] += 1
@@ -527,6 +529,9 @@ def lecons(m):
         if dg["a1"] * 6 >= dg["n"]: out.append(f"En {p}, je suis tombé à 1 près {dg['a1']} fois sur {dg['n']} : je regarde aussi les voisins de mon numéro.")
         if dg.get("autre_place", 0) * 8 >= dg["n"]: out.append(f"En {p}, mon numéro est sorti mais à une autre place {dg['autre_place']} fois sur {dg['n']}.")
         if dg.get("chiffre_ailleurs", 0) * 3 >= dg["n"]: out.append(f"En {p}, mon 1er chiffre est sorti à une autre place {dg['chiffre_ailleurs']} fois sur {dg['n']} : le chiffre est bon, c'est la place qui est fausse.")
+        if dg.get("decal"):
+            k_, n_ = max(dg["decal"].items(), key=lambda x: x[1])
+            out.append(f"En {p}, quand mon numéro sort ailleurs, c'est le plus souvent {abs(int(k_))} place(s) {'plus loin' if int(k_) > 0 else 'plus tôt'} ({n_} fois).")
         out.append(f"En {p}, bonne tranche {dg['tranche']} fois sur {dg['n']}.")
     pire = max(C.POS, key=lambda p: m["erreurs"][p]["rate"]) if m.get("erreurs") else None
     if pire and m["erreurs"][pire]["rate"]:
@@ -546,6 +551,11 @@ def lecons(m):
         if k in m["accord"] and m["accord"][k][1] >= 5:
             h, n = m["accord"][k]
             out.append(f"Quand {k}{' tests ou plus' if k == '4' else ' tests'} mettent le même chiffre en 1er que moi, ce chiffre est sorti {h} fois sur {n}.")
+    M = C.charger(C.DONNEES / "bons_choix.json", None)
+    if M and (M["retires"] or M["gardes"]):
+        out.append(f"Sur les vrais tirages, j'ai trouvé {M['retires'] + M['gardes']} bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé {M['gardes']} et retiré {M['retires']}. Je ne dois pas lâcher un numéro sans une preuve plus forte.")
+        for p, d in M["par"].items():
+            s, n = max(d.items(), key=lambda x: x[1]); out.append(f"En {p}, mes bons numéros étaient surtout soutenus par : {s}.")
     hl, nl = m["lot"]["libre"]
     if nl: out.append(f"Les numéros LOTERIE « sans place fixe » sont sortis {hl} fois sur {nl}.")
     for p in ("e1", "e2", "n5"):
@@ -629,7 +639,8 @@ def penser(e, D):
         f = C.DONNEES / "decisions" / (C.cle(D[0]) + ".json"); f.parent.mkdir(exist_ok=True)
         L = C.charger(f, [])
         if not L or L[-1]["sequences"][0] != list(principal):
-            L.append({"date": time.strftime("%d/%m %H:%M"), "sequences": [list(principal)] + [list(q) for q in seqs[1:]], "reglages": dict(P)})
+            L.append({"date": time.strftime("%d/%m %H:%M"), "sequences": [list(principal)] + [list(q) for q in seqs[1:]], "reglages": dict(P),
+                      "pour": [[s for s, d in aff.items() if principal[i] % 10 in (d.get(p) or [])[:4]] for i, p in enumerate(C.POS)]})
             C.ecrire(f, L[-60:])
     except Exception: pass
     return {"apres": D[0], "apres_cle": C.cle(D[0]), "date": time.strftime("%d/%m/%Y %H:%M"),
@@ -771,6 +782,17 @@ def retenir(resultat, tirage):
                     "bonne_place": [C.POS[i] for i in range(7) if d["sequences"][0][i] == tirage[i]], "note": max(note(s) for s in d["sequences"]), "reglages": d["reglages"]} for d in L),
                   key=lambda x: -x["note"])
     b["decisions"] = [{k: v for k, v in j.items() if k != "reglages"} for j in juge[:8]]
+    # les bons numéros à la bonne place qu'il avait trouvés à un moment, puis retirés : il retient comment il les avait eus
+    M = C.charger(C.DONNEES / "bons_choix.json", {"par": {}, "retires": 0, "gardes": 0, "liste": []}); vus = set()
+    for d in L:
+        for i, p in enumerate(C.POS):
+            if d["sequences"][0][i] != tirage[i] or (p, tirage[i]) in vus: continue
+            vus.add((p, tirage[i])); garde = resultat["sequence"][i] == tirage[i]
+            M["gardes" if garde else "retires"] += 1
+            for s in (d.get("pour") or [[]] * 7)[i]: M["par"].setdefault(p, {}); M["par"][p][s] = M["par"][p].get(s, 0) + 1
+            M["liste"] = (M["liste"] + [f"{p} = {tirage[i]} trouvé le {d['date']}" + ("" if garde else ", puis retiré") + (" ; avis pour : " + ", ".join((d.get('pour') or [[]] * 7)[i][:5]) if d.get("pour") else "")])[-30:]
+    C.ecrire(C.DONNEES / "bons_choix.json", M)
+    b["bons_choix"] = [x for x in M["liste"] if any(f"{p} = {tirage[i]} " in x for i, p in enumerate(C.POS))]
     if juge and juge[0]["note"] > max(note(s) for s in [resultat["sequence"]] + resultat.get("autres", [])):
         R = C.charger(REGLAGES, {}); R.setdefault("candidats", []).append(juge[0]["reglages"]); R["candidats"] = R["candidats"][-5:]; C.ecrire(REGLAGES, R)
         b["lecon"] = f"Ma décision du {juge[0]['date']} était meilleure que la dernière : je réessaie ses réglages."
