@@ -602,5 +602,83 @@
    ]
   ],
   "nom": "invention G65"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x+1y+2",
+  "garde": "jumeaux 2 étoiles",
+  "nom": "invention G66"
+ },
+ {
+  "type": "cycle",
+  "K": 32,
+  "dec": 2,
+  "nom": "invention G67"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 8",
+   "contraire de après n1 deux fois",
+   "Carte de Moon même trajet 1.0"
+  ],
+  "nom": "invention G68"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": 0,
+  "d": 1,
+  "q": 6,
+  "nom": "invention G69"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": 0,
+  "d": -1,
+  "q": 5,
+  "nom": "invention G70"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 2,
+  "nom": "invention G71"
+ },
+ {
+  "type": "filtre",
+  "idee": "médiane 5",
+  "garde": "glisse -2 lag 3",
+  "nom": "invention G72"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 2,
+  "c": 4,
+  "d": 2,
+  "q": 0,
+  "nom": "invention G73"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": -3,
+  "d": -2,
+  "q": 2,
+  "nom": "invention G74"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": -2,
+  "d": 2,
+  "q": 5,
+  "nom": "invention G75"
  }
 ]

@@ -25,8 +25,8 @@
    "13-11-2026"
   ],
   "gagne": 23,
-  "perd": 6,
-  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 23 fois et perdre 6 fois : j'en tiens compte."
+  "perd": 4,
+  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 23 fois et perdre 4 fois : j'en tiens compte."
  },
  {
   "pos": "n2",
@@ -53,9 +53,9 @@
    "10-11-2026",
    "13-11-2026"
   ],
-  "gagne": 5,
+  "gagne": 4,
   "perd": 3,
-  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 3 fois : j'en tiens compte."
+  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 3 fois : j'en tiens compte."
  },
  {
   "pos": "n3",
@@ -68,9 +68,9 @@
    "10-11-2026",
    "13-11-2026"
   ],
-  "gagne": 7,
-  "perd": 5,
-  "texte": "En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 7 fois et perdre 5 fois : j'en tiens compte."
+  "gagne": 8,
+  "perd": 6,
+  "texte": "En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 8 fois et perdre 6 fois : j'en tiens compte."
  },
  {
   "pos": "n4",
@@ -110,9 +110,9 @@
    "06-11-2026",
    "13-11-2026"
   ],
-  "gagne": 18,
-  "perd": 6,
-  "texte": "En e1, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 18 fois et perdre 6 fois : j'en tiens compte."
+  "gagne": 17,
+  "perd": 5,
+  "texte": "En e1, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 17 fois et perdre 5 fois : j'en tiens compte."
  },
  {
   "pos": null,
