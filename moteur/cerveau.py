@@ -23,13 +23,14 @@ ETAT = C.DONNEES / "etat_cerveau.json"
 BILAN = C.DONNEES / "bilan_cerveau.json"
 
 REGLAGES = C.DONNEES / "reglages.json"
-DEPART = {"A": 6.0, "conf": 8.0, "clip": 1.2, "rel": 2.0, "suite": 0.5, "ecarte": [], "idees": [], "tranches": [], "k_idees": 6, "seuil": 0.2}
+DEPART = {"A": 6.0, "conf": 8.0, "clip": 1.2, "rel": 2.0, "suite": 0.5, "ecarte": [], "idees": [], "tranches": [], "k_idees": 6, "seuil": 0.2, "serie": 0.0, "serie_n": 0.0}
+#  serie / serie_n : bonus pour un test / une niche qui a eu bon plusieurs fois D'AFFILÉE à cette place
 _CACHE = {}
 #  A      : prudence (un test peu vu pèse peu)      conf : expérience qu'il faut pour faire confiance
 #  clip   : poids maximum d'un seul test            rel  : préférence pour les niches les plus fiables
 #  suite  : importance des numéros qui se suivent   ecarte : tests que le cerveau a décidé de ne plus écouter
 P = dict(DEPART); P.update(C.charger(REGLAGES, {}).get("meilleur", {}))
-P.setdefault("tranches", []); P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2)
+P.setdefault("tranches", []); P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0)
 P["ecarte"] = []; P["idees"] = []      # nos tests ne sont plus jamais écartés ; les idées passent par la preuve
 RANGS = C.DONNEES / "idees_rangs.json"
 _PLAN = {}
@@ -151,7 +152,8 @@ def agreger_niches(nd, rel, p):
         h, n = rel.get(v, {}).get(p, [0, 0])
         if not o or (mur and n < 5): continue
         r = (h + 1) / (n + 2.5)
-        for i, u in enumerate(o[:4]): votes[u] += r ** P["rel"] * RANG[i]
+        bonus = 1 + P.get("serie_n", 0) * min(rel.get(v, {}).get("s:" + p, 0), 5)
+        for i, u in enumerate(o[:4]): votes[u] += r ** P["rel"] * RANG[i] * bonus
     return [u for u, _ in votes.most_common()]
 
 
@@ -185,6 +187,7 @@ def scores_unites(m, sig, p, extras=()):
         conf = n / (n + P["conf"])
         if s in VIVANTS: conf = max(conf, 0.5)
         if conf == 0: continue
+        conf *= 1 + P.get("serie", 0) * min(m.get("affilee", {}).get(s, {}).get(p, 0), 5)
         tab = m["tables"].get(s, {}).get(p, _vide())
         for u in range(10):
             b = bucket(o.index(u)) if u in o else 6
@@ -438,6 +441,8 @@ def apprendre(ecrire=True, sequences_aussi=True):
             for i, p in enumerate(C.POS):
                 o = d.get(p) or []
                 if not o: continue
+                af = m.setdefault("affilee", {}).setdefault(s, {})
+                af[p] = af.get(p, 0) + 1 if vrai[i] % 10 in o[:4] else 0
                 tab = m["tables"].setdefault(s, {}).setdefault(p, _vide())
                 m["n"].setdefault(s, {}); m["n"][s][p] = m["n"][s].get(p, 0) + 1
                 for u in range(10):
@@ -454,6 +459,7 @@ def apprendre(ecrire=True, sequences_aussi=True):
                 o = d.get(p) or []
                 if not o: continue
                 r = m["rel"].setdefault(v, {}).setdefault(p, [0, 0]); r[1] += 1; r[0] += vrai[i] % 10 in o[:4]
+                m["rel"][v]["s:" + p] = m["rel"][v].get("s:" + p, 0) + 1 if vrai[i] % 10 in o[:4] else 0
         for i, p in enumerate(C.POS):
             for x in e.get("lot_exact", {}).get(p, {}):
                 r = m["lot"]["exact"].setdefault(p, [0, 0]); r[1] += 1; r[0] += int(x) == vrai[i]
@@ -625,17 +631,19 @@ def ameliorer(essais=20, inventions=10):
         adoptees = [nom for p in C.POS for nom, t, n in (C.charger(MODELE, {}) or {}).get("plan_final", {}).get(p, [])[:6]]
         for _ in range(inventions): idees.inventer(rng, adoptees)
     maj_rangs(); _PLAN.clear()
-    P = dict(DEPART); P.update(R["meilleur"]); P["ecarte"] = []; P["idees"] = []; P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2)
+    P = dict(DEPART); P.update(R["meilleur"]); P["ecarte"] = []; P["idees"] = []; P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0)
     base = _points(apprendre(ecrire=False, sequences_aussi=False))
     R["points"] = base[0]; R["meilleur"] = dict(P)
     for _ in range(essais):
         q = dict(P); q["tranches"] = list(P.get("tranches", []))
-        k = rng.choice(["A", "conf", "clip", "rel", "k_idees", "k_idees", "tranche", "tranche"])
+        k = rng.choice(["A", "conf", "clip", "rel", "k_idees", "tranche", "serie", "serie", "serie_n", "serie_n"])
         quoi = {"A": "prudence", "conf": "expérience demandée", "clip": "poids maximum d'un avis", "rel": "préférence pour les niches fiables"}.get(k, k)
         if k == "A": q["A"] = round(max(1.0, P["A"] * rng.choice([0.5, 0.7, 1.4, 2.0])), 2)
         elif k == "conf": q["conf"] = round(max(1.0, P["conf"] * rng.choice([0.5, 0.7, 1.4, 2.0])), 2)
         elif k == "clip": q["clip"] = round(min(3.0, max(0.3, P["clip"] * rng.choice([0.6, 0.8, 1.25, 1.6]))), 2)
         elif k == "rel": q["rel"] = round(min(8.0, max(0.5, P["rel"] * rng.choice([0.5, 0.75, 1.5, 2.0]))), 2)
+        elif k in ("serie", "serie_n"):
+            q[k] = rng.choice([x for x in (0.0, 0.1, 0.2, 0.4, 0.8) if x != P.get(k, 0)]); quoi = f"bonus d'affilée ({k}) = {q[k]}"
         elif k == "k_idees":
             q["k_idees"] = max(0, min(12, int(P["k_idees"]) + rng.choice([-3, -2, -1, 1, 2, 3]))); quoi = f"{q['k_idees']} idées par position"
         else:
