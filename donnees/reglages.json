@@ -1,8 +1,8 @@
 {
  "meilleur": {
-  "A": 2.76,
-  "conf": 10.98,
-  "clip": 0.44,
+  "A": 1.0,
+  "conf": 30.74,
+  "clip": 0.7,
   "rel": 1.5,
   "suite": 0.5,
   "ecarte": [
@@ -42,14 +42,9 @@
    "tranche du voisin"
   ]
  },
- "points": 636,
- "essais": 38152,
+ "points": 704,
+ "essais": 76424,
  "journal": [
-  "12/11 02:10 idée « formule 2x-2y+2 » : 267 → 268 points, je garde",
-  "12/11 02:10 idée « répété 2 fois » : 268 → 272 points, je garde",
-  "12/11 02:12 idée « formule 1x+2y+2 » : 272 → 280 points, je garde",
-  "12/11 02:13 idée « formule 2x-2y-3 » : 280 → 284 points, je garde",
-  "12/11 02:46 idée « jumeaux 1 numéro(s) » : 284 → 301 points, je garde",
   "12/11 02:46 idée « formule 2x-1y+1 » : 301 → 304 points, je garde",
   "12/11 02:46 idée « cycle 16 » : 304 → 327 points, je garde",
   "12/11 02:46 A : 327 → 330 points, je garde",
@@ -84,7 +79,12 @@
   "13/11 15:35 A : 598 → 603 points, je garde",
   "13/11 20:33 clip : 625 → 631 points, je garde",
   "13/11 20:34 A : 631 → 633 points, je garde",
-  "13/11 20:34 A : 633 → 636 points, je garde"
+  "13/11 20:34 A : 633 → 636 points, je garde",
+  "14/11 00:27 clip : 660 → 681 points, je garde",
+  "14/11 00:27 conf : 681 → 691 points, je garde",
+  "14/11 00:28 conf : 691 → 696 points, je garde",
+  "14/11 00:28 A : 696 → 700 points, je garde",
+  "14/11 00:29 A : 700 → 704 points, je garde"
  ],
  "idees": {
   "voisin de droite": {
@@ -136,11 +136,11 @@
    "adoptee": false
   },
   "il y a 52 tirages": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "frequent 15": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "frequent 30": {
@@ -196,11 +196,11 @@
    "adoptee": false
   },
   "T:tranche tendance": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "contraire de même unité la plus présente": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "contraire de après le numéro de e1": {
@@ -216,7 +216,7 @@
    "adoptee": false
   },
   "T:tranche après même somme": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "retard rang 2": {
@@ -592,7 +592,7 @@
    "adoptee": false
   },
   "T:tranche fréquente 10": {
-   "essais": 2,
+   "essais": 4,
    "adoptee": false
   },
   "formule 2x+2y+1": {
@@ -692,7 +692,7 @@
    "adoptee": false
   },
   "même nombre de petits": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "formule 2x+2y-2": {
@@ -780,7 +780,7 @@
    "adoptee": false
   },
   "T:suite du numéro": {
-   "essais": 2,
+   "essais": 3,
    "adoptee": false
   },
   "formule 1x+1y+0": {
@@ -836,7 +836,7 @@
    "adoptee": false
   },
   "T:tranche fréquente 40": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "après n3 deux fois": {
@@ -1032,7 +1032,7 @@
    "adoptee": false
   },
   "les 150 plus proches sur 2 tirages": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "il y a 9 tirages": {
@@ -1040,7 +1040,7 @@
    "adoptee": false
   },
   "formule 3x+2y+1": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "contraire de après e2 deux fois": {
@@ -1468,7 +1468,7 @@
    "adoptee": false
   },
   "contraire de après les chiffres de n4 et e2": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "formule 2x+2y-1": {
@@ -1540,7 +1540,7 @@
    "adoptee": false
   },
   "contraire de cycle 104": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "tendance 10": {
@@ -1556,7 +1556,7 @@
    "adoptee": false
   },
   "formule 3x+0y-3": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "fois n1": {
@@ -1624,7 +1624,7 @@
    "adoptee": false
   },
   "il y a 13 tirages": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "formule 2x-2y+3": {
@@ -1672,7 +1672,7 @@
    "adoptee": false
   },
   "racine du numéro": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "contraire de même n5": {
@@ -1788,7 +1788,7 @@
    "adoptee": false
   },
   "les 10 plus proches": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "fois n2": {
@@ -1876,7 +1876,7 @@
    "adoptee": false
   },
   "contraire de même e2": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "contraire de même écart d'étoiles": {
@@ -1940,7 +1940,7 @@
    "adoptee": false
   },
   "il y a 14 tirages": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "contraire de cycle 12": {
@@ -2120,7 +2120,7 @@
    "adoptee": false
   },
   "voisinage 1": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "contraire de suite de n5": {
@@ -2176,7 +2176,7 @@
    "adoptee": false
   },
   "contraire de cycle 17": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "contraire de même somme": {
@@ -2308,7 +2308,7 @@
    "adoptee": false
   },
   "contraire de même nombre de multiples de 5": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "présent 3": {
@@ -2368,7 +2368,7 @@
    "adoptee": false
   },
   "cycle 104": {
-   "essais": 1,
+   "essais": 2,
    "adoptee": false
   },
   "cycle 28": {
@@ -2528,6 +2528,206 @@
    "adoptee": false
   },
   "invention G5": {
+   "essais": 2,
+   "adoptee": false
+  },
+  "invention G6": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G7": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G8": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G9": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G10": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G11": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G12": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G13": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G14": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G15": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G16": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G17": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G18": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G19": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G20": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G21": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G22": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G23": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G24": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G25": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G26": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G27": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G28": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G29": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G30": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G31": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G32": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G33": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G34": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G35": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G36": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G37": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G38": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G39": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G40": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G41": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G42": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G43": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G44": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G45": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G46": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G47": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G48": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G49": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G50": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G51": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G52": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G53": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G54": {
+   "essais": 1,
+   "adoptee": false
+  },
+  "invention G55": {
    "essais": 1,
    "adoptee": false
   }

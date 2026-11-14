@@ -34,5 +34,482 @@
    "après le chiffre de n2"
   ],
   "nom": "invention G5"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y+2",
+   "mêmes tranches"
+  ],
+  "nom": "invention G6"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G7"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e1",
+   "moins n3",
+   "formule 2x+2y+3"
+  ],
+  "nom": "invention G8"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x-2y+2",
+  "garde": "cycle 23",
+  "nom": "invention G9"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G10"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x-2y+1",
+   "médiane du tirage"
+  ],
+  "nom": "invention G11"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G12"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "voisin de droite",
+   "montée",
+   "contraire de cycle 27"
+  ],
+  "nom": "invention G13"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G14"
+ },
+ {
+  "type": "filtre",
+  "idee": "contraire de après les chiffres de n4 et n5",
+  "garde": "glisse -1 lag 1",
+  "nom": "invention G15"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G16"
+ },
+ {
+  "type": "cycle",
+  "K": 46,
+  "dec": 3,
+  "nom": "invention G17"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "répété 2 fois",
+   "contraire de cycle 104"
+  ],
+  "nom": "invention G18"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x-2y+2",
+   "cycle 7",
+   "même e1"
+  ],
+  "nom": "invention G19"
+ },
+ {
+  "type": "filtre",
+  "idee": "après e1 deux fois",
+  "garde": "même somme par 10",
+  "nom": "invention G20"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": 4,
+  "d": 0,
+  "q": 1,
+  "nom": "invention G21"
+ },
+ {
+  "type": "filtre",
+  "idee": "plus e1",
+  "garde": "présent 6",
+  "nom": "invention G22"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": 3,
+  "d": -2,
+  "q": 6,
+  "nom": "invention G23"
+ },
+ {
+  "type": "filtre",
+  "idee": "glisse +1 lag 3",
+  "garde": "contraire de même tranche n2 n4",
+  "nom": "invention G24"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "voisin de droite",
+   "frequent 120",
+   "formule 3x+2y+3"
+  ],
+  "nom": "invention G25"
+ },
+ {
+  "type": "cycle",
+  "K": 53,
+  "dec": 5,
+  "nom": "invention G26"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "dizaine devient unité",
+   "retard rang 2"
+  ],
+  "nom": "invention G27"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 1x+2y+2",
+  "garde": "rang du tirage",
+  "nom": "invention G28"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 100,
+  "nom": "invention G29"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "diagonale gauche",
+   "fois n3",
+   "contraire de après la tranche de n2"
+  ],
+  "nom": "invention G30"
+ },
+ {
+  "type": "filtre",
+  "idee": "chiffres seuls",
+  "garde": "même parité place par place",
+  "nom": "invention G31"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": 0,
+  "d": 2,
+  "q": 2,
+  "nom": "invention G32"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "contraire de même parité place par place",
+   "mémoire courte 8",
+   "fois e2"
+  ],
+  "nom": "invention G33"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G34"
+ },
+ {
+  "type": "cycle",
+  "K": 3,
+  "dec": 2,
+  "nom": "invention G35"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": 0,
+  "d": -1,
+  "q": 3,
+  "nom": "invention G36"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": 0,
+  "d": -1,
+  "q": 2,
+  "nom": "invention G37"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 2,
+  "c": 4,
+  "d": 1,
+  "q": 3,
+  "nom": "invention G38"
+ },
+ {
+  "type": "filtre",
+  "idee": "glisse +1 lag 2",
+  "garde": "formule 3x-1y+2",
+  "nom": "invention G39"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "répété 2 fois",
+   "pas encore dû"
+  ],
+  "nom": "invention G40"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "cycle 16",
+   "contraire de suite de n3",
+   "suite de n3"
+  ],
+  "nom": "invention G41"
+ },
+ {
+  "type": "cycle",
+  "K": 52,
+  "dec": 0,
+  "nom": "invention G42"
+ },
+ {
+  "type": "filtre",
+  "idee": "contraire de après les chiffres de n4 et n5",
+  "garde": "après le chiffre de e1",
+  "nom": "invention G43"
+ },
+ {
+  "type": "filtre",
+  "idee": "après e1 deux fois",
+  "garde": "même nombre de multiples de 3",
+  "nom": "invention G44"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 2x-2y+1",
+  "garde": "absent 1",
+  "nom": "invention G45"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "chiffres seuls",
+   "après n1 d'il y a 2 tirages",
+   "contraire de mémoire courte 32"
+  ],
+  "nom": "invention G46"
+ },
+ {
+  "type": "filtre",
+  "idee": "contraire de cycle 26",
+  "garde": "dizaine devient unité",
+  "nom": "invention G47"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G48"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G49"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G50"
+ },
+ {
+  "type": "cycle",
+  "K": 22,
+  "dec": 4,
+  "nom": "invention G51"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G52"
+ },
+ {
+  "type": "filtre",
+  "idee": "répété 2 fois",
+  "garde": "formule 1x+1y+1",
+  "nom": "invention G53"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x-2y+2",
+  "garde": "présent 6",
+  "nom": "invention G54"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G55"
  }
 ]
