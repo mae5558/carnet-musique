@@ -949,6 +949,64 @@ _atlas("longue marche", "si le point va dans la même direction depuis plusieurs
 
 
 # =====================================================================================
+#  REPRIS DES PROGRAMMES DE MOON (irm_method.py, methode2.py, recherche.py, appris.py, exact.py) :
+#  les familles qui n'étaient pas encore dans la réserve.
+# =====================================================================================
+for L_ in (3, 5, 8):
+    def _ctx(H, i, L_=L_):
+        S = [_u(H, t, i) for t in range(min(len(H), 1500))]
+        for n in range(L_, 0, -1):                      # le plus long passé déjà vu
+            c = collections.Counter(S[t - 1] for t in range(1, len(S) - n) if S[t:t + n] == S[:n])
+            if sum(c.values()) >= 2: return _ordre(c)
+        return []
+    idee(f"Contexte long {L_}", f"(methode2) le plus long enchaînement de chiffres déjà vu à cette place (jusqu'à {L_}) et ce qui l'a suivi")(_ctx)
+for W in (40, 80, 160):
+    def _periode(H, i, W=W):
+        S = [_u(H, t, i) for t in range(W)]
+        T = max(range(2, W // 3), key=lambda T: sum(S[t] == S[t + T] for t in range(W - T)) / (W - T))
+        return [S[T - 1], S[2 * T - 1]] if 2 * T - 1 < W else [S[T - 1]]
+    idee(f"Période {W}", f"(methode2) la période la plus régulière des chiffres de cette place sur {W} tirages, lue un tour et deux tours en arrière")(_periode)
+idee("Miroir 9", "(methode2) le complément à 9 du dernier chiffre de cette place, puis ses voisins")(lambda H, i: [(9 - _u(H, 0, i)) % 10, (10 - _u(H, 0, i)) % 10, (8 - _u(H, 0, i)) % 10])
+for MOD in (2, 3, 5):
+    for L_ in (2, 3, 4):
+        def _res(H, i, MOD=MOD, L_=L_):
+            S = [_u(H, t, i) for t in range(min(len(H), 1500))]; motif = [x % MOD for x in S[:L_]]
+            return _ordre(collections.Counter(S[t - 1] for t in range(1, len(S) - L_) if [x % MOD for x in S[t:t + L_]] == motif))
+        idee(f"Résonance mod {MOD} sur {L_}", f"(IRM) après le même enchaînement des restes par {MOD} des {L_} derniers chiffres de cette place")(_res)
+for Q in range(7):
+    idee(f"Somme de paire avec {NP[Q]}", f"(IRM) le chiffre qui suit le plus souvent la même somme (dernier chiffre) entre cette place et {NP[Q]}")(
+        lambda H, i, Q=Q: _apres(H, i, lambda d, t: (d[i] + d[Q]) % 10 == (H[0][i] + H[0][Q]) % 10) if Q != i else [])
+for a in (1, 2, 3):
+    for b in (-1, 0, 1, 2):
+        for c in (-1, 0, 1):
+            idee(f"Bande serrée {a}x{b:+d}y{c:+d}", f"(recherche) le chiffre de {a} × dernier {b:+d} × avant-dernier {c:+d}, puis ses deux voisins")(
+                lambda H, i, a=a, b=b, c=c: (lambda d: [d, (d + 1) % 10, (d - 1) % 10])((a * _u(H, 0, i) + b * _u(H, 1, i) + c) % 10))
+            idee(f"Bande large {a}x{b:+d}y{c:+d}", f"(recherche) le chiffre de {a} × dernier {b:+d} × avant-dernier {c:+d}, puis +3 et +7")(
+                lambda H, i, a=a, b=b, c=c: (lambda d: [d, (d + 3) % 10, (d + 7) % 10])((a * _u(H, 0, i) + b * _u(H, 1, i) + c) % 10))
+for W in (32, 64, 128):
+    def _spectre(H, i, W=W):
+        S = [_u(H, t, i) for t in range(W)][::-1]; m = sum(S) / W; best = []
+        for k in range(1, W // 2):
+            re = sum((S[t] - m) * _m.cos(2 * _m.pi * k * t / W) for t in range(W)); im = sum((S[t] - m) * _m.sin(2 * _m.pi * k * t / W) for t in range(W))
+            best.append((re * re + im * im, k, re, im))
+        v = m + sum(2 / W * (re * _m.cos(2 * _m.pi * k) + im * _m.sin(2 * _m.pi * k)) for _, k, re, im in sorted(best, reverse=True)[:4])
+        v = int(round(v)) % 10; return [v, (v + 1) % 10, (v - 1) % 10]
+    idee(f"Spectre {W}", f"(appris) les 4 ondes les plus fortes dans les chiffres de cette place sur {W} tirages, prolongées d'un pas")(_spectre)
+
+
+def _loi_exacte(H, i):
+    """loi exacte du chiffre de la k-ième plus petite boule sur 50 (ou étoile sur 12), sans mémoire."""
+    n, k, tot = (50, i + 1, 5) if i < 5 else (12, i - 4, 2); c = collections.Counter()
+    for x in range(1, n + 1): c[x % 10] += _m.comb(x - 1, k - 1) * _m.comb(n - x, tot - k)
+    return _ordre(c)
+
+
+idee("Loi exacte", "(exact) le chiffre le plus probable par le calcul pour cette place, sans regarder l'historique")(_loi_exacte)
+idee("Écart de tri", "(methode2) le chiffre du voisin de gauche au dernier tirage plus l'écart de chiffre le plus fréquent entre ces deux places")(
+    lambda H, i: [(_u(H, 0, i - 1) + e) % 10 for e, _ in collections.Counter((H[t][i] - H[t][i - 1]) % 10 for t in range(min(len(H), 500))).most_common(4)] if 0 < i < 5 else [])
+
+
+# =====================================================================================
 #  SES PROPRES IDÉES : quand la réserve est finie, le cerveau en invente lui-même.
 #  Chaque invention est une recette (gardée dans donnees/idees_inventees.json) qu'il fabrique en
 #  mélangeant ou en transformant ce qui existe : fusion de 2 ou 3 idées (surtout celles qu'il a
