@@ -194,7 +194,7 @@ def rang_stats(D):
     (1er = plus longue série d'affilée, puis le plus de méthodes). [bons, total] par tranche de rang."""
     cles = [C.cle(t) for t in D]
     st = {"exact": [[0, 0] for _ in range(4)], "libre": [[0, 0] for _ in range(4)]}
-    for s in series():
+    for s in series() + passees():
         if s["apres_cle"] not in cles or cles.index(s["apres_cle"]) == 0: continue
         v = D[cles.index(s["apres_cle"]) - 1]
         for i, p in enumerate(C.POS):
@@ -203,3 +203,34 @@ def rang_stats(D):
         for r, k in enumerate(_classe(s["resume"]["libre"])):
             b = st["libre"][min(r // 3, 3)]; b[1] += 1; b[0] += int(k) in v[:5]
     return st
+
+
+GRAND = C.DONNEES / "grand"
+
+
+def passees():
+    """Grandes recherches rejouées sur des tirages passés (pour apprendre leur vrai poids)."""
+    return [s for s in (C.charger(f, None) for f in GRAND.glob("*.json")) if s] if GRAND.exists() else []
+
+
+def rejouer(nb=3, journal=print):
+    """Rejoue la grande recherche sur nb tirages passés de plus (chacun avec seulement les tirages d'avant)."""
+    from concurrent.futures import ProcessPoolExecutor
+    GRAND.mkdir(exist_ok=True)
+    D = C.tirages_seuls(); faits = {s["apres_cle"] for s in series() + passees()}; n = 0
+    for t in range(1, 200):
+        if n >= nb: break
+        cle = C.cle(D[t])
+        if cle in faits: continue
+        morceaux = [(D[t:], a, min(a + 5, GRANDE["src"])) for a in range(1, GRANDE["src"] + 1, 6)]
+        tous = []
+        with ProcessPoolExecutor(2) as ex:
+            for res in ex.map(_morceau_h, morceaux): tous += res
+        C.ecrire(GRAND / f"{cle}.json", {"apres_cle": cle, "apres": D[t], "nb_methodes": len(tous), "resume": resumer(tous)})
+        journal(f"grande recherche LOTERIE rejouée après {C.texte(D[t])} : {len(tous)} méthodes"); n += 1
+    return n
+
+
+def _morceau_h(arg):
+    H, a, b = arg
+    return Moteur(H).chercher((a, b, 1, GRANDE["kmax"], GRANDE["dec"], 0, "sp"), min_exact=5, min_unite=99)

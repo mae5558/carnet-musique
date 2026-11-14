@@ -57,6 +57,10 @@ def main():
     if any("lot_diz" not in exp.get(C.cle(D[t + 1]), {}) for t in range(n)):
         note(f"je rejoue des tirages plus anciens (jusqu'à {n})")
         cerveau.entrainer(n, 2)
+    try:        # il rejoue aussi la grande recherche LOTERIE sur le passé, pour apprendre son vrai poids
+        from . import loterie
+        loterie.rejouer(3 if C.LIEU == "G" else 1, note)
+    except Exception as ex: note(f"grande recherche rejouée impossible : {ex}")
     avant = C.charger(cerveau.REGLAGES, {}).get("points")
     C.ecrire(cerveau.ETAT, {"en_cours": True, "fait": 0, "total": 0, "debut": time.time()})
     try:
