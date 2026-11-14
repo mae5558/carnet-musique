@@ -1,31 +1,26 @@
 {
  "meilleur": {
-  "A": 2.0,
-  "conf": 86.08,
+  "A": 2.8,
+  "conf": 60.26,
   "clip": 0.7,
-  "rel": 1.5,
+  "rel": 1.12,
   "suite": 0.5,
   "ecarte": [],
   "idees": [],
   "tranches": [
    "tranche après jumeaux",
    "tranche du voisin",
-   "tranche cycle 4"
+   "tranche cycle 4",
+   "tranche fréquente 40"
   ],
   "k_idees": 3,
   "seuil": 0.2,
-  "serie": 0.0,
+  "serie": 0.2,
   "serie_n": 0.0
  },
- "points": 709,
- "essais": 395656,
+ "points": 792,
+ "essais": 791432,
  "journal": [
-  "12/11 02:48 idée « formule 2x-2y+1 » : 344 → 345 points, je garde",
-  "12/11 02:49 idée de tranche « tranche après jumeaux » : 345 → 351 points, je garde",
-  "12/11 02:50 clip : 351 → 354 points, je garde",
-  "12/11 02:51 idée « diagonale gauche » : 354 → 358 points, je garde",
-  "12/11 02:52 A : 358 → 359 points, je garde",
-  "12/11 02:53 idée « glisse +1 lag 3 » : 359 → 364 points, je garde",
   "12/11 11:31 idée « formule 3x-2y+2 » : 398 → 411 points, je garde",
   "12/11 11:32 clip : 411 → 419 points, je garde",
   "12/11 11:32 conf : 419 → 423 points, je garde",
@@ -59,7 +54,13 @@
   "14/11 02:04 expérience demandée : 689 → 697 points, je garde",
   "14/11 02:04 expérience demandée : 697 → 703 points, je garde",
   "14/11 02:05 prudence : 703 → 704 points, je garde",
-  "14/11 02:06 3 idées par position : 704 → 709 points, je garde"
+  "14/11 02:06 3 idées par position : 704 → 709 points, je garde",
+  "14/11 07:44 prudence : 763 → 766 points, je garde",
+  "14/11 07:44 bonus d'affilée (serie) = 0.4 : 766 → 768 points, je garde",
+  "14/11 07:46 préférence pour les niches fiables : 768 → 782 points, je garde",
+  "14/11 07:46 bonus d'affilée (serie) = 0.2 : 782 → 787 points, je garde",
+  "14/11 07:46 expérience demandée : 787 → 789 points, je garde",
+  "14/11 07:47 idée de tranche « tranche fréquente 40 » : 789 → 792 points, je garde"
  ],
  "idees": {
   "voisin de droite": {

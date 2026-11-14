@@ -511,5 +511,96 @@
    ]
   ],
   "nom": "invention G55"
+ },
+ {
+  "type": "filtre",
+  "idee": "médiane 3",
+  "garde": "le plus fréquent 8",
+  "nom": "invention G56"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x+0y-1",
+   "en baisse 10/100",
+   "diagonale gauche"
+  ],
+  "nom": "invention G57"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": -3,
+  "d": 0,
+  "q": 1,
+  "nom": "invention G58"
+ },
+ {
+  "type": "cycle",
+  "K": 20,
+  "dec": 5,
+  "nom": "invention G59"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 8",
+   "formule 2x+1y+2"
+  ],
+  "nom": "invention G60"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x+0y+0",
+   "contraire de après la tranche de n5"
+  ],
+  "nom": "invention G61"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 11 tirages",
+   "contraire de même n5",
+   "même somme d'étoiles"
+  ],
+  "nom": "invention G62"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G63"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y+0",
+   "jumeaux 1 numéro(s)",
+   "glisse +2 lag 3"
+  ],
+  "nom": "invention G64"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G65"
  }
 ]
