@@ -824,6 +824,21 @@ def relire():
     vraies = {tuple(n["tirage"]): n for n in C.charger(NOTES, [])}
     N = [vraies.pop(tuple(n["tirage"]), n) for n in C.charger(C.DONNEES / "notes_entrainement.json", [])] + list(vraies.values())
     out = []
+
+    def bilan_regle(i, k, v):
+        """Avant de suivre une répétition, il vérifie sur toutes ses notes ce que ça aurait donné A CETTE PLACE :
+        chaque fois qu'elle se voyait sur 4 tirages, est-ce qu'elle a continué au tirage d'après (gagne) ou
+        est-ce que c'était l'inverse (perd) ? Il retire la règle seulement là où elle fait perdre."""
+        F = [n["obs"][i]["faits"] for n in N if len(n.get("obs", [])) > i and "faits" in n["obs"][i]]
+        a = lambda f: (v in f.get("avis", [])) if k == "avis" else f.get(k) == v
+        g = pe = 0
+        for t in range(4, len(F)):
+            if sum(a(f) for f in F[t - 4:t]) < 3: continue
+            if a(F[t]): g += 1
+            elif k in ("ecart", "tranche", "a1") and F[t].get(k, 0) * v < 0: pe += 1      # c'était l'inverse : la correction aurait fait pire
+            elif k in ("avis", "rang_chiffre", "rang_numero", "decale"): pe += 1
+        return g, pe
+
     for i, p in enumerate(C.POS):
         der = [(n["date"], n["obs"][i]["faits"]) for n in N if len(n.get("obs", [])) > i and "faits" in n["obs"][i]][-4:]
         cles = {(k, v) for _, f in der for k, v in f.items() if k != "avis" and v not in (0, None)} | {("avis", s) for _, f in der for s in f.get("avis", [])}
@@ -831,7 +846,10 @@ def relire():
             fois = [d for d, f in der if (v in f.get("avis", []) if k == "avis" else f.get(k) == v)]
             if len(fois) < 3 or (k == "rang_chiffre" and v == 1) or (k == "rang_numero" and v == 1) or k == "exact": continue
             quoi = f"{_nom(v)} mettait le bon chiffre en 1er" if k == "avis" else _dire(k, v)
-            out.append({"pos": p, "fait": k, "valeur": v, "fois": len(fois), "dates": fois, "texte": f"En {p}, {quoi} les {', '.join(fois)} : ça se répète, j'en tiens compte."})
+            g, pe = bilan_regle(i, k, v); garde = g >= pe
+            suite = (f"Dans mes notes, suivre ça à cette place m'aurait fait gagner {g} fois et perdre {pe} fois : " + ("j'en tiens compte." if garde else "je le retire ici, seulement à cette place.")) if g + pe else "c'est la première fois : j'en tiens compte, à vérifier."
+            out.append({"pos": p, "fait": k if garde else "retire", "valeur": v, "fois": len(fois), "dates": fois, "gagne": g, "perd": pe,
+                        "texte": f"En {p}, {quoi} les {', '.join(fois)}. {suite}"})
     der = [(n["date"], n.get("tout", {})) for n in N][-4:]
     for k, v in {(k, v) for _, f in der for k, v in f.items() if k in ("somme", "pairs") and v}:
         fois = [d for d, f in der if f.get(k) == v]
