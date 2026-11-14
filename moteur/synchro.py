@@ -7,6 +7,7 @@ import json, subprocess, sys
 from . import config as C
 
 FICHIERS = ["donnees/experience.json", "donnees/reglages.json", "donnees/idees_inventees.json"]
+# (bons_choix.json et decisions/ viennent des vrais tirages : c'est le Mac qui fait foi)
 
 
 def git(*a, ok=True):

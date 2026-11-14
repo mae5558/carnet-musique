@@ -176,6 +176,17 @@ def signaux_complets(m, e, H=None):
     return sig
 
 
+_VECU = {}
+
+
+def _vecu(s, p):
+    """Ce qu'il a vécu sur les vrais tirages : un avis qui a souvent poussé un mauvais choix à cette place
+    pèse moins (jusqu'à 2 fois moins), un avis qui a soutenu ses bons numéros pèse plus."""
+    if "M" not in _VECU: _VECU["M"] = C.charger(C.DONNEES / "bons_choix.json", {})
+    M = _VECU["M"]; b = M.get("par", {}).get(p, {}).get(s, 0); k = M.get("contre", {}).get(p, {}).get(s, 0)
+    return 0.5 + (b + 2.0) / (b + k + 4.0) if (b + k) else 1.0
+
+
 def scores_unites(m, sig, p, extras=()):
     """score de chaque chiffre + ce que chaque test apporte (apport, nom, rang, sorti h fois sur e)."""
     sc = {u: 0.0 for u in range(10)}; apports = {u: [] for u in range(10)}
@@ -188,6 +199,7 @@ def scores_unites(m, sig, p, extras=()):
         if s in VIVANTS: conf = max(conf, 0.5)
         if conf == 0: continue
         conf *= 1 + P.get("serie", 0) * min(m.get("affilee", {}).get(s, {}).get(p, 0), 5)
+        conf *= _vecu(s, p)
         tab = m["tables"].get(s, {}).get(p, _vide())
         for u in range(10):
             b = bucket(o.index(u)) if u in o else 6
@@ -556,6 +568,10 @@ def lecons(m):
         out.append(f"Sur les vrais tirages, j'ai trouvé {M['retires'] + M['gardes']} bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé {M['gardes']} et retiré {M['retires']}. Je ne dois pas lâcher un numéro sans une preuve plus forte.")
         for p, d in M["par"].items():
             s, n = max(d.items(), key=lambda x: x[1]); out.append(f"En {p}, mes bons numéros étaient surtout soutenus par : {s}.")
+    if M:
+        for p, d in M.get("contre", {}).items():
+            s, n = max(d.items(), key=lambda x: x[1])
+            if n >= 2: out.append(f"En {p}, ce qui m'a le plus souvent poussé vers un mauvais choix : {s} ({n} tirages). Je lui fais moins confiance à cette place.")
     hl, nl = m["lot"]["libre"]
     if nl: out.append(f"Les numéros LOTERIE « sans place fixe » sont sortis {hl} fois sur {nl}.")
     for p in ("e1", "e2", "n5"):
@@ -791,12 +807,20 @@ def retenir(resultat, tirage):
             M["gardes" if garde else "retires"] += 1
             for s in (d.get("pour") or [[]] * 7)[i]: M["par"].setdefault(p, {}); M["par"][p][s] = M["par"][p].get(s, 0) + 1
             M["liste"] = (M["liste"] + [f"{p} = {tirage[i]} trouvé le {d['date']}" + ("" if garde else ", puis retiré") + (" ; avis pour : " + ", ".join((d.get('pour') or [[]] * 7)[i][:5]) if d.get("pour") else "")])[-30:]
+    # et l'inverse : pour chaque mauvais choix, quels avis l'avaient poussé (une fois par tirage et par place)
+    M.setdefault("contre", {}); faux = set()
+    for d in L:
+        for i, p in enumerate(C.POS):
+            if d["sequences"][0][i] % 10 == tirage[i] % 10: continue
+            for s in (d.get("pour") or [[]] * 7)[i]:
+                if (p, s) in faux: continue
+                faux.add((p, s)); M["contre"].setdefault(p, {}); M["contre"][p][s] = M["contre"][p].get(s, 0) + 1
     C.ecrire(C.DONNEES / "bons_choix.json", M)
     b["bons_choix"] = [x for x in M["liste"] if any(f"{p} = {tirage[i]} " in x for i, p in enumerate(C.POS))]
     if juge and juge[0]["note"] > max(note(s) for s in [resultat["sequence"]] + resultat.get("autres", [])):
         R = C.charger(REGLAGES, {}); R.setdefault("candidats", []).append(juge[0]["reglages"]); R["candidats"] = R["candidats"][-5:]; C.ecrire(REGLAGES, R)
         b["lecon"] = f"Ma décision du {juge[0]['date']} était meilleure que la dernière : je réessaie ses réglages."
-    C.ecrire(BILAN, b)
+    C.ecrire(BILAN, b); _VECU.clear()
     apprendre()
     return b
 
