@@ -824,6 +824,76 @@ idee("Carte de Moon voisins", "latitude n1,n2 et longitude n3,n4n5 : les numéro
 
 
 # =====================================================================================
+#  LA CARTE, SUITE : d'autres façons de lire les coordonnées et d'autres mouvements sur la carte.
+#   A = formule de Moon (n1,n2 / n3,n4n5)   B = n1,n2n3 / n4,n5   C = n1,n2 / n4,n5 (n3 à part)
+# =====================================================================================
+def _b50(x): return min(50, max(1, int(x)))
+
+
+_FORMES = {
+    "A": (_geo, lambda la, lo: dict(enumerate(_degeo(la, lo)))),
+    "B": (lambda d: (d[0] + (d[1] * 100 + d[2]) / 10000.0, d[3] + d[4] / 100.0),
+          lambda la, lo: (lambda la, lo: {0: _b50(la), 1: _b50(round((la - int(la)) * 10000) // 100), 2: _b50(round((la - int(la)) * 10000) % 100),
+                                          3: _b50(lo), 4: _b50(round((lo - int(lo)) * 100))})(min(50.9999, max(1.0, la)), min(50.99, max(1.0, lo)))),
+    "C": (lambda d: (d[0] + d[1] / 100.0, d[3] + d[4] / 100.0),
+          lambda la, lo: (lambda la, lo: {0: _b50(la), 1: _b50(round((la - int(la)) * 100)), 3: _b50(lo), 4: _b50(round((lo - int(lo)) * 100))})(
+              min(50.99, max(1.0, la)), min(50.99, max(1.0, lo)))),
+}
+_NOMF = {"A": "latitude n1,n2 et longitude n3,n4n5", "B": "latitude n1,n2n3 et longitude n4,n5", "C": "latitude n1,n2 et longitude n4,n5"}
+
+
+def _atlas(nom, texte, mouv, formes="ABC"):
+    for F in formes:
+        enc, dec = _FORMES[F]
+        def f(H, i, enc=enc, dec=dec):
+            if i >= 5: return []
+            P = [enc(H[t]) for t in range(min(len(H), 1200))]; out = []
+            for pt in mouv(P, H, i):
+                x = dec(*pt).get(i)
+                if x is not None and x % 10 not in out: out.append(x % 10)
+            return out[:5]
+        idee(f"Atlas {nom} {F}", f"{_NOMF[F]} : {texte}")(f)
+
+
+_rot = lambda v, s: (-v[1] * s, v[0] * s)
+_vec = lambda a, b: (a[0] - b[0], a[1] - b[1])
+_add = lambda a, v, k=1.0: (a[0] + v[0] * k, a[1] + v[1] * k)
+_atlas("cap gardé", "le point garde exactement son cap et sa distance (ligne droite)", lambda P, H, i: [_add(P[0], _vec(P[0], P[1]))])
+_atlas("virage à droite", "le point tourne d'un quart de tour à droite, même distance", lambda P, H, i: [_add(P[0], _rot(_vec(P[0], P[1]), -1))])
+_atlas("virage à gauche", "le point tourne d'un quart de tour à gauche, même distance", lambda P, H, i: [_add(P[0], _rot(_vec(P[0], P[1]), 1))])
+_atlas("demi-tour", "le point revient d'où il vient", lambda P, H, i: [P[1]])
+_atlas("virage répété", "le point tourne du même angle qu'entre ses deux derniers trajets, même distance",
+       lambda P, H, i: (lambda a, b: (lambda ang, d: [(P[0][0] + d * _m.cos(ang), P[0][1] + d * _m.sin(ang))])(
+           2 * _m.atan2(a[1], a[0]) - _m.atan2(b[1], b[0]), _m.hypot(*a)))(_vec(P[0], P[1]), _vec(P[1], P[2])))
+_atlas("spirale", "le point continue en changeant de distance dans la même proportion qu'entre ses deux derniers trajets",
+       lambda P, H, i: (lambda a, b: [_add(P[0], a, min(3.0, (_m.hypot(*a) / (_m.hypot(*b) or 1.0))))])(_vec(P[0], P[1]), _vec(P[1], P[2])))
+_atlas("pas ralenti", "le point continue dans la même direction, de la moitié de la distance", lambda P, H, i: [_add(P[0], _vec(P[0], P[1]), 0.5)])
+_atlas("pas doublé", "le point continue dans la même direction, du double de la distance", lambda P, H, i: [_add(P[0], _vec(P[0], P[1]), 2.0)])
+_atlas("miroir du centre", "le point saute de l'autre côté du centre de la carte (25,5 ; 25,5)", lambda P, H, i: [(51 - P[0][0], 51 - P[0][1])])
+_atlas("miroir nord-sud", "le point garde sa longitude et passe de l'autre côté en latitude", lambda P, H, i: [(51 - P[0][0], P[0][1])])
+_atlas("miroir est-ouest", "le point garde sa latitude et passe de l'autre côté en longitude", lambda P, H, i: [(P[0][0], 51 - P[0][1])])
+_atlas("échange", "la latitude devient la longitude et l'inverse", lambda P, H, i: [(P[0][1], P[0][0])])
+_atlas("centre de gravité", "le point va au centre de ses 6 dernières positions", lambda P, H, i: [(sum(p[0] for p in P[:6]) / 6, sum(p[1] for p in P[:6]) / 6)])
+_atlas("fuite du centre", "le point s'éloigne du centre de ses 6 dernières positions, de la même distance",
+       lambda P, H, i: (lambda c: [_add(P[0], _vec(P[0], c))])((sum(p[0] for p in P[:6]) / 6, sum(p[1] for p in P[:6]) / 6)))
+_atlas("parallélogramme", "le point complète le parallélogramme de ses 3 dernières positions", lambda P, H, i: [_add(P[0], _vec(P[2], P[1]))])
+_atlas("rebond sur le bord", "le point continue son trajet et rebondit sur le bord de la carte s'il sort",
+       lambda P, H, i: (lambda p: [tuple((2 - x) if x < 1 else (102 - x) if x > 51 else x for x in p)])(_add(P[0], _vec(P[0], P[1]))))
+for K in (1, 5, 20, 60):
+    _atlas(f"plus proches {K}", f"le point va là où sont allés, juste après, les {K} points de l'histoire les plus proches du dernier",
+           lambda P, H, i, K=K: [P[t - 1] for t in sorted(range(1, len(P)), key=lambda t: _m.dist(P[t], P[0]))[:K]])
+    _atlas(f"même trajet d'histoire {K}", f"le point refait le trajet qui a suivi les {K} trajets de l'histoire les plus proches du dernier",
+           lambda P, H, i, K=K: (lambda v0: [_add(P[0], _vec(P[t - 1], P[t])) for t in sorted(range(1, len(P) - 1), key=lambda t: _m.dist(_vec(P[t], P[t + 1]), v0))[:K]])(_vec(P[0], P[1])))
+_atlas("même cap d'histoire", "le point prend la distance la plus fréquente après un trajet du même cap (8 directions) et de la même longueur à 1° près",
+       lambda P, H, i: (lambda v0, sect: [_add(P[0], _vec(P[t - 1], P[t])) for t in range(1, len(P) - 1)
+                                         if sect(_vec(P[t], P[t + 1])) == sect(v0) and abs(_m.hypot(*_vec(P[t], P[t + 1])) - _m.hypot(*v0)) <= 1.0][:12])(
+           _vec(P[0], P[1]), lambda v: round(_m.atan2(v[1], v[0]) / (_m.pi / 4)) % 8))
+_atlas("pays le plus visité", "le point va dans le carré de 5° le plus visité juste après un passage dans son carré actuel",
+       lambda P, H, i: (lambda case: [(c[0] * 5 + 2.5, c[1] * 5 + 2.5) for c, _ in collections.Counter(case(P[t - 1]) for t in range(1, len(P)) if case(P[t]) == case(P[0])).most_common(3)])(
+           lambda p: (int(p[0] // 5), int(p[1] // 5))))
+
+
+# =====================================================================================
 #  SES PROPRES IDÉES : quand la réserve est finie, le cerveau en invente lui-même.
 #  Chaque invention est une recette (gardée dans donnees/idees_inventees.json) qu'il fabrique en
 #  mélangeant ou en transformant ce qui existe : fusion de 2 ou 3 idées (surtout celles qu'il a
