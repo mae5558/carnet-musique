@@ -572,6 +572,12 @@ def lecons(m):
             h, n = m["accord"][k]
             out.append(f"Quand {k}{' tests ou plus' if k == '4' else ' tests'} mettent le même chiffre en 1er que moi, ce chiffre est sorti {h} fois sur {n}.")
     for k in C.charger(C.DONNEES / "conclusions.json", []): out.append("En relisant mes notes : " + k["texte"])
+    reg = C.charger(REGLAGES, {}).get("registre", {})
+    if reg:
+        g = sum(1 for x in reg.values() if x["garde"])
+        out.append(f"Mon registre : {len(reg)} changements essayés et notés, {g} m'ont aidé, {len(reg) - g} ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.")
+    Rg = C.charger(RANGS, {})
+    if Rg: out.append(f"Mes idées : {len(Rg)} mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.")
     M = C.charger(C.DONNEES / "bons_choix.json", None)
     if M and (M["retires"] or M["gardes"]):
         out.append(f"Sur les vrais tirages, j'ai trouvé {M['retires'] + M['gardes']} bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé {M['gardes']} et retiré {M['retires']}. Je ne dois pas lâcher un numéro sans une preuve plus forte.")
@@ -735,9 +741,16 @@ def ameliorer(essais=20, inventions=10):
             n = rng.choice(list(idees.TRANCHES))
             if n in q["tranches"]: q["tranches"].remove(n); quoi = f"j'abandonne l'idée de tranche « {n} »"
             elif len(q["tranches"]) < 6: q["tranches"].append(n); quoi = f"idée de tranche « {n} »"
+        # il n'essaie pas deux fois la même chose avec la même mémoire : il relit son registre d'abord
+        taille = len(C.charger(EXPERIENCE, {})) // 20
+        sig = f"{taille}|" + "|".join(f"{a}={q[a]}" for a in sorted(q) if a not in ("ecarte", "idees"))
+        reg = R.setdefault("registre", {})
+        if sig in reg: continue
         ancien = P; P = q
         pts = _points(apprendre(ecrire=False, sequences_aussi=False))
         R["essais"] += 1
+        reg[sig] = {"quoi": quoi, "points": pts[0], "avant": base[0], "garde": bool(pts[0] > base[0] and pts[1] >= base[1] and pts[2] >= base[2])}
+        if len(reg) > 3000: [reg.pop(k) for k in list(reg)[:500]]
         if pts[0] > base[0] and pts[1] >= base[1] and pts[2] >= base[2]:
             R["journal"] = (R["journal"] + [f"{time.strftime('%d/%m %H:%M')} {quoi} : {base[0]} → {pts[0]} points, je garde"])[-40:]
             base = pts; R["points"] = pts[0]; R["meilleur"] = q
