@@ -63,7 +63,7 @@ details{margin-bottom:10px} summary{cursor:pointer;color:var(--accent);font-weig
 <div class="panel" id="lecons"></div>
 
 <div class="panel"><b>Ce que Moon et moi avons appris ensemble</b><ul id="carnet"></ul></div>
-<div class="panel"><b>Je travaille tout seul</b><div class="small">Toutes les heures, quand le Mac est allumé, je rejoue des tirages plus anciens et j'essaie d'autres réglages. Je garde un réglage seulement s'il me fait gagner des points sur toute ma mémoire (1 point : bon chiffre dans mon top 4 ; 2 : numéro exact dans mes 3 premiers ; 3 : numéro exact en 1er).</div><div id="auto" style="margin-top:10px"></div></div>
+<div class="panel"><b>Je travaille tout seul</b><div class="small">Toutes les heures, quand le Mac est allumé, je rejoue des tirages plus anciens et j'essaie d'autres réglages. Je mesure toutes mes idées, je les choisis sur une moitié de ma mémoire et je ne les crois que si l'autre moitié les confirme. Je garde un réglage seulement s'il me fait gagner des points (1 point : bon chiffre dans mon top 4 ; 2 : numéro exact dans mes 3 premiers ; 3 : numéro exact en 1er).</div><div id="auto" style="margin-top:10px"></div></div>
 
 <h2>Détails</h2>
 <details><summary>Ce que dit chaque test (top 4)</summary><div class="panel" id="tests"></div></details>
@@ -142,7 +142,7 @@ function series(S){$("series").innerHTML=S.map(s=>{const r=s.resume;let h=`<div 
 async function tout(){
   const [r,b,t,S]=await Promise.all([api("/api/resultat"),api("/api/bilan"),api("/api/tirages"),api("/api/series")]);
   if(t.length)$("sub").textContent=`Dernier tirage connu : ${txt(t[0].tirage)} (${t[0].date})`;
-  resultat(r);bilan(b);series(S);cerveau();api("/api/carnet").then(c=>{$("carnet").innerHTML=(c.notes||[]).map(x=>`<li>${x}</li>`).join("")});api("/api/auto").then(a=>{$("auto").innerHTML=`<div>${a.essais} essais · ${a.points??"…"} points · idées nouvelles : ${a.idees.essayees} essayées sur ${a.idees.total}, ${a.idees.adoptees.length} adoptées, ${a.idees.inventees||0} inventées par moi</div>${a.idees.adoptees.length?`<ul>${a.idees.adoptees.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}<div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.progres||[]).join("\n")}</div><div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.lignes||[]).slice(-4).join("\n")}</div>`});
+  resultat(r);bilan(b);series(S);cerveau();api("/api/carnet").then(c=>{$("carnet").innerHTML=(c.notes||[]).map(x=>`<li>${x}</li>`).join("")});api("/api/auto").then(a=>{const I=a.idees;$("auto").innerHTML=`<div>${a.essais} essais de réglages · ${a.points??"…"} points</div><div style="margin-top:6px">Idées : ${I.mesurees} mesurées sur toute ma mémoire (dont ${I.inventees} inventées par moi), <b>${I.retenues.length} prouvées</b>.</div>${I.retenues.length?`<ul>${I.retenues.map(x=>`<li>${x.pos} : ${x.texte} (preuve : 1er chiffre sorti ${x.h} fois sur ${x.e})</li>`).join("")}</ul>`:`<div class="small">Aucune idée n'a encore passé la preuve : je ne les écoute pas, je garde nos tests.</div>`}<div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.progres||[]).join("\n")}</div><div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.lignes||[]).slice(-4).join("\n")}</div>`});
 }
 etat();tout();setInterval(etat,3000);setInterval(tout,20000);
 </script>

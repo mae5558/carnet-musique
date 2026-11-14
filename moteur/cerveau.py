@@ -23,13 +23,17 @@ ETAT = C.DONNEES / "etat_cerveau.json"
 BILAN = C.DONNEES / "bilan_cerveau.json"
 
 REGLAGES = C.DONNEES / "reglages.json"
-DEPART = {"A": 6.0, "conf": 8.0, "clip": 1.2, "rel": 2.0, "suite": 0.5, "ecarte": [], "idees": [], "tranches": []}
+DEPART = {"A": 6.0, "conf": 8.0, "clip": 1.2, "rel": 2.0, "suite": 0.5, "ecarte": [], "idees": [], "tranches": [], "k_idees": 6, "seuil": 0.2}
 _CACHE = {}
 #  A      : prudence (un test peu vu pèse peu)      conf : expérience qu'il faut pour faire confiance
 #  clip   : poids maximum d'un seul test            rel  : préférence pour les niches les plus fiables
 #  suite  : importance des numéros qui se suivent   ecarte : tests que le cerveau a décidé de ne plus écouter
 P = dict(DEPART); P.update(C.charger(REGLAGES, {}).get("meilleur", {}))
-P.setdefault("idees", []); P.setdefault("tranches", [])
+P.setdefault("tranches", []); P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2)
+P["ecarte"] = []; P["idees"] = []      # nos tests ne sont plus jamais écartés ; les idées passent par la preuve
+RANGS = C.DONNEES / "idees_rangs.json"
+_PLAN = {}
+_CH = "0123456789a"
 RANG = [1.0, .85, .72, .6]
 T_NICHES = [2, 3, 4]
 LEGER = (1, 12, 1, 80, 12, 0, "sp")   # petite recherche LOTERIE (unités + numéros exacts)
@@ -170,24 +174,106 @@ def signaux_complets(m, e, H=None):
     return sig
 
 
-def scores_unites(m, sig, p):
-    """score de chaque chiffre + ce que chaque test apporte."""
+def scores_unites(m, sig, p, extras=()):
+    """score de chaque chiffre + ce que chaque test apporte (apport, nom, rang, sorti h fois sur e)."""
     sc = {u: 0.0 for u in range(10)}; apports = {u: [] for u in range(10)}
+    lim = lambda est: max(-P["clip"], min(P["clip"], math.log(est / 0.1)))
     for s, d in sig.items():
         o = d.get(p) or []
         if not o: continue
         n = m["n"].get(s, {}).get(p, 0)
-        if s in P["ecarte"]: continue
         conf = n / (n + P["conf"])
         if s in VIVANTS: conf = max(conf, 0.5)
         if conf == 0: continue
+        tab = m["tables"].get(s, {}).get(p, _vide())
         for u in range(10):
             b = bucket(o.index(u)) if u in o else 6
-            c = max(-P["clip"], min(P["clip"], math.log(estime(m, s, p, b) / 0.1))) * conf
+            c = lim(estime(m, s, p, b)) * conf
             sc[u] += c
-            if abs(c) > 0.02: apports[u].append((c, s, b))
+            if abs(c) > 0.02: apports[u].append((c, s, b, tab[b][0], tab[b][1]))
+    for nom, o, tab, n in extras:          # idées : choisies sur une moitié de la mémoire, prouvées sur l'autre
+        if not o: continue
+        conf = n / (n + P["conf"])
+        for u in range(10):
+            b = bucket(o.index(u)) if u in o else 6
+            h, e = tab[b]
+            c = lim((h + P["A"] * 0.1) / (e + P["A"])) * conf
+            sc[u] += c
+            if abs(c) > 0.02: apports[u].append((c, "Idée : " + nom, b, h, e))
     z = sum(math.exp(v) for v in sc.values())
     return {u: math.exp(v) / z for u, v in sc.items()}, apports
+
+
+# ------------------------------------------------------------------ les idées : mesurées, choisies, prouvées
+def maj_rangs():
+    """Pour chaque idée de la réserve et chaque tirage rejoué : à quel rang elle mettait le bon chiffre
+    (calculé une seule fois, avec seulement les tirages d'avant)."""
+    from . import idees
+    D = C.tirages_seuls(); cles = [C.cle(t) for t in D]
+    exp = C.charger(EXPERIENCE, {}); R = C.charger(RANGS, {}); n = 0
+    for e in exp.values():
+        if not e.get("tirage") or e["apres"] not in cles: continue
+        manque = [nom for nom in idees.IDEES if e["apres"] not in R.get(nom, {})]
+        if not manque: continue
+        H = D[cles.index(e["apres"]):]
+        for nom in manque:
+            f = idees.IDEES[nom][1]; t = ""
+            for i in range(7):
+                try: o = list(f(H, i))[:10]
+                except Exception: o = []
+                u = e["tirage"][i] % 10
+                t += (_CH[o.index(u)] if u in o else "a") + _CH[len(o)]
+            R.setdefault(nom, {})[e["apres"]] = t; n += 1
+    if n: C.ecrire(RANGS, R)
+    return n
+
+
+def plan_idees(ent):
+    """Pour chaque tirage rejoué (et pour le prochain) : les meilleures idées par position.
+    Raisonnement en deux temps pour ne pas se tromper soi-même :
+      - CHOIX  : sur les tirages passés de rang pair, on classe les idées (leurs 2 premiers chiffres sortent-ils ?)
+      - PREUVE : on ne croit une idée choisie que d'après les tirages passés de rang impair, qu'elle n'a pas servi à choisir."""
+    from . import idees
+    cle = (len(ent), ent[-1]["apres"] if ent else "", len(idees.IDEES))
+    if cle in _PLAN: return _PLAN[cle]
+    R = C.charger(RANGS, {}); hist = {}; plan = []
+
+    def choisir():
+        out = {}
+        for i, p in enumerate(C.POS):
+            l = []
+            for nom, hh in hist.items():
+                a = hh[0][i]
+                if a[0][1] < 8: continue
+                l.append(((a[0][0] + a[1][0] + 1.0) / (a[0][1] + a[1][1] + 10.0), nom))
+            l.sort(reverse=True)
+            out[p] = [[nom, [list(x) for x in hist[nom][1][i]], hist[nom][1][i][0][1]] for _, nom in l[:12]]
+        return out
+
+    for k, e in enumerate(ent):
+        plan.append(choisir()); par = k % 2
+        for nom, d in R.items():
+            t = d.get(e["apres"])
+            if not t or nom not in idees.IDEES: continue
+            hh = hist.get(nom)
+            if hh is None: hh = hist[nom] = [[[[0, 0] for _ in range(7)] for _ in range(7)] for _ in range(2)]
+            for i in range(7):
+                L = _CH.index(t[2 * i + 1]); tb = hh[par][i]
+                for b in range(4): tb[b][1] += L > b
+                tb[4][1] += min(max(L - 4, 0), 3); tb[5][1] += max(L - 7, 0); tb[6][1] += 10 - L
+                r = t[2 * i]; tb[6 if r == "a" else bucket(int(r))][0] += 1
+    plan.append(choisir())
+    _PLAN.clear(); _PLAN[cle] = plan
+    return plan
+
+
+def _ordre_idee(nom, H, i):
+    from . import idees
+    k = ("I", nom, C.cle(H[0]), i)
+    if k not in _CACHE:
+        try: _CACHE[k] = list(idees.IDEES[nom][1](H, i))[:10]
+        except Exception: _CACHE[k] = []
+    return _CACHE[k]
 
 
 DIZ = ["place", "apres", "methodes"]
@@ -282,14 +368,23 @@ def sequences(H, PN, nb=6):
     return out
 
 
-def predire(m, e, H):
-    sig = signaux_complets(m, e, H)
+def predire(m, e, H, plan=None):
+    """sig = nos tests (ils apprennent) ; aff = nos tests + les idées retenues, pour l'affichage."""
+    from . import idees
+    sig = signaux_complets(m, e, H); aff = {s: dict(d) for s, d in sig.items()}
     PU, AP, PN = [], [], []
     for i, p in enumerate(C.POS):
-        pu, ap = scores_unites(m, sig, p)
+        extras = []
+        for nom, tab, n in (plan or {}).get(p, [])[:int(P["k_idees"])]:
+            if nom not in idees.IDEES: continue
+            # une idée n'est écoutée que si elle est PROUVÉE : sur la moitié « preuve », son 1er chiffre doit sortir assez souvent
+            if (tab[0][0] + 1.0) / (tab[0][1] + 10.0) < P.get("seuil", 0.2): continue
+            o = _ordre_idee(nom, H, i); extras.append((nom, o, tab, n))
+            aff.setdefault("Idée : " + nom, {})[p] = o
+        pu, ap = scores_unites(m, sig, p, extras)
         PU.append(pu); AP.append(ap)
         PN.append(numeros(m, H, i, pu, e))
-    return sig, PU, AP, PN
+    return sig, PU, AP, PN, aff
 
 
 def apprendre(ecrire=True, sequences_aussi=True):
@@ -302,9 +397,10 @@ def apprendre(ecrire=True, sequences_aussi=True):
          "bulletin": {p: {"n": 0, "top1": 0, "top4": 0, "exact": 0, "exact3": 0} for p in C.POS},
          "sequence": {"n": 0, "numeros": 0, "etoiles": 0, "meilleur": 0}, "accord": {}, "derniers": [], "diz": {},
          "erreurs": {p: {"exact": 0, "dizaine": 0, "top4": 0, "rate": 0} for p in C.POS}}
+    plan = plan_idees(ent)
     for k, e in enumerate(ent):
         H = D[cles.index(e["apres"]):]; vrai = e["tirage"]
-        sig, PU, AP, PN = predire(m, e, H)
+        sig, PU, AP, PN, aff = predire(m, e, H, plan[k])
         if k >= 10:                                   # bulletin : seulement quand il a déjà un peu d'expérience
             ligne = {"apres": e["apres"], "tirage": vrai, "pos": {}}; pts = 0
             for i, p in enumerate(C.POS):
@@ -313,7 +409,7 @@ def apprendre(ecrire=True, sequences_aussi=True):
                 b["top1"] += vrai[i] % 10 == o[0]; b["top4"] += vrai[i] % 10 in o[:4]
                 b["exact"] += vrai[i] == on[0]; b["exact3"] += vrai[i] in on[:3]
                 pts += (vrai[i] % 10 in o[:4]) + 2 * (vrai[i] in on[:3]) + 3 * (vrai[i] == on[0])
-                na = sum(1 for d in sig.values() if (d.get(p) or [None])[0] == o[0])
+                na = sum(1 for d in aff.values() if (d.get(p) or [None])[0] == o[0])
                 a = m["accord"].setdefault(str(min(na, 4)), [0, 0]); a[1] += 1; a[0] += vrai[i] % 10 == o[0]
                 ligne["pos"][p] = {"top4": o[:4], "numero": on[0], "ok": vrai[i] % 10 in o[:4]}
                 er = m["erreurs"][p]      # le type d'erreur : c'est ce qui décide comment il se corrige
@@ -353,6 +449,7 @@ def apprendre(ecrire=True, sequences_aussi=True):
                 r = m["lot"]["exact"].setdefault(p, [0, 0]); r[1] += 1; r[0] += int(x) == vrai[i]
         for x in e.get("lot_libre", {}):
             m["lot"]["libre"][1] += 1; m["lot"]["libre"][0] += int(x) in vrai[:5]
+    m["plan_final"] = plan[-1] if plan else {}
     m["lecons"] = [x.replace("de les ", "des ").replace("à les ", "aux ").replace("de le ", "du ").replace("à le ", "au ") for x in lecons(m)]
     if ecrire: C.ecrire(MODELE, m)
     return m
@@ -395,10 +492,12 @@ def lecons(m):
         d = m.get("diz", {}).get(p, {})
         l = sorted(((h / n, h, n, s) for s, (h, n) in d.items() if n >= 8), reverse=True)
         if l: out.append(f"Pour la dizaine en {p}, je me fie d'abord à {DIZ_TXT.get(l[0][3], l[0][3])} : bon numéro {l[0][1]} fois sur {l[0][2]}" + (f" (contre {l[-1][1]} sur {l[-1][2]} pour {DIZ_TXT.get(l[-1][3], l[-1][3])})." if len(l) > 1 else "."))
-    if P.get("idees"):
-        from . import idees
-        for n in P["idees"]:
-            if n in idees.IDEES: out.append(f"Idée que j'ai adoptée : {idees.IDEES[n][0]}.")
+    from . import idees
+    for p in C.POS:
+        l = [(( t[0][0] + 1.0) / (t[0][1] + 10.0), nom, t[0][0], t[0][1]) for nom, t, n in m.get("plan_final", {}).get(p, [])[:int(P["k_idees"])] if nom in idees.IDEES and t[0][1] >= 8]
+        if l:
+            _, nom, h, e = max(l)
+            out.append(f"En {p}, mon idée la mieux prouvée : {idees.IDEES[nom][0]}. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti {h} fois sur {e}.")
     for k in ("3", "4"):
         if k in m["accord"] and m["accord"][k][1] >= 5:
             h, n = m["accord"][k]
@@ -411,22 +510,36 @@ def lecons(m):
     return out
 
 
-def _pourquoi(m, i, x, PU, AP, PN, e, H):
+def _nom(s):
+    from . import idees
+    if s.startswith("Idée : "):
+        return "L'idée « " + idees.IDEES.get(s[7:], (s[7:],))[0] + " »"
+    n = ARTICLE.get(s, s); return n[0].upper() + n[1:]
+
+
+def _pourquoi(m, i, x, PU, AP, PN, e, H, aff):
+    """Le raisonnement, écrit : qui est pour, qui est contre, la meilleure preuve, et la confiance réelle."""
     p = C.POS[i]; u = x % 10
-    plus = sorted((a for a in AP[u] if a[0] > 0 and a[2] < 4), reverse=True)[:3]
-    ph = []
-    for c, s, b in plus[:2]:
-        h, ex = m["tables"].get(s, {}).get(p, _vide())[b]
-        nom = ARTICLE.get(s, s); nom = nom[0].upper() + nom[1:]
-        ph.append(f"{nom} le {'mettent' if nom.startswith('Les ') else 'met'} {RANGS_TXT[b]}" + (f" (dans ce cas il est sorti {h} fois sur {ex})" if ex >= 5 else ""))
-    txt = (f"Chiffre {u}. " + ". ".join(ph) + ".") if ph else f"Chiffre {u} : c'est le moins contredit par les tests."
+    avis = [s for s, d in aff.items() if d.get(p)]
+    pour = [s for s in avis if u in aff[s][p][:4]]
+    txt = f"Chiffre {u} : {len(pour)} avis pour, {len(avis) - len(pour)} contre."
+    preuves = sorted((a for a in AP[u] if a[0] > 0 and a[2] < 4 and a[4] >= 5), key=lambda a: -(a[3] + 1.0) / (a[4] + 10.0))[:2]
+    for c, s, b, h, ex in preuves:
+        nom = _nom(s)
+        txt += f" {nom} le {'mettent' if nom.startswith('Les ') else 'met'} {RANGS_TXT[b]} : dans ce cas, il est sorti {h} fois sur {ex}."
+    if not preuves or max((a[3] + 1.0) / (a[4] + 10.0) for a in preuves) < 0.2:
+        txt += " Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu."
+    bl = m["bulletin"][p]
+    if bl["n"]: txt += f" Ma confiance à cette place : mon 1er chiffre est sorti {bl['top1']} fois sur {bl['n']}, et le bon était dans mes 4 premiers {bl['top4']} fois."
     memes = [y for y in C.DOMAINES[i] if y % 10 == u]
     if len(memes) > 1:
         src = dizaines(H, i, e); w = poids_diz(m, p)
         pour = [sn for sn, c in src.items() if max(memes, key=lambda y: c[y]) == x]
         if pour:
             best = max(pour, key=lambda sn: w[sn]); h, n = m.get("diz", {}).get(p, {}).get(best, [0, 0])
-            txt += f" Numéro {x} : choisi par {DIZ_TXT.get(best, best)}" + (f" (bonne dizaine {h} fois sur {n} en {p})." if n >= 5 else ".")
+            from . import idees as _I
+            nomd = DIZ_TXT.get(best) or ("l'idée « " + _I.TRANCHES.get(best[7:], (best,))[0] + " »")
+            txt += f" Numéro {x} : choisi par {nomd}" + (f" (bonne dizaine {h} fois sur {n} en {p})." if n >= 5 else ".")
         else:
             txt += f" Numéro {x} : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine."
     if str(x) in e.get("lot_exact", {}).get(p, {}):
@@ -439,7 +552,7 @@ def _pourquoi(m, i, x, PU, AP, PN, e, H):
 def penser(e, D):
     """Résultat complet pour le tirage qui suit D[0]."""
     m = modele()
-    sig, PU, AP, PN = predire(m, e, D)
+    sig, PU, AP, PN, aff = predire(m, e, D, m.get("plan_final"))
     seqs = sequences(D, PN, 6)
     principal = seqs[0] if seqs else [max(PN[i], key=lambda x: PN[i][x]) for i in range(7)]
     # correction apprise de ses erreurs : là où il se trompe souvent de dizaine, la 2e séquence la change
@@ -458,18 +571,18 @@ def penser(e, D):
     for i, p in enumerate(C.POS):
         x = principal[i]
         ou = sorted(PU[i], key=lambda u: -PU[i][u]); on = sorted(PN[i], key=lambda y: -PN[i][y])
-        nb = sum(1 for d in sig.values() if x % 10 in (d.get(p) or [])[:4])
+        nb = sum(1 for d in aff.values() if x % 10 in (d.get(p) or [])[:4])
         b = m["bulletin"][p]
         memes = sorted((y for y in C.DOMAINES[i] if y % 10 == x % 10 and y != x), key=lambda y: -PN[i][y])[:3]
         positions.append({"pos": p, "numero": x, "memes": memes, "chiffres": ou[:4], "autres": [y for y in on if y != x][:4],
-                          "tests_pour": nb, "tests_total": sum(1 for d in sig.values() if d.get(p)),
+                          "tests_pour": nb, "tests_total": sum(1 for d in aff.values() if d.get(p)),
                           "force": round(PU[i][x % 10], 3),
-                          "pourquoi": _pourquoi(m, i, x, PU[i], AP[i], PN[i], e, D),
+                          "pourquoi": _pourquoi(m, i, x, PU[i], AP[i], PN[i], e, D, aff),
                           "bulletin": f"Sur les {b['n']} derniers tirages rejoués, le bon chiffre était dans mon top 4 {b['top4']} fois." if b["n"] else ""})
     e = dict(e); e["tirage"] = None
     return {"apres": D[0], "apres_cle": C.cle(D[0]), "date": time.strftime("%d/%m/%Y %H:%M"),
             "sequence": principal, "autres": seqs[1:], "positions": positions,
-            "tests": {s: {p: (d.get(p) or [])[:4] for p in C.POS} for s, d in sig.items()},
+            "tests": {(_nom(s) if s.startswith("Idée : ") else s): {p: (d.get(p) or [])[:4] for p in C.POS} for s, d in aff.items()},
             "cerveau": {"entrees": m["entrees"], "erreurs": m.get("erreurs", {}), "bulletin": m["bulletin"], "sequence": m["sequence"], "lecons": m.get("lecons", [])},
             "entree": e}
 
@@ -482,47 +595,41 @@ def _points(m):
     return sum(p), sum(p[:h]), sum(p[h:])
 
 
-def ameliorer(essais=20):
-    """Il essaie des réglages et des idées nouvelles sur toute sa mémoire (toujours tirage après
-    tirage, sans regarder après). Il ne garde un changement que s'il fait plus de points au total
-    ET n'en perd ni sur ses vieux tirages ni sur ses tirages récents (pour ne pas se tromper lui-même)."""
+def ameliorer(essais=20, inventions=10):
+    """Il s'améliore tout seul, en raisonnant :
+      1. il invente quelques idées nouvelles et mesure TOUTES les idées sur toute sa mémoire ;
+      2. pour chaque position, il choisit les meilleures sur une moitié des tirages et ne les croit
+         que d'après l'autre moitié (voir plan_idees) ;
+      3. il essaie d'autres réglages et ne garde que ceux qui font plus de points au total sans en
+         perdre ni sur ses vieux tirages ni sur ses tirages récents.
+    Nos tests (niches, EXPLORER, LOTERIE, TEST TRUC, SURVIE…) ne sont jamais écartés : chacun garde
+    le poids que son expérience lui donne."""
     import random
     from . import idees
     global P
     R = C.charger(REGLAGES, {"meilleur": dict(DEPART), "essais": 0, "journal": []})
-    R.setdefault("idees", {})
-    P = dict(DEPART); P.update(R["meilleur"]); P.setdefault("idees", [])
-    base = _points(apprendre(ecrire=False, sequences_aussi=False))
-    R["points"] = base[0]
-    signaux = ["Place habituelle", "Tirage d'après", "Même chiffre", "Chiffre d'il y a 2 tirages", "EXPLORER", "LOTERIE unité", "Niches"]
     rng = random.Random()
+    if not any(n not in C.charger(RANGS, {}) for n in idees.IDEES):      # réserve finie : il invente
+        adoptees = [nom for p in C.POS for nom, t, n in (C.charger(MODELE, {}) or {}).get("plan_final", {}).get(p, [])[:6]]
+        for _ in range(inventions): idees.inventer(rng, adoptees)
+    maj_rangs(); _PLAN.clear()
+    P = dict(DEPART); P.update(R["meilleur"]); P["ecarte"] = []; P["idees"] = []; P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2)
+    base = _points(apprendre(ecrire=False, sequences_aussi=False))
+    R["points"] = base[0]; R["meilleur"] = dict(P)
     for _ in range(essais):
-        q = dict(P); q["ecarte"] = list(P["ecarte"]); q["idees"] = list(P["idees"]); q["tranches"] = list(P.get("tranches", []))
-        k = rng.choice(["A", "conf", "clip", "rel", "ecarte", "tranche"] + ["idee"] * 10)
-        quoi = k
+        q = dict(P); q["tranches"] = list(P.get("tranches", []))
+        k = rng.choice(["A", "conf", "clip", "rel", "k_idees", "k_idees", "tranche", "tranche"])
+        quoi = {"A": "prudence", "conf": "expérience demandée", "clip": "poids maximum d'un avis", "rel": "préférence pour les niches fiables"}.get(k, k)
         if k == "A": q["A"] = round(max(1.0, P["A"] * rng.choice([0.5, 0.7, 1.4, 2.0])), 2)
         elif k == "conf": q["conf"] = round(max(1.0, P["conf"] * rng.choice([0.5, 0.7, 1.4, 2.0])), 2)
         elif k == "clip": q["clip"] = round(min(3.0, max(0.3, P["clip"] * rng.choice([0.6, 0.8, 1.25, 1.6]))), 2)
         elif k == "rel": q["rel"] = round(min(8.0, max(0.5, P["rel"] * rng.choice([0.5, 0.75, 1.5, 2.0]))), 2)
-        elif k == "ecarte":
-            s = rng.choice(signaux)
-            if s in q["ecarte"]: q["ecarte"].remove(s); quoi = f"je réécoute {s}"
-            elif len(q["ecarte"]) < 3: q["ecarte"].append(s); quoi = f"je n'écoute plus {s}"
-        elif k == "tranche":
-            jamais = [n for n in idees.TRANCHES if "T:" + n not in R["idees"]]
-            n = rng.choice(jamais) if jamais else rng.choice(list(idees.TRANCHES))
+        elif k == "k_idees":
+            q["k_idees"] = max(0, min(12, int(P["k_idees"]) + rng.choice([-3, -2, -1, 1, 2, 3]))); quoi = f"{q['k_idees']} idées par position"
+        else:
+            n = rng.choice(list(idees.TRANCHES))
             if n in q["tranches"]: q["tranches"].remove(n); quoi = f"j'abandonne l'idée de tranche « {n} »"
             elif len(q["tranches"]) < 6: q["tranches"].append(n); quoi = f"idée de tranche « {n} »"
-            R["idees"].setdefault("T:" + n, {"essais": 0, "adoptee": False})["essais"] += 1
-        else:
-            # d'abord les idées jamais essayées, puis on réessaie les anciennes
-            jamais = [n for n in idees.IDEES if n not in R["idees"]]
-            if jamais: n = rng.choice(jamais)
-            elif rng.random() < 0.7: n = idees.inventer(rng, P["idees"])      # réserve finie : il invente ses propres idées
-            else: n = rng.choice(list(idees.IDEES))
-            if n in q["idees"]: q["idees"].remove(n); quoi = f"j'abandonne l'idée « {n} »"
-            elif len(q["idees"]) < 25: q["idees"].append(n); quoi = f"idée « {n} » ({idees.IDEES[n][0]})" if n.startswith("invention") else f"idée « {n} »"
-            R["idees"].setdefault(n, {"essais": 0, "adoptee": False})["essais"] += 1
         ancien = P; P = q
         pts = _points(apprendre(ecrire=False, sequences_aussi=False))
         R["essais"] += 1
@@ -531,10 +638,21 @@ def ameliorer(essais=20):
             base = pts; R["points"] = pts[0]; R["meilleur"] = q
         else:
             P = ancien
-        for n in R["idees"]: R["idees"][n]["adoptee"] = (n[2:] in P.get("tranches", [])) if n.startswith("T:") else (n in P["idees"])
         C.ecrire(REGLAGES, R)
     apprendre()
     return R
+
+
+def resume_idees():
+    """Pour la page : combien d'idées mesurées, lesquelles sont retenues et avec quelle preuve."""
+    from . import idees
+    m = C.charger(MODELE, {}) or {}; R = C.charger(RANGS, {})
+    ret = []
+    for p in C.POS:
+        for nom, t, n in m.get("plan_final", {}).get(p, [])[:int(P["k_idees"])]:
+            if nom in idees.IDEES and (t[0][0] + 1.0) / (t[0][1] + 10.0) >= P.get("seuil", 0.2): ret.append({"pos": p, "texte": idees.IDEES[nom][0], "h": t[0][0], "e": t[0][1]})
+    return {"total": len(idees.IDEES) + len(idees.TRANCHES), "mesurees": sum(1 for n in idees.IDEES if n in R),
+            "inventees": sum(1 for n in idees.IDEES if n.startswith("invention")), "retenues": ret}
 
 
 def repenser():

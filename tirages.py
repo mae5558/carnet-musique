@@ -16,11 +16,7 @@ PORT = int(os.environ.get("TIRAGES_PORT", "8777"))
 
 
 def _idees(R):
-    from moteur import idees
-    T = R.get("idees", {})
-    nom = lambda n: idees.TRANCHES[n[2:]][0] if n.startswith("T:") and n[2:] in idees.TRANCHES else idees.IDEES.get(n, ("",))[0]
-    return {"total": len(idees.IDEES) + len(idees.TRANCHES), "essayees": len(T), "inventees": sum(1 for n in idees.IDEES if n.startswith("invention")),
-            "adoptees": [nom(n) for n, d in T.items() if d.get("adoptee") and nom(n)]}
+    return cerveau.resume_idees()
 
 
 class H(BaseHTTPRequestHandler):

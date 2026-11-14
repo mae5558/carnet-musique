@@ -44,6 +44,10 @@ def melanger():
         base["essais"] = max(a.get("essais", 0), b.get("essais", 0)) + min(a.get("essais", 0), b.get("essais", 0)) // 2
         base["journal"] = (autre.get("journal", [])[-10:] + base.get("journal", []))[-40:]
         C.ecrire(C.RACINE / FICHIERS[1], base)
+    # rangs des idées sur chaque tirage : on réunit
+    a, b = ici("donnees/idees_rangs.json", {}), _distant("donnees/idees_rangs.json") or {}
+    for n, d in b.items(): a.setdefault(n, {}).update({k: v for k, v in d.items() if k not in a.get(n, {})})
+    if b: C.ecrire(C.RACINE / "donnees/idees_rangs.json", a)
     git("reset", "--mixed", "origin/main", ok=False)
     return True
 
