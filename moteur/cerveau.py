@@ -598,6 +598,14 @@ def penser(e, D):
                           "pourquoi": _pourquoi(m, i, x, PU[i], AP[i], PN[i], e, D, aff),
                           "bulletin": f"Sur les {b['n']} derniers tirages rejoués, le bon chiffre était dans mon top 4 {b['top4']} fois." if b["n"] else ""})
     e = dict(e); e["tirage"] = None
+    # il garde TOUTES ses décisions pour ce tirage (avec les réglages du moment) pour les juger quand il sortira
+    try:
+        f = C.DONNEES / "decisions" / (C.cle(D[0]) + ".json"); f.parent.mkdir(exist_ok=True)
+        L = C.charger(f, [])
+        if not L or L[-1]["sequences"][0] != list(principal):
+            L.append({"date": time.strftime("%d/%m %H:%M"), "sequences": [list(principal)] + [list(q) for q in seqs[1:]], "reglages": dict(P)})
+            C.ecrire(f, L[-60:])
+    except Exception: pass
     return {"apres": D[0], "apres_cle": C.cle(D[0]), "date": time.strftime("%d/%m/%Y %H:%M"),
             "sequence": principal, "autres": seqs[1:], "positions": positions,
             "tests": {(_nom(s) if s.startswith("Idée : ") else s): {p: (d.get(p) or [])[:4] for p in C.POS} for s, d in aff.items()},
@@ -634,8 +642,18 @@ def ameliorer(essais=20, inventions=10):
     P = dict(DEPART); P.update(R["meilleur"]); P["ecarte"] = []; P["idees"] = []; P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0)
     base = _points(apprendre(ecrire=False, sequences_aussi=False))
     R["points"] = base[0]; R["meilleur"] = dict(P)
+    candidats = R.pop("candidats", [])        # réglages d'anciennes décisions qui avaient mieux réussi sur un vrai tirage
     for _ in range(essais):
         q = dict(P); q["tranches"] = list(P.get("tranches", []))
+        if candidats:
+            q.update({k_: v for k_, v in candidats.pop().items() if k_ in DEPART and k_ not in ("ecarte", "idees")})
+            ancien = P; P = q
+            pts = _points(apprendre(ecrire=False, sequences_aussi=False)); R["essais"] += 1
+            if pts[0] >= base[0]:
+                R["journal"] = (R["journal"] + [f"{time.strftime('%d/%m %H:%M')} réglages d'une ancienne décision qui avait mieux réussi : {base[0]} → {pts[0]} points, je garde"])[-40:]
+                base = pts; R["points"] = pts[0]; R["meilleur"] = q
+            else: P = ancien
+            C.ecrire(REGLAGES, R); continue
         k = rng.choice(["A", "conf", "clip", "rel", "k_idees", "tranche", "serie", "serie", "serie_n", "serie_n"])
         quoi = {"A": "prudence", "conf": "expérience demandée", "clip": "poids maximum d'un avis", "rel": "préférence pour les niches fiables"}.get(k, k)
         if k == "A": q["A"] = round(max(1.0, P["A"] * rng.choice([0.5, 0.7, 1.4, 2.0])), 2)
@@ -709,6 +727,16 @@ def retenir(resultat, tirage):
     seqs = [resultat["sequence"]] + resultat.get("autres", [])
     b = {"tirage": tirage, "apres": resultat["apres"], "positions": lignes,
          "sequences": [{"sequence": s, "numeros": len(set(s[:5]) & set(tirage[:5])), "etoiles": len(set(s[5:]) & set(tirage[5:]))} for s in seqs]}
+    # il juge toutes ses décisions passées pour ce tirage, pas seulement la dernière
+    L = C.charger(C.DONNEES / "decisions" / (C.cle(resultat["apres"]) + ".json"), [])
+    note = lambda s: len(set(s[:5]) & set(tirage[:5])) + len(set(s[5:]) & set(tirage[5:])) + sum(s[i] == tirage[i] for i in range(7))
+    juge = sorted(({"date": d["date"], "sequence": d["sequences"][0], "bons": len(set(d["sequences"][0][:5]) & set(tirage[:5])) + len(set(d["sequences"][0][5:]) & set(tirage[5:])),
+                    "bonne_place": [C.POS[i] for i in range(7) if d["sequences"][0][i] == tirage[i]], "note": max(note(s) for s in d["sequences"]), "reglages": d["reglages"]} for d in L),
+                  key=lambda x: -x["note"])
+    b["decisions"] = [{k: v for k, v in j.items() if k != "reglages"} for j in juge[:8]]
+    if juge and juge[0]["note"] > max(note(s) for s in [resultat["sequence"]] + resultat.get("autres", [])):
+        R = C.charger(REGLAGES, {}); R.setdefault("candidats", []).append(juge[0]["reglages"]); R["candidats"] = R["candidats"][-5:]; C.ecrire(REGLAGES, R)
+        b["lecon"] = f"Ma décision du {juge[0]['date']} était meilleure que la dernière : je réessaie ses réglages."
     C.ecrire(BILAN, b)
     apprendre()
     return b
