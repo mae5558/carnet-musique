@@ -28,6 +28,7 @@ DOMAINES = [range(1, 51)] * 5 + [range(1, 13)] * 2
 
 # combien de tests par source (mode rapide / complet)
 MODES = {
+    "leger":   {"survie": 0,  "explorer": 12, "nc_cibles": [],        "loterie_series": 1, "truc_tailles_max": 0},
     "rapide":  {"survie": 6,  "explorer": 12, "nc_cibles": [3],       "loterie_series": 2, "truc_tailles_max": 10},
     "complet": {"survie": 20, "explorer": 40, "nc_cibles": [1, 2, 3], "loterie_series": 4, "truc_tailles_max": 24},
 }
@@ -71,7 +72,8 @@ def charger(path, defaut):
 
 
 def ecrire(path, obj):
-    import json
-    tmp = Path(str(path) + ".tmp")
+    import json, threading
+    # un fichier provisoire par processus et par fil : plusieurs écritures en même temps ne se gênent plus
+    tmp = Path(f"{path}.{os.getpid()}.{threading.get_ident()}.tmp")
     tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1))
     tmp.replace(path)

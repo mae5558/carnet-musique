@@ -1,97 +1,97 @@
 {
  "apres": [
-  15,
-  18,
-  31,
-  37,
+  16,
+  27,
+  32,
   41,
-  1,
-  5
+  45,
+  2,
+  12
  ],
- "apres_cle": "15-18-31-37-41-1-5",
- "date": "14/11/2026 01:47",
+ "apres_cle": "16-27-32-41-45-2-12",
+ "date": "14/11/2026 01:51",
  "sequence": [
-  13,
+  5,
   17,
-  35,
+  34,
+  42,
   47,
-  49,
   1,
-  11
+  10
  ],
  "autres": [
   [
-   13,
-   27,
-   45,
+   5,
+   7,
+   24,
+   42,
    47,
-   49,
-   1,
-   11
-  ],
-  [
-   13,
-   17,
-   25,
-   38,
-   49,
    1,
    10
   ],
   [
-   3,
+   7,
    17,
-   35,
-   38,
-   49,
-   1,
-   8
-  ],
-  [
-   3,
-   27,
-   30,
-   38,
-   49,
+   34,
+   42,
+   46,
    1,
    11
   ],
   [
-   3,
-   27,
-   35,
+   7,
+   17,
+   34,
+   37,
    47,
-   49,
+   2,
+   10
+  ],
+  [
+   13,
+   17,
+   34,
+   47,
+   48,
    1,
    10
+  ],
+  [
+   5,
+   17,
+   34,
+   37,
+   46,
+   1,
+   11
   ]
  ],
  "positions": [
   {
    "pos": "n1",
-   "numero": 13,
+   "numero": 5,
    "memes": [
-    3,
-    23,
-    33
+    15,
+    25,
+    35
    ],
    "chiffres": [
-    3,
+    5,
+    7,
     1,
-    2,
-    6
+    3
    ],
    "autres": [
-    3,
+    7,
     1,
-    23,
-    6
+    3,
+    2
    ],
    "tests_pour": 5,
    "tests_total": 7,
-   "force": 0.327,
-   "pourquoi": "Chiffre 3 : 5 avis pour, 2 contre. Les niches le mettent 1er : dans ce cas, il est sorti 12 fois sur 64. L'historique de cette place le met 3e : dans ce cas, il est sorti 11 fois sur 64. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 7 fois sur 54, et le bon était dans mes 4 premiers 19 fois. Numéro 13 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine. LOTERIE le donne aussi (5 d'affilée, 3 méthodes).",
-   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 19 fois."
+   "force": 0.177,
+   "pourquoi": "Chiffre 5 : 5 avis pour, 2 contre. EXPLORER le met 1er : dans ce cas, il est sorti 13 fois sur 95. LOTERIE le met 2e : dans ce cas, il est sorti 13 fois sur 95. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 8 fois sur 85, et le bon était dans mes 4 premiers 37 fois. Numéro 5 : choisi par la place habituelle (bonne dizaine 63 fois sur 95 en n1).",
+   "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 37 fois."
   },
   {
    "pos": "n2",
@@ -103,50 +103,76 @@
    ],
    "chiffres": [
     7,
-    6,
+    5,
+    8,
+    0
+   ],
+   "autres": [
+    27,
+    15,
+    25,
+    7
+   ],
+   "tests_pour": 3,
+   "tests_total": 7,
+   "force": 0.233,
+   "pourquoi": "Chiffre 7 : 3 avis pour, 4 contre. Ce qui suit d'habitude ce tirage le met 1er : dans ce cas, il est sorti 20 fois sur 95. L'historique de cette place le met 1er : dans ce cas, il est sorti 19 fois sur 95. Ma confiance à cette place : mon 1er chiffre est sorti 13 fois sur 85, et le bon était dans mes 4 premiers 39 fois. Numéro 17 : choisi par l'idée « la tranche la plus sortie ici après les tirages qui avaient 2 numéros du dernier » (bonne dizaine 44 fois sur 95 en n2). LOTERIE le donne aussi (5 d'affilée, 5 méthodes).",
+   "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 39 fois."
+  },
+  {
+   "pos": "n3",
+   "numero": 34,
+   "memes": [
+    24,
+    14,
+    44
+   ],
+   "chiffres": [
+    4,
+    0,
     9,
     8
    ],
    "autres": [
-    27,
-    7,
-    16,
-    19
+    24,
+    30,
+    20,
+    14
    ],
    "tests_pour": 4,
    "tests_total": 7,
-   "force": 0.21,
-   "pourquoi": "Chiffre 7 : 4 avis pour, 3 contre. Ce qui suit d'habitude ce tirage le met 1er : dans ce cas, il est sorti 11 fois sur 64. L'historique de cette place le met 1er : dans ce cas, il est sorti 9 fois sur 64. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 10 fois sur 54, et le bon était dans mes 4 premiers 24 fois. Numéro 17 : choisi par la place habituelle (bonne dizaine 31 fois sur 64 en n2). LOTERIE le donne aussi (5 d'affilée, 5 méthodes).",
-   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 24 fois."
-  },
-  {
-   "pos": "n3",
-   "numero": 35,
-   "memes": [
-    25,
-    15,
-    45
-   ],
-   "chiffres": [
-    5,
-    2,
-    4,
-    0
-   ],
-   "autres": [
-    25,
-    32,
-    15,
-    24
-   ],
-   "tests_pour": 3,
-   "tests_total": 7,
-   "force": 0.198,
-   "pourquoi": "Chiffre 5 : 3 avis pour, 4 contre. Ce qui suit d'habitude ce tirage le met 4e : dans ce cas, il est sorti 9 fois sur 64. L'historique de cette place le met 2e : dans ce cas, il est sorti 8 fois sur 64. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 4 fois sur 54, et le bon était dans mes 4 premiers 19 fois. Numéro 35 : choisi par l'idée « la tranche la plus sortie à cette place tous les 104 tirages » (bonne dizaine 21 fois sur 64 en n3). LOTERIE le donne aussi (5 d'affilée, 2 méthodes).",
-   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 19 fois."
+   "force": 0.258,
+   "pourquoi": "Chiffre 4 : 4 avis pour, 3 contre. L'historique de cette place le met 4e : dans ce cas, il est sorti 15 fois sur 95. LOTERIE le met 4e : dans ce cas, il est sorti 12 fois sur 95. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 14 fois sur 85, et le bon était dans mes 4 premiers 45 fois. Numéro 34 : choisi par les numéros qui suivent d'habitude ce tirage (bonne dizaine 31 fois sur 95 en n3). LOTERIE le donne aussi (5 d'affilée, 5 méthodes).",
+   "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 45 fois."
   },
   {
    "pos": "n4",
+   "numero": 42,
+   "memes": [
+    32,
+    22,
+    12
+   ],
+   "chiffres": [
+    2,
+    7,
+    4,
+    5
+   ],
+   "autres": [
+    32,
+    37,
+    47,
+    44
+   ],
+   "tests_pour": 2,
+   "tests_total": 7,
+   "force": 0.192,
+   "pourquoi": "Chiffre 2 : 2 avis pour, 5 contre. Les niches le mettent 2e : dans ce cas, il est sorti 19 fois sur 95. EXPLORER le met 4e : dans ce cas, il est sorti 14 fois sur 95. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 9 fois sur 85, et le bon était dans mes 4 premiers 39 fois. Numéro 42 : choisi par la place habituelle (bonne dizaine 43 fois sur 95 en n4). LOTERIE le donne aussi (6 d'affilée, 3 méthodes).",
+   "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 39 fois."
+  },
+  {
+   "pos": "n5",
    "numero": 47,
    "memes": [
     37,
@@ -154,48 +180,22 @@
     17
    ],
    "chiffres": [
+    7,
+    6,
     8,
-    7,
-    2,
-    4
+    0
    ],
    "autres": [
-    38,
-    37,
-    42,
-    32
-   ],
-   "tests_pour": 6,
-   "tests_total": 7,
-   "force": 0.159,
-   "pourquoi": "Chiffre 7 : 6 avis pour, 1 contre. L'historique de cette place le met 2e : dans ce cas, il est sorti 9 fois sur 64. La répétition du dernier tirage le met 1er : dans ce cas, il est sorti 9 fois sur 64. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 3 fois sur 54, et le bon était dans mes 4 premiers 17 fois. Numéro 47 : choisi par l'idée « la tranche la plus sortie à cette place tous les 104 tirages » (bonne dizaine 26 fois sur 64 en n4). LOTERIE le donne aussi (6 d'affilée, 3 méthodes).",
-   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 17 fois."
-  },
-  {
-   "pos": "n5",
-   "numero": 49,
-   "memes": [
-    39,
-    29,
-    19
-   ],
-   "chiffres": [
-    9,
-    4,
-    7,
-    6
-   ],
-   "autres": [
-    44,
-    47,
     46,
-    39
+    48,
+    44,
+    49
    ],
-   "tests_pour": 5,
+   "tests_pour": 2,
    "tests_total": 7,
-   "force": 0.24,
-   "pourquoi": "Chiffre 9 : 5 avis pour, 2 contre. L'historique de cette place le met 2e : dans ce cas, il est sorti 11 fois sur 64. Ce qui suit d'habitude ce tirage le met 2e : dans ce cas, il est sorti 10 fois sur 64. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 9 fois sur 54, et le bon était dans mes 4 premiers 28 fois. Numéro 49 : choisi par la place habituelle (bonne dizaine 48 fois sur 64 en n5). LOTERIE le donne aussi (6 d'affilée, 7 méthodes).",
-   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 28 fois."
+   "force": 0.164,
+   "pourquoi": "Chiffre 7 : 2 avis pour, 5 contre. L'historique de cette place le met 4e : dans ce cas, il est sorti 20 fois sur 95. Ce qui suit d'habitude ce tirage le met 3e : dans ce cas, il est sorti 14 fois sur 95. Ma confiance à cette place : mon 1er chiffre est sorti 11 fois sur 85, et le bon était dans mes 4 premiers 37 fois. Numéro 47 : choisi par la place habituelle (bonne dizaine 70 fois sur 95 en n5). LOTERIE le donne aussi (5 d'affilée, 2 méthodes).",
+   "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 37 fois."
   },
   {
    "pos": "e1",
@@ -205,45 +205,43 @@
    ],
    "chiffres": [
     1,
-    4,
-    2,
-    3
-   ],
-   "autres": [
-    4,
     2,
     3,
-    7
+    4
+   ],
+   "autres": [
+    2,
+    3,
+    4,
+    5
    ],
    "tests_pour": 5,
    "tests_total": 7,
-   "force": 0.654,
-   "pourquoi": "Chiffre 1 : 5 avis pour, 2 contre. Ce qui suit d'habitude ce tirage le met 1er : dans ce cas, il est sorti 15 fois sur 64. LOTERIE le met 2e : dans ce cas, il est sorti 5 fois sur 21. Ma confiance à cette place : mon 1er chiffre est sorti 10 fois sur 54, et le bon était dans mes 4 premiers 25 fois. Numéro 1 : choisi par la place habituelle (bonne dizaine 20 fois sur 21 en e1). LOTERIE le donne exactement ici (5 d'affilée, 8 méthodes).",
-   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 25 fois."
+   "force": 0.305,
+   "pourquoi": "Chiffre 1 : 5 avis pour, 2 contre. Ce qui suit d'habitude ce tirage le met 1er : dans ce cas, il est sorti 19 fois sur 95. L'historique de cette place le met 2e : dans ce cas, il est sorti 17 fois sur 95. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 13 fois sur 85, et le bon était dans mes 4 premiers 38 fois. Numéro 1 : choisi par la place habituelle (bonne dizaine 30 fois sur 32 en e1). LOTERIE le donne exactement ici (6 d'affilée, 18 méthodes).",
+   "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 38 fois."
   },
   {
    "pos": "e2",
-   "numero": 11,
-   "memes": [
-    1
-   ],
+   "numero": 10,
+   "memes": [],
    "chiffres": [
-    1,
     0,
-    8,
+    1,
+    2,
     9
    ],
    "autres": [
-    10,
-    8,
-    7,
+    11,
+    9,
+    12,
     6
    ],
-   "tests_pour": 4,
-   "tests_total": 6,
-   "force": 0.319,
-   "pourquoi": "Chiffre 1 : 4 avis pour, 2 contre. Le tirage d'il y a 2 tirages le met 1er : dans ce cas, il est sorti 10 fois sur 64. Les niches le mettent 1er : dans ce cas, il est sorti 10 fois sur 64. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 7 fois sur 54, et le bon était dans mes 4 premiers 24 fois. Numéro 11 : choisi par la place habituelle (bonne dizaine 22 fois sur 25 en e2). LOTERIE le donne exactement ici (6 d'affilée, 6 méthodes).",
-   "bulletin": "Sur les 54 derniers tirages rejoués, le bon chiffre était dans mon top 4 24 fois."
+   "tests_pour": 2,
+   "tests_total": 7,
+   "force": 0.205,
+   "pourquoi": "Chiffre 0 : 2 avis pour, 5 contre. L'historique de cette place le met 4e : dans ce cas, il est sorti 20 fois sur 95. Ce qui suit d'habitude ce tirage le met 3e : dans ce cas, il est sorti 16 fois sur 95. Ma confiance à cette place : mon 1er chiffre est sorti 10 fois sur 85, et le bon était dans mes 4 premiers 46 fois. LOTERIE le donne exactement ici (5 d'affilée, 7 méthodes).",
+   "bulletin": "Sur les 85 derniers tirages rejoués, le bon chiffre était dans mon top 4 46 fois."
   }
  ],
  "tests": {
@@ -294,49 +292,72 @@
   "Tirage d'après": {
    "n1": [
     1,
-    3,
     2,
-    4
+    3,
+    5
    ],
    "n2": [
     7,
-    3,
-    5,
-    0
+    0,
+    9,
+    3
    ],
    "n3": [
     4,
     9,
-    2,
-    5
+    5,
+    0
    ],
    "n4": [
-    3,
     4,
     5,
-    8
+    3,
+    7
    ],
    "n5": [
     0,
     9,
-    8,
-    6
+    7,
+    8
    ],
    "e1": [
     1,
     2,
     3,
-    4
+    5
    ],
    "e2": [
-    8,
     9,
+    2,
     0,
-    7
+    1
    ]
   },
   "Même chiffre": {
    "n1": [
+    6
+   ],
+   "n2": [
+    7
+   ],
+   "n3": [
+    2
+   ],
+   "n4": [
+    1
+   ],
+   "n5": [
+    5
+   ],
+   "e1": [
+    2
+   ],
+   "e2": [
+    2
+   ]
+  },
+  "Chiffre d'il y a 2 tirages": {
+   "n1": [
     5
    ],
    "n2": [
@@ -358,307 +379,291 @@
     5
    ]
   },
-  "Chiffre d'il y a 2 tirages": {
-   "n1": [
-    7
-   ],
-   "n2": [
-    3
-   ],
-   "n3": [
-    7
-   ],
-   "n4": [
-    7
-   ],
-   "n5": [
-    9
-   ],
-   "e1": [
-    7
-   ],
-   "e2": [
-    1
-   ]
-  },
   "EXPLORER": {
    "n1": [
-    7,
-    1,
-    3,
-    9
-   ],
-   "n2": [
-    3,
-    2,
-    4,
-    7
-   ],
-   "n3": [
-    9,
-    1,
-    4,
-    2
-   ],
-   "n4": [
-    8,
     5,
-    7,
+    6,
+    8,
     1
    ],
-   "n5": [
-    3,
+   "n2": [
+    8,
+    6,
+    1,
+    4
+   ],
+   "n3": [
     2,
-    5,
-    9
+    7,
+    1,
+    4
+   ],
+   "n4": [
+    6,
+    7,
+    1,
+    2
+   ],
+   "n5": [
+    2,
+    1,
+    3,
+    5
    ],
    "e1": [
     1,
-    5,
-    3,
-    7
+    2,
+    7,
+    6
    ],
    "e2": [
-    3,
-    1,
     2,
-    5
+    1,
+    5,
+    4
    ]
   },
   "LOTERIE unité": {
    "n1": [
-    7,
-    3,
-    2,
-    1
-   ],
-   "n2": [
-    3,
-    7,
-    2,
-    1
-   ],
-   "n3": [
-    2,
+    1,
     5,
-    8,
-    0
-   ],
-   "n4": [
-    0,
     9,
-    7,
-    4
-   ],
-   "n5": [
-    9,
-    2,
-    3,
     7
    ],
-   "e1": [
-    3,
+   "n2": [
+    5,
+    8,
     1,
+    4
+   ],
+   "n3": [
+    1,
+    2,
     0,
     4
    ],
-   "e2": []
+   "n4": [
+    5,
+    0,
+    1,
+    3
+   ],
+   "n5": [
+    5,
+    6,
+    4,
+    2
+   ],
+   "e1": [
+    8,
+    7,
+    9,
+    0
+   ],
+   "e2": [
+    2,
+    1,
+    5,
+    3
+   ]
   },
   "Niches": {
    "n1": [
-    3,
     7,
-    1,
+    3,
+    5,
     4
    ],
    "n2": [
     3,
-    2,
+    8,
     5,
     4
    ],
    "n3": [
-    4,
+    2,
+    3,
     7,
-    8,
-    2
+    1
    ],
    "n4": [
     7,
+    2,
     9,
-    4,
-    2
+    1
    ],
    "n5": [
     3,
     1,
-    8,
-    5
+    9,
+    2
    ],
    "e1": [
     3,
     2,
-    5,
-    7
+    1,
+    4
    ],
    "e2": [
     1,
+    5,
     2,
-    8,
     6
    ]
   }
  },
  "cerveau": {
-  "entrees": 64,
+  "entrees": 95,
   "erreurs": {
    "n1": {
-    "exact": 4,
+    "exact": 5,
     "dizaine": 3,
-    "top4": 12,
-    "rate": 35
+    "top4": 29,
+    "rate": 48
    },
    "n2": {
-    "exact": 4,
-    "dizaine": 6,
-    "top4": 14,
-    "rate": 30
+    "exact": 6,
+    "dizaine": 7,
+    "top4": 26,
+    "rate": 46
    },
    "n3": {
-    "exact": 2,
-    "dizaine": 2,
-    "top4": 15,
-    "rate": 35
+    "exact": 8,
+    "dizaine": 8,
+    "top4": 29,
+    "rate": 40
    },
    "n4": {
-    "exact": 1,
-    "dizaine": 1,
-    "top4": 15,
-    "rate": 37
+    "exact": 3,
+    "dizaine": 7,
+    "top4": 29,
+    "rate": 46
    },
    "n5": {
-    "exact": 5,
-    "dizaine": 4,
-    "top4": 19,
-    "rate": 26
+    "exact": 4,
+    "dizaine": 5,
+    "top4": 28,
+    "rate": 48
    },
    "e1": {
-    "exact": 10,
+    "exact": 13,
     "dizaine": 0,
-    "top4": 15,
-    "rate": 29
+    "top4": 25,
+    "rate": 47
    },
    "e2": {
-    "exact": 6,
+    "exact": 7,
     "dizaine": 1,
-    "top4": 17,
-    "rate": 30
+    "top4": 38,
+    "rate": 39
    }
   },
   "bulletin": {
    "n1": {
-    "n": 54,
-    "top1": 7,
-    "top4": 19,
-    "exact": 4,
-    "exact3": 8
+    "n": 85,
+    "top1": 8,
+    "top4": 37,
+    "exact": 5,
+    "exact3": 11
    },
    "n2": {
-    "n": 54,
-    "top1": 10,
-    "top4": 24,
-    "exact": 4,
-    "exact3": 12
+    "n": 85,
+    "top1": 13,
+    "top4": 39,
+    "exact": 6,
+    "exact3": 15
    },
    "n3": {
-    "n": 54,
-    "top1": 4,
-    "top4": 19,
-    "exact": 2,
-    "exact3": 4
+    "n": 85,
+    "top1": 14,
+    "top4": 45,
+    "exact": 8,
+    "exact3": 12
    },
    "n4": {
-    "n": 54,
-    "top1": 3,
-    "top4": 17,
-    "exact": 1,
-    "exact3": 3
+    "n": 85,
+    "top1": 9,
+    "top4": 39,
+    "exact": 3,
+    "exact3": 11
    },
    "n5": {
-    "n": 54,
-    "top1": 9,
-    "top4": 28,
-    "exact": 5,
-    "exact3": 13
+    "n": 85,
+    "top1": 11,
+    "top4": 37,
+    "exact": 4,
+    "exact3": 21
    },
    "e1": {
-    "n": 54,
-    "top1": 10,
-    "top4": 25,
-    "exact": 10,
-    "exact3": 17
+    "n": 85,
+    "top1": 13,
+    "top4": 38,
+    "exact": 13,
+    "exact3": 31
    },
    "e2": {
-    "n": 54,
-    "top1": 7,
-    "top4": 24,
-    "exact": 6,
-    "exact3": 14
+    "n": 85,
+    "top1": 10,
+    "top4": 46,
+    "exact": 7,
+    "exact3": 34
    }
   },
   "sequence": {
-   "n": 54,
-   "numeros": 21,
-   "etoiles": 16,
-   "meilleur": 79
+   "n": 85,
+   "numeros": 34,
+   "etoiles": 25,
+   "meilleur": 118
   },
   "lecons": [
-   "En n1, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 32 fois sur 64.",
-   "En n1, je me méfie de EXPLORER : seulement 26 fois sur 64.",
-   "En n1, la niche la plus fiable est « 4 cases, 9 bons, 2 cibles » : 10 fois sur 17.",
-   "En n2, j'écoute surtout EXPLORER : le bon chiffre était dans son top 4 30 fois sur 64.",
-   "En n2, je me méfie des niches : seulement 21 fois sur 64.",
-   "En n2, la niche la plus fiable est « 4 cases, 5 bons, 2 cibles » : 34 fois sur 64.",
-   "En n3, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 30 fois sur 64.",
-   "En n3, je me méfie des niches : seulement 21 fois sur 64.",
-   "En n3, la niche la plus fiable est « 5 cases, 10 bons, 2 cibles » : 8 fois sur 13.",
-   "En n4, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 31 fois sur 64.",
-   "En n4, je me méfie de LOTERIE : seulement 23 fois sur 64.",
-   "En n4, la niche la plus fiable est « 9 cases, 10 bons, 3 cibles » : 36 fois sur 64.",
-   "En n5, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 38 fois sur 64.",
-   "En n5, je me méfie de EXPLORER : seulement 23 fois sur 64.",
-   "En n5, la niche la plus fiable est « 5 cases, 7 bons, 4 cibles » : 7 fois sur 12.",
-   "En e1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 34 fois sur 64.",
-   "En e1, je me méfie de EXPLORER : seulement 23 fois sur 64.",
-   "En e1, la niche la plus fiable est « 5 cases, 8 bons, 4 cibles » : 8 fois sur 10.",
-   "En e2, j'écoute surtout les niches : le bon chiffre était dans son top 4 32 fois sur 64.",
-   "En e2, je me méfie de LOTERIE : seulement 8 fois sur 24.",
-   "En e2, la niche la plus fiable est « 5 cases, 9 bons, 2 cibles » : 6 fois sur 10.",
-   "Mon erreur en n2 : j'ai eu le bon chiffre mais la mauvaise dizaine 6 fois (numéro exact 4 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
-   "Mon erreur en n3 : j'ai eu le bon chiffre mais la mauvaise dizaine 2 fois (numéro exact 2 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
-   "Ma position la plus difficile est n4 : raté 37 fois sur 54. J'y mets moins de poids quand je classe mes séquences.",
-   "Pour la dizaine en n1, je me fie d'abord à la place habituelle : bon numéro 45 fois sur 64 (contre 43 sur 64 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
-   "Pour la dizaine en n2, je me fie d'abord à la place habituelle : bon numéro 31 fois sur 64 (contre 24 sur 64 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
-   "Pour la dizaine en n3, je me fie d'abord à Idée : tranche cycle 104 : bon numéro 21 fois sur 64 (contre 17 sur 64 pour les numéros qui suivent d'habitude ce tirage).",
-   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 29 fois sur 64 (contre 26 sur 64 pour Idée : tranche cycle 104).",
-   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 48 fois sur 64 (contre 41 sur 60 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
+   "En n1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 47 fois sur 95.",
+   "En n1, je me méfie de EXPLORER : seulement 43 fois sur 95.",
+   "En n1, la niche la plus fiable est « 4 cases, 10 bons, 2 cibles » : 8 fois sur 12.",
+   "En n2, j'écoute surtout EXPLORER : le bon chiffre était dans son top 4 44 fois sur 95.",
+   "En n2, je me méfie des niches : seulement 37 fois sur 95.",
+   "En n2, la niche la plus fiable est « 4 cases, 11 bons, 2 cibles » : 6 fois sur 11.",
+   "En n3, j'écoute surtout LOTERIE : le bon chiffre était dans son top 4 43 fois sur 95.",
+   "En n3, je me méfie des niches : seulement 26 fois sur 95.",
+   "En n3, la niche la plus fiable est « 4 cases, 10 bons, 2 cibles » : 10 fois sur 17.",
+   "En n4, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 50 fois sur 95.",
+   "En n4, je me méfie de LOTERIE : seulement 35 fois sur 95.",
+   "En n4, la niche la plus fiable est « 12 cases, 8 bons, 4 cibles » : 54 fois sur 95.",
+   "En n5, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 53 fois sur 95.",
+   "En n5, je me méfie de LOTERIE : seulement 33 fois sur 95.",
+   "En n5, la niche la plus fiable est « 4 cases, 9 bons, 3 cibles » : 8 fois sur 13.",
+   "En e1, j'écoute surtout LOTERIE : le bon chiffre était dans son top 4 18 fois sur 32.",
+   "En e1, je me méfie de EXPLORER : seulement 36 fois sur 95.",
+   "En e1, la niche la plus fiable est « 5 cases, 8 bons, 4 cibles » : 12 fois sur 16.",
+   "En e2, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 51 fois sur 95.",
+   "En e2, je me méfie de LOTERIE : seulement 11 fois sur 32.",
+   "En e2, la niche la plus fiable est « 5 cases, 7 bons, 4 cibles » : 9 fois sur 13.",
+   "Mon erreur en n2 : j'ai eu le bon chiffre mais la mauvaise dizaine 7 fois (numéro exact 6 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "Mon erreur en n3 : j'ai eu le bon chiffre mais la mauvaise dizaine 8 fois (numéro exact 8 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "Mon erreur en n4 : j'ai eu le bon chiffre mais la mauvaise dizaine 7 fois (numéro exact 3 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "Mon erreur en n5 : j'ai eu le bon chiffre mais la mauvaise dizaine 5 fois (numéro exact 4 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "Ma position la plus difficile est n1 : raté 48 fois sur 85. J'y mets moins de poids quand je classe mes séquences.",
+   "Pour la dizaine en n1, je me fie d'abord à la place habituelle : bon numéro 63 fois sur 95 (contre 60 sur 95 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
+   "Pour la dizaine en n2, je me fie d'abord à Idée : tranche après jumeaux : bon numéro 44 fois sur 95 (contre 37 sur 95 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
+   "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 31 fois sur 95 (contre 26 sur 92 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
+   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 43 fois sur 95 (contre 29 sur 95 pour Idée : tranche du voisin).",
+   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 70 fois sur 95 (contre 49 sur 95 pour Idée : tranche du voisin).",
    "En n1, mon idée la mieux prouvée : le chiffre sorti à cette place il y a 11 tirages. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 32.",
-   "En n2, mon idée la mieux prouvée : la somme des chiffres de tous les numéros du dernier tirage, réduite à un chiffre. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 32.",
+   "En n2, mon idée la mieux prouvée : le dernier chiffre du numéro du milieu parmi les 8 derniers de cette place. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 32.",
    "En n3, mon idée la mieux prouvée : le dernier chiffre de 3 × dernier numéro -1 × avant-dernier +3. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 32.",
-   "En n4, mon idée la mieux prouvée : le dernier chiffre de (numéro de cette place + e2) du dernier tirage. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 32.",
+   "En n4, mon idée la mieux prouvée : le chiffre sorti à cette place il y a 39 tirages. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 32.",
    "En n5, mon idée la mieux prouvée : le dernier chiffre de 2 × dernier numéro +2 × avant-dernier -3. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 32.",
    "En e1, mon idée la mieux prouvée : après les tirages dont l'écart entre les 2 étoiles était le même. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 32.",
-   "En e2, mon idée la mieux prouvée : le chiffre le plus sorti à cette place tous les 25 tirages. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 32.",
-   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 8 fois sur 40.",
-   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 7 fois sur 32.",
-   "Les numéros LOTERIE « sans place fixe » sont sortis 66 fois sur 715.",
-   "Les numéros LOTERIE exacts en e1 sont sortis 23 fois sur 194.",
-   "Les numéros LOTERIE exacts en e2 sont sortis 26 fois sur 215.",
-   "Les numéros LOTERIE exacts en n5 sont sortis 0 fois sur 8."
+   "En e2, mon idée la mieux prouvée : le numéro entier le plus sorti à cette place sur 240 tirages, puis les suivants. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 7 fois sur 32.",
+   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 17 fois sur 98.",
+   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 9 fois sur 58.",
+   "Les numéros LOTERIE « sans place fixe » sont sortis 101 fois sur 1060.",
+   "Les numéros LOTERIE exacts en e1 sont sortis 30 fois sur 279.",
+   "Les numéros LOTERIE exacts en e2 sont sortis 44 fois sur 373.",
+   "Les numéros LOTERIE exacts en n5 sont sortis 1 fois sur 16."
   ]
  },
  "entree": {
-  "apres": "15-18-31-37-41-1-5",
+  "apres": "16-27-32-41-45-2-12",
   "tirage": null,
   "signaux": {
    "Place habituelle": {
@@ -750,60 +755,60 @@
    "Tirage d'après": {
     "n1": [
      1,
-     3,
      2,
-     4,
+     3,
      5,
-     7,
+     4,
      6,
+     7,
      8,
      9,
      0
     ],
     "n2": [
      7,
+     0,
+     9,
      3,
      5,
-     0,
-     6,
-     9,
      8,
      4,
+     6,
      1,
      2
     ],
     "n3": [
      4,
      9,
-     2,
      5,
-     6,
-     3,
-     8,
      0,
-     7,
-     1
+     3,
+     6,
+     2,
+     1,
+     8,
+     7
     ],
     "n4": [
-     3,
      4,
      5,
-     8,
-     1,
+     3,
      7,
-     0,
+     1,
+     8,
      9,
+     0,
      6,
      2
     ],
     "n5": [
      0,
      9,
+     7,
      8,
+     4,
      6,
      5,
-     4,
-     7,
      2,
      3,
      1
@@ -812,22 +817,22 @@
      1,
      2,
      3,
-     4,
      5,
+     4,
      6,
-     7,
      8,
+     7,
      9,
      0
     ],
     "e2": [
-     8,
      9,
-     0,
-     7,
-     1,
-     6,
      2,
+     0,
+     1,
+     8,
+     7,
+     6,
      5,
      4,
      3
@@ -835,688 +840,714 @@
    },
    "Même chiffre": {
     "n1": [
-     5
+     6
     ],
     "n2": [
-     8
-    ],
-    "n3": [
-     1
-    ],
-    "n4": [
      7
     ],
-    "n5": [
+    "n3": [
+     2
+    ],
+    "n4": [
      1
+    ],
+    "n5": [
+     5
     ],
     "e1": [
-     1
+     2
     ],
     "e2": [
-     5
+     2
     ]
    },
    "Chiffre d'il y a 2 tirages": {
     "n1": [
-     7
+     5
     ],
     "n2": [
-     3
+     8
     ],
     "n3": [
-     7
+     1
     ],
     "n4": [
      7
     ],
     "n5": [
-     9
+     1
     ],
     "e1": [
-     7
+     1
     ],
     "e2": [
-     1
+     5
     ]
    },
    "EXPLORER": {
     "n1": [
-     7,
-     1,
-     3,
-     9,
-     0,
-     8,
+     5,
      6,
-     2,
+     8,
+     1,
      4,
-     5
+     2,
+     7,
+     9,
+     3,
+     0
     ],
     "n2": [
-     3,
-     2,
+     8,
+     6,
+     1,
      4,
      7,
      5,
-     1,
-     0,
-     8,
-     6,
-     9
+     3,
+     2,
+     9,
+     0
     ],
     "n3": [
-     9,
+     2,
+     7,
      1,
      4,
-     2,
-     3,
-     0,
-     6,
-     7,
-     5,
-     8
-    ],
-    "n4": [
      8,
      5,
+     6,
+     9,
+     3,
+     0
+    ],
+    "n4": [
+     6,
      7,
      1,
-     9,
-     0,
      2,
-     6,
+     8,
+     9,
      4,
-     3
+     3,
+     5,
+     0
     ],
     "n5": [
-     3,
      2,
-     5,
-     9,
-     4,
      1,
-     0,
+     3,
+     5,
      6,
+     8,
+     4,
      7,
-     8
+     9,
+     0
     ],
     "e1": [
      1,
-     5,
-     3,
-     7,
-     8,
      2,
-     0,
-     9,
+     7,
+     6,
+     5,
      4,
-     6
+     3,
+     9,
+     0,
+     8
     ],
     "e2": [
-     3,
-     1,
      2,
+     1,
      5,
-     6,
-     7,
      4,
-     8,
+     7,
+     0,
+     3,
+     6,
      9,
-     0
+     8
     ]
    },
    "LOTERIE unité": {
     "n1": [
-     7,
-     3,
-     2,
      1,
-     8,
-     4,
      5,
-     0,
-     6,
-     9
-    ],
-    "n2": [
-     3,
-     7,
-     2,
-     1,
-     0,
-     6,
-     4,
-     8,
-     5,
-     9
-    ],
-    "n3": [
-     2,
-     5,
-     8,
-     0,
-     4,
-     7,
-     1,
-     9,
-     6,
-     3
-    ],
-    "n4": [
-     0,
      9,
      7,
-     4,
      6,
+     0,
+     4,
      3,
-     1,
-     5,
      8,
      2
     ],
-    "n5": [
-     9,
-     2,
-     3,
+    "n2": [
+     5,
+     8,
+     1,
+     4,
      7,
      6,
-     8,
+     3,
+     9,
+     2,
+     0
+    ],
+    "n3": [
+     1,
+     2,
      0,
-     5,
      4,
-     1
+     9,
+     8,
+     3,
+     5,
+     7,
+     6
+    ],
+    "n4": [
+     5,
+     0,
+     1,
+     3,
+     6,
+     7,
+     9,
+     2,
+     4,
+     8
+    ],
+    "n5": [
+     5,
+     6,
+     4,
+     2,
+     1,
+     3,
+     7,
+     0,
+     9,
+     8
     ],
     "e1": [
-     3,
-     1,
+     8,
+     7,
+     9,
      0,
+     6,
+     1,
+     2,
+     4
+    ],
+    "e2": [
+     2,
+     1,
+     5,
+     3,
      4,
      8,
-     5,
+     9,
+     0,
+     6,
      7
-    ],
-    "e2": []
+    ]
    }
   },
   "niches": {
-   "2:1:4": {
+   "2:2:4": {
+    "n1": [
+     2,
+     5
+    ],
+    "n2": [
+     2,
+     8
+    ],
+    "n3": [
+     1
+    ],
+    "n4": [
+     0,
+     7
+    ],
+    "n5": [
+     1,
+     4
+    ],
+    "e1": [],
+    "e2": [
+     4,
+     5
+    ]
+   },
+   "2:2:5": {
     "n1": [],
     "n2": [],
     "n3": [
-     7
+     1
     ],
     "n4": [],
     "n5": [],
     "e1": [],
-    "e2": []
-   },
-   "2:2:4": {
-    "n1": [
-     7,
-     8,
-     2
-    ],
-    "n2": [],
-    "n3": [
-     7,
-     9,
-     5,
-     6
-    ],
-    "n4": [
-     7,
-     3,
-     5,
-     9
-    ],
-    "n5": [],
-    "e1": [
-     7,
-     0,
-     2
-    ],
     "e2": [
-     1,
-     6,
-     5,
-     9
+     4,
+     5
     ]
-   },
-   "2:2:5": {
-    "n1": [
-     2,
-     7
-    ],
-    "n2": [],
-    "n3": [],
-    "n4": [],
-    "n5": [],
-    "e1": [
-     0,
-     7
-    ],
-    "e2": []
    },
    "2:3:4": {
     "n1": [
-     7,
      5,
+     2,
+     6,
+     9,
      4,
      8,
-     6,
-     1,
-     2
+     7
     ],
     "n2": [
-     3,
-     5,
-     7,
+     8,
      2,
+     7,
+     3,
      9,
-     0,
-     4
+     4,
+     5
     ],
     "n3": [
-     7,
      1,
-     9,
-     5,
-     6,
+     7,
      8,
-     4
+     9,
+     3,
+     0,
+     5
     ],
     "n4": [
      7,
+     1,
+     5,
      2,
-     9,
-     4,
-     3,
-     6,
-     1
+     8,
+     0,
+     9
     ],
     "n5": [
-     9,
-     3,
-     7,
-     8,
      1,
+     4,
+     7,
+     0,
      5,
-     6
+     9
     ],
     "e1": [
-     7,
-     4,
-     5,
-     2,
-     6,
+     1,
      9,
-     0
+     0,
+     4,
+     8,
+     7,
+     2
     ],
     "e2": [
-     1,
-     6,
-     8,
-     9,
      5,
      4,
-     0
+     1,
+     9,
+     7,
+     6,
+     2
     ]
    },
    "2:3:5": {
     "n1": [
-     7,
      5,
-     2,
-     8,
-     3,
-     6,
-     0
-    ],
-    "n2": [
-     3,
-     1,
-     2,
-     7,
-     6,
-     9
-    ],
-    "n3": [],
-    "n4": [
-     7,
-     9,
-     2,
-     3,
-     8,
-     6,
-     1
-    ],
-    "n5": [
-     9,
-     5,
-     6,
-     8,
-     1,
-     7
-    ],
-    "e1": [
-     7,
-     0,
-     5,
-     4,
-     6,
-     1
-    ],
-    "e2": [
-     1,
      6,
      9,
      2,
      0,
      4
+    ],
+    "n2": [
+     8,
+     4,
+     5,
+     1,
+     2,
+     3
+    ],
+    "n3": [
+     1,
+     7,
+     0,
+     2,
+     9
+    ],
+    "n4": [
+     7,
+     3,
+     5,
+     1,
+     6
+    ],
+    "n5": [
+     1,
+     7,
+     5,
+     9,
+     0,
+     4
+    ],
+    "e1": [
+     1,
+     9,
+     0,
+     2
+    ],
+    "e2": [
+     5,
+     4,
+     9,
+     6,
+     0,
+     2,
+     7
     ]
    },
    "2:3:6": {
     "n1": [
+     2,
      5,
-     7
+     9
     ],
-    "n2": [],
+    "n2": [
+     4,
+     8,
+     5,
+     2
+    ],
     "n3": [],
     "n4": [
      3,
-     7,
-     8
+     5,
+     7
     ],
     "n5": [
-     8,
-     9
+     1,
+     7
     ],
     "e1": [],
     "e2": []
    },
    "2:4:4": {
     "n1": [
-     7,
      5,
-     4,
-     8,
-     3,
+     7,
      2,
-     1
+     4,
+     9,
+     8,
+     6
     ],
     "n2": [
-     3,
-     2,
-     4,
      8,
-     9,
+     2,
+     1,
+     3,
+     5,
      7,
-     5
+     6
     ],
     "n3": [
-     7,
-     9,
-     6,
-     8,
+     1,
      2,
      3,
-     4
+     5,
+     7,
+     8,
+     6
     ],
     "n4": [
      7,
      2,
-     6,
-     9,
-     3,
      1,
+     9,
+     6,
+     5,
      4
     ],
     "n5": [
+     1,
+     7,
      9,
      3,
-     7,
-     1,
-     4,
      8,
-     2
+     4,
+     5
     ],
     "e1": [
-     7,
-     5,
-     3,
+     1,
      4,
-     0,
-     1,
-     2
-    ],
-    "e2": [
-     1,
-     6,
-     8,
      2,
+     7,
      9,
      3,
-     5
+     8
+    ],
+    "e2": [
+     5,
+     6,
+     4,
+     7,
+     2,
+     0,
+     1
     ]
    },
    "2:4:5": {
     "n1": [
-     7,
-     2,
      5,
+     2,
+     6,
+     9,
+     7,
      4,
-     3,
-     8,
-     9
+     3
     ],
     "n2": [
-     3,
-     2,
      8,
-     6,
-     9,
      1,
-     7
+     5,
+     4,
+     7,
+     3,
+     2
     ],
     "n3": [
-     7,
-     2,
-     6,
-     9,
-     3,
      1,
-     0
+     2,
+     3,
+     8,
+     4,
+     7,
+     5
     ],
     "n4": [
      7,
+     2,
+     8,
+     1,
      6,
      3,
-     2,
-     9,
-     0,
-     5
+     4
     ],
     "n5": [
-     9,
-     5,
      1,
-     2,
      3,
+     5,
      4,
-     7
+     7,
+     9,
+     8
     ],
     "e1": [
-     7,
-     0,
-     5,
-     3,
-     6,
+     1,
+     2,
      4,
-     9
+     7,
+     9,
+     3,
+     6
     ],
     "e2": [
-     1,
+     5,
      4,
      6,
      2,
      9,
      7,
-     5
+     1
     ]
    },
    "2:4:6": {
     "n1": [
-     7,
      5,
+     2,
+     3,
      8,
      4,
-     1,
-     3,
-     2
+     9,
+     7
     ],
     "n2": [
-     3,
-     6,
-     2,
-     1,
      8,
-     9,
-     4
+     5,
+     4,
+     2,
+     7,
+     0,
+     6
     ],
     "n3": [
-     7,
-     2,
-     3,
-     0,
-     9,
      1,
-     4
-    ],
-    "n4": [
-     7,
-     6,
-     2,
-     5,
-     8,
-     9,
-     3
-    ],
-    "n5": [
-     9,
      3,
+     4,
      2,
-     4,
-     7,
-     8,
-     1
-    ],
-    "e1": [
-     7,
-     0,
-     4,
-     6,
      8,
      9,
      5
     ],
-    "e2": [
+    "n4": [
+     7,
+     2,
+     5,
+     8,
+     6,
+     1,
+     3
+    ],
+    "n5": [
+     1,
+     3,
+     9,
+     5,
+     7,
+     8,
+     2
+    ],
+    "e1": [
      1,
      4,
      7,
+     9,
      2,
-     6,
      8,
-     9
+     5
+    ],
+    "e2": [
+     5,
+     6,
+     3,
+     9,
+     4,
+     2,
+     7
     ]
    },
    "2:4:7": {
     "n1": [
-     7,
-     8,
-     0,
-     1,
      4,
-     5
+     5,
+     3,
+     1,
+     6
     ],
     "n2": [
+     8,
+     5,
+     7,
+     0,
+     4,
+     6
+    ],
+    "n3": [
+     1,
      3,
-     6,
      8,
      2,
      4,
-     1
-    ],
-    "n3": [
-     7,
-     0,
      9,
-     2,
      5
     ],
     "n4": [
-     6,
      7,
-     5,
-     2,
-     8,
-     0,
-     1
-    ],
-    "n5": [],
-    "e1": [
-     7,
-     0,
      4,
-     8,
-     9,
+     5,
+     6,
      2
     ],
-    "e2": [
+    "n5": [
+     1,
+     3,
+     9,
+     5
+    ],
+    "e1": [
      1,
      4,
-     2,
      7,
      9,
+     2,
+     8,
+     5
+    ],
+    "e2": [
+     4,
+     5,
+     3,
      6,
-     0
+     0,
+     8
     ]
    },
    "2:4:8": {
-    "n1": [
+    "n1": [],
+    "n2": [
+     0,
      4,
-     5,
-     7,
+     6,
      8
     ],
-    "n2": [
+    "n3": [
+     1,
+     2,
+     5,
+     8,
+     6
+    ],
+    "n4": [],
+    "n5": [],
+    "e1": [
+     1,
+     7,
+     9,
+     4,
+     5
+    ],
+    "e2": [
+     4,
+     5,
      3,
      6,
-     8,
-     1
+     0,
+     8
+    ]
+   },
+   "2:4:9": {
+    "n1": [],
+    "n2": [
+     0,
+     4,
+     6,
+     8
     ],
     "n3": [
-     0,
-     7,
-     9
+     1,
+     2,
+     5,
+     8
     ],
-    "n4": [
-     0,
-     6,
-     7
-    ],
+    "n4": [],
     "n5": [],
     "e1": [],
     "e2": []
    },
-   "2:4:9": {
-    "n1": [
-     4,
-     5,
-     7,
-     8
-    ],
+   "2:4:10": {
+    "n1": [],
     "n2": [
-     3,
+     0,
+     4,
      6,
      8
     ],
@@ -1528,246 +1559,248 @@
    },
    "2:5:4": {
     "n1": [
-     7,
      5,
+     7,
+     2,
      4,
-     1,
-     3,
      8,
-     6
+     1,
+     3
     ],
     "n2": [
-     3,
-     9,
-     4,
      8,
      7,
+     3,
+     0,
+     6,
      1,
-     5
+     4
     ],
     "n3": [
-     7,
-     3,
-     5,
-     6,
-     9,
      1,
-     2
+     3,
+     2,
+     6,
+     8,
+     9,
+     4
     ],
     "n4": [
      7,
-     2,
-     9,
-     3,
      1,
-     4,
-     5
-    ],
-    "n5": [
-     9,
-     3,
-     4,
      5,
-     1,
-     7,
-     2
-    ],
-    "e1": [
-     7,
-     4,
-     2,
-     8,
-     1,
-     9,
-     3
-    ],
-    "e2": [
-     1,
-     8,
-     2,
+     3,
      4,
      6,
+     9
+    ],
+    "n5": [
+     1,
+     8,
+     2,
+     3,
+     7,
+     9,
+     5
+    ],
+    "e1": [
+     1,
+     4,
+     3,
+     8,
      5,
-     0
+     2,
+     6
+    ],
+    "e2": [
+     5,
+     7,
+     4,
+     3,
+     2,
+     6,
+     1
     ]
    },
    "2:5:5": {
     "n1": [
-     7,
      5,
-     1,
      4,
-     3,
-     0,
-     9
+     7,
+     1,
+     6,
+     8,
+     2
     ],
     "n2": [
-     3,
      8,
      4,
-     1,
-     5,
+     7,
      9,
-     7
+     5,
+     1,
+     3
     ],
     "n3": [
-     7,
-     3,
      1,
+     2,
+     6,
      8,
      9,
-     4,
-     0
+     3,
+     4
     ],
     "n4": [
      7,
-     9,
      3,
-     6,
-     2,
      5,
-     4
+     9,
+     1,
+     4,
+     8
     ],
     "n5": [
-     9,
-     3,
-     2,
-     5,
      1,
+     8,
+     2,
      7,
+     3,
+     9,
      4
     ],
     "e1": [
-     7,
-     9,
-     6,
+     1,
+     3,
      4,
      8,
-     1,
-     2
+     2,
+     5,
+     7
     ],
     "e2": [
-     1,
+     5,
      2,
-     8,
      7,
-     4,
-     6,
-     5
+     0,
+     3,
+     1,
+     4
     ]
    },
    "2:5:6": {
     "n1": [
-     7,
+     5,
      1,
      4,
-     5,
-     3,
      8,
-     6
+     7,
+     2,
+     0
     ],
     "n2": [
-     3,
      8,
-     6,
-     0,
      4,
-     9,
-     7
-    ],
-    "n3": [
      7,
-     3,
-     0,
      9,
      2,
+     5,
+     1
+    ],
+    "n3": [
+     1,
+     8,
+     2,
+     9,
+     3,
      5,
      4
     ],
     "n4": [
      7,
-     3,
-     6,
-     5,
      9,
+     1,
+     3,
      2,
-     1
+     4,
+     0
     ],
     "n5": [
      1,
-     2,
      3,
-     4,
-     9
-    ],
-    "e1": [
-     7,
-     4,
-     6,
-     8,
      9,
      2,
-     1
+     7,
+     8
+    ],
+    "e1": [
+     1,
+     4,
+     8,
+     9,
+     7,
+     5,
+     3
     ],
     "e2": [
-     1,
      2,
+     5,
+     3,
      4,
-     7,
-     8,
-     5
+     0,
+     6
     ]
    },
    "2:5:7": {
     "n1": [
      1,
-     7,
      4,
      5,
-     8,
-     6,
-     3
+     7,
+     6
     ],
     "n2": [
-     1,
-     3,
-     6,
-     8
-    ],
-    "n3": [
-     7,
-     2,
-     0,
-     9,
      4,
      8,
+     0,
+     7,
+     9,
+     2,
      3
     ],
-    "n4": [
-     7,
-     6,
-     5,
-     3,
-     4,
+    "n3": [
+     1,
+     8,
+     2,
      9,
-     1
+     3,
+     5,
+     4
     ],
-    "n5": [],
-    "e1": [
-     4,
+    "n4": [
+     2,
      7,
      1,
-     6,
-     8,
-     9,
-     0
+     5,
+     9
+    ],
+    "n5": [
+     1,
+     3,
+     9
+    ],
+    "e1": [
+     1,
+     4,
+     2,
+     5,
+     7,
+     9
     ],
     "e2": [
-     1,
+     2,
+     3,
      4,
-     5,
-     7,
-     8
+     5
     ]
    },
    "2:5:8": {
@@ -1775,20 +1808,22 @@
      1,
      4,
      5,
-     7,
-     6,
-     3
+     7
     ],
     "n2": [
+     0,
      1,
-     3,
+     4,
      6,
      8
     ],
     "n3": [
-     0,
-     7,
-     9
+     1,
+     2,
+     8,
+     9,
+     5,
+     3
     ],
     "n4": [
      2,
@@ -1797,18 +1832,31 @@
      9
     ],
     "n5": [],
-    "e1": [],
+    "e1": [
+     1,
+     4,
+     5,
+     7,
+     9
+    ],
     "e2": []
    },
    "2:5:9": {
     "n1": [],
     "n2": [
+     0,
      1,
-     3,
+     4,
      6,
      8
     ],
-    "n3": [],
+    "n3": [
+     1,
+     2,
+     5,
+     8,
+     9
+    ],
     "n4": [
      2,
      5,
@@ -1821,7 +1869,13 @@
    },
    "2:5:10": {
     "n1": [],
-    "n2": [],
+    "n2": [
+     0,
+     1,
+     4,
+     6,
+     8
+    ],
     "n3": [],
     "n4": [
      2,
@@ -1863,1075 +1917,1078 @@
    },
    "2:6:4": {
     "n1": [
-     7,
      5,
-     4,
-     3,
+     7,
      2,
-     1,
-     8
+     6,
+     3,
+     4,
+     1
     ],
     "n2": [
-     3,
+     8,
      2,
-     4,
-     9,
+     3,
      5,
+     4,
      7,
      1
     ],
     "n3": [
-     7,
+     1,
      3,
      2,
-     1,
-     6,
      4,
-     5
+     5,
+     8,
+     6
     ],
     "n4": [
      7,
+     1,
+     3,
      2,
      5,
-     4,
-     6,
-     1,
-     8
+     9,
+     6
     ],
     "n5": [
-     9,
-     3,
-     7,
      1,
-     2,
-     5,
-     4
+     7,
+     3,
+     4,
+     8,
+     9,
+     2
     ],
     "e1": [
-     7,
-     3,
-     2,
-     5,
-     4,
      1,
-     9
+     2,
+     3,
+     4,
+     5,
+     9,
+     7
     ],
     "e2": [
-     1,
-     3,
-     7,
-     2,
-     6,
      5,
-     8
+     2,
+     3,
+     1,
+     6,
+     4,
+     7
     ]
    },
    "2:6:5": {
     "n1": [
-     7,
      5,
+     7,
+     2,
      3,
      4,
-     8,
-     2,
+     6,
      1
     ],
     "n2": [
+     8,
+     2,
+     5,
      3,
      4,
-     2,
      7,
-     5,
-     9,
-     8
+     1
     ],
     "n3": [
-     7,
-     6,
-     3,
      1,
-     5,
+     3,
+     2,
      4,
+     5,
+     7,
      8
     ],
     "n4": [
      7,
      2,
-     6,
-     9,
-     5,
-     4,
-     3
-    ],
-    "n5": [
-     9,
      3,
-     5,
      1,
-     2,
-     7,
+     6,
+     8,
      4
     ],
-    "e1": [
+    "n5": [
+     1,
      7,
      3,
-     2,
      4,
-     9,
-     1,
-     5
+     8,
+     2,
+     9
     ],
-    "e2": [
+    "e1": [
      1,
      2,
      3,
-     8,
      4,
+     9,
+     8,
+     7
+    ],
+    "e2": [
      5,
-     6
+     2,
+     1,
+     3,
+     6,
+     4,
+     7
     ]
    },
    "2:6:6": {
     "n1": [
-     7,
+     5,
+     8,
      4,
-     3,
-     1,
+     7,
+     9,
      6,
-     2,
-     9
+     1
     ],
     "n2": [
-     3,
+     8,
      5,
      4,
-     9,
-     1,
-     7,
-     8
-    ],
-    "n3": [
+     2,
      7,
      3,
-     4,
-     6,
-     9,
+     6
+    ],
+    "n3": [
+     1,
+     3,
+     2,
+     5,
      8,
-     2
+     4,
+     9
     ],
     "n4": [
      7,
-     6,
-     9,
-     4,
      2,
-     5,
-     3
-    ],
-    "n5": [
      9,
      3,
+     6,
      1,
+     4
+    ],
+    "n5": [
+     1,
+     3,
+     8,
+     7,
+     9,
      2,
-     4,
-     5,
-     8
+     4
     ],
     "e1": [
+     1,
+     4,
      7,
      3,
      2,
-     4,
-     6,
      9,
-     1
+     5
     ],
     "e2": [
-     1,
-     4,
-     3,
-     2,
-     9,
      5,
-     6
+     2,
+     3,
+     1,
+     6,
+     0,
+     9
     ]
    },
    "2:6:7": {
     "n1": [
+     5,
+     8,
+     6,
      7,
+     4,
+     1,
+     9
+    ],
+    "n2": [
+     8,
+     5,
+     6,
+     4,
+     7,
+     3,
+     2
+    ],
+    "n3": [
      1,
      3,
+     2,
+     5,
      4,
-     6,
      9,
      8
     ],
-    "n2": [
-     3,
-     4,
-     5,
-     1,
-     2,
-     6,
-     9
-    ],
-    "n3": [
-     7,
-     9,
-     3,
-     4,
-     5,
-     8,
-     2
-    ],
     "n4": [
      7,
-     6,
-     4,
-     9,
-     5,
+     2,
      3,
-     1
+     9,
+     4,
+     8,
+     6
     ],
     "n5": [
-     9,
-     3,
-     2,
-     5,
      1,
-     6,
-     0
+     3,
+     9,
+     8,
+     0,
+     7,
+     5
     ],
     "e1": [
-     7,
-     4,
-     2,
-     3,
-     6,
-     9,
-     0
-    ],
-    "e2": [
      1,
-     2,
-     3,
      4,
-     6,
+     3,
+     7,
+     2,
      9,
      5
+    ],
+    "e2": [
+     5,
+     2,
+     4,
+     6,
+     0,
+     1,
+     8
     ]
    },
    "2:6:8": {
     "n1": [
-     7,
-     6,
-     3,
-     1,
-     4,
      5,
-     9
+     6,
+     1,
+     7,
+     8,
+     4,
+     2
     ],
     "n2": [
-     3,
-     2,
-     6,
+     8,
+     5,
      1,
      4,
-     5,
-     9
-    ],
-    "n3": [
-     7,
-     9,
-     4,
-     5,
-     0,
-     3,
-     8
-    ],
-    "n4": [
-     7,
      6,
-     2,
-     9,
-     4,
-     8,
+     7,
      0
     ],
-    "n5": [
-     9,
-     3,
-     2,
-     5,
-     0,
-     1,
-     7
-    ],
-    "e1": [
-     7,
-     3,
-     2,
-     4,
-     6,
-     9,
-     1
-    ],
-    "e2": [
-     1,
-     2,
-     6,
-     3,
-     9,
-     4,
-     8
-    ]
-   },
-   "2:6:9": {
-    "n1": [
-     7,
-     6,
-     3,
-     9,
-     1,
-     2,
-     5
-    ],
-    "n2": [
-     3,
-     2,
-     1,
-     4,
-     6,
-     5,
-     7
-    ],
     "n3": [
-     7,
-     4,
-     5,
-     8,
-     9,
      1,
+     2,
+     5,
+     9,
+     3,
+     4,
      6
     ],
     "n4": [
      7,
-     2,
-     6,
      9,
+     2,
      0,
-     8,
+     5,
+     1,
      4
     ],
     "n5": [
-     9,
+     1,
      3,
-     6,
+     8,
+     9,
      0,
-     2,
-     4,
-     1
+     5,
+     7
     ],
     "e1": [
+     1,
      7,
-     3,
-     9,
-     6,
-     2,
      4,
-     1
+     8,
+     9,
+     3,
+     0
     ],
     "e2": [
+     5,
+     4,
+     6,
+     0,
+     8,
+     2,
+     3
+    ]
+   },
+   "2:6:9": {
+    "n1": [
+     5,
+     8,
+     4,
+     7,
      1,
      6,
+     2
+    ],
+    "n2": [
+     8,
+     5,
+     0,
+     1,
+     4,
+     7,
+     6
+    ],
+    "n3": [
+     1,
+     2,
+     5,
+     7,
+     9,
+     8,
+     6
+    ],
+    "n4": [
+     7,
+     9,
+     1,
+     2,
+     5,
+     4,
+     6
+    ],
+    "n5": [
+     1,
+     3,
+     8,
      9,
      0,
+     5,
+     4
+    ],
+    "e1": [
+     1,
+     3,
      7,
+     4,
+     0,
      2,
-     5
+     8
+    ],
+    "e2": [
+     5,
+     6,
+     8,
+     2,
+     4,
+     0,
+     1
     ]
    },
    "2:6:10": {
     "n1": [
-     7,
-     6,
-     3,
-     9,
-     1,
      5,
-     0
+     4,
+     8,
+     1,
+     6,
+     7,
+     9
     ],
     "n2": [
-     3,
-     6,
-     1,
-     2,
      8,
-     9,
+     0,
+     4,
+     1,
+     7,
+     6,
      5
     ],
     "n3": [
+     0,
+     1,
      2,
-     3,
-     5,
-     7
+     5
     ],
     "n4": [
      7,
-     2,
      9,
+     1,
+     2,
      0,
-     4,
-     6,
-     5
+     5,
+     6
     ],
     "n5": [
-     0,
+     1,
      3,
-     4,
+     9,
+     7,
      5,
      6,
-     9
+     0
     ],
     "e1": [
-     7,
+     1,
      3,
-     2,
-     9,
-     4,
-     6,
-     1
+     7,
+     0,
+     4
     ],
     "e2": [
-     1,
-     6,
-     0,
-     9,
+     4,
+     5,
+     2,
      3,
-     7,
-     2
+     9,
+     1,
+     8
     ]
    },
    "2:6:11": {
     "n1": [
      4,
-     7,
-     1,
+     5,
      8,
-     9,
-     5
+     6,
+     7,
+     1
     ],
-    "n2": [],
+    "n2": [
+     4,
+     8,
+     0,
+     6,
+     2,
+     3,
+     1
+    ],
     "n3": [],
     "n4": [
+     2,
      7,
      9,
-     2,
-     5,
-     0,
+     1,
      6,
-     8
-    ],
-    "n5": [
-     0,
-     3,
      4,
-     5,
-     6,
-     9
+     5
     ],
+    "n5": [],
     "e1": [
-     2,
+     1,
      3,
      7,
-     9,
+     0,
      4
     ],
     "e2": [
      1,
-     6,
-     0,
-     9,
-     3,
-     7,
-     2
+     4,
+     5,
+     8
     ]
    },
    "2:6:12": {
     "n1": [
+     1,
      4,
      5,
-     7
+     6,
+     8
     ],
     "n2": [],
     "n3": [],
     "n4": [
-     7,
-     5,
-     9,
-     0,
-     6,
      2,
-     3
+     7,
+     9,
+     1,
+     6,
+     4,
+     5
     ],
     "n5": [],
-    "e1": [],
-    "e2": [
-     0,
+    "e1": [
      1,
      3,
-     6,
      7,
-     9
+     0,
+     4
+    ],
+    "e2": [
+     1,
+     4,
+     5,
+     8
     ]
    },
    "2:8:4": {
     "n1": [
-     7,
      5,
+     7,
      2,
-     4,
      3,
-     1,
-     8
+     4,
+     6,
+     1
     ],
     "n2": [
+     8,
+     3,
+     2,
+     4,
+     7,
+     5,
+     1
+    ],
+    "n3": [
+     1,
      3,
      2,
      4,
      5,
-     9,
-     1,
-     7
-    ],
-    "n3": [
      7,
-     3,
-     2,
-     5,
-     6,
-     1,
-     4
+     8
     ],
     "n4": [
      7,
-     5,
      2,
      3,
-     4,
-     6,
-     8
-    ],
-    "n5": [
-     9,
-     3,
-     2,
      1,
-     7,
+     6,
      4,
      5
     ],
-    "e1": [
-     7,
-     2,
-     3,
-     5,
-     4,
+    "n5": [
      1,
+     7,
+     3,
+     4,
+     2,
+     8,
+     9
+    ],
+    "e1": [
+     1,
+     3,
+     2,
+     4,
+     5,
+     7,
      9
     ],
     "e2": [
-     1,
+     5,
      2,
      3,
-     5,
-     7,
      4,
+     7,
+     1,
      6
     ]
    },
    "2:8:5": {
     "n1": [
-     7,
      5,
-     4,
      2,
-     8,
+     4,
+     7,
      3,
+     6,
      1
     ],
     "n2": [
-     3,
+     8,
      2,
+     3,
      4,
      5,
-     9,
-     8,
-     7
+     7,
+     1
     ],
     "n3": [
-     7,
-     3,
-     6,
-     5,
-     2,
      1,
-     4
+     3,
+     2,
+     5,
+     4,
+     7,
+     8
     ],
     "n4": [
      7,
-     5,
-     3,
      2,
+     3,
      4,
      6,
-     9
+     1,
+     5
     ],
     "n5": [
-     9,
-     3,
-     2,
+     1,
      7,
-     5,
+     3,
      4,
-     1
+     2,
+     8,
+     9
     ],
     "e1": [
-     7,
-     2,
-     3,
-     5,
-     9,
-     4,
-     1
-    ],
-    "e2": [
      1,
      3,
      2,
-     5,
-     8,
      4,
-     6
+     9,
+     5,
+     7
+    ],
+    "e2": [
+     5,
+     2,
+     3,
+     1,
+     4,
+     6,
+     7
     ]
    },
    "2:8:6": {
     "n1": [
-     7,
      5,
-     1,
-     2,
      4,
-     3,
-     8
+     7,
+     8,
+     6,
+     2,
+     3
     ],
     "n2": [
+     8,
      3,
      2,
      5,
      4,
-     1,
-     9,
-     7
+     7,
+     6
     ],
     "n3": [
-     7,
-     3,
-     6,
-     4,
-     5,
+     1,
      2,
-     1
+     3,
+     5,
+     4,
+     8,
+     7
     ],
     "n4": [
      7,
-     5,
-     3,
      2,
      4,
+     3,
      6,
-     9
-    ],
-    "n5": [
-     9,
-     3,
-     2,
-     4,
      1,
-     7,
      5
     ],
-    "e1": [
-     7,
+    "n5": [
+     1,
      3,
+     7,
+     4,
+     8,
+     2,
+     9
+    ],
+    "e1": [
+     1,
+     3,
+     4,
      2,
      5,
      9,
-     4,
-     6
+     7
     ],
     "e2": [
-     1,
-     3,
-     2,
-     4,
-     8,
      5,
+     2,
+     3,
+     6,
+     9,
+     1,
      7
     ]
    },
    "2:8:7": {
     "n1": [
-     7,
-     1,
      5,
+     8,
+     4,
+     7,
      2,
      6,
-     3,
-     4
+     1
     ],
     "n2": [
+     8,
+     5,
      3,
      2,
-     5,
      4,
-     1,
-     9,
-     7
+     7,
+     6
     ],
     "n3": [
-     7,
-     3,
-     9,
-     6,
-     2,
+     1,
      5,
-     4
+     2,
+     3,
+     4,
+     8,
+     7
     ],
     "n4": [
      7,
-     4,
-     5,
-     6,
-     3,
-     2,
-     9
-    ],
-    "n5": [
-     9,
-     3,
-     2,
-     5,
-     7,
-     6,
-     4
-    ],
-    "e1": [
-     7,
-     3,
      2,
      4,
-     5,
+     3,
+     6,
      9,
      1
     ],
-    "e2": [
+    "n5": [
      1,
      3,
-     2,
+     7,
+     9,
      4,
-     6,
+     2,
+     6
+    ],
+    "e1": [
+     1,
+     3,
+     4,
+     2,
      8,
+     7,
      5
+    ],
+    "e2": [
+     5,
+     2,
+     3,
+     6,
+     4,
+     0,
+     1
     ]
    },
    "2:8:8": {
     "n1": [
-     7,
-     1,
-     6,
-     3,
-     2,
      5,
-     9
+     4,
+     8,
+     6,
+     2,
+     7,
+     1
     ],
     "n2": [
-     3,
-     2,
-     4,
+     8,
      5,
-     7,
-     9,
-     1
+     3,
+     4,
+     2,
+     1,
+     7
     ],
     "n3": [
-     7,
-     9,
-     6,
-     3,
+     1,
+     2,
      5,
      4,
-     1
+     3,
+     7,
+     8
     ],
     "n4": [
      7,
-     4,
      2,
-     5,
-     6,
+     9,
+     4,
      3,
-     9
+     6,
+     1
     ],
     "n5": [
-     9,
-     3,
-     5,
-     2,
-     4,
-     7,
-     6
-    ],
-    "e1": [
-     7,
-     3,
-     5,
-     2,
-     4,
-     1,
-     6
-    ],
-    "e2": [
      1,
      3,
      8,
-     6,
+     7,
+     5,
+     2,
+     4
+    ],
+    "e1": [
+     1,
+     3,
      4,
      2,
-     5
+     7,
+     5,
+     8
+    ],
+    "e2": [
+     5,
+     2,
+     3,
+     6,
+     0,
+     4,
+     1
     ]
    },
    "2:8:9": {
     "n1": [
+     5,
+     8,
+     4,
      7,
      2,
      6,
-     3,
-     1,
-     5,
-     9
+     1
     ],
     "n2": [
-     3,
-     2,
-     4,
+     8,
      5,
-     9,
+     2,
+     0,
      1,
-     7
+     3,
+     4
     ],
     "n3": [
-     7,
-     3,
-     6,
-     4,
+     1,
+     2,
      5,
-     9,
-     2
+     7,
+     4,
+     8,
+     3
     ],
     "n4": [
      7,
-     4,
      2,
-     6,
-     3,
      9,
-     5
+     3,
+     4,
+     1,
+     6
     ],
     "n5": [
-     9,
+     1,
      3,
-     5,
+     8,
+     7,
      4,
-     6,
-     2,
-     7
+     5,
+     6
     ],
     "e1": [
-     7,
-     9,
+     1,
      3,
-     5,
      4,
      2,
-     1
+     0,
+     5,
+     7
     ],
     "e2": [
+     5,
+     7,
+     2,
      1,
      6,
-     3,
-     4,
-     9,
-     7,
-     0
+     0,
+     9
     ]
    },
    "2:8:10": {
     "n1": [
+     5,
+     4,
+     8,
      7,
-     6,
      2,
-     0,
-     3,
-     1,
-     5
+     6,
+     9
     ],
     "n2": [
-     3,
-     4,
-     2,
-     1,
+     8,
      5,
-     9,
-     8
+     2,
+     4,
+     3,
+     0,
+     7
     ],
     "n3": [
+     1,
+     5,
+     2,
+     8,
      7,
      3,
-     4,
-     6,
-     9,
-     5,
-     1
+     4
     ],
     "n4": [
      7,
-     4,
      2,
      3,
      9,
-     5,
+     1,
+     4,
      6
     ],
     "n5": [
-     9,
+     1,
+     7,
      3,
+     8,
+     4,
+     6,
+     9
+    ],
+    "e1": [
+     1,
+     3,
+     7,
      4,
      2,
-     7,
      0,
      5
     ],
-    "e1": [
-     7,
-     2,
-     1,
-     5,
-     3,
-     9,
-     4
-    ],
     "e2": [
-     1,
-     6,
-     3,
-     7,
+     5,
      4,
      2,
-     9
+     1,
+     3,
+     6,
+     7
     ]
    },
    "2:8:11": {
     "n1": [
-     7,
-     0,
      5,
+     4,
      6,
      8,
-     2,
-     3
+     7,
+     9,
+     2
     ],
     "n2": [
-     3,
-     2,
-     5,
-     4,
-     7,
      8,
-     1
+     4,
+     3,
+     5,
+     2,
+     1,
+     7
     ],
     "n3": [
-     7,
-     4,
-     3,
-     6,
-     9,
+     1,
      5,
-     8
+     2,
+     7,
+     6,
+     8,
+     0
     ],
     "n4": [
      7,
-     4,
      2,
      3,
+     1,
+     4,
      9,
-     6,
-     8
+     6
     ],
     "n5": [
+     1,
      3,
-     9,
-     5,
-     4,
+     8,
+     0,
      6,
      7,
      2
     ],
     "e1": [
+     1,
      7,
-     2,
-     3,
-     5,
-     9,
-     1,
-     6
-    ],
-    "e2": [
-     1,
-     6,
      3,
      4,
-     7,
+     5,
+     2,
+     0
+    ],
+    "e2": [
+     5,
+     4,
+     1,
+     3,
+     6,
      2,
      9
     ]
    },
    "2:8:12": {
     "n1": [
-     7,
-     4,
-     1,
-     2,
      5,
-     0,
-     8
+     6,
+     1,
+     4,
+     7,
+     8,
+     2
     ],
     "n2": [
-     2,
-     3,
+     8,
      5,
      7,
-     4,
-     1,
-     9
-    ],
-    "n3": [
-     7,
-     4,
      9,
      3,
-     6,
+     0,
+     1
+    ],
+    "n3": [
+     1,
      5,
-     2
+     7,
+     2,
+     6,
+     0,
+     8
     ],
     "n4": [
      7,
@@ -2939,2101 +2996,2124 @@
      3,
      4,
      9,
-     5,
-     1
+     1,
+     6
     ],
     "n5": [
-     2,
+     1,
+     0,
      3,
      7,
+     8,
      9,
-     5,
-     0,
-     4
+     5
     ],
     "e1": [
-     5,
-     7,
      1,
-     2,
-     6,
+     7,
      3,
-     4
+     5,
+     4,
+     8,
+     2
     ],
     "e2": [
+     5,
+     4,
      1,
-     6,
-     3,
-     7,
+     9,
      2,
-     8,
-     9
+     3,
+     0
     ]
    },
    "2:9:4": {
     "n1": [
-     7,
      5,
      3,
      2,
-     4,
+     7,
+     6,
      1,
-     8
+     4
     ],
     "n2": [
-     3,
+     8,
      2,
+     3,
      4,
      5,
-     8,
-     9,
-     7
+     7,
+     1
     ],
     "n3": [
-     7,
+     1,
      3,
      2,
-     1,
-     6,
      4,
-     5
+     7,
+     5,
+     6
     ],
     "n4": [
      7,
-     2,
-     4,
-     5,
-     3,
      1,
-     6
-    ],
-    "n5": [
-     9,
-     3,
-     1,
-     5,
      2,
-     7,
-     4
-    ],
-    "e1": [
-     7,
      3,
-     2,
      5,
-     4,
-     1,
+     6,
      9
     ],
-    "e2": [
+    "n5": [
      1,
+     7,
+     3,
      2,
+     8,
+     4,
+     6
+    ],
+    "e1": [
+     1,
+     3,
+     2,
+     4,
+     7,
+     9,
+     5
+    ],
+    "e2": [
+     5,
+     2,
+     1,
      3,
      4,
-     6,
-     7,
-     8
+     9,
+     7
     ]
    },
    "2:9:5": {
     "n1": [
-     7,
      5,
      3,
      2,
+     7,
      4,
-     8,
+     6,
      1
     ],
     "n2": [
-     3,
-     4,
-     2,
-     5,
      8,
+     2,
+     3,
+     5,
+     4,
+     7,
+     1
+    ],
+    "n3": [
+     1,
+     3,
+     2,
+     4,
+     5,
      7,
      9
     ],
-    "n3": [
-     7,
-     1,
-     3,
-     6,
-     2,
-     5,
-     4
-    ],
     "n4": [
      7,
-     5,
      2,
-     4,
-     9,
-     6,
-     3
-    ],
-    "n5": [
-     9,
-     3,
      1,
-     2,
-     7,
+     3,
+     6,
      5,
      4
     ],
-    "e1": [
+    "n5": [
+     1,
      7,
-     2,
      3,
-     5,
-     9,
      4,
-     8
+     2,
+     8,
+     5
+    ],
+    "e1": [
+     1,
+     3,
+     2,
+     4,
+     6,
+     7,
+     9
     ],
     "e2": [
-     1,
+     5,
      2,
+     1,
      3,
      4,
      6,
-     8,
-     5
+     9
     ]
    },
    "2:9:6": {
     "n1": [
-     7,
-     3,
-     4,
      5,
-     2,
-     1,
-     6
+     4,
+     8,
+     3,
+     7,
+     6,
+     2
     ],
     "n2": [
+     8,
+     5,
      3,
      4,
-     5,
-     8,
      2,
      7,
-     9
+     1
     ],
     "n3": [
-     7,
-     3,
      1,
+     3,
      2,
-     6,
      4,
+     7,
+     8,
      5
     ],
     "n4": [
      7,
      2,
-     5,
-     9,
-     4,
+     1,
      3,
+     4,
+     5,
      6
     ],
     "n5": [
-     9,
-     3,
-     2,
-     4,
      1,
+     3,
      7,
-     5
+     4,
+     8,
+     2,
+     9
     ],
     "e1": [
-     7,
-     2,
-     3,
-     8,
-     5,
-     9,
-     4
-    ],
-    "e2": [
      1,
-     2,
      3,
      4,
-     6,
-     8,
-     7
+     2,
+     7,
+     5,
+     6
+    ],
+    "e2": [
+     5,
+     3,
+     2,
+     1,
+     9,
+     4,
+     6
     ]
    },
    "2:9:7": {
     "n1": [
-     7,
-     3,
-     2,
-     4,
      5,
-     1,
-     6
+     3,
+     8,
+     6,
+     4,
+     2,
+     7
     ],
     "n2": [
+     8,
+     5,
      3,
      4,
-     5,
-     8,
-     2,
      7,
-     1
+     2,
+     6
     ],
     "n3": [
-     7,
+     1,
      3,
      2,
-     9,
      4,
-     1,
-     5
+     7,
+     9,
+     8
     ],
     "n4": [
      7,
-     4,
-     9,
-     5,
-     6,
-     2,
-     3
-    ],
-    "n5": [
-     9,
-     3,
      2,
      1,
-     5,
      4,
-     7
-    ],
-    "e1": [
-     7,
-     2,
      3,
+     6,
+     5
+    ],
+    "n5": [
+     1,
+     3,
+     7,
      4,
      5,
      8,
      9
     ],
-    "e2": [
+    "e1": [
      1,
-     2,
      3,
      4,
+     2,
+     5,
+     7,
+     9
+    ],
+    "e2": [
+     5,
+     1,
+     0,
+     3,
+     2,
      6,
-     8,
-     7
+     8
     ]
    },
    "2:9:8": {
     "n1": [
-     7,
+     5,
      3,
      4,
-     5,
-     1,
-     2,
-     6
-    ],
-    "n2": [
-     3,
-     4,
-     5,
-     2,
      6,
-     1,
-     8
-    ],
-    "n3": [
-     7,
-     3,
-     9,
-     5,
-     6,
+     8,
      2,
      1
+    ],
+    "n2": [
+     8,
+     5,
+     3,
+     1,
+     4,
+     7,
+     2
+    ],
+    "n3": [
+     1,
+     3,
+     2,
+     7,
+     6,
+     9,
+     5
     ],
     "n4": [
      7,
-     4,
-     9,
      2,
      6,
-     5,
-     8
-    ],
-    "n5": [
-     9,
      3,
-     2,
      4,
-     7,
-     5,
+     9,
      1
     ],
-    "e1": [
-     7,
-     4,
+    "n5": [
+     1,
      3,
-     2,
-     9,
+     7,
+     8,
      5,
-     8
+     4,
+     9
+    ],
+    "e1": [
+     1,
+     3,
+     4,
+     5,
+     2,
+     7,
+     9
     ],
     "e2": [
+     5,
      1,
+     3,
+     0,
      2,
      6,
-     3,
-     8,
-     4,
-     7
+     8
     ]
    },
    "2:9:9": {
     "n1": [
-     7,
-     3,
-     1,
      5,
-     2,
-     6,
-     9
-    ],
-    "n2": [
-     3,
      4,
-     5,
+     3,
+     6,
      8,
      2,
-     7,
      1
     ],
-    "n3": [
-     7,
+    "n2": [
+     8,
+     5,
      3,
      1,
+     4,
+     6,
+     7
+    ],
+    "n3": [
+     1,
+     2,
+     3,
+     7,
      5,
      6,
-     9,
      4
     ],
     "n4": [
      7,
-     9,
      2,
-     6,
      4,
-     5,
-     0
+     6,
+     3,
+     1,
+     9
     ],
     "n5": [
-     9,
-     5,
-     7,
-     4,
-     2,
      1,
-     6
+     7,
+     3,
+     8,
+     4,
+     9,
+     5
     ],
     "e1": [
-     7,
+     1,
      3,
-     2,
      4,
-     9,
+     2,
+     7,
      5,
-     8
+     6
     ],
     "e2": [
-     1,
-     6,
-     2,
-     3,
      5,
+     8,
+     1,
+     0,
+     9,
      4,
-     8
+     6
     ]
    },
    "2:9:10": {
     "n1": [
-     7,
-     1,
-     3,
-     9,
-     6,
      5,
-     2
+     6,
+     3,
+     4,
+     2,
+     9,
+     1
     ],
     "n2": [
+     8,
+     5,
      3,
      4,
      1,
-     9,
-     8,
-     6,
-     5
+     7,
+     6
     ],
     "n3": [
-     7,
-     3,
-     5,
-     6,
-     9,
      1,
-     4
+     3,
+     2,
+     7,
+     5,
+     4,
+     8
     ],
     "n4": [
      7,
-     9,
      4,
-     2,
-     6,
-     8,
-     0
-    ],
-    "n5": [
-     9,
-     2,
-     5,
      1,
-     0,
-     4,
+     2,
+     9,
+     3,
      6
     ],
-    "e1": [
-     7,
-     2,
-     4,
+    "n5": [
+     1,
      3,
-     9,
+     7,
      8,
+     4,
+     9,
+     0
+    ],
+    "e1": [
+     1,
+     3,
+     7,
+     4,
+     5,
+     2,
      6
     ],
     "e2": [
-     1,
-     2,
-     6,
-     4,
      5,
-     3,
-     7
+     4,
+     1,
+     8,
+     6,
+     2,
+     3
     ]
    },
    "2:9:11": {
     "n1": [
-     7,
-     1,
-     9,
-     3,
      5,
+     6,
+     3,
      4,
-     8
+     1,
+     0,
+     2
     ],
     "n2": [
+     8,
+     1,
      3,
-     7,
-     9,
-     6,
-     4,
      5,
-     8
+     4,
+     6,
+     7
     ],
     "n3": [
+     1,
      7,
      3,
-     5,
-     6,
      9,
-     1,
+     4,
+     0,
      2
     ],
     "n4": [
      7,
-     9,
      4,
-     2,
-     8,
+     1,
      6,
-     0
+     2,
+     9,
+     3
     ],
     "n5": [
      1,
-     2,
-     9,
-     4,
-     5,
-     6,
-     7
-    ],
-    "e1": [
+     3,
      7,
-     2,
      9,
      0,
-     4,
-     3,
-     8
+     8,
+     4
     ],
-    "e2": [
+    "e1": [
      1,
-     2,
-     6,
+     3,
+     7,
      4,
      5,
+     2,
+     6
+    ],
+    "e2": [
+     5,
+     4,
+     8,
      3,
-     7
+     1,
+     2,
+     9
     ]
    },
    "2:9:12": {
     "n1": [
-     7,
-     1,
-     3,
-     4,
-     9,
-     6,
-     5
-    ],
-    "n2": [
-     3,
-     7,
-     2,
-     6,
-     4,
      5,
+     1,
+     6,
+     0,
+     3,
+     4,
      9
     ],
-    "n3": [
+    "n2": [
+     8,
+     1,
+     3,
+     5,
      7,
+     9,
+     0
+    ],
+    "n3": [
+     1,
+     3,
+     7,
+     4,
      6,
      9,
-     1,
-     2,
-     5,
-     3
+     0
     ],
     "n4": [
      7,
-     9,
      4,
+     1,
+     6,
+     9,
      2,
-     5,
-     0,
-     3
+     8
     ],
     "n5": [
      1,
-     2,
-     5,
-     6,
+     3,
      7,
-     9
-    ],
-    "e1": [
-     7,
-     9,
-     2,
-     0,
      4,
-     1,
+     0,
+     9,
      8
     ],
-    "e2": [
+    "e1": [
      1,
-     2,
-     6,
-     9,
-     0,
+     3,
+     5,
      7,
-     5
+     4,
+     9,
+     2
+    ],
+    "e2": [
+     4,
+     5,
+     2,
+     1,
+     8,
+     3,
+     6
     ]
    },
    "2:10:4": {
     "n1": [
-     7,
-     1,
-     2,
      5,
+     1,
      3,
+     7,
+     2,
      4,
-     8
+     6
     ],
     "n2": [
-     3,
+     8,
      1,
-     4,
+     3,
      2,
+     4,
      5,
-     9,
-     8
+     7
     ],
     "n3": [
-     7,
      1,
      3,
-     5,
      4,
      2,
+     5,
+     7,
      9
     ],
     "n4": [
      7,
-     5,
-     4,
      1,
-     2,
      3,
-     8
+     5,
+     2,
+     4,
+     6
     ],
     "n5": [
-     9,
      1,
      3,
      7,
-     4,
-     5,
-     2
+     8,
+     2,
+     6,
+     4
     ],
     "e1": [
-     7,
      1,
-     2,
      3,
-     5,
+     2,
      4,
+     5,
+     7,
      8
     ],
     "e2": [
+     5,
      1,
+     4,
      2,
      3,
-     4,
-     5,
-     8,
-     7
+     7,
+     9
     ]
    },
    "2:10:5": {
     "n1": [
-     7,
-     2,
-     1,
      5,
+     2,
      3,
+     1,
+     7,
      4,
-     8
+     6
     ],
     "n2": [
-     3,
-     1,
-     5,
-     4,
-     2,
      8,
-     9
+     1,
+     2,
+     4,
+     5,
+     3,
+     7
     ],
     "n3": [
-     7,
      1,
-     5,
      3,
      2,
      4,
-     9
+     5,
+     9,
+     8
     ],
     "n4": [
      7,
-     5,
      1,
+     3,
      2,
      4,
-     6,
-     3
+     5,
+     6
     ],
     "n5": [
-     9,
-     3,
      1,
+     3,
      7,
+     8,
      2,
      4,
-     5
+     6
     ],
     "e1": [
-     7,
      1,
-     2,
      3,
+     2,
      5,
      4,
+     7,
      8
     ],
     "e2": [
+     5,
      1,
      2,
-     4,
      3,
-     5,
-     8,
-     6
+     4,
+     7,
+     9
     ]
    },
    "2:10:6": {
     "n1": [
+     5,
+     3,
      7,
      2,
-     1,
      4,
-     3,
-     5,
-     8
+     1,
+     6
     ],
     "n2": [
-     3,
+     8,
      1,
+     4,
      2,
      5,
-     4,
-     8,
+     3,
      7
     ],
     "n3": [
-     7,
-     1,
-     9,
-     3,
-     2,
-     5,
-     4
-    ],
-    "n4": [
-     7,
-     5,
-     4,
-     1,
-     2,
-     9,
-     3
-    ],
-    "n5": [
-     9,
-     1,
-     3,
-     2,
-     7,
-     4,
-     5
-    ],
-    "e1": [
-     7,
-     1,
-     3,
-     2,
-     4,
-     5,
-     8
-    ],
-    "e2": [
      1,
      3,
      2,
      4,
      8,
      5,
-     7
+     9
+    ],
+    "n4": [
+     7,
+     2,
+     1,
+     4,
+     3,
+     9,
+     6
+    ],
+    "n5": [
+     1,
+     3,
+     7,
+     8,
+     4,
+     5,
+     2
+    ],
+    "e1": [
+     1,
+     3,
+     2,
+     7,
+     5,
+     4,
+     8
+    ],
+    "e2": [
+     5,
+     1,
+     3,
+     2,
+     9,
+     7,
+     0
     ]
    },
    "2:10:7": {
     "n1": [
-     7,
-     1,
+     5,
      2,
+     7,
      3,
      4,
-     5,
-     8
+     1,
+     6
     ],
     "n2": [
-     3,
+     8,
      1,
      5,
-     2,
      4,
-     9,
-     8
+     2,
+     3,
+     7
     ],
     "n3": [
-     7,
-     9,
-     2,
      1,
      3,
-     5,
-     4
-    ],
-    "n4": [
-     7,
      8,
      4,
-     5,
-     1,
      2,
-     3
-    ],
-    "n5": [
-     9,
-     1,
-     3,
-     5,
-     2,
-     7,
-     4
-    ],
-    "e1": [
-     7,
-     3,
-     2,
-     4,
-     1,
      5,
      9
     ],
-    "e2": [
+    "n4": [
+     7,
+     2,
+     1,
+     4,
+     3,
+     6,
+     9
+    ],
+    "n5": [
      1,
      3,
-     2,
      4,
+     7,
      8,
      5,
      6
+    ],
+    "e1": [
+     1,
+     3,
+     2,
+     7,
+     5,
+     4,
+     8
+    ],
+    "e2": [
+     5,
+     1,
+     3,
+     7,
+     8,
+     9,
+     0
     ]
    },
    "2:10:8": {
     "n1": [
-     7,
-     1,
+     5,
      2,
      3,
-     5,
      4,
-     9
+     7,
+     6,
+     1
     ],
     "n2": [
-     3,
+     8,
      1,
      5,
-     2,
+     3,
      4,
-     7,
-     9
+     2,
+     7
     ],
     "n3": [
-     7,
-     9,
+     1,
+     8,
      3,
-     5,
-     4,
      2,
-     1
+     4,
+     5,
+     9
     ],
     "n4": [
      7,
      2,
-     4,
-     8,
-     1,
-     5,
-     3
-    ],
-    "n5": [
-     9,
-     1,
      3,
-     5,
-     2,
-     7,
+     1,
+     9,
+     6,
      4
     ],
-    "e1": [
-     7,
-     3,
-     2,
+    "n5": [
      1,
-     4,
+     3,
+     8,
      5,
-     9
+     4,
+     7,
+     6
+    ],
+    "e1": [
+     1,
+     2,
+     3,
+     5,
+     7,
+     4,
+     8
     ],
     "e2": [
-     1,
-     4,
      5,
-     2,
+     1,
+     8,
      3,
-     6,
-     8
+     7,
+     9,
+     0
     ]
    },
    "2:10:9": {
     "n1": [
-     7,
-     2,
-     1,
-     3,
      5,
+     3,
+     2,
      4,
-     9
+     6,
+     7,
+     1
     ],
     "n2": [
-     3,
-     5,
+     8,
      1,
-     4,
+     5,
+     3,
      2,
-     7,
-     9
+     4,
+     7
     ],
     "n3": [
-     7,
-     3,
-     9,
-     5,
+     1,
+     8,
      4,
+     5,
      2,
-     1
+     3,
+     7
     ],
     "n4": [
      7,
-     2,
      1,
-     4,
-     8,
+     2,
      3,
-     9
+     4,
+     9,
+     6
     ],
     "n5": [
+     1,
+     3,
+     4,
+     8,
      9,
      5,
-     1,
-     3,
-     7,
-     0,
-     2
+     6
     ],
     "e1": [
-     7,
-     2,
      1,
      3,
-     5,
+     2,
      4,
-     9
+     5,
+     7,
+     8
     ],
     "e2": [
+     5,
      1,
-     6,
      8,
      3,
-     2,
-     4,
-     5
+     7,
+     9,
+     0
     ]
    },
    "2:10:10": {
     "n1": [
-     7,
-     2,
-     1,
      5,
+     2,
      3,
+     1,
      4,
-     9
+     8,
+     7
     ],
     "n2": [
-     3,
-     5,
+     8,
      1,
-     4,
+     5,
      2,
-     7,
-     9
+     3,
+     4,
+     7
     ],
     "n3": [
-     7,
-     3,
-     6,
-     9,
-     4,
      1,
-     5
+     7,
+     2,
+     3,
+     5,
+     4,
+     8
     ],
     "n4": [
      7,
-     4,
-     8,
-     2,
      1,
+     2,
+     4,
+     3,
      9,
-     5
+     6
     ],
     "n5": [
-     9,
      1,
      3,
-     5,
-     0,
+     9,
      4,
-     2
+     8,
+     0,
+     7
     ],
     "e1": [
-     7,
-     2,
      1,
      3,
+     2,
      4,
-     9,
-     5
+     5,
+     7,
+     8
     ],
     "e2": [
+     5,
      1,
      8,
-     9,
+     0,
      3,
-     6,
      4,
-     5
+     9
     ]
    },
    "2:10:11": {
     "n1": [
-     7,
+     5,
      2,
      1,
-     5,
-     4,
+     3,
      6,
-     9
+     4,
+     8
     ],
     "n2": [
-     3,
-     5,
-     4,
-     7,
      8,
      1,
-     9
+     5,
+     7,
+     4,
+     2,
+     3
     ],
     "n3": [
+     1,
+     2,
      7,
-     3,
-     6,
-     9,
-     4,
      5,
-     1
+     3,
+     0,
+     6
     ],
     "n4": [
      7,
+     2,
      4,
      1,
-     2,
-     8,
      9,
-     5
+     3,
+     6
     ],
     "n5": [
-     9,
      1,
-     5,
-     0,
      3,
+     9,
      2,
-     4
+     4,
+     5,
+     6
     ],
     "e1": [
-     7,
      1,
-     2,
      3,
+     2,
      4,
-     9,
-     5
+     5,
+     7,
+     8
     ],
     "e2": [
+     5,
      1,
-     3,
-     6,
-     8,
      9,
-     2,
-     4
+     0,
+     3,
+     4,
+     7
     ]
    },
    "2:10:12": {
     "n1": [
-     7,
+     5,
      1,
      2,
+     3,
      4,
-     5,
      6,
-     9
+     8
     ],
     "n2": [
-     3,
+     8,
      1,
      5,
      7,
-     4,
-     9,
-     2
+     2,
+     3,
+     4
     ],
     "n3": [
+     1,
+     2,
      7,
      5,
-     6,
-     1,
      3,
-     4,
-     9
+     0,
+     6
     ],
     "n4": [
      7,
-     4,
-     8,
      2,
+     4,
      1,
      9,
-     5
+     3,
+     6
     ],
     "n5": [
      1,
+     3,
      5,
      9,
-     0,
      2,
-     3,
-     8
+     4,
+     6
     ],
     "e1": [
-     7,
-     2,
-     6,
      1,
-     5,
+     3,
+     2,
      4,
-     3
+     5,
+     7,
+     8
     ],
     "e2": [
+     5,
      1,
-     8,
      9,
-     6,
      0,
-     2,
-     4
+     3,
+     4,
+     7
     ]
    },
    "2:12:4": {
     "n1": [
-     7,
-     2,
-     3,
      5,
+     3,
+     2,
+     7,
      4,
      1,
-     8
+     6
     ],
     "n2": [
+     8,
      3,
      2,
      4,
+     7,
      5,
-     8,
-     1,
-     9
+     1
     ],
     "n3": [
-     7,
-     3,
-     2,
      1,
+     2,
+     3,
      4,
      5,
+     7,
      6
     ],
     "n4": [
      7,
      2,
-     5,
-     4,
-     3,
      1,
-     6
+     3,
+     5,
+     6,
+     4
     ],
     "n5": [
-     9,
-     3,
-     2,
      1,
-     5,
-     4,
-     7
-    ],
-    "e1": [
+     3,
      7,
      2,
-     3,
-     5,
      4,
+     8,
+     6
+    ],
+    "e1": [
      1,
+     3,
+     2,
+     4,
+     7,
+     5,
      9
     ],
     "e2": [
-     1,
+     5,
      2,
      3,
      4,
-     5,
-     6,
-     7
+     1,
+     7,
+     9
     ]
    },
    "2:12:5": {
     "n1": [
-     7,
      5,
-     2,
-     4,
      3,
-     8,
+     2,
+     7,
+     4,
+     6,
      1
     ],
     "n2": [
-     3,
+     8,
      2,
+     3,
      4,
      5,
-     8,
      7,
      1
     ],
     "n3": [
-     7,
+     1,
      3,
      2,
+     4,
      5,
-     6,
-     1,
-     4
+     7,
+     6
     ],
     "n4": [
      7,
-     5,
      2,
-     4,
+     1,
      3,
-     9,
-     6
+     4,
+     6,
+     5
     ],
     "n5": [
-     9,
-     3,
-     2,
      1,
-     5,
+     3,
      7,
-     4
+     2,
+     4,
+     8,
+     9
     ],
     "e1": [
-     7,
-     2,
-     3,
-     5,
-     4,
      1,
+     3,
+     2,
+     4,
+     7,
+     5,
      9
     ],
     "e2": [
-     1,
+     5,
      2,
      3,
-     6,
-     5,
+     1,
      4,
-     8
+     7,
+     6
     ]
    },
    "2:12:6": {
     "n1": [
-     7,
      5,
-     2,
-     4,
      3,
-     1,
+     2,
+     7,
+     4,
+     8,
      6
     ],
     "n2": [
+     8,
      3,
+     5,
      4,
      2,
-     5,
-     8,
-     9,
+     7,
      1
     ],
     "n3": [
-     7,
-     3,
-     6,
-     2,
      1,
+     2,
+     3,
+     4,
      5,
-     4
+     7,
+     8
     ],
     "n4": [
      7,
      2,
-     5,
+     1,
      4,
-     3,
-     9,
-     6
+     5,
+     6,
+     3
     ],
     "n5": [
-     9,
-     3,
-     2,
-     4,
-     5,
-     7,
-     1
-    ],
-    "e1": [
-     7,
-     2,
-     3,
-     5,
-     4,
      1,
+     7,
+     3,
+     4,
+     2,
+     8,
      9
     ],
-    "e2": [
+    "e1": [
      1,
+     3,
+     2,
+     4,
+     7,
+     5,
+     6
+    ],
+    "e2": [
+     5,
      2,
      3,
-     6,
+     1,
+     9,
      4,
-     5,
      7
     ]
    },
    "2:12:7": {
     "n1": [
+     5,
+     3,
+     2,
      7,
-     2,
-     5,
-     1,
-     4,
-     3,
-     6
-    ],
-    "n2": [
-     3,
-     4,
-     5,
-     2,
      8,
-     9,
+     4,
      1
     ],
+    "n2": [
+     8,
+     3,
+     5,
+     4,
+     2,
+     7,
+     6
+    ],
     "n3": [
-     7,
-     3,
-     4,
-     1,
-     5,
-     2,
-     6
-    ],
-    "n4": [
-     7,
-     4,
-     5,
-     2,
-     9,
-     3,
-     6
-    ],
-    "n5": [
-     9,
-     3,
-     5,
-     2,
-     7,
-     4,
-     8
-    ],
-    "e1": [
-     7,
-     3,
-     2,
-     4,
-     5,
-     1,
-     9
-    ],
-    "e2": [
      1,
      2,
      3,
-     6,
+     7,
      4,
      8,
      5
+    ],
+    "n4": [
+     7,
+     2,
+     1,
+     4,
+     6,
+     3,
+     5
+    ],
+    "n5": [
+     1,
+     3,
+     7,
+     4,
+     8,
+     2,
+     5
+    ],
+    "e1": [
+     1,
+     3,
+     2,
+     4,
+     5,
+     7,
+     6
+    ],
+    "e2": [
+     5,
+     2,
+     3,
+     1,
+     7,
+     4,
+     9
     ]
    },
    "2:12:8": {
     "n1": [
-     7,
+     5,
      3,
      2,
-     5,
-     1,
+     8,
      4,
+     7,
      6
     ],
     "n2": [
+     8,
      3,
      5,
      4,
      2,
-     9,
      1,
      7
     ],
     "n3": [
-     7,
+     1,
      3,
-     4,
+     2,
+     7,
+     8,
      5,
+     4
+    ],
+    "n4": [
+     7,
+     2,
+     4,
+     3,
      6,
      1,
      9
     ],
-    "n4": [
-     7,
-     4,
-     2,
-     5,
-     9,
-     3,
-     6
-    ],
     "n5": [
-     9,
+     1,
      3,
-     5,
      7,
-     2,
+     5,
+     8,
      4,
-     1
+     2
     ],
     "e1": [
-     7,
+     1,
      3,
      2,
      4,
      5,
-     9,
-     1
+     7,
+     6
     ],
     "e2": [
-     1,
+     5,
      2,
-     6,
      3,
+     1,
+     7,
      4,
-     8,
-     5
+     9
     ]
    },
    "2:12:9": {
     "n1": [
-     7,
-     2,
-     3,
-     1,
      5,
+     3,
+     2,
      4,
+     7,
+     8,
      6
     ],
     "n2": [
-     3,
+     8,
      5,
+     3,
      4,
      2,
-     9,
-     1,
-     8
+     7,
+     1
     ],
     "n3": [
-     7,
-     3,
-     4,
-     5,
-     6,
+     1,
      2,
-     1
+     3,
+     5,
+     7,
+     4,
+     6
     ],
     "n4": [
      7,
      2,
-     4,
-     9,
-     5,
+     1,
      3,
-     6
+     4,
+     6,
+     9
     ],
     "n5": [
-     9,
-     5,
+     1,
      3,
-     2,
      7,
+     8,
      4,
-     1
+     5,
+     9
     ],
     "e1": [
-     7,
+     1,
+     4,
      3,
      2,
      5,
-     9,
-     4,
-     1
+     7,
+     6
     ],
     "e2": [
+     5,
      1,
      2,
+     8,
      3,
-     6,
-     4,
-     5,
-     8
+     7,
+     0
     ]
    },
    "2:12:10": {
     "n1": [
-     7,
-     1,
-     2,
-     3,
-     6,
      5,
-     4
+     2,
+     7,
+     3,
+     4,
+     8,
+     6
     ],
     "n2": [
-     3,
+     8,
      5,
-     2,
+     3,
      4,
-     1,
-     9,
-     7
+     2,
+     7,
+     1
     ],
     "n3": [
-     7,
+     1,
+     2,
      3,
      5,
+     8,
      4,
-     9,
-     1,
-     6
+     7
     ],
     "n4": [
      7,
-     4,
+     1,
      2,
+     4,
      3,
-     9,
-     5,
-     6
+     6,
+     9
     ],
     "n5": [
-     9,
-     2,
+     1,
      3,
-     5,
      7,
+     8,
+     9,
      4,
-     1
+     5
     ],
     "e1": [
-     7,
+     1,
+     4,
      3,
      2,
-     4,
-     9,
      5,
+     7,
      6
     ],
     "e2": [
+     5,
+     3,
      1,
      2,
-     3,
-     6,
-     5,
+     4,
      8,
-     4
+     9
     ]
    },
    "2:12:11": {
     "n1": [
-     7,
-     1,
-     4,
+     5,
      3,
-     6,
      2,
-     5
+     7,
+     4,
+     6,
+     8
     ],
     "n2": [
-     3,
+     8,
      5,
-     2,
-     7,
-     9,
+     3,
      4,
-     1
+     2,
+     1,
+     7
     ],
     "n3": [
-     7,
-     3,
-     5,
-     4,
      1,
-     9,
-     6
+     3,
+     7,
+     4,
+     5,
+     8,
+     2
     ],
     "n4": [
      7,
-     2,
-     4,
-     3,
-     9,
-     5,
-     8
-    ],
-    "n5": [
-     9,
-     2,
-     3,
-     5,
-     7,
-     4,
-     1
-    ],
-    "e1": [
-     7,
-     2,
-     3,
-     5,
-     9,
-     4,
-     6
-    ],
-    "e2": [
      1,
      2,
+     4,
      3,
      6,
+     9
+    ],
+    "n5": [
+     1,
+     3,
+     7,
+     9,
      5,
      8,
      4
+    ],
+    "e1": [
+     1,
+     3,
+     4,
+     5,
+     2,
+     7,
+     6
+    ],
+    "e2": [
+     5,
+     2,
+     4,
+     3,
+     1,
+     8,
+     7
     ]
    },
    "2:12:12": {
     "n1": [
+     5,
      7,
-     1,
      4,
-     6,
      2,
      3,
-     5
+     1,
+     6
     ],
     "n2": [
+     8,
+     5,
+     4,
      3,
      2,
      7,
-     5,
-     9,
-     1,
-     4
+     1
     ],
     "n3": [
+     1,
      7,
      3,
-     5,
      2,
-     9,
-     6,
+     5,
+     8,
      4
     ],
     "n4": [
      7,
-     2,
-     3,
      4,
-     9,
-     5,
-     8
+     2,
+     1,
+     3,
+     6,
+     9
     ],
     "n5": [
-     9,
-     2,
+     1,
      3,
      7,
-     4,
      5,
-     1
+     8,
+     9,
+     4
     ],
     "e1": [
-     7,
-     2,
-     5,
      1,
-     9,
-     4,
-     3
-    ],
-    "e2": [
-     1,
-     2,
-     6,
      5,
      3,
+     4,
+     2,
+     7,
+     9
+    ],
+    "e2": [
+     5,
+     2,
+     4,
+     1,
+     3,
      8,
-     4
+     7
     ]
    },
    "3:2:4": {
-    "n1": [
-     1,
-     3
-    ],
+    "n1": [],
     "n2": [],
-    "n3": [],
+    "n3": [
+     7
+    ],
     "n4": [],
     "n5": [],
-    "e1": [
+    "e1": [],
+    "e2": [
      1,
-     5
-    ],
-    "e2": []
+     9
+    ]
    },
    "3:3:4": {
     "n1": [
-     3,
-     6,
      7,
+     2,
+     4,
+     3,
      5,
-     0,
-     1,
-     9
+     8
     ],
     "n2": [
      3,
      9,
-     2,
      1,
-     6,
+     2,
      7,
-     4
-    ],
-    "n3": [],
-    "n4": [
-     9,
      4,
-     5,
-     7,
-     0,
-     2,
-     3
+     5
     ],
-    "n5": [
+    "n3": [
+     7,
+     6,
      8,
-     5,
-     6,
-     0,
-     1
+     0
     ],
-    "e1": [
-     5,
-     1,
-     6,
+    "n4": [
      7,
-     0,
+     6,
+     4,
      9
     ],
+    "n5": [
+     9,
+     1,
+     7,
+     0,
+     3
+    ],
+    "e1": [
+     7,
+     1,
+     3,
+     2,
+     6
+    ],
     "e2": [
-     8,
      1,
      6,
+     9,
+     8,
+     0,
+     7,
      4
     ]
    },
    "3:3:5": {
     "n1": [
-     0,
-     3
+     2,
+     4,
+     7
     ],
-    "n2": [],
+    "n2": [
+     3,
+     1,
+     2,
+     7
+    ],
     "n3": [],
     "n4": [
-     7,
-     9
+     6,
+     7
     ],
     "n5": [
-     5,
-     6,
-     8
+     1,
+     7,
+     9
     ],
     "e1": [],
     "e2": []
    },
    "3:4:4": {
     "n1": [
+     7,
+     5,
+     4,
+     8,
      3,
      1,
-     7,
-     6,
-     5,
-     2,
-     4
+     2
     ],
     "n2": [
      3,
-     2,
-     1,
-     7,
-     5,
+     9,
      4,
-     9
-    ],
-    "n3": [
      8,
+     5,
      6,
-     2,
-     1,
-     3,
-     0,
-     7
-    ],
-    "n4": [
-     9,
-     4,
-     7,
-     3,
-     5,
-     2,
-     8
-    ],
-    "n5": [
-     8,
-     5,
-     4,
-     0,
-     3,
-     2,
-     7
-    ],
-    "e1": [
-     5,
-     1,
-     0,
-     9,
-     7,
-     4,
      2
     ],
-    "e2": [
+    "n3": [
+     7,
+     2,
+     6,
      8,
+     9,
+     3,
+     4
+    ],
+    "n4": [
+     7,
+     9,
+     3,
      6,
      4,
-     5,
-     1,
+     2,
+     1
+    ],
+    "n5": [
+     9,
      3,
-     9
+     7,
+     2,
+     4,
+     1,
+     6
+    ],
+    "e1": [
+     7,
+     3,
+     1,
+     0,
+     5,
+     4,
+     8
+    ],
+    "e2": [
+     1,
+     6,
+     9,
+     3,
+     0,
+     8,
+     4
     ]
    },
    "3:4:5": {
     "n1": [
-     3,
      7,
-     0,
-     1,
      9,
      2,
-     6
+     4,
+     5,
+     8,
+     3
     ],
     "n2": [
      3,
-     1,
      2,
-     5,
-     9,
      4,
+     8,
+     6,
+     1,
      7
     ],
     "n3": [
-     8,
-     2,
-     3,
-     9,
-     6,
-     1,
-     5
-    ],
-    "n4": [
-     9,
      7,
-     4,
-     8,
+     2,
+     5,
      3,
      0,
-     1
-    ],
-    "n5": [
-     8,
-     6,
-     3,
-     5,
-     0,
-     2,
-     7
-    ],
-    "e1": [
-     5,
-     0,
-     4,
-     1,
-     2,
      8,
      9
     ],
+    "n4": [
+     7,
+     4,
+     9,
+     3,
+     2,
+     6,
+     0
+    ],
+    "n5": [
+     9,
+     1,
+     2,
+     5,
+     3,
+     4,
+     7
+    ],
+    "e1": [
+     7,
+     0,
+     3,
+     6,
+     2,
+     4,
+     5
+    ],
     "e2": [
-     8,
+     1,
+     6,
+     4,
+     3,
      5,
      9,
-     4,
-     1,
-     3,
-     7
+     8
     ]
    },
    "3:4:6": {
     "n1": [
-     3,
-     1,
      7,
-     9,
-     0,
-     2,
-     4
-    ],
-    "n2": [
-     3,
      1,
-     2,
-     5,
-     9,
-     7
-    ],
-    "n3": [
-     3,
-     7,
+     6,
      8,
-     9
-    ],
-    "n4": [
-     9,
-     4,
-     7,
-     2,
-     5,
      0,
      3
     ],
-    "n5": [],
-    "e1": [
-     5,
-     8,
-     0,
-     4,
+    "n2": [
+     3,
+     6,
      2,
      9,
-     1
+     8
     ],
-    "e2": [
-     8,
+    "n3": [
+     7,
+     2,
+     3,
+     0,
+     9,
+     4,
+     8
+    ],
+    "n4": [
+     7,
      9,
      1,
      5,
+     0
+    ],
+    "n5": [
      3,
+     9,
+     2,
+     4,
+     1,
+     5
+    ],
+    "e1": [
      0,
-     4
+     7,
+     4,
+     3,
+     6,
+     2
+    ],
+    "e2": [
+     1,
+     4,
+     6,
+     9,
+     7
     ]
    },
    "3:4:7": {
-    "n1": [
-     0,
-     2,
-     3,
-     4
-    ],
+    "n1": [],
     "n2": [
      3,
-     5,
-     9,
-     1,
-     2
+     6,
+     8
     ],
     "n3": [
-     3,
      7,
-     8,
-     9
+     0,
+     9,
+     2,
+     5
     ],
-    "n4": [
+    "n4": [],
+    "n5": [],
+    "e1": [
      0,
      4,
-     5,
+     7,
+     2
+    ],
+    "e2": [
+     1,
+     4,
+     6,
+     9,
+     7
+    ]
+   },
+   "3:4:8": {
+    "n1": [],
+    "n2": [
+     3,
+     6,
+     8
+    ],
+    "n3": [
+     0,
+     7,
      9
     ],
+    "n4": [],
     "n5": [],
     "e1": [],
     "e2": []
    },
-   "3:4:8": {
-    "n1": [
-     0,
-     2,
-     3,
-     4
-    ],
+   "3:4:9": {
+    "n1": [],
     "n2": [
-     2,
      3,
-     5,
-     9
+     6,
+     8
     ],
     "n3": [],
     "n4": [],
@@ -5043,235 +5123,239 @@
    },
    "3:5:4": {
     "n1": [
-     3,
-     1,
-     6,
      7,
-     0,
+     4,
+     8,
+     1,
      2,
-     8
+     5,
+     3
     ],
     "n2": [
      3,
-     8,
-     2,
-     1,
-     6,
-     7,
-     9
-    ],
-    "n3": [
-     8,
-     2,
-     9,
-     3,
-     7,
-     0,
-     5
-    ],
-    "n4": [
-     9,
      4,
-     3,
-     2,
-     7,
      8,
+     7,
+     9,
+     5,
      0
     ],
-    "n5": [
-     8,
-     0,
-     1,
-     4,
-     2,
+    "n3": [
      7,
+     9,
+     1,
+     3,
+     5,
+     0,
      6
     ],
-    "e1": [
-     5,
+    "n4": [
      7,
+     1,
+     9,
+     5,
      4,
      8,
+     3
+    ],
+    "n5": [
+     9,
      3,
-     6,
-     1
+     7,
+     5,
+     1,
+     4,
+     2
+    ],
+    "e1": [
+     7,
+     1,
+     8,
+     2,
+     5,
+     9,
+     3
     ],
     "e2": [
-     8,
-     4,
      1,
-     5,
      6,
-     9,
+     2,
+     5,
+     0,
+     8,
      3
     ]
    },
    "3:5:5": {
     "n1": [
-     3,
      7,
-     6,
-     9,
+     1,
+     4,
      5,
-     1,
-     8
-    ],
-    "n2": [
-     1,
      3,
      8,
-     2,
-     6,
+     2
+    ],
+    "n2": [
+     3,
+     8,
+     4,
      7,
+     1,
+     6,
      5
     ],
     "n3": [
-     8,
-     3,
+     7,
+     0,
      9,
      2,
-     0,
-     5,
-     6
-    ],
-    "n4": [
-     9,
-     3,
      4,
      8,
-     5,
+     1
+    ],
+    "n4": [
      7,
-     2
+     1,
+     9,
+     3,
+     6,
+     8,
+     0
     ],
     "n5": [
-     0,
      1,
      2,
+     3,
+     9,
+     4,
+     7
+    ],
+    "e1": [
+     7,
+     2,
+     9,
+     1,
+     4,
      6,
      8
     ],
-    "e1": [
-     5,
-     7,
-     1,
-     8,
-     6,
-     2,
-     0
-    ],
     "e2": [
-     8,
-     3,
-     4,
+     1,
+     2,
      5,
-     9,
      0,
-     1
+     6,
+     8
     ]
    },
    "3:5:6": {
     "n1": [
-     3,
      7,
-     6,
-     9,
-     4,
-     2,
-     5
+     1,
+     8,
+     0,
+     3,
+     4
     ],
     "n2": [
-     1,
-     2,
      3,
-     5,
-     9
+     8,
+     6,
+     0,
+     4,
+     9,
+     7
     ],
     "n3": [
-     8,
-     3,
-     9,
-     0,
      7,
+     0,
+     9,
      2,
+     4,
+     8,
      1
     ],
     "n4": [
-     9,
-     4,
-     6,
-     8,
-     3,
-     1,
-     5
-    ],
-    "n5": [],
-    "e1": [
-     5,
-     1,
      7,
-     8,
-     6,
-     2,
-     9
-    ],
-    "e2": [
+     9,
      0,
      1,
+     2,
+     5
+    ],
+    "n5": [
+     1,
+     2,
+     3,
      4,
-     5,
-     8
+     9
+    ],
+    "e1": [
+     2,
+     4,
+     7,
+     6,
+     0
+    ],
+    "e2": [
+     1,
+     2,
+     5
     ]
    },
    "3:5:7": {
     "n1": [
-     3,
-     7,
-     2,
-     5,
-     9,
      1,
-     6
+     7,
+     8
     ],
     "n2": [
      1,
-     2,
      3,
-     5,
-     9
+     6,
+     8
     ],
     "n3": [
-     0,
-     3,
      7,
-     8,
-     9
+     0,
+     9,
+     2,
+     4,
+     8
     ],
     "n4": [
-     1,
-     3,
+     2,
      5,
-     8,
+     7,
      9
     ],
     "n5": [],
-    "e1": [],
+    "e1": [
+     0,
+     2,
+     4,
+     7
+    ],
     "e2": []
    },
    "3:5:8": {
     "n1": [],
     "n2": [
      1,
-     2,
      3,
-     5,
+     6,
+     8
+    ],
+    "n3": [
+     0,
+     7,
      9
     ],
-    "n3": [],
     "n4": [
-     1,
-     3,
+     2,
      5,
-     8,
+     7,
      9
     ],
     "n5": [],
@@ -5280,13 +5364,17 @@
    },
    "3:5:9": {
     "n1": [],
-    "n2": [],
-    "n3": [],
-    "n4": [
+    "n2": [
      1,
      3,
+     6,
+     8
+    ],
+    "n3": [],
+    "n4": [
+     2,
      5,
-     8,
+     7,
      9
     ],
     "n5": [],
@@ -5298,10 +5386,9 @@
     "n2": [],
     "n3": [],
     "n4": [
-     1,
-     3,
+     2,
      5,
-     8,
+     7,
      9
     ],
     "n5": [],
@@ -5313,10 +5400,23 @@
     "n2": [],
     "n3": [],
     "n4": [
-     1,
-     3,
+     2,
      5,
-     8,
+     7,
+     9
+    ],
+    "n5": [],
+    "e1": [],
+    "e2": []
+   },
+   "3:5:12": {
+    "n1": [],
+    "n2": [],
+    "n3": [],
+    "n4": [
+     2,
+     5,
+     7,
      9
     ],
     "n5": [],
@@ -5325,486 +5425,483 @@
    },
    "3:6:4": {
     "n1": [
-     3,
      7,
-     4,
-     2,
-     6,
+     5,
      1,
-     5
+     3,
+     8,
+     2,
+     4
     ],
     "n2": [
      3,
-     7,
-     2,
-     1,
-     6,
-     9,
-     5
-    ],
-    "n3": [
-     8,
-     2,
-     1,
-     5,
-     6,
-     9,
-     4
-    ],
-    "n4": [
-     9,
      4,
-     7,
-     3,
-     5,
      2,
-     6
-    ],
-    "n5": [
-     8,
-     3,
+     9,
      5,
-     2,
-     0,
-     4,
-     1
-    ],
-    "e1": [
-     5,
-     4,
-     1,
-     2,
-     3,
      7,
      8
     ],
-    "e2": [
+    "n3": [
+     7,
+     3,
+     2,
+     1,
+     4,
+     5,
+     9
+    ],
+    "n4": [
+     7,
+     1,
+     2,
+     9,
+     4,
      8,
+     5
+    ],
+    "n5": [
+     9,
+     3,
+     7,
+     5,
      4,
      1,
-     6,
-     5,
+     2
+    ],
+    "e1": [
      7,
-     3
+     3,
+     2,
+     5,
+     1,
+     9,
+     4
+    ],
+    "e2": [
+     1,
+     3,
+     5,
+     6,
+     4,
+     2,
+     7
     ]
    },
    "3:6:5": {
     "n1": [
-     3,
      7,
+     8,
      4,
-     6,
-     2,
-     1,
-     8
+     5,
+     3,
+     9,
+     1
     ],
     "n2": [
      3,
-     7,
-     6,
-     9,
+     4,
      2,
-     1,
-     5
+     8,
+     5,
+     7,
+     1
     ],
     "n3": [
-     8,
-     2,
-     5,
+     7,
+     3,
      9,
-     1,
      4,
-     7
+     5,
+     6,
+     1
     ],
     "n4": [
-     9,
-     4,
-     3,
      7,
-     5,
-     6,
-     8
+     9,
+     1,
+     4,
+     2,
+     8,
+     3
     ],
     "n5": [
-     8,
-     2,
-     5,
-     6,
-     3,
      9,
-     0
+     3,
+     1,
+     2,
+     7,
+     4,
+     5
     ],
     "e1": [
-     5,
-     4,
-     1,
-     8,
      7,
      2,
-     0
+     3,
+     9,
+     4,
+     5,
+     1
     ],
     "e2": [
-     8,
      1,
-     4,
+     6,
+     5,
      3,
+     4,
      2,
-     7,
-     5
+     8
     ]
    },
    "3:6:6": {
     "n1": [
-     3,
      7,
      4,
-     2,
-     6,
+     8,
+     3,
      1,
-     9
+     2,
+     5
     ],
     "n2": [
      3,
-     7,
-     2,
+     8,
+     4,
      9,
      5,
-     1,
-     4
+     6,
+     7
     ],
     "n3": [
-     8,
-     2,
-     9,
-     1,
      7,
-     5,
-     3
+     3,
+     4,
+     9,
+     2,
+     1,
+     8
     ],
     "n4": [
-     9,
-     4,
      7,
-     6,
-     3,
-     1,
-     5
-    ],
-    "n5": [
-     8,
-     5,
-     2,
      9,
+     2,
      3,
-     1,
+     4,
+     0,
      6
     ],
-    "e1": [
-     5,
-     4,
-     2,
-     7,
+    "n5": [
+     9,
+     3,
      1,
-     8,
-     3
+     2,
+     4,
+     5,
+     7
+    ],
+    "e1": [
+     7,
+     2,
+     3,
+     0,
+     4,
+     1,
+     5
     ],
     "e2": [
-     8,
      1,
-     3,
-     7,
      4,
      2,
-     5
+     3,
+     6,
+     5,
+     9
     ]
    },
    "3:6:7": {
     "n1": [
-     3,
-     2,
      7,
-     6,
+     1,
+     3,
+     8,
      4,
-     5,
-     1
+     9,
+     6
     ],
     "n2": [
      3,
-     7,
+     4,
      9,
-     1,
      2,
-     6,
-     5
+     1,
+     5,
+     6
     ],
     "n3": [
-     8,
+     7,
+     4,
      9,
      3,
-     7,
      5,
-     2,
-     4
+     8,
+     2
     ],
     "n4": [
-     9,
-     4,
-     1,
-     3,
      7,
-     6,
+     9,
+     3,
+     1,
+     4,
+     2,
      5
     ],
     "n5": [
-     8,
      9,
      3,
      2,
      5,
+     1,
      6,
-     1
+     7
     ],
     "e1": [
-     4,
-     5,
-     2,
-     1,
      7,
-     8,
-     3
+     2,
+     4,
+     0,
+     3,
+     9,
+     8
     ],
     "e2": [
-     8,
-     5,
      1,
      2,
+     6,
+     4,
+     9,
      3,
-     7,
-     6
+     5
     ]
    },
    "3:6:8": {
     "n1": [
-     3,
-     4,
-     6,
      7,
-     8,
-     2,
-     9
+     3,
+     6,
+     4,
+     9,
+     1,
+     8
     ],
     "n2": [
      3,
-     7,
      2,
      6,
      9,
-     1,
-     5
+     4,
+     5,
+     1
     ],
     "n3": [
-     2,
-     8,
-     9,
-     3,
-     5,
-     6
-    ],
-    "n4": [
+     7,
      9,
      4,
-     6,
-     1,
-     3,
-     7,
-     8
-    ],
-    "n5": [
-     8,
-     3,
-     9,
-     2,
      5,
-     1,
-     7
-    ],
-    "e1": [
-     4,
-     5,
-     2,
-     7,
      0,
-     1,
+     8,
      3
     ],
-    "e2": [
-     8,
-     5,
-     1,
+    "n4": [
      7,
      2,
+     9,
+     4,
+     1,
      3,
-     0
+     5
+    ],
+    "n5": [
+     9,
+     3,
+     2,
+     1,
+     7,
+     5,
+     8
+    ],
+    "e1": [
+     7,
+     2,
+     4,
+     3,
+     9,
+     0,
+     5
+    ],
+    "e2": [
+     1,
+     2,
+     9,
+     5,
+     6,
+     3,
+     4
     ]
    },
    "3:6:9": {
     "n1": [
-     3,
-     6,
-     2,
-     0,
      7,
+     4,
+     6,
      1,
-     8
+     8,
+     9,
+     3
     ],
     "n2": [
      3,
-     7,
-     9,
+     6,
      2,
-     0,
-     5,
-     6
+     4,
+     8,
+     9,
+     1
     ],
     "n3": [
-     2,
-     3,
-     6,
+     4,
+     5,
+     7,
      8,
      9
     ],
     "n4": [
+     7,
+     2,
      9,
-     6,
-     8,
-     4,
      3,
+     4,
      5,
-     7
+     6
     ],
     "n5": [
-     1,
+     9,
      2,
      3,
-     5,
-     8,
-     9
+     6,
+     0,
+     1,
+     4
     ],
     "e1": [
      2,
-     4,
-     5,
-     0,
-     7,
-     1,
-     3
-    ],
-    "e2": [
-     8,
-     1,
      3,
      7,
+     4,
+     9
+    ],
+    "e2": [
+     1,
      5,
+     6,
+     9,
      2,
-     4
+     0
     ]
    },
    "3:6:10": {
     "n1": [
-     1,
-     3,
-     4,
-     5,
-     9,
+     7,
      6,
-     0
-    ],
-    "n2": [],
-    "n3": [],
-    "n4": [
-     9,
+     1,
      4,
-     5,
-     8,
-     3,
-     1,
-     6
-    ],
-    "n5": [
-     1,
      2,
-     3,
-     5,
      8,
      9
     ],
-    "e1": [
-     0,
+    "n2": [
+     3,
+     6,
+     8,
+     9,
      2,
      4,
-     5,
-     7,
-     3
+     1
     ],
-    "e2": [
-     8,
-     1,
+    "n3": [],
+    "n4": [
+     7,
+     3,
+     4,
+     2,
+     5,
+     9
+    ],
+    "n5": [],
+    "e1": [
+     2,
      3,
      7,
+     4,
+     9
+    ],
+    "e2": [
+     0,
+     1,
      5,
-     2,
-     4
+     6,
+     9
     ]
    },
    "3:6:11": {
     "n1": [
-     0,
-     1,
-     3,
      4,
-     5,
-     9
+     7,
+     1,
+     8,
+     9,
+     5
     ],
     "n2": [],
     "n3": [],
     "n4": [
-     5,
-     9,
-     4,
-     8,
+     7,
      3,
-     6,
-     7
+     4,
+     2,
+     5,
+     9
     ],
     "n5": [],
-    "e1": [],
-    "e2": [
-     1,
+    "e1": [
      2,
      3,
      7,
-     8
+     9,
+     4
+    ],
+    "e2": [
+     0,
+     1,
+     5,
+     6,
+     9
     ]
    },
    "3:6:12": {
     "n1": [
-     0,
-     1,
-     3,
      4,
      5,
-     9
+     7
     ],
     "n2": [],
     "n3": [],
     "n4": [
-     4,
-     5,
-     9,
-     6,
      7,
-     8,
-     0
+     3,
+     4,
+     2,
+     5,
+     9
     ],
     "n5": [],
     "e1": [],
@@ -5812,1971 +5909,2170 @@
    },
    "3:8:4": {
     "n1": [
-     3,
-     2,
-     4,
      7,
-     6,
+     5,
+     4,
      1,
-     5
+     2,
+     3,
+     8
     ],
     "n2": [
      3,
      2,
-     5,
      4,
-     7,
-     1,
-     9
+     5,
+     9,
+     8,
+     1
     ],
     "n3": [
-     8,
+     7,
+     3,
      2,
      5,
      1,
-     7,
-     6,
-     3
-    ],
-    "n4": [
-     9,
      4,
-     2,
-     3,
-     5,
-     7,
      6
     ],
-    "n5": [
-     8,
-     3,
+    "n4": [
+     7,
+     2,
      5,
      1,
-     7,
+     3,
      4,
-     2
+     8
+    ],
+    "n5": [
+     9,
+     3,
+     1,
+     2,
+     4,
+     7,
+     5
     ],
     "e1": [
-     5,
+     7,
      2,
+     3,
+     5,
      1,
      4,
-     3,
-     7,
      9
     ],
     "e2": [
-     8,
      1,
-     4,
-     5,
-     3,
      2,
-     6
+     3,
+     5,
+     6,
+     4,
+     8
     ]
    },
    "3:8:5": {
     "n1": [
-     3,
-     2,
      7,
      4,
-     6,
+     5,
      1,
-     9
+     2,
+     8,
+     6
     ],
     "n2": [
      3,
      2,
-     5,
      4,
-     1,
-     9,
-     7
+     8,
+     5,
+     7,
+     9
     ],
     "n3": [
-     8,
-     2,
-     9,
-     5,
-     1,
-     3,
-     7
-    ],
-    "n4": [
-     9,
-     4,
-     3,
-     2,
-     5,
-     6,
-     7
-    ],
-    "n5": [
-     8,
-     3,
-     5,
-     2,
-     1,
-     6,
-     4
-    ],
-    "e1": [
-     5,
-     4,
-     1,
-     2,
      7,
      3,
-     8
-    ],
-    "e2": [
-     8,
-     1,
-     3,
-     4,
+     5,
      2,
+     1,
+     4,
+     6
+    ],
+    "n4": [
+     7,
+     5,
+     3,
+     2,
+     1,
+     4,
+     9
+    ],
+    "n5": [
+     9,
+     3,
+     2,
+     4,
+     1,
      5,
      7
+    ],
+    "e1": [
+     7,
+     2,
+     3,
+     5,
+     9,
+     4,
+     1
+    ],
+    "e2": [
+     1,
+     3,
+     2,
+     5,
+     6,
+     8,
+     4
     ]
    },
    "3:8:6": {
     "n1": [
-     3,
-     1,
-     2,
      7,
      4,
+     1,
+     5,
+     2,
      6,
-     9
+     8
     ],
     "n2": [
      3,
      2,
      5,
      4,
+     8,
      9,
-     1,
      7
     ],
     "n3": [
-     8,
+     7,
+     3,
+     5,
+     4,
      2,
      9,
-     1,
-     5,
-     7,
-     3
+     6
     ],
     "n4": [
-     9,
-     4,
+     7,
+     3,
      5,
      2,
-     3,
-     6,
-     7
+     4,
+     1,
+     9
     ],
     "n5": [
-     8,
-     1,
-     3,
-     5,
-     2,
      9,
-     4
-    ],
-    "e1": [
-     5,
-     4,
-     2,
      3,
+     2,
      1,
+     4,
      7,
      8
     ],
+    "e1": [
+     7,
+     3,
+     2,
+     4,
+     5,
+     9,
+     1
+    ],
     "e2": [
-     8,
      1,
      3,
-     5,
-     4,
      2,
-     7
+     6,
+     4,
+     8,
+     9
     ]
    },
    "3:8:7": {
     "n1": [
-     3,
-     2,
-     6,
-     1,
      7,
+     1,
+     2,
      4,
-     9
+     5,
+     6,
+     3
     ],
     "n2": [
      3,
      2,
-     5,
      4,
+     5,
      1,
      8,
-     7
+     9
     ],
     "n3": [
-     8,
-     2,
      7,
-     5,
      3,
      9,
-     0
-    ],
-    "n4": [
-     9,
-     4,
+     5,
      2,
-     5,
-     3,
-     1,
+     4,
      6
     ],
-    "n5": [
-     8,
+    "n4": [
+     7,
      3,
+     4,
      5,
-     2,
      1,
      9,
-     4
+     2
+    ],
+    "n5": [
+     9,
+     3,
+     2,
+     5,
+     7,
+     4,
+     1
     ],
     "e1": [
-     5,
-     4,
-     3,
      7,
+     3,
+     4,
      2,
-     1,
-     8
+     5,
+     9,
+     1
     ],
     "e2": [
-     8,
      1,
-     5,
      2,
+     6,
      3,
      4,
-     7
+     7,
+     9
     ]
    },
    "3:8:8": {
     "n1": [
-     3,
-     2,
-     6,
-     4,
-     1,
      7,
+     6,
+     1,
+     2,
+     3,
+     5,
      8
     ],
     "n2": [
      3,
      2,
-     5,
      4,
-     1,
-     7,
-     8
+     9,
+     5,
+     8,
+     1
     ],
     "n3": [
-     8,
-     2,
      7,
-     3,
      9,
-     0,
-     6
+     3,
+     5,
+     6,
+     4,
+     0
     ],
     "n4": [
-     9,
-     4,
-     2,
+     7,
      3,
-     6,
+     2,
+     4,
      1,
+     9,
      5
     ],
     "n5": [
-     8,
+     9,
      3,
      5,
      2,
-     1,
      7,
-     9
+     4,
+     6
     ],
     "e1": [
+     7,
+     3,
+     4,
+     2,
      5,
      1,
-     4,
-     6,
-     3,
-     7,
      9
     ],
     "e2": [
-     8,
-     5,
      1,
-     4,
+     6,
      3,
-     0,
-     2
+     2,
+     4,
+     8,
+     9
     ]
    },
    "3:8:9": {
     "n1": [
-     3,
+     7,
      6,
      2,
-     4,
      1,
-     7,
-     9
+     4,
+     8,
+     3
     ],
     "n2": [
      3,
-     5,
-     2,
      4,
-     8,
-     0,
-     9
-    ],
-    "n3": [
-     8,
-     7,
-     3,
-     6,
      2,
-     5,
-     9
-    ],
-    "n4": [
+     8,
      9,
-     4,
-     3,
      5,
-     2,
-     6,
      1
     ],
-    "n5": [
-     8,
-     5,
+    "n3": [
+     7,
      3,
+     5,
+     6,
+     0,
+     2,
+     4
+    ],
+    "n4": [
+     7,
      4,
-     9,
+     2,
      1,
+     3,
+     9,
+     5
+    ],
+    "n5": [
+     9,
+     3,
+     5,
+     4,
+     2,
+     7,
      6
     ],
     "e1": [
-     5,
-     1,
-     4,
-     6,
+     7,
      9,
+     3,
      2,
-     3
+     1,
+     5,
+     4
     ],
     "e2": [
-     8,
-     5,
      1,
-     4,
      6,
+     2,
+     9,
      7,
-     0
+     0,
+     3
     ]
    },
    "3:8:10": {
     "n1": [
-     3,
+     7,
      6,
+     2,
+     1,
+     4,
+     3,
+     0
+    ],
+    "n2": [
+     3,
      4,
      1,
+     8,
      2,
      9,
      5
     ],
-    "n2": [
-     3,
-     2,
-     8,
-     5,
-     0,
-     4,
-     9
-    ],
     "n3": [
-     8,
-     3,
      7,
+     3,
+     4,
      5,
      6,
-     2,
-     9
-    ],
-    "n4": [
      9,
-     4,
-     5,
-     3,
-     2,
-     6,
-     1
-    ],
-    "n5": [
-     8,
-     1,
-     5,
-     3,
-     4,
-     9,
-     2
-    ],
-    "e1": [
-     5,
-     6,
-     2,
-     3,
-     4,
-     7,
      8
     ],
-    "e2": [
+    "n4": [
+     7,
+     4,
+     2,
+     3,
+     1,
      8,
+     9
+    ],
+    "n5": [
+     9,
+     3,
+     2,
+     4,
+     7,
+     0,
+     1
+    ],
+    "e1": [
+     7,
+     2,
+     9,
+     3,
      1,
      5,
-     4,
+     4
+    ],
+    "e2": [
+     1,
      6,
+     7,
      2,
-     7
+     9,
+     0,
+     5
     ]
    },
    "3:8:11": {
     "n1": [
-     3,
-     4,
      7,
-     6,
+     8,
      1,
-     2,
-     5
+     4,
+     3,
+     6,
+     0
     ],
     "n2": [
      3,
-     0,
-     2,
-     5,
      8,
+     2,
      4,
-     9
+     6,
+     9,
+     5
     ],
     "n3": [
-     8,
-     3,
-     5,
      7,
-     6,
-     2,
-     9
+     9,
+     4,
+     8,
+     5,
+     3,
+     6
     ],
     "n4": [
-     9,
-     4,
-     5,
-     6,
-     1,
      7,
-     3
-    ],
-    "n5": [
      4,
-     5,
-     8,
-     1,
-     6,
-     9,
-     0
-    ],
-    "e1": [
-     5,
-     1,
      2,
      3,
+     1,
      8,
+     9
+    ],
+    "n5": [
+     3,
+     9,
+     5,
+     2,
      4,
+     6,
+     7
+    ],
+    "e1": [
+     7,
+     3,
+     2,
+     5,
+     9,
+     1,
      6
     ],
     "e2": [
-     8,
      1,
      6,
-     4,
+     7,
+     2,
      0,
-     5,
-     7
+     4,
+     5
     ]
    },
    "3:8:12": {
     "n1": [
-     3,
+     7,
      4,
      1,
      2,
-     7,
-     6,
-     0
-    ],
-    "n2": [
+     5,
      0,
-     3,
-     5,
-     8,
-     9,
-     2,
-     4
+     8
     ],
+    "n2": [],
     "n3": [
-     5,
-     6,
      7,
-     8,
-     3,
+     9,
      4,
-     0
+     5,
+     8,
+     1,
+     2
     ],
     "n4": [
-     9,
-     4,
-     6,
      7,
+     4,
+     3,
      2,
      5,
-     1
-    ],
-    "n5": [
      1,
-     3,
-     4,
-     5,
-     6,
-     8,
      9
     ],
-    "e1": [
-     1,
-     5,
-     6,
+    "n5": [
      2,
      3,
-     8,
+     7,
+     9,
+     5,
+     0,
      4
+    ],
+    "e1": [
+     5,
+     7,
+     1,
+     2,
+     3,
+     9,
+     6
     ],
     "e2": [
      1,
-     8,
-     4,
      6,
-     5,
      7,
-     0
+     2,
+     5,
+     0,
+     9
     ]
    },
    "3:9:4": {
     "n1": [
-     3,
-     2,
-     4,
-     5,
-     1,
      7,
-     6
+     2,
+     1,
+     5,
+     4,
+     3,
+     8
     ],
     "n2": [
      3,
-     2,
-     5,
-     7,
      4,
-     6,
-     1
+     5,
+     2,
+     8,
+     7,
+     9
     ],
     "n3": [
-     8,
-     2,
-     5,
-     4,
-     1,
+     7,
      3,
-     9
+     2,
+     1,
+     4,
+     6,
+     5
     ],
     "n4": [
-     9,
-     4,
-     3,
-     2,
-     5,
      7,
-     1
+     2,
+     4,
+     5,
+     1,
+     3,
+     8
     ],
     "n5": [
-     8,
+     9,
      3,
-     2,
-     1,
      5,
-     6,
-     7
+     7,
+     1,
+     4,
+     2
     ],
     "e1": [
-     5,
-     2,
-     3,
-     1,
-     4,
      7,
-     9
+     3,
+     2,
+     5,
+     9,
+     1,
+     4
     ],
     "e2": [
-     8,
      1,
-     4,
      3,
-     5,
+     2,
      6,
-     2
+     4,
+     5,
+     7
     ]
    },
    "3:9:5": {
     "n1": [
-     3,
-     2,
-     4,
      7,
-     1,
-     6,
-     5
+     2,
+     5,
+     4,
+     8,
+     3,
+     1
     ],
     "n2": [
      3,
-     2,
-     7,
-     5,
      4,
-     6,
-     9
-    ],
-    "n3": [
+     5,
      8,
-     2,
-     5,
-     4,
-     9,
-     1,
-     3
-    ],
-    "n4": [
-     9,
-     3,
-     4,
-     5,
      7,
-     1,
-     2
-    ],
-    "n5": [
-     8,
      2,
-     3,
-     5,
-     1,
-     9,
      6
     ],
-    "e1": [
-     5,
-     4,
+    "n3": [
+     7,
+     3,
      1,
      2,
-     3,
+     6,
+     4,
+     5
+    ],
+    "n4": [
      7,
-     8
+     2,
+     4,
+     5,
+     1,
+     3,
+     6
+    ],
+    "n5": [
+     9,
+     3,
+     1,
+     7,
+     2,
+     5,
+     4
+    ],
+    "e1": [
+     7,
+     2,
+     3,
+     9,
+     5,
+     8,
+     4
     ],
     "e2": [
-     8,
      1,
-     4,
      3,
-     5,
      2,
-     7
+     6,
+     4,
+     8,
+     5
     ]
    },
    "3:9:6": {
     "n1": [
-     3,
-     2,
-     4,
-     1,
      7,
-     6,
-     5
+     4,
+     2,
+     3,
+     5,
+     1,
+     8
     ],
     "n2": [
      3,
-     5,
      4,
+     8,
+     5,
      7,
+     6,
+     1
+    ],
+    "n3": [
+     7,
+     3,
+     4,
+     1,
      2,
      9,
      6
     ],
-    "n3": [
-     8,
-     2,
-     5,
-     9,
-     4,
-     3,
-     1
-    ],
     "n4": [
-     9,
-     3,
-     4,
      7,
-     5,
      2,
+     5,
+     9,
+     4,
+     3,
      1
     ],
     "n5": [
-     8,
-     2,
+     9,
      3,
      1,
-     5,
-     9,
-     6
-    ],
-    "e1": [
-     5,
      4,
      2,
-     1,
-     3,
      7,
      8
     ],
-    "e2": [
+    "e1": [
+     7,
+     2,
+     3,
      8,
+     5,
+     4,
+     9
+    ],
+    "e2": [
      1,
      3,
-     4,
-     5,
      2,
-     6
+     6,
+     4,
+     8,
+     5
     ]
    },
    "3:9:7": {
     "n1": [
+     7,
      3,
      2,
      4,
-     7,
      1,
-     6,
-     5
+     5,
+     8
     ],
     "n2": [
      3,
-     5,
-     7,
-     2,
-     9,
      4,
+     5,
+     8,
+     7,
+     1,
      6
     ],
     "n3": [
-     8,
-     5,
-     2,
+     7,
      3,
-     9,
      4,
-     6
+     9,
+     2,
+     1,
+     5
     ],
     "n4": [
-     9,
-     3,
-     4,
      7,
      5,
+     9,
      2,
+     4,
+     3,
      1
     ],
     "n5": [
-     8,
-     2,
+     9,
      3,
+     2,
      1,
-     6,
-     5,
-     9
+     7,
+     4,
+     5
     ],
     "e1": [
-     5,
-     4,
-     2,
-     3,
      7,
-     1,
+     2,
+     4,
+     3,
+     8,
+     5,
      9
     ],
     "e2": [
-     8,
      1,
-     5,
+     2,
      3,
-     4,
      6,
-     7
+     4,
+     5,
+     8
     ]
    },
    "3:9:8": {
     "n1": [
-     3,
-     4,
-     2,
-     6,
-     1,
      7,
-     5
+     3,
+     1,
+     4,
+     6,
+     5,
+     2
     ],
     "n2": [
      3,
-     7,
-     5,
-     2,
      4,
+     5,
+     1,
      6,
-     9
+     9,
+     8
     ],
     "n3": [
-     8,
-     2,
-     5,
-     9,
+     7,
      3,
+     9,
+     0,
+     8,
      4,
-     6
+     5
     ],
     "n4": [
-     9,
-     1,
      7,
-     4,
      2,
+     4,
+     9,
      5,
-     6
+     1,
+     3
     ],
     "n5": [
-     8,
-     3,
-     2,
-     1,
-     5,
-     6,
-     9
-    ],
-    "e1": [
-     5,
-     4,
-     1,
+     9,
      3,
      2,
      7,
-     0
+     4,
+     1,
+     5
+    ],
+    "e1": [
+     7,
+     4,
+     2,
+     3,
+     8,
+     9,
+     5
     ],
     "e2": [
-     8,
-     5,
      1,
+     2,
+     6,
      3,
-     9,
      4,
-     6
+     5,
+     9
     ]
    },
    "3:9:9": {
     "n1": [
-     3,
-     4,
-     2,
+     7,
      6,
      1,
-     7,
+     3,
+     5,
+     4,
      8
     ],
     "n2": [
      3,
+     4,
+     8,
      5,
-     7,
-     2,
+     1,
      9,
-     6,
-     0
+     6
     ],
     "n3": [
-     8,
-     2,
-     5,
-     9,
+     7,
      3,
+     0,
      4,
+     5,
+     1,
      6
     ],
     "n4": [
+     7,
+     1,
+     2,
+     6,
      9,
      4,
-     1,
-     6,
-     2,
-     5,
-     7
+     5
     ],
     "n5": [
-     8,
-     3,
-     1,
+     9,
+     5,
      2,
      6,
      7,
-     9
-    ],
-    "e1": [
-     5,
      4,
-     1,
-     3,
-     2,
-     7,
      0
     ],
-    "e2": [
-     8,
-     5,
+    "e1": [
+     7,
+     2,
+     4,
      3,
+     9,
+     8,
+     5
+    ],
+    "e2": [
      1,
      6,
-     9,
-     7
+     5,
+     3,
+     2,
+     4,
+     9
     ]
    },
    "3:9:10": {
     "n1": [
+     7,
+     1,
+     6,
      3,
      4,
-     1,
-     2,
-     6,
-     7,
+     9,
      5
     ],
     "n2": [
      3,
-     5,
+     4,
+     1,
      8,
-     2,
-     7,
-     9,
-     4
-    ],
-    "n3": [
-     8,
-     2,
-     4,
+     6,
      5,
-     9,
-     3,
-     0
-    ],
-    "n4": [
-     9,
-     4,
-     7,
-     6,
-     1,
-     2,
-     0
-    ],
-    "n5": [
-     1,
-     3,
-     8,
-     2,
-     9,
-     6,
-     7
-    ],
-    "e1": [
-     5,
-     6,
-     4,
-     1,
-     3,
-     0,
-     2
-    ],
-    "e2": [
-     8,
-     5,
-     3,
-     1,
-     6,
-     9,
-     7
-    ]
-   },
-   "3:9:11": {
-    "n1": [
-     3,
-     1,
-     4,
-     2,
-     6,
-     7,
-     0
-    ],
-    "n2": [
-     3,
-     2,
-     4,
-     5,
-     6,
-     7,
      9
     ],
     "n3": [
-     8,
-     4,
-     6,
-     9,
-     2,
+     7,
      3,
-     5
+     5,
+     0,
+     4,
+     8,
+     1
     ],
     "n4": [
-     9,
-     4,
-     7,
-     5,
-     3,
-     1,
-     6
-    ],
-    "n5": [
-     0,
-     1,
-     3,
-     5,
-     8
-    ],
-    "e1": [
-     5,
-     1,
-     6,
-     0,
-     3,
-     4,
-     7
-    ],
-    "e2": [
-     8,
-     5,
-     1,
-     3,
-     0,
-     6,
-     4
-    ]
-   },
-   "3:9:12": {
-    "n1": [
-     3,
-     2,
-     0,
      7,
      1,
-     4,
-     8
-    ],
-    "n2": [
-     2,
-     3,
-     6,
-     4,
-     5,
-     7,
-     9
-    ],
-    "n3": [
-     8,
      2,
      4,
-     6,
      9,
-     3,
-     5
-    ],
-    "n4": [
-     9,
-     4,
-     7,
-     5,
-     1,
      6,
      3
     ],
     "n5": [
-     0,
-     1,
-     3,
+     2,
+     9,
+     6,
+     4,
      5,
-     8
+     1,
+     7
     ],
     "e1": [
-     5,
-     6,
-     1,
-     0,
-     4,
+     7,
      2,
-     9
+     4,
+     3,
+     9,
+     8,
+     5
     ],
     "e2": [
      1,
      5,
+     6,
+     2,
+     4,
+     3,
+     9
+    ]
+   },
+   "3:9:11": {
+    "n1": [
+     7,
+     1,
+     4,
+     5,
+     8,
+     3,
+     9
+    ],
+    "n2": [
+     3,
+     9,
+     6,
      8,
      0,
+     4,
+     5
+    ],
+    "n3": [
+     7,
+     3,
+     0,
+     6,
+     1,
+     2,
+     9
+    ],
+    "n4": [
+     7,
+     9,
+     1,
+     4,
+     2,
+     6,
+     8
+    ],
+    "n5": [
+     1,
+     2,
+     9,
+     4,
+     5,
+     6,
+     7
+    ],
+    "e1": [
+     7,
+     2,
+     4,
+     8,
+     3,
+     9,
+     0
+    ],
+    "e2": [
+     1,
+     6,
+     5,
+     2,
+     4,
+     9,
+     0
+    ]
+   },
+   "3:9:12": {
+    "n1": [
+     7,
+     1,
+     4,
      3,
      6,
+     5,
+     9
+    ],
+    "n2": [],
+    "n3": [
+     3,
+     7,
+     1,
+     6,
+     9,
+     2,
+     0
+    ],
+    "n4": [
+     7,
+     4,
+     9,
+     3,
+     1,
+     2,
+     5
+    ],
+    "n5": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     9
+    ],
+    "e1": [
+     7,
+     8,
+     9,
+     4,
+     0,
+     1,
+     2
+    ],
+    "e2": [
+     1,
+     6,
+     2,
+     5,
+     9,
+     0,
      4
     ]
    },
    "3:10:4": {
     "n1": [
-     3,
-     1,
-     2,
-     4,
-     5,
      7,
+     1,
+     5,
+     2,
+     3,
+     4,
      8
     ],
     "n2": [
      3,
-     1,
-     2,
-     5,
      4,
-     7,
-     8
+     1,
+     5,
+     2,
+     8,
+     7
     ],
     "n3": [
-     8,
-     1,
-     2,
-     5,
-     3,
      7,
+     1,
+     3,
+     5,
+     4,
+     2,
      9
     ],
     "n4": [
-     9,
+     7,
+     1,
+     5,
      4,
      2,
      3,
-     7,
-     1,
-     6
+     8
     ],
     "n5": [
-     8,
+     9,
      1,
      3,
      4,
+     7,
      5,
-     0,
-     7
+     2
     ],
     "e1": [
-     5,
-     1,
      7,
+     1,
      3,
-     4,
      2,
+     5,
+     4,
      8
     ],
     "e2": [
-     8,
      1,
-     5,
      3,
      4,
      2,
-     7
+     5,
+     8,
+     6
     ]
    },
    "3:10:5": {
     "n1": [
-     3,
+     7,
      1,
      2,
+     3,
      5,
      4,
-     7,
      8
     ],
     "n2": [
      3,
      1,
-     2,
      5,
      4,
+     2,
      8,
      7
     ],
     "n3": [
-     8,
+     7,
      1,
-     2,
      3,
-     9,
      5,
-     7
+     4,
+     2,
+     9
     ],
     "n4": [
-     9,
-     4,
-     3,
      7,
+     1,
      5,
      2,
-     1
+     3,
+     4,
+     9
     ],
     "n5": [
-     8,
+     9,
      1,
-     3,
-     2,
-     5,
-     4,
-     7
-    ],
-    "e1": [
-     5,
-     1,
-     4,
      3,
      7,
+     4,
+     5,
+     2
+    ],
+    "e1": [
+     7,
+     1,
      2,
+     3,
+     5,
+     4,
      8
     ],
     "e2": [
-     8,
      1,
-     3,
-     5,
      4,
      2,
-     7
+     3,
+     5,
+     8,
+     0
     ]
    },
    "3:10:6": {
     "n1": [
-     3,
+     7,
      1,
      2,
-     5,
      4,
-     7,
-     9
+     3,
+     5,
+     8
     ],
     "n2": [
      3,
      1,
-     2,
-     5,
      4,
+     5,
+     2,
      8,
      7
     ],
     "n3": [
-     8,
-     2,
+     7,
+     3,
+     5,
      1,
      9,
-     5,
-     3,
-     0
-    ],
-    "n4": [
-     9,
-     4,
-     5,
-     3,
      2,
-     7,
-     1
-    ],
-    "n5": [
-     8,
-     1,
-     3,
-     2,
-     7,
-     5,
      4
     ],
-    "e1": [
+    "n4": [
+     7,
+     1,
      5,
+     2,
+     9,
+     4,
+     3
+    ],
+    "n5": [
+     9,
      1,
      3,
      4,
      7,
+     5,
+     2
+    ],
+    "e1": [
+     7,
+     3,
+     1,
      2,
+     5,
+     4,
      8
     ],
     "e2": [
-     8,
      1,
-     3,
-     5,
      4,
+     3,
      2,
-     9
+     8,
+     5,
+     0
     ]
    },
    "3:10:7": {
     "n1": [
-     3,
+     7,
      1,
      2,
-     5,
+     3,
      4,
-     7,
-     9
+     5,
+     8
     ],
     "n2": [
      3,
-     2,
      1,
      5,
-     4,
-     8,
-     7
-    ],
-    "n3": [
-     8,
-     2,
-     1,
-     5,
-     3,
-     9,
-     7
-    ],
-    "n4": [
-     9,
-     4,
-     5,
-     2,
-     1,
-     3,
-     6
-    ],
-    "n5": [
-     8,
-     1,
-     3,
-     5,
-     2,
-     7,
-     4
-    ],
-    "e1": [
-     5,
-     1,
-     3,
      4,
      2,
      7,
      9
     ],
-    "e2": [
+    "n3": [
+     7,
+     3,
+     9,
+     2,
+     5,
+     1,
+     4
+    ],
+    "n4": [
+     7,
+     1,
+     2,
+     4,
+     5,
      8,
+     9
+    ],
+    "n5": [
+     9,
+     1,
+     3,
+     5,
+     2,
+     4,
+     7
+    ],
+    "e1": [
+     7,
+     3,
+     2,
+     4,
      1,
      5,
-     3,
+     8
+    ],
+    "e2": [
+     1,
+     2,
      4,
-     6,
-     7
+     3,
+     8,
+     5,
+     6
     ]
    },
    "3:10:8": {
     "n1": [
-     3,
+     7,
      1,
      2,
-     4,
+     3,
+     6,
      5,
-     7,
-     9
+     4
     ],
     "n2": [
      3,
      1,
-     2,
-     5,
      4,
-     8,
-     7
+     5,
+     2,
+     7,
+     8
     ],
     "n3": [
-     8,
-     2,
-     1,
+     7,
+     9,
      3,
      5,
-     9,
-     7
+     2,
+     4,
+     1
     ],
     "n4": [
-     9,
-     4,
+     7,
      1,
      2,
-     5,
-     3,
-     7
-    ],
-    "n5": [
+     4,
      8,
      5,
-     1,
-     3,
-     2,
-     7,
      9
     ],
-    "e1": [
-     5,
+    "n5": [
+     9,
      1,
      3,
+     5,
+     2,
      4,
+     7
+    ],
+    "e1": [
      7,
      2,
-     6
+     3,
+     1,
+     4,
+     5,
+     8
     ],
     "e2": [
-     8,
      1,
-     5,
+     4,
      3,
+     2,
+     5,
      6,
-     9,
-     4
+     8
     ]
    },
    "3:10:9": {
     "n1": [
-     3,
-     2,
-     1,
-     4,
      7,
+     1,
+     2,
      5,
-     9
+     4,
+     6,
+     3
     ],
     "n2": [
      3,
+     4,
+     5,
      1,
      2,
-     5,
-     8,
      7,
-     4
+     8
     ],
     "n3": [
-     8,
-     2,
-     1,
-     3,
      7,
+     3,
      5,
-     4
+     2,
+     9,
+     4,
+     1
     ],
     "n4": [
-     9,
-     5,
-     4,
+     7,
      1,
-     3,
      2,
-     6
+     4,
+     8,
+     5,
+     3
     ],
     "n5": [
-     8,
-     1,
-     4,
-     5,
-     3,
-     2,
-     7
-    ],
-    "e1": [
-     5,
-     1,
-     4,
-     3,
-     7,
-     2,
-     0
-    ],
-    "e2": [
-     8,
-     1,
-     5,
-     3,
-     4,
-     9,
-     6
-    ]
-   },
-   "3:10:10": {
-    "n1": [
-     3,
-     2,
-     5,
-     1,
-     4,
-     9,
-     7
-    ],
-    "n2": [
-     3,
-     1,
-     5,
-     8,
-     2,
-     0,
-     7
-    ],
-    "n3": [
-     8,
-     2,
-     1,
-     3,
-     5,
-     7,
-     4
-    ],
-    "n4": [
      9,
      5,
-     4,
      1,
-     2,
-     3,
-     6
-    ],
-    "n5": [
-     5,
-     8,
-     3,
-     4,
-     1,
-     2,
-     7
-    ],
-    "e1": [
-     5,
-     1,
-     4,
      3,
      0,
      7,
      2
     ],
-    "e2": [
-     8,
+    "e1": [
+     7,
+     2,
      1,
      5,
      3,
-     9,
      4,
-     6
+     9
+    ],
+    "e2": [
+     1,
+     4,
+     6,
+     0,
+     8,
+     3,
+     7
+    ]
+   },
+   "3:10:10": {
+    "n1": [
+     7,
+     1,
+     2,
+     5,
+     6,
+     4,
+     3
+    ],
+    "n2": [
+     3,
+     4,
+     5,
+     1,
+     8,
+     7,
+     9
+    ],
+    "n3": [
+     7,
+     3,
+     5,
+     6,
+     4,
+     9,
+     1
+    ],
+    "n4": [
+     7,
+     1,
+     2,
+     4,
+     8,
+     9,
+     5
+    ],
+    "n5": [
+     1,
+     9,
+     3,
+     5,
+     4,
+     0,
+     2
+    ],
+    "e1": [
+     7,
+     1,
+     2,
+     4,
+     5,
+     3,
+     9
+    ],
+    "e2": [
+     1,
+     6,
+     8,
+     0,
+     4,
+     3,
+     7
     ]
    },
    "3:10:11": {
     "n1": [
-     3,
+     7,
      1,
      2,
      5,
-     9,
      4,
-     7
+     6,
+     0
     ],
     "n2": [
-     2,
      3,
-     1,
-     0,
+     7,
+     8,
      4,
      5,
-     8
-    ],
-    "n3": [
-     2,
-     8,
-     3,
-     5,
-     1,
      9,
      0
     ],
-    "n4": [
-     9,
-     1,
-     4,
+    "n3": [
+     7,
+     3,
      5,
      6,
+     4,
+     9,
+     1
+    ],
+    "n4": [
      7,
+     1,
+     4,
+     2,
+     8,
+     5,
      3
     ],
     "n5": [
-     4,
-     5,
-     8,
-     0,
      1,
-     2,
-     3
-    ],
-    "e1": [
      5,
-     1,
-     0,
-     3,
-     7,
      9,
+     2,
+     3,
+     0,
      4
     ],
-    "e2": [
-     8,
+    "e1": [
+     7,
+     1,
+     2,
+     4,
      5,
+     3,
+     9
+    ],
+    "e2": [
      1,
      6,
-     9,
+     8,
+     0,
+     4,
      3,
      7
     ]
    },
    "3:10:12": {
     "n1": [
-     3,
-     9,
+     7,
      1,
      2,
      5,
      4,
-     7
-    ],
-    "n2": [
-     0,
-     2,
-     3,
-     4,
-     1,
-     5,
-     8
-    ],
-    "n3": [
-     2,
-     8,
-     0,
-     5,
      6,
-     1,
      3
     ],
-    "n4": [
-     9,
+    "n2": [
+     3,
+     7,
      4,
+     8,
+     9,
+     1,
+     5
+    ],
+    "n3": [
+     7,
      5,
+     6,
+     1,
+     3,
+     4,
+     9
+    ],
+    "n4": [
+     7,
+     4,
+     8,
      1,
      2,
-     6,
-     7
+     9,
+     3
     ],
-    "n5": [],
-    "e1": [
+    "n5": [
      1,
+     2,
+     3,
      5,
      9,
-     7,
-     3,
      0,
-     2
+     4
+    ],
+    "e1": [
+     5,
+     6,
+     7,
+     2,
+     1,
+     4,
+     3
     ],
     "e2": [
-     8,
-     5,
-     7,
      1,
-     3,
      6,
-     9
+     8,
+     2,
+     4,
+     9,
+     0
     ]
    },
    "3:12:4": {
     "n1": [
-     3,
-     4,
+     7,
      2,
      5,
-     7,
+     4,
+     3,
      1,
-     9
+     8
     ],
     "n2": [
      3,
-     2,
      5,
      4,
-     1,
+     2,
      7,
-     6
-    ],
-    "n3": [
      8,
-     5,
-     2,
-     1,
-     4,
-     3,
      9
     ],
-    "n4": [
-     9,
-     2,
+    "n3": [
+     7,
      3,
+     2,
      4,
      5,
+     1,
+     6
+    ],
+    "n4": [
      7,
-     1
+     2,
+     5,
+     1,
+     4,
+     3,
+     8
     ],
     "n5": [
-     8,
+     9,
      3,
-     1,
      2,
-     7,
      5,
-     4
+     1,
+     4,
+     7
     ],
     "e1": [
-     5,
-     2,
-     4,
-     3,
-     1,
      7,
+     2,
+     3,
+     5,
+     1,
+     4,
      9
     ],
     "e2": [
-     8,
      1,
-     3,
-     5,
-     4,
      2,
-     6
+     3,
+     4,
+     6,
+     5,
+     7
     ]
    },
    "3:12:5": {
     "n1": [
-     3,
-     4,
-     2,
      7,
-     1,
      5,
-     6
+     2,
+     4,
+     3,
+     1,
+     8
     ],
     "n2": [
      3,
-     2,
      5,
      4,
-     1,
+     2,
      7,
-     8
+     8,
+     9
     ],
     "n3": [
-     8,
-     2,
-     5,
-     4,
-     1,
+     7,
      3,
-     7
+     5,
+     2,
+     4,
+     6,
+     1
     ],
     "n4": [
+     7,
+     2,
+     5,
+     1,
+     4,
+     3,
+     9
+    ],
+    "n5": [
      9,
      3,
      2,
-     4,
      5,
-     7,
-     1
-    ],
-    "n5": [
-     8,
-     3,
-     2,
      1,
-     5,
      7,
      4
     ],
     "e1": [
-     5,
+     7,
      2,
+     3,
+     5,
      4,
      1,
-     3,
-     7,
      9
     ],
     "e2": [
-     8,
      1,
-     3,
      2,
-     4,
+     6,
+     3,
      5,
-     6
+     4,
+     8
     ]
    },
    "3:12:6": {
     "n1": [
-     3,
-     2,
-     1,
      7,
+     5,
+     2,
      4,
-     6,
-     5
+     3,
+     1,
+     6
     ],
     "n2": [
      3,
-     2,
      5,
      4,
-     1,
+     2,
+     8,
      7,
      9
     ],
     "n3": [
-     8,
-     2,
-     5,
-     4,
+     7,
      3,
+     4,
+     5,
+     2,
      1,
-     9
+     6
     ],
     "n4": [
-     9,
+     7,
      2,
-     3,
      5,
+     3,
+     9,
+     1,
+     4
+    ],
+    "n5": [
+     9,
+     3,
+     2,
      4,
+     5,
      7,
      1
     ],
-    "n5": [
-     8,
-     3,
-     2,
-     1,
-     7,
-     5,
-     9
-    ],
     "e1": [
-     5,
-     2,
-     4,
-     3,
-     1,
      7,
+     2,
+     3,
+     4,
+     5,
+     1,
      9
     ],
     "e2": [
-     8,
      1,
-     3,
      2,
-     5,
+     6,
+     3,
      4,
+     5,
      7
     ]
    },
    "3:12:7": {
     "n1": [
-     3,
-     2,
-     4,
      7,
+     5,
+     2,
      1,
-     6,
-     5
+     4,
+     3,
+     6
     ],
     "n2": [
      3,
-     2,
-     5,
      4,
-     1,
+     5,
+     2,
+     7,
      8,
      9
     ],
     "n3": [
-     8,
+     7,
+     3,
+     4,
+     5,
+     1,
+     2,
+     6
+    ],
+    "n4": [
+     7,
+     5,
+     2,
+     9,
+     3,
+     4,
+     1
+    ],
+    "n5": [
+     9,
+     3,
      2,
      5,
      4,
+     7,
+     8
+    ],
+    "e1": [
+     7,
+     2,
      3,
+     4,
+     5,
+     9,
+     1
+    ],
+    "e2": [
+     1,
+     2,
+     6,
+     3,
+     4,
+     5,
+     8
+    ]
+   },
+   "3:12:8": {
+    "n1": [
+     7,
+     5,
+     1,
+     2,
+     3,
+     6,
+     4
+    ],
+    "n2": [
+     3,
+     5,
+     4,
+     2,
+     9,
      1,
      7
     ],
+    "n3": [
+     7,
+     3,
+     5,
+     4,
+     6,
+     2,
+     1
+    ],
     "n4": [
+     7,
+     2,
+     5,
+     4,
+     9,
+     3,
+     1
+    ],
+    "n5": [
+     9,
+     3,
+     2,
+     5,
+     7,
+     4,
+     1
+    ],
+    "e1": [
+     7,
+     3,
+     2,
+     4,
+     5,
+     9,
+     8
+    ],
+    "e2": [
+     1,
+     2,
+     6,
+     3,
+     4,
+     5,
+     8
+    ]
+   },
+   "3:12:9": {
+    "n1": [
+     7,
+     6,
+     1,
+     5,
+     2,
+     3,
+     4
+    ],
+    "n2": [
+     3,
+     5,
+     4,
+     2,
+     9,
+     1,
+     8
+    ],
+    "n3": [
+     7,
+     3,
+     4,
+     5,
+     2,
+     0,
+     6
+    ],
+    "n4": [
+     7,
+     2,
+     4,
+     1,
+     5,
+     9,
+     3
+    ],
+    "n5": [
+     9,
+     2,
+     5,
+     3,
+     7,
+     4,
+     1
+    ],
+    "e1": [
+     7,
+     3,
+     2,
+     4,
+     5,
+     9,
+     8
+    ],
+    "e2": [
+     1,
+     2,
+     3,
+     6,
+     4,
+     5,
+     8
+    ]
+   },
+   "3:12:10": {
+    "n1": [
+     7,
+     6,
+     1,
+     5,
+     3,
+     2,
+     4
+    ],
+    "n2": [
+     3,
+     5,
+     4,
+     1,
+     2,
+     9,
+     7
+    ],
+    "n3": [
+     7,
+     3,
+     5,
+     0,
+     4,
+     2,
+     1
+    ],
+    "n4": [
+     7,
+     2,
+     4,
+     1,
+     3,
+     5,
+     9
+    ],
+    "n5": [
      9,
      2,
      3,
@@ -7785,376 +8081,175 @@
      7,
      1
     ],
-    "n5": [
-     8,
-     3,
-     2,
-     1,
-     7,
-     5,
-     4
-    ],
     "e1": [
-     5,
+     7,
+     3,
      2,
      4,
-     3,
-     7,
-     1,
-     9
+     9,
+     5,
+     8
     ],
     "e2": [
-     8,
      1,
-     5,
-     3,
      2,
-     4,
-     6
-    ]
-   },
-   "3:12:8": {
-    "n1": [
-     3,
-     2,
-     4,
-     7,
-     1,
      6,
-     5
-    ],
-    "n2": [
      3,
      5,
-     2,
      4,
-     1,
-     8,
-     7
-    ],
-    "n3": [
-     8,
-     2,
-     5,
-     1,
-     4,
-     3,
-     7
-    ],
-    "n4": [
-     9,
-     2,
-     3,
-     1,
-     4,
-     7,
-     5
-    ],
-    "n5": [
-     8,
-     3,
-     2,
-     1,
-     5,
-     7,
-     6
-    ],
-    "e1": [
-     5,
-     4,
-     3,
-     2,
-     1,
-     7,
-     6
-    ],
-    "e2": [
-     8,
-     1,
-     5,
-     3,
-     4,
-     2,
-     6
-    ]
-   },
-   "3:12:9": {
-    "n1": [
-     3,
-     4,
-     2,
-     1,
-     7,
-     6,
-     9
-    ],
-    "n2": [
-     3,
-     5,
-     2,
-     4,
-     1,
-     8,
-     7
-    ],
-    "n3": [
-     8,
-     2,
-     5,
-     4,
-     7,
-     9,
-     6
-    ],
-    "n4": [
-     9,
-     2,
-     3,
-     4,
-     1,
-     7,
-     5
-    ],
-    "n5": [
-     8,
-     3,
-     2,
-     1,
-     4,
-     7,
-     5
-    ],
-    "e1": [
-     5,
-     2,
-     4,
-     3,
-     1,
-     6,
-     7
-    ],
-    "e2": [
-     8,
-     5,
-     1,
-     2,
-     3,
-     4,
-     6
-    ]
-   },
-   "3:12:10": {
-    "n1": [
-     3,
-     4,
-     2,
-     1,
-     7,
-     5,
-     9
-    ],
-    "n2": [
-     3,
-     5,
-     2,
-     8,
-     1,
-     4,
-     7
-    ],
-    "n3": [
-     8,
-     2,
-     5,
-     1,
-     4,
-     3,
-     9
-    ],
-    "n4": [
-     9,
-     2,
-     3,
-     4,
-     1,
-     7,
-     5
-    ],
-    "n5": [
-     8,
-     3,
-     2,
-     1,
-     4,
-     5,
-     7
-    ],
-    "e1": [
-     5,
-     2,
-     3,
-     1,
-     4,
-     6,
-     7
-    ],
-    "e2": [
-     8,
-     5,
-     1,
-     3,
-     4,
-     2,
-     6
+     8
     ]
    },
    "3:12:11": {
     "n1": [
-     3,
-     4,
-     2,
-     1,
      7,
-     9,
-     5
-    ],
-    "n2": [
-     3,
-     5,
-     2,
-     1,
-     8,
-     4,
-     6
-    ],
-    "n3": [
-     8,
-     5,
-     3,
-     2,
-     4,
-     0,
-     9
-    ],
-    "n4": [
-     9,
-     2,
-     3,
-     1,
-     7,
-     4,
-     5
-    ],
-    "n5": [
-     8,
-     3,
-     1,
-     5,
-     7,
-     4,
-     2
-    ],
-    "e1": [
-     5,
-     1,
-     2,
-     4,
-     3,
-     8,
-     6
-    ],
-    "e2": [
-     8,
-     5,
      1,
      6,
-     0,
-     2,
-     4
-    ]
-   },
-   "3:12:12": {
-    "n1": [
-     3,
      4,
-     2,
-     1,
-     7,
-     9,
-     5
+     5,
+     3,
+     8
     ],
     "n2": [
      3,
-     5,
-     2,
-     4,
-     8,
-     1,
-     6
-    ],
-    "n3": [
-     8,
-     5,
-     4,
-     2,
-     3,
-     0,
-     6
-    ],
-    "n4": [
+     7,
      9,
-     2,
-     1,
-     3,
-     7,
-     4,
-     5
-    ],
-    "n5": [
-     8,
-     3,
-     2,
-     1,
      5,
-     7,
+     1,
+     2,
      4
     ],
-    "e1": [
-     5,
-     1,
+    "n3": [
+     7,
+     3,
+     0,
+     4,
+     2,
+     9,
+     5
+    ],
+    "n4": [
+     7,
      2,
      4,
      3,
+     1,
+     5,
+     9
+    ],
+    "n5": [
+     9,
+     2,
+     3,
+     5,
+     4,
+     7,
+     1
+    ],
+    "e1": [
+     7,
+     2,
+     3,
+     5,
+     4,
      9,
      8
     ],
     "e2": [
-     8,
-     5,
      1,
      2,
      6,
+     3,
+     5,
+     0,
+     8
+    ]
+   },
+   "3:12:12": {
+    "n1": [
+     7,
+     1,
+     6,
      4,
+     2,
+     5,
      3
+    ],
+    "n2": [
+     3,
+     7,
+     9,
+     1,
+     5,
+     2,
+     4
+    ],
+    "n3": [
+     7,
+     3,
+     5,
+     0,
+     2,
+     9,
+     6
+    ],
+    "n4": [
+     7,
+     2,
+     3,
+     5,
+     4,
+     1,
+     9
+    ],
+    "n5": [
+     9,
+     2,
+     3,
+     7,
+     5,
+     4,
+     1
+    ],
+    "e1": [
+     7,
+     2,
+     5,
+     1,
+     4,
+     3,
+     9
+    ],
+    "e2": [
+     1,
+     2,
+     6,
+     5,
+     3,
+     8,
+     0
     ]
    },
    "4:3:4": {
-    "n1": [
-     0,
-     1,
-     3
-    ],
-    "n2": [],
-    "n3": [],
-    "n4": [
-     1,
+    "n1": [],
+    "n2": [
+     3,
+     9,
      2,
-     7
-    ],
-    "n5": [
-     5,
+     1,
      6,
      7
+    ],
+    "n3": [],
+    "n4": [
+     4,
+     5,
+     9
+    ],
+    "n5": [
+     0,
+     1,
+     8
     ],
     "e1": [],
     "e2": []
@@ -8162,157 +8257,183 @@
    "4:4:4": {
     "n1": [
      3,
-     0,
-     2,
      1,
-     5,
+     6,
+     2,
+     7,
      9,
-     7
-    ],
-    "n2": [
-     2,
-     7,
-     4,
-     3,
-     5,
-     6,
-     1
-    ],
-    "n3": [
-     4,
-     6,
-     1,
-     3,
-     5,
-     7,
      8
     ],
-    "n4": [
+    "n2": [
+     3,
+     2,
      7,
      9,
      1,
-     8,
-     2,
-     3,
-     0
-    ],
-    "n5": [
-     6,
-     7,
      4,
+     8
+    ],
+    "n3": [
+     8,
+     3,
+     2,
      5,
      9,
+     6,
+     0
+    ],
+    "n4": [
+     9,
+     3,
+     4,
+     5,
+     8,
+     7,
      1
     ],
-    "e1": [
-     3,
-     2,
+    "n5": [
+     8,
      0,
-     1,
+     4,
+     2,
+     5,
      7,
-     6,
-     5
+     6
+    ],
+    "e1": [
+     5,
+     0,
+     7,
+     4,
+     2,
+     1,
+     8
     ],
     "e2": [
-     2,
-     1,
-     0,
-     3,
+     8,
      6,
-     9,
-     5
+     5,
+     1,
+     3,
+     4,
+     9
     ]
    },
    "4:4:5": {
     "n1": [
-     2,
      3,
      0,
-     7
+     2,
+     9,
+     5,
+     7,
+     8
     ],
     "n2": [
      2,
-     4,
-     7,
      3,
-     1
+     1,
+     4,
+     5,
+     9
     ],
     "n3": [
-     4,
-     1,
-     7,
      8,
+     2,
+     3,
+     9,
      5,
+     7,
      6
     ],
     "n4": [
      7,
-     9,
-     0,
      8,
-     3,
+     9,
      4,
+     3
+    ],
+    "n5": [
+     8,
+     0,
+     2,
+     6,
+     3,
+     5,
+     7
+    ],
+    "e1": [
+     0,
+     5,
+     4,
+     2,
+     7,
+     8,
      1
     ],
-    "n5": [],
-    "e1": [
-     3,
-     6,
-     7,
-     1,
-     2,
-     5,
-     9
-    ],
     "e2": [
-     2,
-     1,
-     0,
-     6,
+     8,
      9,
-     7
+     5,
+     6
     ]
    },
    "4:4:6": {
-    "n1": [
-     2,
-     3,
-     7
-    ],
+    "n1": [],
     "n2": [
      2,
      3,
-     4,
-     1,
-     7
-    ],
-    "n3": [
-     1,
-     4,
-     7,
-     8
-    ],
-    "n4": [
-     0,
-     4,
-     7,
+     5,
      9
     ],
+    "n3": [
+     3,
+     7,
+     8,
+     9
+    ],
+    "n4": [],
+    "n5": [],
+    "e1": [
+     0,
+     4,
+     5,
+     8,
+     1
+    ],
+    "e2": [
+     8,
+     9,
+     5,
+     6
+    ]
+   },
+   "4:4:7": {
+    "n1": [],
+    "n2": [
+     2,
+     3,
+     5,
+     9
+    ],
+    "n3": [
+     3,
+     7,
+     8,
+     9
+    ],
+    "n4": [],
     "n5": [],
     "e1": [],
     "e2": []
    },
-   "4:4:7": {
-    "n1": [
-     2,
-     3,
-     7
-    ],
+   "4:4:8": {
+    "n1": [],
     "n2": [
      2,
      3,
-     4,
-     7
+     5,
+     9
     ],
     "n3": [],
     "n4": [],
@@ -8323,148 +8444,164 @@
    "4:5:4": {
     "n1": [
      3,
-     0,
-     1,
-     2,
-     6,
-     5,
-     7
-    ],
-    "n2": [
-     2,
-     4,
-     1,
-     5,
-     8,
-     0,
-     9
-    ],
-    "n3": [
-     4,
-     8,
-     1,
      6,
      7,
+     8,
+     0,
+     1,
+     4
+    ],
+    "n2": [
      3,
+     1,
+     7,
+     9,
+     2,
+     6,
+     8
+    ],
+    "n3": [
+     8,
+     0,
+     3,
+     9,
+     2,
+     7,
      5
     ],
     "n4": [
-     7,
-     3,
+     9,
      1,
+     8,
+     2,
      4,
-     0,
-     5,
-     9
+     7,
+     3
     ],
     "n5": [
      0,
      1,
-     5,
      6,
-     7
+     8,
+     2,
+     4
     ],
     "e1": [
-     3,
-     1,
-     2,
      5,
+     4,
+     3,
+     6,
+     8,
      7,
-     0,
-     6
+     2
     ],
     "e2": [
+     8,
      2,
-     9,
-     7,
-     1,
      3,
-     0,
-     5
+     9,
+     1,
+     4,
+     6
     ]
    },
    "4:5:5": {
     "n1": [
-     0,
-     2,
      3,
-     1,
      7,
+     4,
      6,
-     5
+     9,
+     5,
+     8
     ],
     "n2": [
      1,
-     2,
      3,
-     4,
-     7
+     8,
+     2,
+     6,
+     7,
+     5
     ],
     "n3": [
-     4,
-     1,
-     7,
      8,
-     6,
-     9
+     0,
+     3,
+     9,
+     2,
+     7,
+     5
     ],
     "n4": [
-     7,
-     3,
      1,
-     0,
-     5,
-     8,
-     4
-    ],
-    "n5": [],
-    "e1": [
      3,
+     8,
+     9,
+     7,
+     5
+    ],
+    "n5": [
+     0,
      1,
      2,
-     5,
      6,
-     7,
-     9
+     8
+    ],
+    "e1": [
+     4,
+     5,
+     2,
+     6,
+     0,
+     1,
+     8
     ],
     "e2": [
-     0,
      2,
-     7,
+     3,
+     8,
      9
     ]
    },
    "4:5:6": {
     "n1": [
-     0,
-     2,
      3,
+     4,
+     6,
      7,
-     5,
-     1
+     9
     ],
     "n2": [
      1,
      2,
      3,
-     4,
-     7
+     5,
+     9
     ],
     "n3": [
-     1,
-     4,
+     3,
+     8,
+     9,
+     0,
      7,
-     8
+     2
     ],
     "n4": [
      1,
      3,
-     4,
-     7,
+     5,
+     8,
      9
     ],
     "n5": [],
-    "e1": [],
+    "e1": [
+     0,
+     1,
+     4,
+     5,
+     8
+    ],
     "e2": []
    },
    "4:5:7": {
@@ -8473,15 +8610,21 @@
      1,
      2,
      3,
-     4,
-     7
+     5,
+     9
     ],
-    "n3": [],
+    "n3": [
+     0,
+     3,
+     7,
+     8,
+     9
+    ],
     "n4": [
      1,
      3,
-     4,
-     7,
+     5,
+     8,
      9
     ],
     "n5": [],
@@ -8490,13 +8633,19 @@
    },
    "4:5:8": {
     "n1": [],
-    "n2": [],
+    "n2": [
+     1,
+     2,
+     3,
+     5,
+     9
+    ],
     "n3": [],
     "n4": [
      1,
      3,
-     4,
-     7,
+     5,
+     8,
      9
     ],
     "n5": [],
@@ -8510,8 +8659,8 @@
     "n4": [
      1,
      3,
-     4,
-     7,
+     5,
+     8,
      9
     ],
     "n5": [],
@@ -8525,8 +8674,23 @@
     "n4": [
      1,
      3,
-     4,
-     7,
+     5,
+     8,
+     9
+    ],
+    "n5": [],
+    "e1": [],
+    "e2": []
+   },
+   "4:5:11": {
+    "n1": [],
+    "n2": [],
+    "n3": [],
+    "n4": [
+     1,
+     3,
+     5,
+     8,
      9
     ],
     "n5": [],
@@ -8536,431 +8700,448 @@
    "4:6:4": {
     "n1": [
      3,
-     0,
-     4,
-     1,
-     5,
      6,
-     2
+     1,
+     7,
+     2,
+     0,
+     4
     ],
     "n2": [
-     2,
-     4,
      3,
-     5,
+     2,
+     7,
+     9,
      1,
-     0,
-     9
+     5,
+     6
     ],
     "n3": [
-     4,
-     1,
-     2,
-     5,
      8,
-     6,
-     9
+     2,
+     1,
+     9,
+     5,
+     4,
+     6
     ],
     "n4": [
-     7,
-     3,
-     2,
      9,
      4,
-     1,
-     0
-    ],
-    "n5": [
-     7,
-     6,
      5,
+     7,
      1,
      8,
-     4,
-     2
+     6
     ],
-    "e1": [
+    "n5": [
+     8,
      3,
      2,
-     1,
-     0,
-     7,
      5,
-     9
+     6,
+     7,
+     1
+    ],
+    "e1": [
+     5,
+     4,
+     2,
+     3,
+     0,
+     8,
+     7
     ],
     "e2": [
-     2,
-     1,
-     9,
-     5,
-     7,
+     8,
      4,
-     8
+     1,
+     6,
+     2,
+     7,
+     3
     ]
    },
    "4:6:5": {
     "n1": [
      3,
-     0,
+     7,
      1,
+     6,
+     0,
      4,
-     2,
-     5,
-     6
+     8
     ],
     "n2": [
-     2,
-     3,
-     4,
-     7,
-     5,
-     1,
-     0
-    ],
-    "n3": [
-     4,
-     8,
-     1,
-     5,
-     2,
-     6,
-     9
-    ],
-    "n4": [
-     7,
      3,
      2,
-     0,
      9,
-     1,
-     6
-    ],
-    "n5": [
      7,
-     1,
      8,
-     6,
      5,
-     2,
-     0
-    ],
-    "e1": [
-     3,
-     2,
-     7,
-     5,
-     6,
-     4,
      1
     ],
-    "e2": [
+    "n3": [
+     8,
      2,
-     1,
-     7,
      9,
-     0,
+     4,
      5,
+     7,
+     1
+    ],
+    "n4": [
+     9,
+     4,
+     8,
+     7,
+     3,
+     5,
+     0
+    ],
+    "n5": [
+     8,
+     5,
+     2,
+     6,
+     0,
+     3,
+     9
+    ],
+    "e1": [
+     5,
+     4,
+     0,
+     2,
+     8,
+     7,
+     3
+    ],
+    "e2": [
+     8,
+     1,
+     2,
+     6,
+     9,
+     7,
      4
     ]
    },
    "4:6:6": {
     "n1": [
      3,
-     0,
-     4,
+     6,
      1,
-     5,
-     8,
-     2
+     4,
+     9,
+     7,
+     0
     ],
     "n2": [
-     2,
      3,
-     4,
+     2,
+     9,
      7,
      1,
-     0,
+     4,
      5
     ],
     "n3": [
-     4,
+     8,
      2,
-     1,
-     5,
      9,
      7,
-     8
+     1,
+     4,
+     3
     ],
     "n4": [
-     7,
      9,
+     4,
+     7,
      2,
-     0,
-     3,
-     6,
-     1
+     1,
+     5,
+     6
     ],
     "n5": [
-     7,
-     1,
      8,
+     2,
      5,
-     6,
      9,
-     4
+     3,
+     1,
+     6
     ],
     "e1": [
-     3,
-     2,
-     7,
-     4,
-     6,
      5,
+     4,
+     2,
+     0,
+     8,
+     7,
      1
     ],
     "e2": [
-     2,
-     1,
+     8,
+     6,
      7,
      9,
-     5,
-     6,
-     4
+     1,
+     4,
+     0
     ]
    },
    "4:6:7": {
     "n1": [
      3,
-     0,
+     1,
      4,
-     5,
-     8,
+     6,
+     7,
      9,
-     6
+     2
     ],
     "n2": [
-     2,
-     4,
-     1,
-     7,
      3,
-     8,
-     0
+     2,
+     1,
+     9,
+     7,
+     4,
+     6
     ],
     "n3": [
-     2,
-     4,
-     6,
-     3,
-     7,
+     8,
      9,
-     0
+     7,
+     3,
+     5,
+     4,
+     2
     ],
     "n4": [
-     7,
      9,
-     2,
+     4,
+     5,
      1,
-     3,
-     6,
+     7,
+     8,
      0
     ],
     "n5": [
-     5,
-     7,
-     1,
-     6,
-     4,
      8,
-     3
+     9,
+     3,
+     2,
+     5,
+     6,
+     1
     ],
     "e1": [
      2,
-     3,
-     7,
-     1,
-     4,
-     6,
-     5
-    ],
-    "e2": [
-     2,
-     1,
-     6,
-     7,
      4,
      5,
+     0,
+     7,
+     8,
      3
+    ],
+    "e2": [
+     8,
+     6,
+     9,
+     5,
+     7,
+     0,
+     1
     ]
    },
    "4:6:8": {
     "n1": [
      3,
      4,
+     9,
+     1,
+     2,
+     7,
+     8
+    ],
+    "n2": [
+     2,
+     3,
+     7,
+     1,
      5,
+     9,
+     6
+    ],
+    "n3": [
+     2,
+     3,
      8,
+     9
+    ],
+    "n4": [
+     9,
+     1,
+     4,
+     7,
+     5,
+     6,
+     0
+    ],
+    "n5": [
+     8,
+     3,
+     9,
+     2,
+     5,
+     7,
+     1
+    ],
+    "e1": [
      0,
      2,
+     4,
+     5,
+     7,
+     8,
+     3
+    ],
+    "e2": [
+     5,
+     6,
+     8,
+     0,
+     7,
+     4
+    ]
+   },
+   "4:6:9": {
+    "n1": [
+     3,
+     1,
+     4,
+     9,
+     2,
+     5,
      6
     ],
     "n2": [
      2,
      3,
-     4,
      7,
-     1,
-     0,
-     6
-    ],
-    "n3": [
-     1,
-     2,
-     4,
      5,
-     6
-    ],
-    "n4": [
-     7,
      9,
-     3,
-     6,
-     2,
      0,
-     8
-    ],
-    "n5": [
-     3,
-     4,
-     6,
-     7,
-     8
-    ],
-    "e1": [
-     2,
-     3,
-     7,
-     5,
-     1,
-     6,
-     4
-    ],
-    "e2": [
-     2,
-     1,
-     5,
-     6,
-     7,
-     4,
-     9
-    ]
-   },
-   "4:6:9": {
-    "n1": [
-     0,
-     3,
-     2,
-     6,
-     8,
-     4,
-     5
-    ],
-    "n2": [],
-    "n3": [],
-    "n4": [
-     7,
-     9,
-     6,
-     0,
-     2,
-     3,
      1
     ],
-    "n5": [
-     3,
+    "n3": [],
+    "n4": [
+     5,
+     9,
      4,
      6,
-     7,
+     1,
+     3,
      8
     ],
+    "n5": [],
     "e1": [
+     0,
      2,
-     3,
+     4,
      5,
      7,
-     6
+     8,
+     3
     ],
     "e2": [
-     2,
-     1,
+     4,
      5,
      6,
-     7,
-     4,
-     9
+     8
     ]
    },
    "4:6:10": {
     "n1": [
-     0,
+     1,
      3,
      4,
      5,
-     7
+     9,
+     6,
+     0
     ],
     "n2": [],
     "n3": [],
     "n4": [
-     7,
+     5,
      9,
+     4,
      6,
+     1,
      3,
-     0,
-     2,
-     1
+     8
     ],
     "n5": [],
-    "e1": [],
-    "e2": [
-     1,
+    "e1": [
+     0,
      2,
+     4,
+     5,
+     7,
+     3
+    ],
+    "e2": [
+     4,
      5,
      6,
-     7
+     8
     ]
    },
    "4:6:11": {
     "n1": [
      0,
+     1,
      3,
      4,
      5,
-     7
+     9
     ],
     "n2": [],
     "n3": [],
     "n4": [
-     6,
-     7,
+     5,
      9,
-     2,
-     3,
+     4,
+     6,
+     0,
      1,
-     0
+     3
     ],
     "n5": [],
     "e1": [],
     "e2": []
    },
    "4:6:12": {
-    "n1": [],
+    "n1": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     9
+    ],
     "n2": [],
     "n3": [],
     "n4": [
-     2,
-     3,
+     4,
+     5,
      6,
-     7,
-     9
+     9,
+     0
     ],
     "n5": [],
     "e1": [],
@@ -8969,1027 +9150,1024 @@
    "4:8:4": {
     "n1": [
      3,
+     2,
+     6,
+     7,
      1,
      4,
-     5,
-     6,
-     0,
-     2
+     8
     ],
     "n2": [
-     2,
      3,
+     2,
      5,
-     4,
-     1,
-     7,
-     0
-    ],
-    "n3": [
-     4,
-     2,
-     1,
-     6,
-     5,
-     3,
-     7
-    ],
-    "n4": [
-     7,
-     3,
-     2,
      9,
      4,
+     7,
+     1
+    ],
+    "n3": [
+     8,
+     2,
+     5,
      1,
+     9,
+     3,
+     4
+    ],
+    "n4": [
+     9,
+     4,
+     5,
+     2,
+     7,
+     3,
      6
     ],
     "n5": [
-     7,
-     1,
-     5,
-     6,
+     8,
      3,
+     5,
+     1,
+     7,
      2,
      4
     ],
     "e1": [
-     3,
-     1,
      5,
+     3,
      2,
-     7,
      4,
-     8
+     1,
+     8,
+     7
     ],
     "e2": [
-     2,
+     8,
      1,
-     6,
-     9,
+     4,
+     2,
      5,
-     3,
-     4
+     6,
+     3
     ]
    },
    "4:8:5": {
     "n1": [
      3,
-     1,
-     5,
+     6,
      4,
+     1,
      2,
-     9,
-     6
+     7,
+     5
     ],
     "n2": [
-     2,
      3,
-     4,
+     2,
      5,
-     7,
+     4,
      1,
-     0
+     9,
+     7
     ],
     "n3": [
-     4,
-     1,
-     5,
-     2,
      8,
-     6,
-     9
+     2,
+     9,
+     5,
+     1,
+     3,
+     4
     ],
     "n4": [
+     9,
+     4,
+     5,
+     3,
      7,
      2,
-     3,
-     1,
-     4,
-     0,
      6
     ],
     "n5": [
-     7,
-     1,
-     4,
      8,
+     3,
      5,
-     6,
-     3
+     1,
+     2,
+     7,
+     6
     ],
     "e1": [
+     5,
+     4,
      3,
      2,
+     8,
      1,
-     5,
-     7,
-     4,
-     8
+     7
     ],
     "e2": [
-     2,
+     8,
      1,
-     6,
-     4,
-     9,
+     2,
+     3,
      5,
-     8
+     4,
+     6
     ]
    },
    "4:8:6": {
     "n1": [
      3,
      1,
-     5,
-     9,
+     6,
      4,
+     7,
      2,
-     0
+     9
     ],
     "n2": [
-     2,
      3,
-     4,
+     2,
      5,
-     1,
+     4,
      7,
-     0
+     9,
+     1
     ],
     "n3": [
-     4,
-     1,
-     2,
-     5,
      8,
-     9,
-     7
-    ],
-    "n4": [
-     7,
      2,
-     3,
-     1,
      9,
-     6,
+     1,
+     5,
+     3,
      4
     ],
-    "n5": [
-     7,
-     1,
-     8,
-     4,
+    "n4": [
+     9,
+     2,
      5,
+     4,
+     7,
      6,
      3
     ],
+    "n5": [
+     8,
+     3,
+     1,
+     5,
+     2,
+     9,
+     7
+    ],
     "e1": [
+     5,
+     4,
      3,
      2,
      1,
      7,
-     4,
-     5,
      8
     ],
     "e2": [
-     2,
-     1,
-     6,
-     9,
      8,
-     4,
-     0
+     1,
+     3,
+     5,
+     2,
+     6,
+     7
     ]
    },
    "4:8:7": {
     "n1": [
      3,
-     5,
-     9,
-     4,
+     6,
+     2,
      1,
+     4,
      7,
-     8
+     9
     ],
     "n2": [
-     2,
      3,
-     4,
+     2,
      5,
-     1,
-     8,
-     7
+     4,
+     7,
+     9,
+     1
     ],
     "n3": [
-     4,
+     8,
      2,
-     1,
      5,
      7,
-     8,
-     3
+     9,
+     0,
+     1
     ],
     "n4": [
-     7,
-     2,
-     1,
      9,
+     2,
+     5,
      6,
-     3,
-     4
+     4,
+     7,
+     1
     ],
     "n5": [
-     7,
-     1,
      8,
+     3,
      5,
-     4,
-     6,
-     3
+     1,
+     2,
+     9,
+     7
     ],
     "e1": [
-     3,
-     1,
-     2,
-     7,
-     4,
      5,
-     8
+     3,
+     4,
+     7,
+     2,
+     8,
+     1
     ],
     "e2": [
-     2,
-     1,
-     6,
      8,
-     4,
-     0,
-     5
+     1,
+     5,
+     6,
+     9,
+     2,
+     4
     ]
    },
    "4:8:8": {
     "n1": [
      3,
-     5,
-     4,
-     0,
-     9,
-     1,
-     7
-    ],
-    "n2": [
      2,
-     3,
+     6,
      4,
-     5,
      1,
      7,
      9
     ],
-    "n3": [
-     4,
-     0,
+    "n2": [
+     3,
+     2,
      5,
      7,
+     4,
      9,
-     6,
-     8
+     0
+    ],
+    "n3": [
+     8,
+     2,
+     9,
+     0,
+     1,
+     3,
+     7
     ],
     "n4": [
-     7,
-     2,
-     1,
-     6,
-     8,
      9,
-     3
+     2,
+     3,
+     6,
+     1,
+     4,
+     5
     ],
     "n5": [
-     7,
      8,
-     1,
      3,
      5,
-     4,
-     6
+     1,
+     7,
+     2,
+     9
     ],
     "e1": [
-     3,
-     2,
-     7,
-     1,
-     4,
      5,
-     8
+     3,
+     4,
+     6,
+     7,
+     8,
+     1
     ],
     "e2": [
-     2,
-     6,
-     1,
      8,
-     4,
-     0,
-     5
+     5,
+     1,
+     6,
+     2,
+     3,
+     9
     ]
    },
    "4:8:9": {
     "n1": [
      3,
-     5,
      6,
-     0,
-     7,
-     2,
-     9
-    ],
-    "n2": [
      2,
      4,
-     8,
-     3,
-     5,
      1,
+     9,
      7
     ],
-    "n3": [
+    "n2": [
+     3,
+     2,
+     5,
+     0,
      4,
      7,
-     9,
-     0,
-     5,
+     8
+    ],
+    "n3": [
+     8,
+     2,
      3,
+     7,
+     9,
+     5,
      6
     ],
     "n4": [
-     7,
-     1,
-     2,
-     6,
+     9,
      3,
-     4,
-     8
+     2,
+     5,
+     6,
+     1,
+     4
     ],
     "n5": [
-     7,
+     8,
+     5,
      3,
      4,
-     5,
-     8,
+     7,
      1,
-     6
+     9
     ],
     "e1": [
-     3,
-     7,
-     2,
      5,
-     1,
-     4,
-     0
-    ],
-    "e2": [
-     2,
+     3,
      6,
      1,
+     7,
      8,
-     4,
+     4
+    ],
+    "e2": [
+     8,
      5,
-     0
+     6,
+     1,
+     4,
+     7,
+     2
     ]
    },
    "4:8:10": {
     "n1": [
      3,
-     5,
-     7,
-     0,
-     4,
      6,
-     9
+     4,
+     9,
+     1,
+     7,
+     0
     ],
     "n2": [
      2,
      3,
-     7,
-     4,
-     5,
      8,
+     5,
+     4,
+     0,
      9
     ],
     "n3": [
-     4,
+     8,
+     2,
+     3,
      5,
      7,
      9,
-     3,
-     0,
-     6
+     0
     ],
     "n4": [
-     7,
-     1,
      9,
-     3,
-     0,
-     6,
-     2
-    ],
-    "n5": [
      5,
-     7,
-     1,
-     9,
-     8,
      3,
+     2,
+     4,
+     1,
      6
     ],
-    "e1": [
-     3,
+    "n5": [
+     8,
      1,
-     2,
-     7,
-     0,
      4,
+     5,
+     3,
+     9,
+     2
+    ],
+    "e1": [
+     5,
+     3,
+     2,
+     4,
+     6,
+     7,
      8
     ],
     "e2": [
-     2,
-     6,
      8,
      1,
+     5,
+     6,
+     2,
      4,
-     0,
-     5
+     9
     ]
    },
    "4:8:11": {
     "n1": [
-     0,
-     3,
-     5,
-     7,
-     4,
-     9,
-     6
-    ],
-    "n2": [
-     2,
-     7,
-     8,
      3,
      4,
-     5,
-     9
-    ],
-    "n3": [
-     4,
-     0,
      7,
-     5,
-     9,
-     8,
-     3
-    ],
-    "n4": [
-     7,
-     1,
-     3,
      6,
+     1,
      2,
+     5
+    ],
+    "n2": [],
+    "n3": [
+     8,
+     2,
+     3,
+     5,
+     7,
      9,
      0
     ],
-    "n5": [
-     0,
-     1,
-     5,
+    "n4": [
+     9,
+     6,
+     4,
      7,
-     8
+     5,
+     2,
+     1
+    ],
+    "n5": [
+     4,
+     5,
+     8,
+     1,
+     6,
+     9,
+     0
     ],
     "e1": [
      3,
-     8,
+     5,
      1,
      2,
      4,
-     7,
+     8,
      9
     ],
     "e2": [
-     2,
      6,
      8,
-     3,
+     5,
+     1,
+     2,
      0,
-     7,
-     9
+     7
     ]
    },
    "4:8:12": {
-    "n1": [],
-    "n2": [
+    "n1": [
+     3,
+     4,
+     1,
      2,
      7,
-     8,
-     4,
-     3,
-     5,
-     9
+     6,
+     0
     ],
+    "n2": [],
     "n3": [
      4,
-     8,
-     0,
+     5,
      6,
      7,
-     1,
+     8,
+     2,
      3
     ],
     "n4": [
-     7,
-     1,
+     9,
      6,
-     2,
-     8,
-     3,
-     4
-    ],
-    "n5": [
-     0,
-     1,
-     5,
-     7,
-     8
-    ],
-    "e1": [
-     2,
-     3,
      4,
      7,
+     2,
+     1,
+     5
+    ],
+    "n5": [
+     1,
+     3,
+     4,
+     5,
+     6,
      8,
      9
     ],
-    "e2": [
-     2,
-     6,
-     8,
-     3,
-     0,
+    "e1": [
      1,
-     4
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "e2": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
     ]
    },
    "4:9:4": {
     "n1": [
      3,
+     7,
+     2,
      4,
      5,
      1,
-     7,
-     2,
-     0
+     6
     ],
     "n2": [
-     2,
      3,
+     2,
+     7,
      5,
      4,
-     1,
-     8,
-     9
+     9,
+     6
     ],
     "n3": [
-     4,
-     1,
+     8,
      2,
      5,
-     6,
-     7,
-     9
-    ],
-    "n4": [
-     7,
-     4,
-     2,
      3,
      1,
-     6,
-     5
-    ],
-    "n5": [
-     7,
-     2,
-     1,
-     6,
-     4,
-     5,
-     8
-    ],
-    "e1": [
-     3,
-     1,
-     5,
-     2,
-     7,
-     6,
+     9,
      4
     ],
-    "e2": [
-     2,
-     1,
-     6,
-     7,
-     5,
+    "n4": [
      9,
-     3
+     4,
+     3,
+     5,
+     1,
+     2,
+     7
+    ],
+    "n5": [
+     8,
+     2,
+     3,
+     1,
+     5,
+     6,
+     7
+    ],
+    "e1": [
+     5,
+     3,
+     2,
+     4,
+     8,
+     7,
+     1
+    ],
+    "e2": [
+     8,
+     1,
+     4,
+     3,
+     5,
+     2,
+     6
     ]
    },
    "4:9:5": {
     "n1": [
      3,
-     5,
-     4,
-     1,
-     2,
      7,
-     0
+     4,
+     2,
+     5,
+     6,
+     1
     ],
     "n2": [
-     2,
      3,
-     4,
+     2,
+     7,
      5,
-     1,
-     6,
-     7
+     9,
+     4,
+     6
     ],
     "n3": [
-     4,
-     5,
-     1,
      8,
-     7,
      2,
-     6
-    ],
-    "n4": [
-     7,
+     5,
+     9,
      3,
-     2,
      1,
-     4,
-     6,
-     8
-    ],
-    "n5": [
-     7,
-     1,
-     8,
-     2,
-     6,
-     5,
      4
     ],
-    "e1": [
+    "n4": [
+     9,
      3,
+     4,
+     5,
+     7,
+     1,
+     2
+    ],
+    "n5": [
+     8,
      2,
+     3,
      1,
      5,
      7,
+     9
+    ],
+    "e1": [
+     5,
      4,
-     6
+     2,
+     3,
+     8,
+     7,
+     1
     ],
     "e2": [
-     2,
+     8,
      1,
-     7,
-     6,
+     3,
      4,
-     9,
-     3
+     2,
+     5,
+     9
     ]
    },
    "4:9:6": {
     "n1": [
      3,
-     5,
-     4,
+     7,
      1,
      2,
-     0,
-     7
+     4,
+     6,
+     5
     ],
     "n2": [
-     2,
      3,
-     4,
-     1,
      5,
+     2,
      7,
+     4,
+     9,
      6
     ],
     "n3": [
-     4,
-     5,
-     1,
-     9,
      8,
+     2,
+     9,
+     5,
      3,
-     7
+     1,
+     4
     ],
     "n4": [
+     9,
      7,
-     1,
-     2,
+     4,
+     5,
      3,
      6,
-     4,
-     8
+     2
     ],
     "n5": [
-     7,
      8,
+     2,
+     3,
      1,
      5,
-     2,
-     4,
-     6
+     9,
+     7
     ],
     "e1": [
+     5,
+     2,
      3,
      4,
-     7,
-     2,
-     5,
      1,
-     6
+     7,
+     8
     ],
     "e2": [
-     2,
+     8,
      1,
-     6,
-     7,
      3,
+     5,
      4,
+     6,
      9
     ]
    },
    "4:9:7": {
     "n1": [
      3,
-     5,
-     1,
-     0,
-     4,
-     9,
-     2
-    ],
-    "n2": [
      2,
-     3,
-     1,
      4,
      6,
-     8,
+     7,
+     1,
      5
     ],
-    "n3": [
-     4,
-     9,
-     5,
+    "n2": [
      3,
+     5,
      7,
-     1,
-     8
+     2,
+     9,
+     4,
+     6
+    ],
+    "n3": [
+     8,
+     2,
+     5,
+     9,
+     3,
+     0,
+     6
     ],
     "n4": [
+     9,
      7,
-     1,
-     2,
-     4,
      3,
-     8,
+     1,
+     4,
+     5,
      6
     ],
     "n5": [
-     7,
      8,
-     4,
-     5,
      2,
-     6,
-     3
-    ],
-    "e1": [
      3,
-     7,
-     4,
      1,
+     7,
      5,
-     2,
      6
     ],
-    "e2": [
-     2,
-     1,
-     6,
-     7,
-     3,
+    "e1": [
+     5,
      4,
+     2,
+     3,
+     8,
+     7,
      9
+    ],
+    "e2": [
+     8,
+     5,
+     6,
+     1,
+     3,
+     7,
+     4
     ]
    },
    "4:9:8": {
     "n1": [
      3,
-     5,
-     1,
      4,
-     0,
-     2,
-     7
-    ],
-    "n2": [
-     2,
-     1,
-     3,
      6,
      7,
-     4,
+     2,
+     1,
      5
     ],
-    "n3": [
-     4,
+    "n2": [
+     3,
      5,
-     7,
-     3,
-     8,
-     0,
-     1
-    ],
-    "n4": [
-     7,
-     1,
      2,
-     3,
-     8,
+     7,
+     9,
      6,
      4
     ],
-    "n5": [
-     7,
+    "n3": [
      8,
+     2,
+     9,
      5,
      6,
-     4,
      3,
-     2
+     0
+    ],
+    "n4": [
+     9,
+     1,
+     5,
+     6,
+     7,
+     2,
+     3
+    ],
+    "n5": [
+     8,
+     2,
+     3,
+     1,
+     9,
+     7,
+     5
     ],
     "e1": [
-     3,
-     4,
-     7,
-     2,
-     1,
      5,
-     8
+     4,
+     2,
+     3,
+     8,
+     1,
+     0
     ],
     "e2": [
-     2,
+     8,
      6,
-     1,
      5,
-     4,
-     7,
-     3
+     1,
+     9,
+     3,
+     4
     ]
    },
    "4:9:9": {
     "n1": [
      3,
-     0,
+     4,
      2,
      1,
-     5,
-     4,
+     6,
+     7,
      9
     ],
     "n2": [
-     2,
-     1,
-     6,
-     7,
-     8,
-     4,
-     9
-    ],
-    "n3": [
-     4,
-     8,
+     3,
      5,
-     0,
      7,
+     2,
      9,
+     0,
      1
     ],
-    "n4": [
-     7,
-     1,
-     2,
-     3,
-     9,
+    "n3": [
      8,
+     2,
+     5,
+     9,
+     6,
+     3,
      0
     ],
+    "n4": [
+     9,
+     1,
+     6,
+     5,
+     4,
+     2,
+     7
+    ],
     "n5": [
-     7,
      8,
      2,
      3,
-     5,
-     6,
-     4
+     1,
+     9,
+     7,
+     0
     ],
     "e1": [
-     3,
+     5,
      4,
-     7,
-     0,
-     1,
      2,
-     9
+     3,
+     8,
+     1,
+     0
     ],
     "e2": [
-     2,
+     8,
      6,
-     1,
-     4,
      5,
+     3,
+     0,
      7,
-     3
+     9
     ]
    },
    "4:9:10": {
     "n1": [
      3,
-     1,
-     0,
-     2,
      4,
-     7,
-     9
-    ],
-    "n2": [
      1,
      2,
      6,
-     0,
      7,
-     5,
-     3
-    ],
-    "n3": [
-     4,
-     0,
-     8,
-     3,
-     7,
-     9,
      5
     ],
-    "n4": [
-     7,
-     1,
-     2,
+    "n2": [
      3,
+     5,
+     8,
+     2,
      9,
+     7,
+     1
+    ],
+    "n3": [
+     8,
      0,
-     6
+     2,
+     9,
+     5,
+     1,
+     4
+    ],
+    "n4": [
+     9,
+     1,
+     6,
+     4,
+     2,
+     7,
+     0
     ],
     "n5": [
-     2,
-     4,
-     5,
-     7,
+     1,
+     3,
      8,
-     9
+     2,
+     9,
+     6,
+     7
     ],
     "e1": [
-     3,
+     5,
      4,
-     0,
      6,
-     7,
-     1,
-     8
+     9,
+     2,
+     3,
+     0
     ],
     "e2": [
-     2,
-     1,
+     8,
      6,
-     7,
-     4,
+     0,
      5,
-     0
+     3,
+     7,
+     9
     ]
    },
    "4:9:11": {
@@ -9997,183 +10175,172 @@
      3,
      1,
      4,
-     0,
-     7,
-     9,
-     2
-    ],
-    "n2": [
-     1,
      2,
+     7,
      6,
-     7,
-     0,
-     5,
-     8
+     9
     ],
+    "n2": [],
     "n3": [
-     4,
-     0,
-     3,
      8,
+     2,
+     3,
+     4,
      5,
-     7,
+     6,
      9
     ],
     "n4": [
-     7,
-     2,
-     1,
-     3,
      9,
+     1,
      6,
-     0
+     7,
+     4,
+     3,
+     5
     ],
     "n5": [
-     2,
-     4,
+     0,
+     1,
+     3,
      5,
-     7,
-     8,
-     9
+     8
     ],
     "e1": [
-     3,
-     0,
-     4,
-     8,
+     5,
      6,
-     7,
-     1
+     9,
+     8,
+     1,
+     3,
+     4
     ],
     "e2": [
-     1,
-     2,
-     4,
-     6,
+     5,
+     8,
      0,
-     9,
-     5
+     6,
+     4,
+     3,
+     7
     ]
    },
    "4:9:12": {
     "n1": [
      3,
      1,
-     7,
-     9,
      2,
      4,
-     6
+     0,
+     7,
+     9
     ],
     "n2": [],
     "n3": [
+     8,
      2,
+     3,
      4,
      5,
-     8,
-     0,
-     1,
+     6,
      9
     ],
     "n4": [
-     7,
-     2,
-     3,
-     1,
+     9,
+     4,
      6,
-     8,
-     0
+     7,
+     1,
+     0,
+     3
     ],
     "n5": [
-     2,
-     4,
+     0,
+     1,
+     3,
      5,
-     7,
-     8,
-     9
+     8
     ],
     "e1": [
-     3,
-     4,
-     6,
-     8,
-     2,
      5,
-     0
+     6,
+     2,
+     8,
+     1,
+     4,
+     9
     ],
     "e2": [
      1,
      2,
-     4,
+     3,
+     5,
      6,
-     0,
-     9,
-     5
+     8
     ]
    },
    "4:10:4": {
     "n1": [
      3,
      1,
+     2,
      4,
      5,
-     7,
-     2,
-     9
-    ],
-    "n2": [
-     2,
-     1,
-     5,
-     3,
-     4,
      7,
      8
     ],
-    "n3": [
-     4,
+    "n2": [
+     3,
      1,
      2,
      5,
-     8,
+     4,
      7,
-     3
+     6
+    ],
+    "n3": [
+     8,
+     2,
+     1,
+     5,
+     3,
+     7,
+     4
     ],
     "n4": [
+     9,
+     4,
+     2,
      7,
      1,
-     4,
      3,
-     5,
-     2,
      6
     ],
     "n5": [
-     7,
-     1,
-     4,
      8,
+     1,
+     3,
+     4,
      2,
      5,
-     6
+     7
     ],
     "e1": [
-     3,
-     1,
      5,
+     3,
+     7,
      2,
      4,
-     7,
-     6
+     1,
+     8
     ],
     "e2": [
-     2,
+     8,
      1,
      5,
-     6,
-     9,
+     4,
      3,
+     2,
      7
     ]
    },
@@ -10182,64 +10349,64 @@
      3,
      1,
      5,
-     4,
-     7,
      2,
-     0
+     8,
+     4,
+     7
     ],
     "n2": [
-     2,
-     1,
      3,
+     1,
+     2,
      5,
      4,
-     7,
-     6
+     8,
+     7
     ],
     "n3": [
-     4,
-     1,
-     5,
      8,
      2,
-     7,
-     6
+     1,
+     9,
+     5,
+     3,
+     0
     ],
     "n4": [
+     9,
+     4,
      7,
+     5,
      1,
      3,
-     4,
-     2,
-     5,
-     6
+     2
     ],
     "n5": [
-     7,
-     4,
-     1,
      8,
-     6,
-     2,
-     5
-    ],
-    "e1": [
      3,
      1,
      2,
      5,
+     9,
+     4
+    ],
+    "e1": [
+     5,
+     3,
      4,
+     1,
      7,
-     6
+     2,
+     8
     ],
     "e2": [
-     2,
-     1,
-     5,
-     6,
-     9,
      8,
-     3
+     1,
+     3,
+     5,
+     2,
+     4,
+     6
     ]
    },
    "4:10:6": {
@@ -10247,748 +10414,711 @@
      3,
      1,
      5,
-     4,
-     7,
      2,
-     0
-    ],
-    "n2": [
-     2,
-     1,
-     3,
-     5,
-     4,
      7,
+     4,
      8
     ],
-    "n3": [
-     4,
+    "n2": [
+     3,
+     1,
+     2,
      5,
+     4,
+     8,
+     7
+    ],
+    "n3": [
+     8,
      2,
      1,
-     8,
-     7,
-     3
+     9,
+     5,
+     3,
+     0
     ],
     "n4": [
-     7,
-     1,
-     3,
+     9,
      4,
-     2,
-     6,
-     5
-    ],
-    "n5": [
-     7,
-     4,
-     1,
-     8,
      5,
+     1,
+     7,
      2,
      6
     ],
-    "e1": [
+    "n5": [
+     8,
+     2,
      3,
      1,
-     2,
+     7,
      5,
+     9
+    ],
+    "e1": [
+     5,
+     3,
+     2,
+     1,
      4,
      7,
-     8
+     9
     ],
     "e2": [
-     2,
+     8,
      1,
-     3,
      5,
+     3,
+     2,
      4,
-     9,
      6
     ]
    },
    "4:10:7": {
     "n1": [
      3,
-     5,
      1,
-     4,
-     7,
      2,
-     9
+     5,
+     7,
+     8,
+     4
     ],
     "n2": [
-     2,
-     1,
-     4,
      3,
-     5,
-     7,
-     8
-    ],
-    "n3": [
-     4,
+     2,
      1,
      5,
-     2,
+     4,
      8,
-     3,
      7
     ],
-    "n4": [
-     7,
-     1,
-     3,
-     4,
+    "n3": [
+     8,
      2,
      5,
+     1,
+     9,
+     3,
+     0
+    ],
+    "n4": [
+     9,
+     4,
+     1,
+     5,
+     2,
+     7,
      6
     ],
     "n5": [
-     4,
+     8,
+     2,
+     1,
+     3,
+     5,
      7,
+     9
+    ],
+    "e1": [
+     5,
+     3,
+     2,
+     4,
+     1,
+     7,
+     9
+    ],
+    "e2": [
      8,
      1,
      5,
-     2,
-     3
-    ],
-    "e1": [
-     3,
-     1,
-     2,
-     5,
      4,
-     7,
-     8
-    ],
-    "e2": [
-     2,
-     1,
-     4,
-     5,
-     9,
      3,
-     6
+     6,
+     2
     ]
    },
    "4:10:8": {
     "n1": [
      3,
-     5,
      1,
+     2,
      4,
      7,
      9,
-     0
+     5
     ],
     "n2": [
-     2,
-     4,
-     1,
-     3,
-     5,
-     7,
-     8
-    ],
-    "n3": [
-     4,
-     5,
-     1,
      3,
      2,
+     1,
+     5,
+     4,
      8,
      7
     ],
-    "n4": [
-     7,
-     1,
-     4,
+    "n3": [
      2,
-     3,
      8,
-     6
-    ],
-    "n5": [
-     4,
-     7,
      1,
      5,
-     8,
      3,
-     6
-    ],
-    "e1": [
-     3,
-     1,
-     2,
-     4,
-     5,
-     7,
+     9,
      0
     ],
-    "e2": [
-     2,
+    "n4": [
+     9,
      1,
      4,
+     5,
+     2,
      3,
+     7
+    ],
+    "n5": [
      8,
+     2,
+     9,
+     1,
+     3,
+     5,
+     7
+    ],
+    "e1": [
+     5,
+     1,
+     3,
+     2,
+     7,
+     4,
+     9
+    ],
+    "e2": [
+     8,
+     1,
+     3,
+     5,
      6,
-     5
+     4,
+     2
     ]
    },
    "4:10:9": {
     "n1": [
      3,
      1,
-     5,
+     2,
      4,
-     7,
+     5,
      9,
-     2
-    ],
-    "n2": [
-     2,
-     3,
-     4,
-     7,
-     8,
-     1,
-     5
-    ],
-    "n3": [
-     4,
-     5,
-     1,
-     2,
-     3,
-     8,
      7
     ],
-    "n4": [
-     7,
-     1,
-     2,
+    "n2": [
      3,
-     4,
-     6,
-     8
-    ],
-    "n5": [
-     4,
-     7,
-     8,
-     1,
      2,
-     3,
-     5
-    ],
-    "e1": [
-     3,
      1,
-     2,
      5,
      7,
-     4,
+     8,
+     4
+    ],
+    "n3": [
+     2,
+     8,
+     3,
+     5,
+     1,
+     9,
      0
     ],
-    "e2": [
-     2,
+    "n4": [
+     9,
+     5,
      1,
      4,
+     2,
      3,
+     6
+    ],
+    "n5": [
      8,
+     1,
+     2,
+     3,
+     4,
+     5,
+     9
+    ],
+    "e1": [
+     5,
+     1,
+     3,
+     4,
+     2,
+     7,
+     9
+    ],
+    "e2": [
+     8,
+     3,
+     5,
+     1,
+     4,
      6,
-     5
+     2
     ]
    },
    "4:10:10": {
     "n1": [
      3,
+     2,
+     4,
+     9,
      1,
      5,
-     4,
-     7,
-     2,
-     9
+     7
     ],
     "n2": [
-     2,
      3,
+     8,
+     2,
+     1,
      5,
      7,
-     1,
-     4,
-     8
+     0
     ],
     "n3": [
-     3,
-     4,
-     5,
      2,
-     7,
+     8,
+     3,
+     5,
      1,
-     8
+     9,
+     0
     ],
     "n4": [
-     7,
-     1,
-     3,
-     0,
-     2,
      9,
+     5,
+     1,
+     4,
+     2,
+     3,
      6
     ],
     "n5": [
-     4,
-     7,
+     2,
+     3,
+     5,
      8,
      1,
-     2,
-     3,
-     5
+     4,
+     9
     ],
     "e1": [
-     3,
-     1,
-     2,
      5,
-     7,
-     0,
-     4
-    ],
-    "e2": [
      1,
-     2,
      3,
      4,
+     2,
+     7,
+     9
+    ],
+    "e2": [
+     8,
+     3,
+     5,
+     1,
+     4,
      6,
-     0,
-     5
+     2
     ]
    },
    "4:10:11": {
     "n1": [
      3,
-     1,
-     5,
      4,
+     1,
      2,
-     7,
-     9
+     9,
+     5,
+     6
     ],
     "n2": [
      2,
      3,
+     1,
+     8,
+     0,
+     4,
+     6
+    ],
+    "n3": [
+     2,
+     8,
+     3,
+     5,
+     1,
+     9,
+     0
+    ],
+    "n4": [
+     9,
      5,
      1,
      4,
-     7,
-     8
+     3,
+     2,
+     6
     ],
-    "n3": [
+    "n5": [
+     2,
      3,
      4,
      5,
      7,
      8,
+     9
+    ],
+    "e1": [
+     5,
+     3,
+     9,
      1,
+     7,
+     4,
      2
     ],
-    "n4": [
-     7,
-     3,
-     0,
-     1,
-     2,
-     6,
-     5
-    ],
-    "n5": [],
-    "e1": [
-     3,
-     5,
-     1,
-     0,
-     2,
-     7,
-     4
-    ],
     "e2": [
-     1,
-     2,
      3,
-     6,
-     4,
      5,
-     8
+     6,
+     8,
+     4,
+     2,
+     1
     ]
    },
    "4:10:12": {
     "n1": [
-     1,
      3,
-     5,
-     9,
-     2,
      4,
-     7
+     9,
+     1,
+     2,
+     5,
+     0
     ],
     "n2": [
-     2,
-     3,
-     5,
-     7,
-     8,
-     1,
-     4
-    ],
-    "n3": [
-     1,
+     0,
      2,
      3,
      4,
+     8,
+     1,
+     5
+    ],
+    "n3": [
+     2,
+     8,
+     0,
      5,
-     7,
-     8
+     6,
+     1,
+     3
     ],
     "n4": [
-     6,
-     7,
-     3,
-     0,
-     1,
      9,
-     5
+     2,
+     5,
+     1,
+     4,
+     6,
+     7
     ],
     "n5": [],
     "e1": [
+     1,
      3,
      5,
-     1,
-     2,
      7,
-     0,
-     8
+     9,
+     8,
+     2
     ],
     "e2": [
-     1,
-     2,
      3,
-     6,
      4,
      5,
-     8
+     6,
+     8,
+     2,
+     7
     ]
    },
    "4:12:4": {
     "n1": [
      3,
-     5,
      4,
-     1,
+     2,
      7,
-     2,
-     9
-    ],
-    "n2": [
-     2,
-     5,
-     3,
-     4,
      1,
-     8,
+     5,
      6
     ],
-    "n3": [
-     4,
-     2,
-     1,
-     5,
-     6,
+    "n2": [
      3,
-     7
-    ],
-    "n4": [
+     2,
+     5,
+     4,
      7,
-     2,
-     3,
-     4,
-     5,
      1,
      9
     ],
-    "n5": [
-     7,
-     1,
-     2,
+    "n3": [
+     8,
      5,
-     6,
+     2,
+     4,
+     1,
      3,
+     9
+    ],
+    "n4": [
+     9,
+     2,
+     3,
+     4,
+     7,
+     5,
+     1
+    ],
+    "n5": [
+     8,
+     3,
+     2,
+     1,
+     5,
+     7,
      4
     ],
     "e1": [
-     3,
-     1,
      5,
      2,
-     6,
-     7,
-     4
-    ],
-    "e2": [
-     2,
-     1,
-     6,
-     5,
      3,
      4,
-     8
+     1,
+     7,
+     9
+    ],
+    "e2": [
+     8,
+     1,
+     5,
+     4,
+     3,
+     2,
+     6
     ]
    },
    "4:12:5": {
     "n1": [
      3,
-     5,
-     1,
      4,
      2,
      7,
-     9
+     1,
+     5,
+     6
     ],
     "n2": [
+     3,
      2,
      5,
-     3,
      4,
+     7,
      1,
-     8,
-     6
+     9
     ],
     "n3": [
-     4,
-     2,
-     1,
-     5,
-     7,
-     6,
-     8
-    ],
-    "n4": [
-     7,
-     2,
-     3,
-     4,
-     1,
-     5,
-     8
-    ],
-    "n5": [
-     7,
-     1,
      8,
      2,
      5,
      4,
-     6
-    ],
-    "e1": [
-     3,
      1,
+     3,
+     9
+    ],
+    "n4": [
+     9,
+     3,
      2,
      5,
-     6,
+     4,
+     7,
+     1
+    ],
+    "n5": [
+     8,
+     3,
+     2,
+     1,
+     5,
      7,
      4
     ],
-    "e2": [
-     2,
-     1,
-     6,
+    "e1": [
      5,
-     3,
+     2,
      4,
-     8
+     3,
+     1,
+     7,
+     9
+    ],
+    "e2": [
+     8,
+     1,
+     2,
+     3,
+     5,
+     4,
+     6
     ]
    },
    "4:12:6": {
     "n1": [
      3,
-     5,
-     1,
-     4,
      7,
+     4,
      2,
-     9
+     1,
+     6,
+     5
     ],
     "n2": [
-     2,
-     5,
      3,
-     4,
-     1,
-     6,
-     8
-    ],
-    "n3": [
-     4,
-     5,
      2,
-     1,
+     5,
+     4,
      7,
-     3,
+     1,
      9
     ],
+    "n3": [
+     8,
+     2,
+     5,
+     9,
+     4,
+     1,
+     3
+    ],
     "n4": [
-     7,
+     9,
      2,
      3,
-     1,
-     4,
      5,
-     6
+     4,
+     7,
+     1
     ],
     "n5": [
-     7,
      8,
-     1,
+     3,
      2,
-     4,
+     1,
+     7,
      5,
-     6
+     9
     ],
     "e1": [
-     3,
      5,
      2,
-     1,
+     3,
      4,
+     1,
      7,
-     6
+     9
     ],
     "e2": [
-     2,
+     8,
      1,
-     6,
+     2,
      3,
      5,
-     8,
-     4
+     4,
+     6
     ]
    },
    "4:12:7": {
     "n1": [
      3,
-     5,
-     1,
-     4,
-     9,
+     2,
      7,
-     8
+     4,
+     1,
+     6,
+     5
     ],
     "n2": [
-     2,
      3,
+     2,
      5,
-     4,
      1,
-     8,
-     6
+     4,
+     7,
+     9
     ],
     "n3": [
-     4,
-     5,
+     8,
      2,
-     7,
-     1,
+     5,
+     4,
      9,
+     1,
      3
     ],
     "n4": [
-     7,
+     9,
      2,
-     1,
-     4,
      3,
      5,
-     8
+     1,
+     4,
+     7
     ],
     "n5": [
-     7,
      8,
+     3,
      2,
+     7,
      1,
-     4,
      5,
-     6
+     9
     ],
     "e1": [
+     5,
+     2,
      3,
      4,
-     5,
      7,
-     2,
-     6,
+     9,
      1
     ],
     "e2": [
-     2,
-     1,
-     6,
-     4,
-     5,
      8,
-     3
+     1,
+     5,
+     6,
+     2,
+     3,
+     4
     ]
    },
    "4:12:8": {
     "n1": [
      3,
-     5,
-     1,
-     7,
-     4,
-     9,
-     2
-    ],
-    "n2": [
-     2,
-     3,
-     5,
-     1,
-     4,
-     6,
-     7
-    ],
-    "n3": [
-     4,
-     5,
-     7,
-     0,
-     2,
-     1,
-     8
-    ],
-    "n4": [
-     7,
-     2,
-     4,
-     1,
-     3,
-     6,
-     8
-    ],
-    "n5": [
-     7,
-     5,
-     4,
-     8,
-     6,
-     2,
-     1
-    ],
-    "e1": [
-     3,
      4,
      7,
      2,
@@ -10996,865 +11126,968 @@
      6,
      5
     ],
-    "e2": [
-     2,
-     1,
-     6,
-     4,
-     5,
+    "n2": [
      3,
+     5,
+     2,
+     4,
+     1,
+     7,
+     9
+    ],
+    "n3": [
+     8,
+     2,
+     5,
+     1,
+     4,
+     9,
+     3
+    ],
+    "n4": [
+     9,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "n5": [
+     8,
+     3,
+     2,
+     5,
+     7,
+     1,
+     9
+    ],
+    "e1": [
+     5,
+     2,
+     3,
+     4,
+     1,
+     8,
      7
+    ],
+    "e2": [
+     8,
+     1,
+     5,
+     6,
+     3,
+     4,
+     2
     ]
    },
    "4:12:9": {
     "n1": [
      3,
-     1,
-     5,
-     7,
      4,
-     9,
+     1,
+     2,
+     7,
+     6,
      8
     ],
     "n2": [
-     2,
-     5,
-     4,
      3,
+     5,
+     2,
+     4,
+     7,
      1,
-     6,
-     7
+     8
     ],
     "n3": [
-     4,
-     5,
-     7,
-     0,
-     9,
-     1,
-     8
-    ],
-    "n4": [
-     7,
-     2,
-     1,
-     4,
-     3,
-     6,
-     8
-    ],
-    "n5": [
-     7,
-     4,
-     5,
      8,
      2,
-     3,
+     4,
+     0,
+     5,
+     9,
      6
     ],
+    "n4": [
+     9,
+     2,
+     1,
+     4,
+     3,
+     5,
+     7
+    ],
+    "n5": [
+     8,
+     3,
+     2,
+     7,
+     1,
+     4,
+     5
+    ],
     "e1": [
+     5,
+     2,
      3,
      4,
      1,
-     6,
-     7,
-     0,
-     2
+     9,
+     7
     ],
     "e2": [
-     2,
-     6,
-     1,
-     4,
+     8,
      5,
-     3,
-     8
+     1,
+     6,
+     2,
+     4,
+     3
     ]
    },
    "4:12:10": {
     "n1": [
      3,
-     1,
-     5,
-     7,
      4,
+     1,
+     2,
+     7,
      9,
-     8
+     5
     ],
     "n2": [
-     2,
      3,
      5,
-     4,
+     2,
+     8,
      1,
      7,
-     6
+     4
     ],
     "n3": [
-     4,
-     5,
-     7,
      8,
-     9,
      2,
-     0
-    ],
-    "n4": [
-     7,
-     2,
-     1,
-     3,
-     4,
      5,
-     6
-    ],
-    "n5": [
-     7,
-     2,
-     8,
-     4,
-     5,
-     1,
-     9
-    ],
-    "e1": [
-     3,
      4,
      1,
      0,
-     6,
+     9
+    ],
+    "n4": [
+     9,
+     2,
+     1,
+     3,
+     4,
      7,
-     2
+     5
+    ],
+    "n5": [
+     8,
+     3,
+     2,
+     1,
+     5,
+     4,
+     7
+    ],
+    "e1": [
+     5,
+     2,
+     3,
+     4,
+     1,
+     6,
+     9
     ],
     "e2": [
-     2,
-     6,
-     1,
-     4,
+     8,
      5,
-     3,
-     7
+     1,
+     6,
+     4,
+     2,
+     3
     ]
    },
    "4:12:11": {
     "n1": [
      3,
-     1,
-     5,
      4,
+     1,
+     2,
      7,
-     0,
-     8
+     9,
+     5
     ],
     "n2": [
-     2,
      3,
-     5,
-     4,
+     2,
      1,
+     5,
+     8,
      7,
-     6
+     4
     ],
     "n3": [
-     4,
-     5,
-     9,
      8,
-     0,
+     5,
      2,
-     7
+     3,
+     0,
+     4,
+     9
     ],
     "n4": [
-     7,
+     9,
      2,
      3,
      1,
+     7,
      4,
-     5,
-     6
+     5
     ],
     "n5": [
-     7,
      8,
-     4,
+     3,
      2,
-     5,
-     9,
-     3
+     1,
+     4,
+     7,
+     5
     ],
     "e1": [
-     3,
-     4,
-     6,
-     8,
-     0,
      5,
-     1
+     2,
+     3,
+     1,
+     4,
+     8,
+     9
     ],
     "e2": [
-     2,
+     8,
      6,
+     5,
      1,
      3,
-     5,
      4,
-     8
+     0
     ]
    },
    "4:12:12": {
     "n1": [
      3,
+     4,
      1,
      2,
-     4,
      7,
-     5,
-     9
+     9,
+     5
     ],
     "n2": [
-     2,
-     5,
-     4,
      3,
-     7,
+     5,
+     2,
      1,
+     8,
+     4,
      6
     ],
     "n3": [
-     4,
      8,
      5,
-     9,
-     7,
      2,
-     0
+     0,
+     4,
+     1,
+     3
     ],
     "n4": [
-     7,
-     2,
+     9,
      1,
+     2,
      3,
-     5,
+     7,
      4,
-     6
+     5
     ],
     "n5": [
-     7,
      8,
-     5,
-     4,
      3,
-     9,
-     2
-    ],
-    "e1": [
-     3,
-     4,
      2,
-     8,
-     0,
-     6,
-     7
-    ],
-    "e2": [
-     2,
-     6,
-     5,
      1,
      4,
+     5,
+     9
+    ],
+    "e1": [
+     5,
+     2,
      3,
-     7
+     1,
+     4,
+     9,
+     6
+    ],
+    "e2": [
+     8,
+     5,
+     1,
+     6,
+     2,
+     4,
+     3
     ]
    }
   },
   "lot_diz": {
    "n1": {
-    "2": [
-     9,
-     44
-    ],
     "0": [
-     8,
-     73
-    ],
-    "3": [
-     7,
-     12
+     9,
+     156
     ],
     "1": [
+     9,
+     154
+    ],
+    "2": [
      8,
      70
     ],
-    "4": [
-     6,
-     1
+    "3": [
+     7,
+     19
     ]
    },
    "n2": {
     "2": [
-     9,
-     56
+     10,
+     98
     ],
     "3": [
-     9,
-     40
+     8,
+     51
     ],
     "1": [
-     9,
-     39
+     8,
+     97
     ],
     "0": [
-     9,
-     11
+     7,
+     21
     ],
     "4": [
      7,
-     7
+     6
     ]
    },
    "n3": {
     "1": [
-     11,
-     47
-    ],
-    "3": [
-     9,
-     115
-    ],
-    "2": [
-     10,
-     76
+     8,
+     45
     ],
     "4": [
-     7,
-     66
+     8,
+     63
+    ],
+    "2": [
+     9,
+     95
+    ],
+    "3": [
+     10,
+     131
     ],
     "0": [
-     8,
-     4
-    ],
-    "5": [
-     6,
-     1
+     7,
+     6
     ]
    },
    "n4": {
+    "4": [
+     8,
+     34
+    ],
     "3": [
      8,
-     29
+     30
     ],
-    "4": [
-     7,
-     27
+    "1": [
+     8,
+     9
     ],
     "2": [
      8,
-     21
-    ],
-    "1": [
-     7,
-     3
+     16
     ],
     "5": [
-     6,
-     2
+     7,
+     3
     ]
    },
    "n5": {
     "4": [
-     14,
-     3978
+     15,
+     3748
     ],
     "3": [
-     14,
-     1342
+     15,
+     1227
     ],
     "5": [
-     16,
-     534
+     13,
+     502
     ],
     "2": [
-     14,
-     349
+     13,
+     343
     ],
     "1": [
-     13,
-     52
+     15,
+     62
+    ],
+    "0": [
+     6,
+     1
     ]
    }
   },
   "niches_num": {
    "n1": {
-    "3": 6396,
-    "4": 5686,
-    "1": 5136,
-    "5": 4581,
-    "6": 3982,
-    "2": 3976,
-    "12": 3975,
-    "9": 3822,
-    "13": 3457,
-    "7": 3305,
-    "14": 3112,
-    "10": 3069,
-    "11": 3021,
-    "8": 2856,
-    "21": 2808,
-    "24": 2790,
-    "23": 2771,
-    "29": 2704,
-    "19": 2623,
-    "15": 2513,
-    "37": 2484,
-    "39": 2354,
-    "17": 2344,
-    "22": 2215,
-    "33": 2199,
-    "35": 2167,
-    "25": 2138,
-    "42": 2121,
-    "28": 2096,
-    "16": 2005,
-    "20": 1887,
-    "41": 1872,
-    "36": 1821,
-    "44": 1773,
-    "31": 1763,
-    "27": 1732,
-    "34": 1719,
-    "18": 1640,
-    "30": 1538,
-    "26": 1416
+    "1": 5375,
+    "3": 4784,
+    "4": 4187,
+    "5": 3967,
+    "2": 3681,
+    "12": 3633,
+    "6": 3496,
+    "9": 3175,
+    "7": 3140,
+    "13": 3009,
+    "8": 2990,
+    "10": 2960,
+    "17": 2940,
+    "14": 2929,
+    "11": 2886,
+    "18": 2810,
+    "23": 2551,
+    "41": 2463,
+    "25": 2393,
+    "15": 2309,
+    "16": 2258,
+    "30": 2230,
+    "21": 2217,
+    "29": 2132,
+    "20": 2097,
+    "27": 2080,
+    "32": 1871,
+    "19": 1825,
+    "42": 1754,
+    "39": 1730,
+    "34": 1728,
+    "31": 1717,
+    "28": 1685,
+    "24": 1609,
+    "38": 1565,
+    "37": 1560,
+    "35": 1392,
+    "36": 1354,
+    "22": 1351,
+    "26": 1283
    },
    "n2": {
-    "3": 6272,
-    "4": 5134,
-    "2": 4976,
-    "1": 4650,
-    "12": 4116,
-    "7": 3885,
-    "5": 3756,
-    "6": 3329,
-    "15": 3164,
-    "9": 2861,
-    "10": 2656,
-    "13": 2615,
-    "8": 2532,
-    "23": 2483,
-    "37": 2376,
-    "18": 2315,
-    "11": 2299,
-    "17": 2110,
-    "21": 2014,
-    "19": 1927,
-    "29": 1909,
-    "24": 1856,
-    "16": 1853,
-    "14": 1807,
-    "25": 1802,
-    "30": 1782,
-    "22": 1612,
-    "35": 1515,
-    "33": 1479,
-    "39": 1445,
-    "20": 1444,
-    "36": 1373,
-    "42": 1321,
-    "31": 1258,
-    "28": 1238,
-    "27": 1211,
-    "34": 1188,
-    "41": 1119,
-    "26": 1025,
-    "47": 1019
+    "3": 5142,
+    "4": 4320,
+    "1": 4175,
+    "2": 3710,
+    "6": 3675,
+    "7": 3276,
+    "8": 3077,
+    "5": 3056,
+    "12": 3037,
+    "15": 3008,
+    "9": 2850,
+    "16": 2781,
+    "11": 2624,
+    "23": 2522,
+    "14": 2410,
+    "27": 2252,
+    "10": 2243,
+    "18": 2201,
+    "39": 2113,
+    "41": 2020,
+    "37": 2008,
+    "17": 1973,
+    "21": 1931,
+    "13": 1774,
+    "29": 1734,
+    "19": 1681,
+    "20": 1681,
+    "30": 1679,
+    "38": 1645,
+    "25": 1616,
+    "31": 1532,
+    "34": 1529,
+    "48": 1441,
+    "24": 1438,
+    "42": 1374,
+    "36": 1338,
+    "32": 1336,
+    "26": 1216,
+    "47": 1209,
+    "22": 1167
    },
    "n3": {
-    "1": 4913,
-    "3": 4231,
-    "4": 3781,
-    "5": 3725,
-    "13": 3445,
-    "12": 3395,
-    "6": 3379,
-    "7": 3132,
-    "11": 3115,
-    "15": 3079,
-    "2": 3056,
-    "10": 2986,
-    "9": 2942,
-    "8": 2613,
-    "14": 2284,
-    "29": 2172,
-    "37": 2158,
-    "18": 2134,
-    "24": 2069,
-    "35": 2012,
-    "17": 1871,
-    "21": 1805,
-    "42": 1789,
-    "23": 1702,
-    "20": 1690,
-    "16": 1622,
-    "19": 1613,
-    "25": 1598,
-    "41": 1596,
-    "28": 1522,
-    "39": 1475,
-    "22": 1449,
-    "26": 1437,
-    "30": 1387,
-    "36": 1368,
-    "31": 1336,
-    "34": 1234,
-    "47": 1217,
-    "27": 1194,
-    "44": 1169
+    "3": 5187,
+    "4": 4971,
+    "1": 4792,
+    "7": 4033,
+    "2": 3948,
+    "6": 3919,
+    "13": 3836,
+    "12": 3714,
+    "5": 3501,
+    "9": 3350,
+    "10": 3323,
+    "23": 3270,
+    "8": 3222,
+    "17": 3193,
+    "11": 2498,
+    "14": 2498,
+    "41": 2435,
+    "15": 2431,
+    "16": 2187,
+    "29": 2161,
+    "21": 2083,
+    "37": 2058,
+    "27": 2031,
+    "24": 2027,
+    "19": 1996,
+    "18": 1866,
+    "28": 1852,
+    "20": 1835,
+    "25": 1825,
+    "30": 1785,
+    "34": 1695,
+    "31": 1692,
+    "22": 1690,
+    "39": 1518,
+    "26": 1446,
+    "38": 1434,
+    "35": 1332,
+    "32": 1322,
+    "33": 1216,
+    "36": 1122
    },
    "n4": {
-    "3": 5564,
-    "7": 4022,
-    "4": 4013,
-    "1": 3893,
-    "5": 3728,
-    "12": 3550,
-    "39": 3508,
-    "2": 3442,
-    "6": 3346,
-    "15": 3315,
-    "35": 3297,
-    "8": 3217,
-    "13": 3214,
-    "9": 3198,
-    "10": 2786,
-    "14": 2778,
-    "29": 2752,
-    "11": 2605,
-    "23": 2544,
-    "24": 2361,
-    "17": 2276,
-    "37": 2209,
-    "22": 2139,
-    "42": 2125,
-    "27": 2080,
-    "33": 2074,
-    "18": 2023,
-    "31": 1887,
-    "16": 1828,
-    "21": 1802,
-    "25": 1787,
-    "19": 1731,
-    "36": 1678,
-    "20": 1638,
-    "44": 1584,
-    "28": 1582,
-    "47": 1567,
-    "30": 1542,
-    "41": 1491,
-    "48": 1402
+    "1": 4713,
+    "6": 4270,
+    "3": 3936,
+    "13": 3899,
+    "9": 3718,
+    "4": 3643,
+    "5": 3567,
+    "12": 3335,
+    "10": 3289,
+    "2": 3160,
+    "8": 3134,
+    "14": 3013,
+    "16": 2979,
+    "7": 2940,
+    "17": 2927,
+    "29": 2637,
+    "11": 2565,
+    "15": 2555,
+    "32": 2300,
+    "20": 2252,
+    "25": 2235,
+    "23": 2189,
+    "21": 2173,
+    "18": 2104,
+    "37": 2070,
+    "41": 2024,
+    "30": 1981,
+    "19": 1953,
+    "24": 1901,
+    "27": 1820,
+    "38": 1708,
+    "22": 1638,
+    "39": 1575,
+    "28": 1547,
+    "35": 1494,
+    "36": 1368,
+    "47": 1325,
+    "42": 1291,
+    "26": 1285,
+    "31": 1212
    },
    "n5": {
-    "13": 3150,
-    "1": 3076,
-    "12": 2943,
-    "7": 2889,
-    "3": 2829,
-    "6": 2822,
-    "9": 2769,
-    "5": 2709,
-    "2": 2491,
-    "37": 2388,
-    "15": 2387,
-    "11": 2368,
-    "10": 2245,
-    "4": 2168,
-    "21": 1887,
-    "23": 1881,
-    "8": 1611,
-    "14": 1598,
-    "42": 1534,
-    "16": 1499,
-    "29": 1487,
-    "35": 1471,
-    "24": 1471,
-    "17": 1460,
-    "20": 1382,
-    "19": 1361,
-    "26": 1286,
-    "18": 1283,
-    "25": 1279,
-    "39": 1191,
-    "30": 1096,
-    "36": 1094,
-    "44": 1032,
-    "28": 988,
-    "31": 963,
-    "22": 961,
-    "41": 941,
-    "38": 871,
-    "34": 867,
-    "48": 854
+    "1": 3686,
+    "6": 3075,
+    "3": 3036,
+    "4": 3000,
+    "16": 2689,
+    "13": 2615,
+    "11": 2561,
+    "10": 2525,
+    "9": 2500,
+    "7": 2483,
+    "5": 2472,
+    "41": 2460,
+    "8": 2428,
+    "2": 2386,
+    "12": 2347,
+    "29": 2151,
+    "31": 2025,
+    "23": 2011,
+    "15": 2007,
+    "17": 1858,
+    "20": 1818,
+    "27": 1742,
+    "37": 1578,
+    "18": 1565,
+    "14": 1509,
+    "21": 1494,
+    "24": 1441,
+    "28": 1437,
+    "26": 1427,
+    "25": 1416,
+    "22": 1409,
+    "30": 1363,
+    "34": 1348,
+    "19": 1143,
+    "38": 1136,
+    "42": 1128,
+    "32": 955,
+    "35": 929,
+    "39": 878,
+    "33": 845
    }
   },
   "lot_exact": {
-   "n1": {},
-   "n2": {},
+   "n1": {
+    "13": [
+     5,
+     1
+    ]
+   },
+   "n2": {
+    "32": [
+     5,
+     1
+    ]
+   },
    "n3": {},
    "n4": {},
    "n5": {
     "36": [
-     5,
+     6,
      1
     ],
-    "39": [
-     5,
-     2
-    ],
-    "45": [
+    "44": [
      5,
      1
     ]
    },
    "e1": {
-    "6": [
-     6,
-     7
-    ],
-    "2": [
-     5,
-     14
-    ],
-    "8": [
-     6,
-     7
-    ],
     "5": [
      5,
-     7
+     9
     ],
-    "7": [
-     5,
-     3
+    "2": [
+     6,
+     12
+    ],
+    "1": [
+     6,
+     18
     ],
     "4": [
      6,
-     5
+     7
     ],
-    "3": [
-     5,
-     14
-    ],
-    "9": [
-     5,
-     1
-    ],
-    "1": [
-     5,
+    "6": [
+     6,
      8
     ],
-    "10": [
-     5,
-     1
-    ]
-   },
-   "e2": {
-    "11": [
-     6,
-     6
-    ],
-    "10": [
+    "3": [
      6,
      9
     ],
-    "6": [
-     7,
+    "11": [
+     5,
+     2
+    ],
+    "8": [
+     5,
+     5
+    ],
+    "10": [
+     5,
      3
     ],
     "7": [
-     5,
-     3
-    ],
-    "8": [
      6,
-     4
-    ],
-    "2": [
-     5,
-     1
+     9
     ],
     "9": [
      5,
+     3
+    ]
+   },
+   "e2": {
+    "9": [
+     8,
+     11
+    ],
+    "8": [
+     5,
+     4
+    ],
+    "10": [
+     5,
+     7
+    ],
+    "11": [
+     5,
+     3
+    ],
+    "5": [
+     5,
+     6
+    ],
+    "7": [
+     5,
      1
+    ],
+    "4": [
+     5,
+     2
+    ],
+    "6": [
+     5,
+     3
+    ],
+    "3": [
+     5,
+     2
     ],
     "12": [
      7,
      2
-    ],
-    "5": [
-     5,
-     1
     ]
    }
   },
   "lot_libre": {
-   "24": [
-    6,
+   "33": [
+    5,
     3
    ],
-   "34": [
-    6,
+   "37": [
+    5,
     8
    ],
-   "28": [
+   "32": [
     5,
+    5
+   ],
+   "45": [
+    6,
     3
    ],
-   "36": [
-    5,
+   "48": [
+    7,
     4
    ],
-   "40": [
+   "16": [
     5,
-    3
+    2
    ],
-   "38": [
+   "50": [
+    5,
+    2
+   ],
+   "46": [
     6,
     5
+   ],
+   "3": [
+    5,
+    1
+   ],
+   "36": [
+    7,
+    6
+   ],
+   "23": [
+    6,
+    3
+   ],
+   "26": [
+    6,
+    5
+   ],
+   "47": [
+    5,
+    2
    ],
    "17": [
     5,
     5
    ],
-   "27": [
-    6,
-    6
+   "9": [
+    5,
+    1
    ],
-   "39": [
+   "29": [
     5,
     3
    ],
-   "48": [
+   "41": [
     5,
-    5
+    3
    ],
-   "42": [
-    5,
-    6
-   ],
-   "20": [
+   "14": [
     5,
     2
    ],
-   "49": [
+   "24": [
     6,
-    7
+    3
    ],
-   "23": [
+   "42": [
+    6,
+    3
+   ],
+   "49": [
+    5,
+    4
+   ],
+   "30": [
+    7,
+    3
+   ],
+   "28": [
+    5,
+    3
+   ],
+   "34": [
+    5,
+    5
+   ],
+   "35": [
+    5,
+    2
+   ],
+   "44": [
+    5,
+    3
+   ],
+   "22": [
     5,
     2
    ],
    "21": [
-    6,
-    4
-   ],
-   "13": [
     5,
+    2
+   ],
+   "39": [
+    5,
+    2
+   ],
+   "43": [
+    5,
+    2
+   ],
+   "27": [
+    6,
     3
    ],
    "12": [
     5,
     1
    ],
-   "44": [
-    6,
-    6
-   ],
-   "9": [
-    5,
-    1
-   ],
-   "47": [
-    6,
-    3
-   ],
-   "45": [
-    6,
-    3
-   ],
-   "43": [
-    5,
-    1
-   ],
-   "16": [
-    5,
-    1
-   ],
-   "46": [
-    6,
-    1
-   ],
-   "33": [
-    5,
-    3
-   ],
-   "50": [
-    6,
-    3
-   ],
-   "37": [
-    5,
-    4
-   ],
-   "32": [
-    5,
-    1
-   ],
-   "26": [
-    5,
-    1
-   ],
-   "30": [
-    5,
-    2
-   ],
-   "5": [
-    5,
-    1
-   ],
-   "6": [
-    5,
-    1
-   ],
-   "35": [
-    5,
-    2
-   ],
-   "29": [
-    5,
-    1
-   ],
-   "15": [
-    6,
-    2
-   ],
-   "8": [
-    5,
-    1
-   ],
-   "18": [
+   "19": [
     5,
     1
    ],
    "31": [
     5,
+    2
+   ],
+   "18": [
+    5,
     1
    ],
-   "19": [
+   "13": [
+    5,
+    1
+   ],
+   "7": [
+    5,
+    1
+   ],
+   "38": [
+    5,
+    2
+   ],
+   "11": [
+    6,
+    2
+   ],
+   "20": [
     5,
     1
    ]
   }
  },
- "mode": "rapide",
- "details": {},
- "complet": false
+ "mode": "complet",
+ "details": {
+  "serie": 15,
+  "truc_bons": [
+   "n1 : 30+120, place 3 → 5 3 2 4 6 1 8 (8 d'affilée)",
+   "n1 : 30+450, place 3 → 5 2 3 4 1 6 7 (8 d'affilée)",
+   "n1 : 100+2250, places 4 5 6 → 1 4 3 5 2 7 6 (7 d'affilée)",
+   "n1 : 100+875, places 5 6 → 7 6 1 5 3 8 4 (7 d'affilée)",
+   "n1 : 1000, place 5 → 5 3 1 4 7 2 6 (7 d'affilée)",
+   "n1 : 1000+1150, place 5 → 1 3 5 4 6 2 7 (7 d'affilée)",
+   "n1 : 1000+1350, place 5 → 5 3 1 4 2 6 7 (7 d'affilée)",
+   "n1 : 1000+1400, place 5 → 5 1 3 7 4 6 2 (7 d'affilée)",
+   "n1 : 1000+1550, place 5 → 1 5 3 4 2 7 8 (7 d'affilée)",
+   "n1 : 1000+1700, place 5 → 5 4 3 1 6 2 7 (7 d'affilée)",
+   "n1 : 1000+1750, place 5 → 5 4 3 7 6 1 2 (7 d'affilée)",
+   "n1 : 1000+1800, place 5 → 4 1 5 3 6 2 7 (7 d'affilée)",
+   "n1 : 1000+1850, place 5 → 5 3 4 1 6 7 2 (7 d'affilée)",
+   "n1 : 1000+2050, place 5 → 5 3 1 4 6 7 2 (7 d'affilée)",
+   "n1 : 1000+2450, place 5 → 5 1 6 3 4 2 7 (7 d'affilée)",
+   "n1 : 1000+2500, place 5 → 5 3 1 4 2 7 6 (7 d'affilée)",
+   "n1 : 1000+2550, place 5 → 5 3 4 1 6 7 2 (7 d'affilée)",
+   "n1 : 1000+2575, place 5 → 5 3 1 4 6 7 2 (7 d'affilée)",
+   "n1 : 1000+2600, place 5 → 3 5 1 4 6 2 7 (7 d'affilée)",
+   "n1 : 1000+2625, place 5 → 5 1 3 4 6 8 7 (7 d'affilée)",
+   "n1 : 1000+2700, place 5 → 1 4 5 3 7 2 6 (7 d'affilée)",
+   "n1 : 1000+2775, place 5 → 5 4 1 6 3 2 7 (7 d'affilée)",
+   "n1 : 1000+3250, place 5 → 5 4 1 3 2 7 6 (7 d'affilée)",
+   "n1 : 1000+3600, place 5 → 5 3 1 4 7 6 2 (7 d'affilée)",
+   "n1 : 1000+3750, place 5 → 1 5 3 7 6 4 2 (7 d'affilée)",
+   "n1 : 1050+1250, places 4 5 6 → 4 3 7 5 6 1 2 (7 d'affilée)",
+   "n1 : 1050+2250, places 4 5 6 → 4 3 6 5 7 2 1 (7 d'affilée)",
+   "n1 : 110, places 4 5 6 → 4 5 3 6 2 1 7 (7 d'affilée)",
+   "n1 : 110, place 5 → 4 5 8 3 6 2 1 (7 d'affilée)",
+   "n1 : 110+1100, places 4 5 6 → 3 4 6 5 1 2 7 (7 d'affilée)",
+   "n1 : 110+120, places 4 5 6 → 5 3 4 6 2 1 8 (7 d'affilée)",
+   "n1 : 110+1200, places 4 5 6 → 4 5 6 3 1 7 2 (7 d'affilée)",
+   "n1 : 110+1250, places 4 5 6 → 4 3 5 6 7 1 2 (7 d'affilée)",
+   "n1 : 110+1300, places 4 5 6 → 4 6 5 2 1 7 3 (7 d'affilée)",
+   "n1 : 110+140, places 4 5 6 → 4 2 5 3 1 7 6 (7 d'affilée)",
+   "n1 : 110+140, places 5 6 → 4 7 1 5 6 8 9 (7 d'affilée)",
+   "n1 : 110+1400, places 4 5 6 → 4 3 6 5 1 7 2 (7 d'affilée)",
+   "n1 : 110+1450, places 4 5 6 → 4 3 5 1 6 2 8 (7 d'affilée)",
+   "n1 : 110+1550, places 4 5 6 → 5 4 3 6 1 2 7 (7 d'affilée)",
+   "n1 : 110+1750, places 4 5 6 → 6 3 4 5 7 1 2 (7 d'affilée)"
+  ],
+  "truc_retirees": 0
+ }
 }

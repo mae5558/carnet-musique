@@ -1,0 +1,186 @@
+{
+ "tirage": [
+  16,
+  27,
+  32,
+  41,
+  45,
+  2,
+  12
+ ],
+ "apres": [
+  15,
+  18,
+  31,
+  37,
+  41,
+  1,
+  5
+ ],
+ "positions": [
+  {
+   "pos": "n1",
+   "propose": 13,
+   "sorti": 16,
+   "verdict": "le bon chiffre était dans mon top 4",
+   "avaient_raison": [],
+   "m_ont_trompe": [
+    "Niches"
+   ]
+  },
+  {
+   "pos": "n2",
+   "propose": 17,
+   "sorti": 27,
+   "verdict": "bon chiffre, mauvais numéro",
+   "avaient_raison": [
+    "Place habituelle",
+    "Tirage d'après",
+    "LOTERIE unité"
+   ],
+   "m_ont_trompe": []
+  },
+  {
+   "pos": "n3",
+   "propose": 35,
+   "sorti": 32,
+   "verdict": "le bon chiffre était dans mon top 4",
+   "avaient_raison": [
+    "LOTERIE unité"
+   ],
+   "m_ont_trompe": []
+  },
+  {
+   "pos": "n4",
+   "propose": 47,
+   "sorti": 41,
+   "verdict": "raté",
+   "avaient_raison": [],
+   "m_ont_trompe": [
+    "Même chiffre",
+    "Chiffre d'il y a 2 tirages",
+    "Niches"
+   ]
+  },
+  {
+   "pos": "n5",
+   "propose": 49,
+   "sorti": 45,
+   "verdict": "raté",
+   "avaient_raison": [],
+   "m_ont_trompe": [
+    "Chiffre d'il y a 2 tirages",
+    "LOTERIE unité"
+   ]
+  },
+  {
+   "pos": "e1",
+   "propose": 1,
+   "sorti": 2,
+   "verdict": "le bon chiffre était dans mon top 4",
+   "avaient_raison": [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches"
+   ],
+   "m_ont_trompe": [
+    "Tirage d'après",
+    "Même chiffre",
+    "EXPLORER"
+   ]
+  },
+  {
+   "pos": "e2",
+   "propose": 11,
+   "sorti": 12,
+   "verdict": "raté",
+   "avaient_raison": [
+    "Niches"
+   ],
+   "m_ont_trompe": [
+    "Chiffre d'il y a 2 tirages",
+    "Niches"
+   ]
+  }
+ ],
+ "sequences": [
+  {
+   "sequence": [
+    13,
+    17,
+    35,
+    47,
+    49,
+    1,
+    11
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    13,
+    27,
+    45,
+    47,
+    49,
+    1,
+    11
+   ],
+   "numeros": 2,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    13,
+    17,
+    25,
+    38,
+    49,
+    1,
+    10
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    3,
+    17,
+    35,
+    38,
+    49,
+    1,
+    8
+   ],
+   "numeros": 0,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    3,
+    27,
+    30,
+    38,
+    49,
+    1,
+    11
+   ],
+   "numeros": 1,
+   "etoiles": 0
+  },
+  {
+   "sequence": [
+    3,
+    27,
+    35,
+    47,
+    49,
+    1,
+    10
+   ],
+   "numeros": 1,
+   "etoiles": 0
+  }
+ ]
+}

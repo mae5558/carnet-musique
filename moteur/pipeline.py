@@ -47,6 +47,24 @@ def _run(mode):
         _verrou.release()
 
 
+def truc_seul():
+    """Refait seulement le TEST TRUC pour le tirage en cours, puis la décision."""
+    from . import telecharger, truc, cerveau
+    D = C.tirages_seuls(); cle = C.cle(D[0]); cles = [C.cle(t) for t in D]
+    e = truc.etat() or truc.initialiser(journal)
+    if e["apres"] != cle:
+        sorti = D[cles.index(e["apres"]) - 1] if e["apres"] in cles and cles.index(e["apres"]) >= 1 else None
+        if sorti and C.cle(sorti) not in e["evalues"]: truc.evaluer(e, sorti, journal)
+        e = truc.preparer(e, cle, telecharger.extra_pour_backtests(D), C.MODES["complet"]["truc_tailles_max"], journal)
+    s = truc.source(e)
+    r = C.charger(C.RESULTAT, None)
+    if r and r.get("entree") and r.get("apres_cle") == cle:
+        r["entree"]["signaux"]["TEST TRUC"] = {p: _ordre(s[p]["comptes"]) if s.get(p) else [] for p in C.POS}
+        r.setdefault("details", {})["truc"] = {p: (s[p]["meilleure"] if s.get(p) else None) for p in C.POS}
+        C.ecrire(C.RESULTAT, r); cerveau.repenser()
+    return s
+
+
 def _ordre(comptes):
     return [int(u) for u, _ in sorted(comptes.items(), key=lambda x: (-x[1], int(x[0])))]
 
@@ -94,13 +112,18 @@ def _pipeline(mode):
     details["serie"] = lo.get("serie")
     _etape("LOTERIE", "fini"); decider()
 
+    if mode == "leger":      # en ligne : pas les tests très longs (TEST TRUC, niches non carrées, SURVIE)
+        _etape("Décision du cerveau", "en cours"); decider(); _etape("Décision du cerveau", "fini")
+        journal("fini (version légère)"); return
+
     # ---- TEST TRUC
     _etape("TEST TRUC", "en cours")
     try:
         e = truc.etat() or truc.initialiser(journal)
         if e["apres"] != cle:
-            if e["apres"] in cles and cles.index(e["apres"]) >= 1 and cle not in e["evalues"]:
-                bons, rates = truc.evaluer(e, D[cles.index(e["apres"]) - 1], journal)
+            sorti = D[cles.index(e["apres"]) - 1] if e["apres"] in cles and cles.index(e["apres"]) >= 1 else None
+            if sorti and C.cle(sorti) not in e["evalues"]:      # jamais deux fois le même tirage
+                bons, rates = truc.evaluer(e, sorti, journal)
                 details["truc_bons"] = bons[:40]; details["truc_retirees"] = len(rates)
             e = truc.preparer(e, cle, telecharger.extra_pour_backtests(D), reg["truc_tailles_max"], journal)
         s = truc.source(e)

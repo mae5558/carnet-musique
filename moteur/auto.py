@@ -1,5 +1,8 @@
-"""Le cerveau travaille tout seul (lancé par le Mac toutes les heures, sans rien demander).
-Il ne regarde PAS s'il y a un nouveau tirage (ça, c'est le bouton « Mettre à jour »). À chaque passage :
+"""À CHAQUE NOUVEAU TIRAGE, tout seul : il note ses erreurs, les retient, puis refait tous les tests
+pour le tirage suivant (sur le Mac : tous ; en ligne : les tests rapides et LOTERIE).
+
+Le cerveau travaille tout seul (lancé par le Mac toutes les heures, sans rien demander).
+À chaque passage, après avoir vérifié s'il y a un nouveau tirage :
  1. il rejoue 6 tirages passés de plus (jusqu'à 300), chacun avec seulement les tirages d'avant ;
  2. il pioche 120 idées ou réglages dans sa réserve sur toute sa mémoire et garde ceux qui font plus de points ;
  3. il refait sa décision pour le prochain tirage avec ce qu'il vient d'apprendre.
@@ -31,6 +34,23 @@ def main():
     try:
         if synchro.recevoir(): note("j'ai repris ce que l'autre machine a appris")
     except Exception as ex: note(f"synchro (recevoir) impossible : {ex}")
+    # ---- un nouveau tirage est-il sorti ? Si oui : bilan de ses erreurs + tous les tests, sans rien demander
+    try:
+        from . import telecharger, pipeline
+        tirages, _ = telecharger.mettre_a_jour(lambda m: None)
+        cle = C.cle(tirages[0][1]); r = C.charger(C.RESULTAT, None)
+        if not r or r.get("apres_cle") != cle:
+            mode = "complet" if C.LIEU == "M" else "leger"
+            note(f"nouveau tirage {C.texte(tirages[0][1])} : je note mes erreurs et je refais les tests ({mode})")
+            pipeline._maj(en_cours=True, mode=mode, debut=time.time(), fin=None, erreur=None,
+                          etapes={n: "à faire" for n in pipeline.ETAPES}, journal=[])
+            try:
+                pipeline._pipeline(mode); pipeline._maj(en_cours=False, fin=time.time(), etape="fini")
+                note("tests finis, nouvelle séquence prête")
+            except Exception as ex:
+                pipeline._maj(en_cours=False, fin=time.time(), erreur=str(ex)); note(f"ERREUR pendant les tests : {ex}")
+    except Exception as ex:
+        note(f"vérification du tirage impossible : {ex}")
     D = C.tirages_seuls()
     exp = C.charger(cerveau.EXPERIENCE, {})
     n = min(MAX_PASSE, sum(1 for e in exp.values() if "lot_diz" in e) + 6)
