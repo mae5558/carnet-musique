@@ -871,6 +871,7 @@ def appliquer_conclusions(seq, PU, PN, aff):
     for k in K:                                   # sur le tirage entier : somme trop haute ou trop basse
         if k["fait"] == "somme":
             i = 4 if k["valeur"] > 0 else 0
+            if any(x.startswith(C.POS[i] + " :") for x in faits): continue      # cette place est déjà corrigée
             pose(i, meilleur(i, lambda x: (x < seq[i]) if k["valeur"] > 0 else (x > seq[i])), _dire("somme", k["valeur"]))
     return seq, faits
 

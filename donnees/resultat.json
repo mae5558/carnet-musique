@@ -11,7 +11,7 @@
  "apres_cle": "16-27-32-41-45-2-12",
  "date": "14/11/2026 13:23",
  "sequence": [
-  17,
+  15,
   27,
   40,
   47,
@@ -21,7 +21,7 @@
  ],
  "autres": [
   [
-   17,
+   15,
    27,
    30,
    37,
@@ -69,11 +69,11 @@
  "positions": [
   {
    "pos": "n1",
-   "numero": 17,
+   "numero": 15,
    "memes": [
-    7,
-    27,
-    37
+    5,
+    25,
+    35
    ],
    "chiffres": [
     5,
@@ -85,12 +85,12 @@
     5,
     1,
     7,
-    15
+    6
    ],
-   "tests_pour": 3,
+   "tests_pour": 7,
    "tests_total": 9,
-   "force": 0.139,
-   "pourquoi": "Chiffre 7 : 3 avis pour, 6 contre. Les niches le mettent 1er : dans ce cas, il est sorti 14 fois sur 101. LOTERIE le met 4e : dans ce cas, il est sorti 12 fois sur 101. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 9 fois sur 91, et le bon était dans mes 4 premiers 35 fois. Numéro 17 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine. LOTERIE le donne aussi (5 d'affilée, 5 méthodes).",
+   "force": 0.191,
+   "pourquoi": "Chiffre 5 : 7 avis pour, 2 contre. EXPLORER le met 1er : dans ce cas, il est sorti 14 fois sur 101. LOTERIE le met 2e : dans ce cas, il est sorti 14 fois sur 101. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 9 fois sur 91, et le bon était dans mes 4 premiers 35 fois. Numéro 15 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine.",
    "bulletin": "Sur les 91 derniers tirages rejoués, le bon chiffre était dans mon top 4 35 fois."
   },
   {
@@ -251,8 +251,7 @@
   "n2 : 17 → 27 (j'étais trop bas)",
   "n3 : 34 → 40 (j'étais 1 tranche(s) trop bas)",
   "n5 : 48 → 49 (j'étais trop bas)",
-  "e1 : 1 → 2 (j'étais trop bas)",
-  "n1 : 15 → 17 (ma somme était trop basse)"
+  "e1 : 1 → 2 (j'étais trop bas)"
  ],
  "tests": {
   "Place habituelle": {
