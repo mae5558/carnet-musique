@@ -1,0 +1,8868 @@
+[
+ {
+  "date": "21-04-2026",
+  "tirage": [
+   13,
+   16,
+   29,
+   40,
+   47,
+   3,
+   4
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 13,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 16,
+    "sorti": 16,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 26,
+    "sorti": 29,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 40,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 46,
+    "sorti": 47,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 5,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 2,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "24-04-2026",
+  "tirage": [
+   25,
+   26,
+   30,
+   40,
+   45,
+   1,
+   5
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 25,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 11,
+    "sorti": 26,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 30,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 40,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 45,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 1,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -2,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "28-04-2026",
+  "tirage": [
+   26,
+   29,
+   41,
+   46,
+   47,
+   8,
+   9
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 26,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 23,
+    "sorti": 29,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 27,
+    "sorti": 41,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 33,
+    "sorti": 46,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 45,
+    "sorti": 47,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 7,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -2,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "01-05-2026",
+  "tirage": [
+   3,
+   9,
+   42,
+   46,
+   47,
+   1,
+   11
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 26,
+    "sorti": 42,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 46,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 47,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 1,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "Chiffre d'il y a 2 tirages",
+      "EXPLORER",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 11,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 0,
+   "bons": 1,
+   "etoiles": 2
+  }
+ },
+ {
+  "date": "05-05-2026",
+  "tirage": [
+   3,
+   4,
+   8,
+   20,
+   31,
+   6,
+   8
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 19,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 10,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 20,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 31,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 4,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "08-05-2026",
+  "tirage": [
+   2,
+   17,
+   19,
+   34,
+   37,
+   8,
+   11
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 17,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 19,
+    "sorti": 19,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 34,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 11,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -1,
+   "bons": 2,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "12-05-2026",
+  "tirage": [
+   4,
+   26,
+   32,
+   35,
+   36,
+   5,
+   7
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 2,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 14,
+    "sorti": 26,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 32,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 35,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 36,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "15-05-2026",
+  "tirage": [
+   3,
+   10,
+   38,
+   41,
+   43,
+   2,
+   9
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 14,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 26,
+    "sorti": 38,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 45,
+    "sorti": 41,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 43,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 0,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "19-05-2026",
+  "tirage": [
+   2,
+   12,
+   20,
+   38,
+   45,
+   2,
+   5
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 20,
+    "sorti": 20,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 38,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 45,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Place habituelle",
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -2,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "22-05-2026",
+  "tirage": [
+   6,
+   22,
+   26,
+   31,
+   37,
+   5,
+   8
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 10,
+    "sorti": 22,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 27,
+    "sorti": 26,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 33,
+    "sorti": 31,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 9,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "26-05-2026",
+  "tirage": [
+   6,
+   23,
+   25,
+   35,
+   37,
+   6,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 23,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 25,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 35,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "29-05-2026",
+  "tirage": [
+   5,
+   14,
+   18,
+   31,
+   35,
+   2,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 7,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 14,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 18,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 31,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 35,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 2,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "EXPLORER",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 9,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 4,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "EXPLORER"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "02-06-2026",
+  "tirage": [
+   6,
+   9,
+   17,
+   18,
+   42,
+   7,
+   9
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 13,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 27,
+    "sorti": 17,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 18,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 45,
+    "sorti": 42,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 4,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -2,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "05-06-2026",
+  "tirage": [
+   5,
+   6,
+   16,
+   17,
+   49,
+   2,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 14,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 19,
+    "sorti": 16,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 17,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 49,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 6,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "09-06-2026",
+  "tirage": [
+   2,
+   7,
+   23,
+   44,
+   46,
+   3,
+   5
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 16,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 19,
+    "sorti": 23,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 35,
+    "sorti": 44,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 46,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 9,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -2,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "12-06-2026",
+  "tirage": [
+   4,
+   7,
+   14,
+   22,
+   23,
+   1,
+   7
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 6,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 10,
+    "sorti": 14,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 22,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 23,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 1,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 9,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 0,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "16-06-2026",
+  "tirage": [
+   18,
+   25,
+   31,
+   37,
+   45,
+   4,
+   9
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 2,
+    "sorti": 18,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 25,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 19,
+    "sorti": 31,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 29,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 45,
+    "sorti": 45,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 0,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "19-06-2026",
+  "tirage": [
+   8,
+   34,
+   39,
+   41,
+   42,
+   2,
+   7
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 2,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 34,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 20,
+    "sorti": 39,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 37,
+    "sorti": 41,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 45,
+    "sorti": 42,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "23-06-2026",
+  "tirage": [
+   3,
+   33,
+   36,
+   45,
+   46,
+   5,
+   6
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 16,
+    "sorti": 33,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 28,
+    "sorti": 36,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 45,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 44,
+    "sorti": 46,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 3,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "26-06-2026",
+  "tirage": [
+   6,
+   16,
+   26,
+   34,
+   35,
+   11,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 6,
+    "sorti": 6,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 14,
+    "sorti": 16,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 22,
+    "sorti": 26,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 34,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 45,
+    "sorti": 35,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 11,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 7,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 0,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "30-06-2026",
+  "tirage": [
+   1,
+   8,
+   37,
+   44,
+   48,
+   2,
+   6
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 1,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 22,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 33,
+    "sorti": 44,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "Même chiffre",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 45,
+    "sorti": 48,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 2,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -2,
+   "bons": 0,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "03-07-2026",
+  "tirage": [
+   2,
+   12,
+   17,
+   25,
+   39,
+   1,
+   2
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 5,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 10,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 17,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 25,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 44,
+    "sorti": 39,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 1,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "Chiffre d'il y a 2 tirages",
+      "EXPLORER",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 2,
+   "bons": 0,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "07-07-2026",
+  "tirage": [
+   5,
+   29,
+   33,
+   45,
+   47,
+   5,
+   8
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 14,
+    "sorti": 29,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 33,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": -1,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 36,
+    "sorti": 45,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Même chiffre",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 47,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 6,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 3,
+   "bons": 2,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "10-07-2026",
+  "tirage": [
+   2,
+   14,
+   28,
+   33,
+   48,
+   8,
+   10
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 5,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 14,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 28,
+    "sorti": 28,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 35,
+    "sorti": 33,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 48,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -3,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "14-07-2026",
+  "tirage": [
+   10,
+   19,
+   37,
+   42,
+   47,
+   9,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 19,
+    "sorti": 19,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 42,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 47,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 9,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 0,
+   "bons": 2,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "17-07-2026",
+  "tirage": [
+   12,
+   21,
+   23,
+   34,
+   40,
+   9,
+   10
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "Chiffre d'il y a 2 tirages",
+      "EXPLORER",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 14,
+    "sorti": 21,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 23,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 34,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 40,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 0,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "21-07-2026",
+  "tirage": [
+   2,
+   3,
+   8,
+   28,
+   39,
+   2,
+   11
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre",
+      "EXPLORER",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 28,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 39,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 2,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 11,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 2
+  }
+ },
+ {
+  "date": "24-07-2026",
+  "tirage": [
+   8,
+   10,
+   30,
+   36,
+   47,
+   1,
+   4
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 10,
+    "sorti": 10,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 19,
+    "sorti": 30,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 38,
+    "sorti": 36,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 47,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 1,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -2,
+   "bons": 2,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "28-07-2026",
+  "tirage": [
+   5,
+   7,
+   24,
+   30,
+   49,
+   10,
+   11
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 13,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 24,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 42,
+    "sorti": 30,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 49,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 11,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "EXPLORER",
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 0,
+   "bons": 0,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "31-07-2026",
+  "tirage": [
+   10,
+   24,
+   25,
+   31,
+   45,
+   4,
+   5
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 2,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 16,
+    "sorti": 24,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 19,
+    "sorti": 25,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 31,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 45,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "04-08-2026",
+  "tirage": [
+   25,
+   30,
+   34,
+   46,
+   50,
+   1,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 2,
+    "sorti": 25,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 30,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 26,
+    "sorti": 34,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 38,
+    "sorti": 46,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 50,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 1,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "07-08-2026",
+  "tirage": [
+   26,
+   29,
+   35,
+   38,
+   47,
+   1,
+   2
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 26,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 16,
+    "sorti": 29,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 35,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": -1,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 35,
+    "sorti": 38,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 3,
+     "decale": -1,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 47,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 1,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Tirage d'après",
+      "Même chiffre",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 0,
+   "bons": 3,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "11-08-2026",
+  "tirage": [
+   3,
+   11,
+   17,
+   46,
+   48,
+   1,
+   2
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 3,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 27,
+    "sorti": 11,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 17,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 46,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 45,
+    "sorti": 48,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 1,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Tirage d'après",
+      "Même chiffre",
+      "Chiffre d'il y a 2 tirages",
+      "EXPLORER",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "Chiffre d'il y a 2 tirages",
+      "EXPLORER",
+      "LOTERIE unité"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -1,
+   "bons": 1,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "14-08-2026",
+  "tirage": [
+   5,
+   29,
+   39,
+   48,
+   49,
+   4,
+   8
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 29,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 39,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 38,
+    "sorti": 48,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 1,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 49,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "18-08-2026",
+  "tirage": [
+   3,
+   9,
+   38,
+   40,
+   50,
+   6,
+   10
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 3,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "LOTERIE unité",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 38,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 40,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 50,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -1,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "21-08-2026",
+  "tirage": [
+   10,
+   14,
+   15,
+   19,
+   45,
+   4,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 19,
+    "sorti": 14,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 2,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 15,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 40,
+    "sorti": 19,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 3,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 45,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 3,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 0,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "25-08-2026",
+  "tirage": [
+   8,
+   16,
+   30,
+   47,
+   48,
+   4,
+   9
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 5,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 16,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 26,
+    "sorti": 30,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 43,
+    "sorti": 47,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 45,
+    "sorti": 48,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 4,
+    "sorti": 4,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "EXPLORER"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -3,
+   "bons": 0,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "28-08-2026",
+  "tirage": [
+   7,
+   14,
+   28,
+   42,
+   45,
+   6,
+   9
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 2,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 14,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 26,
+    "sorti": 28,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 42,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 45,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 4,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Place habituelle",
+      "Même chiffre"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 0,
+   "pairs": 0,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "01-09-2026",
+  "tirage": [
+   2,
+   10,
+   23,
+   37,
+   47,
+   3,
+   5
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 8,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 19,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 23,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 39,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 44,
+    "sorti": 47,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 9,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 0,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "04-09-2026",
+  "tirage": [
+   11,
+   12,
+   19,
+   27,
+   46,
+   4,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 7,
+    "sorti": 11,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 14,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 19,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 27,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 46,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 9,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "08-09-2026",
+  "tirage": [
+   13,
+   17,
+   33,
+   35,
+   39,
+   7,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 13,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 17,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 33,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 38,
+    "sorti": 35,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 39,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 9,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "LOTERIE unité"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 2,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "11-09-2026",
+  "tirage": [
+   1,
+   7,
+   15,
+   39,
+   50,
+   1,
+   11
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 2,
+    "sorti": 1,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "Même chiffre",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 21,
+    "sorti": 15,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 33,
+    "sorti": 39,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 50,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 1,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 11,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 0,
+   "bons": 0,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "15-09-2026",
+  "tirage": [
+   10,
+   16,
+   18,
+   22,
+   28,
+   6,
+   10
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 16,
+    "sorti": 16,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 26,
+    "sorti": 18,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 35,
+    "sorti": 22,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 28,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -3,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "18-09-2026",
+  "tirage": [
+   8,
+   17,
+   25,
+   30,
+   44,
+   2,
+   3
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 10,
+    "sorti": 17,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 26,
+    "sorti": 25,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 30,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 44,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 0,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "22-09-2026",
+  "tirage": [
+   13,
+   14,
+   16,
+   44,
+   50,
+   10,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 13,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 14,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 26,
+    "sorti": 16,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 35,
+    "sorti": 44,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 50,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -3,
+   "bons": 0,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "25-09-2026",
+  "tirage": [
+   11,
+   12,
+   15,
+   38,
+   49,
+   10,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 11,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 1,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "EXPLORER",
+      "LOTERIE unité",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 29,
+    "sorti": 15,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "LOTERIE unité",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 38,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 49,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "29-09-2026",
+  "tirage": [
+   4,
+   7,
+   12,
+   31,
+   44,
+   8,
+   11
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 14,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 20,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 32,
+    "sorti": 31,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 44,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 11,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Tirage d'après"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 0,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "02-10-2026",
+  "tirage": [
+   7,
+   8,
+   10,
+   22,
+   35,
+   2,
+   10
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 10,
+    "sorti": 10,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 22,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 45,
+    "sorti": 35,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 2,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -1,
+   "bons": 1,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "06-10-2026",
+  "tirage": [
+   18,
+   22,
+   32,
+   41,
+   48,
+   8,
+   10
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 4,
+    "sorti": 18,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 10,
+    "sorti": 22,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 18,
+    "sorti": 32,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": -2,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 41,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 48,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 0,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "09-10-2026",
+  "tirage": [
+   5,
+   20,
+   24,
+   31,
+   45,
+   5,
+   10
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 7,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 20,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 24,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 32,
+    "sorti": 31,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 45,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 10,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 0,
+   "bons": 1,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "13-10-2026",
+  "tirage": [
+   21,
+   23,
+   39,
+   44,
+   49,
+   4,
+   11
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 21,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 1,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après",
+      "EXPLORER",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 19,
+    "sorti": 23,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 23,
+    "sorti": 39,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": -1,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 32,
+    "sorti": 44,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 48,
+    "sorti": 49,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 5,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 11,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 1,
+   "bons": 1,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "16-10-2026",
+  "tirage": [
+   7,
+   15,
+   16,
+   22,
+   35,
+   4,
+   6
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 3,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 15,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 21,
+    "sorti": 16,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 22,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 35,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages",
+      "LOTERIE unité",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 4,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "20-10-2026",
+  "tirage": [
+   9,
+   15,
+   16,
+   37,
+   43,
+   7,
+   10
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 9,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 13,
+    "sorti": 15,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "EXPLORER",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 16,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 43,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 4,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 10,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "23-10-2026",
+  "tirage": [
+   24,
+   33,
+   35,
+   44,
+   47,
+   7,
+   11
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 6,
+    "sorti": 24,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 33,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 35,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": -2,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 44,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 1,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 47,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 11,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 1,
+   "bons": 2,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "27-10-2026",
+  "tirage": [
+   21,
+   30,
+   32,
+   42,
+   48,
+   3,
+   6
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 7,
+    "sorti": 21,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 30,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 33,
+    "sorti": 32,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 42,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 48,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 7,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 6,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": -3,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "30-10-2026",
+  "tirage": [
+   3,
+   12,
+   14,
+   17,
+   37,
+   3,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 3,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 23,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 33,
+    "sorti": 14,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 17,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 2,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 1,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 3,
+    "sorti": 3,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Tirage d'après",
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": -1,
+   "bons": 0,
+   "etoiles": 1
+  }
+ },
+ {
+  "date": "03-11-2026",
+  "tirage": [
+   13,
+   23,
+   38,
+   39,
+   48,
+   5,
+   8
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 2,
+    "sorti": 13,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 23,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 27,
+    "sorti": 38,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 39,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 48,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 3,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 0,
+   "bons": 0,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "06-11-2026",
+  "tirage": [
+   7,
+   13,
+   37,
+   47,
+   49,
+   7,
+   11
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 1,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 13,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 20,
+    "sorti": 37,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "EXPLORER"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 47,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Chiffre d'il y a 2 tirages"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 49,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 3,
+     "decale": -1,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 5,
+    "sorti": 7,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 4,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 10,
+    "sorti": 11,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Niches"
+     ]
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 2,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "10-11-2026",
+  "tirage": [
+   15,
+   18,
+   31,
+   37,
+   41,
+   1,
+   5
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 2,
+    "sorti": 15,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité",
+      "TEST TRUC",
+      "SURVIE"
+     ]
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 18,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 22,
+    "sorti": 31,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 37,
+    "sorti": 37,
+    "faits": {
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Même chiffre",
+      "TEST TRUC",
+      "Niches non carrées"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 47,
+    "sorti": 41,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 1,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 5,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 1,
+   "bons": 1,
+   "etoiles": 0
+  }
+ },
+ {
+  "date": "13-11-2026",
+  "tirage": [
+   16,
+   27,
+   32,
+   41,
+   45,
+   2,
+   12
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 7,
+    "sorti": 16,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 17,
+    "sorti": 27,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 1,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle",
+      "Tirage d'après"
+     ]
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 24,
+    "sorti": 32,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 34,
+    "sorti": 41,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 44,
+    "sorti": 45,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 1,
+    "sorti": 2,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": [
+      "Place habituelle"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 11,
+    "sorti": 12,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": -1,
+   "pairs": 1,
+   "bons": 0,
+   "etoiles": 0
+  }
+ }
+]

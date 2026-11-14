@@ -1,1 +1,114 @@
-[]
+[
+ {
+  "pos": "n1",
+  "fait": "tranche",
+  "valeur": -1,
+  "fois": 3,
+  "dates": [
+   "03-11-2026",
+   "10-11-2026",
+   "13-11-2026"
+  ],
+  "texte": "En n1, j'étais 1 tranche(s) trop bas les 03-11-2026, 10-11-2026, 13-11-2026 : ça se répète, j'en tiens compte."
+ },
+ {
+  "pos": "n1",
+  "fait": "ecart",
+  "valeur": -1,
+  "fois": 4,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "10-11-2026",
+   "13-11-2026"
+  ],
+  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026 : ça se répète, j'en tiens compte."
+ },
+ {
+  "pos": "n2",
+  "fait": "ecart",
+  "valeur": -1,
+  "fois": 3,
+  "dates": [
+   "03-11-2026",
+   "10-11-2026",
+   "13-11-2026"
+  ],
+  "texte": "En n2, j'étais trop bas les 03-11-2026, 10-11-2026, 13-11-2026 : ça se répète, j'en tiens compte."
+ },
+ {
+  "pos": "n3",
+  "fait": "tranche",
+  "valeur": -1,
+  "fois": 4,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "10-11-2026",
+   "13-11-2026"
+  ],
+  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026 : ça se répète, j'en tiens compte."
+ },
+ {
+  "pos": "n3",
+  "fait": "ecart",
+  "valeur": -1,
+  "fois": 4,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "10-11-2026",
+   "13-11-2026"
+  ],
+  "texte": "En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026 : ça se répète, j'en tiens compte."
+ },
+ {
+  "pos": "n4",
+  "fait": "ecart",
+  "valeur": -1,
+  "fois": 3,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "13-11-2026"
+  ],
+  "texte": "En n4, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026 : ça se répète, j'en tiens compte."
+ },
+ {
+  "pos": "n5",
+  "fait": "ecart",
+  "valeur": -1,
+  "fois": 3,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "13-11-2026"
+  ],
+  "texte": "En n5, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026 : ça se répète, j'en tiens compte."
+ },
+ {
+  "pos": "e1",
+  "fait": "ecart",
+  "valeur": -1,
+  "fois": 3,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "13-11-2026"
+  ],
+  "texte": "En e1, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026 : ça se répète, j'en tiens compte."
+ },
+ {
+  "pos": null,
+  "fait": "somme",
+  "valeur": -1,
+  "fois": 4,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "10-11-2026",
+   "13-11-2026"
+  ],
+  "texte": "Sur le tirage entier, ma somme était trop basse les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026 : j'en tiens compte."
+ }
+]

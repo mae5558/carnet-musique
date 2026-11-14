@@ -432,7 +432,7 @@ def apprendre(ecrire=True, sequences_aussi=True):
          "bulletin": {p: {"n": 0, "top1": 0, "top4": 0, "exact": 0, "exact3": 0} for p in C.POS},
          "sequence": {"n": 0, "numeros": 0, "etoiles": 0, "meilleur": 0}, "accord": {}, "derniers": [], "diz": {},
          "erreurs": {p: {"exact": 0, "dizaine": 0, "top4": 0, "rate": 0} for p in C.POS}}
-    plan = plan_idees(ent)
+    plan = plan_idees(ent); notes_e = []; dates = {tuple(t): d for d, t in C.lire_tirages()}
     for k, e in enumerate(ent):
         H = D[cles.index(e["apres"]):]; vrai = e["tirage"]
         sig, PU, AP, PN, aff = predire(m, e, H, plan[k])
@@ -467,6 +467,11 @@ def apprendre(ecrire=True, sequences_aussi=True):
                 s["numeros"] += len(set(seqs[0][:5]) & set(vrai[:5])); s["etoiles"] += len(set(seqs[0][5:]) & set(vrai[5:]))
                 s["meilleur"] += max(len(set(q[:5]) & set(vrai[:5])) + len(set(q[5:]) & set(vrai[5:])) for q in seqs)
             m["derniers"] = (m["derniers"] + [ligne])[-8:]; m.setdefault("pts", []).append(pts)
+            # il prend une note complète pour ce tirage rejoué, exactement comme pour un vrai tirage
+            ords = [(sorted(PU[i], key=lambda u: -PU[i][u]), sorted(PN[i], key=lambda x: -PN[i][x])) for i in range(7)]
+            notes_e.append(_note({"apres": H[0], "sequence": [on_[0] for _, on_ in ords],
+                                  "positions": [{"pos": C.POS[i], "numero": on_[0], "chiffres": ou_[:4], "autres": on_[1:5]} for i, (ou_, on_) in enumerate(ords)],
+                                  "tests": {s: {p_: (d.get(p_) or [])[:4] for p_ in C.POS} for s, d in aff.items()}}, vrai, dates.get(tuple(vrai), "?")))
         # --- il apprend ce tirage
         for s, d in sig.items():
             for i, p in enumerate(C.POS):
@@ -500,7 +505,10 @@ def apprendre(ecrire=True, sequences_aussi=True):
     from . import loterie as _L
     m["serie_rangs"] = _L.rang_stats(D)
     m["lecons"] = [x.replace("de les ", "des ").replace("à les ", "aux ").replace("de le ", "du ").replace("à le ", "au ") for x in lecons(m)]
-    if ecrire: C.ecrire(MODELE, m)
+    if ecrire:
+        C.ecrire(C.DONNEES / "notes_entrainement.json", notes_e[-60:]); relire()
+        m["lecons"] = [x.replace("de les ", "des ").replace("à les ", "aux ").replace("de le ", "du ").replace("à le ", "au ") for x in lecons(m)]
+        C.ecrire(MODELE, m)
     return m
 
 
@@ -765,8 +773,15 @@ NOTES = C.DONNEES / "notes.json"
 
 
 def noter(resultat, tirage, date):
-    """Une note par place pour chaque vrai tirage : TOUT ce qui s'est passé, pas seulement bon ou faux."""
-    N = C.charger(NOTES, []); tests = resultat.get("tests", {}); obs = []
+    """Note d'un VRAI tirage (gardée à part, elle remplace la note d'entraînement du même tirage)."""
+    N = C.charger(NOTES, [])
+    N = [n for n in N if n["tirage"] != tirage] + [_note(resultat, tirage, date)]
+    C.ecrire(NOTES, N[-200:])
+
+
+def _note(resultat, tirage, date):
+    """Une note par place : TOUT ce qui s'est passé, pas seulement bon ou faux."""
+    tests = resultat.get("tests", {}); obs = []
     for i, pos in enumerate(resultat.get("positions", [])):
         x, v = pos["numero"], tirage[i]; p = pos["pos"]
         ch = pos.get("chiffres", []); nums = [x] + list(pos.get("autres", []))
@@ -784,8 +799,7 @@ def noter(resultat, tirage, date):
     s = resultat.get("sequence", [0] * 7)
     tout = {"somme": (sum(s[:5]) > sum(tirage[:5])) - (sum(s[:5]) < sum(tirage[:5])), "pairs": sum(y % 2 == 0 for y in s[:5]) - sum(y % 2 == 0 for y in tirage[:5]),
             "bons": len(set(s[:5]) & set(tirage[:5])), "etoiles": len(set(s[5:]) & set(tirage[5:]))}
-    N = [n for n in N if n["tirage"] != tirage] + [{"date": date, "tirage": tirage, "obs": obs, "tout": tout}]
-    C.ecrire(NOTES, N[-200:])
+    return {"date": date, "tirage": tirage, "obs": obs, "tout": tout}
 
 
 def _dire(k, v):
@@ -806,7 +820,10 @@ def _dire(k, v):
 def relire():
     """Il relit TOUTES ses notes et cherche tout ce qui se répète, sur tous les faits notés :
     la même chose à la même place au moins 3 fois sur les 4 derniers tirages (ou sur le tirage entier)."""
-    N = C.charger(NOTES, []); out = []
+    # toutes ses notes : celles de l'entraînement (tirages rejoués) et celles des vrais tirages, dans l'ordre des dates
+    vraies = {tuple(n["tirage"]): n for n in C.charger(NOTES, [])}
+    N = [vraies.pop(tuple(n["tirage"]), n) for n in C.charger(C.DONNEES / "notes_entrainement.json", [])] + list(vraies.values())
+    out = []
     for i, p in enumerate(C.POS):
         der = [(n["date"], n["obs"][i]["faits"]) for n in N if len(n.get("obs", [])) > i and "faits" in n["obs"][i]][-4:]
         cles = {(k, v) for _, f in der for k, v in f.items() if k != "avis" and v not in (0, None)} | {("avis", s) for _, f in der for s in f.get("avis", [])}
