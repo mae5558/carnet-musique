@@ -751,6 +751,79 @@ idee("Carte voyage entier", "sur la carte, la place refait le déplacement moyen
 
 
 # =====================================================================================
+#  LA CARTE DE MOON (sa vraie formule) : latitude = n1,n2 et longitude = n3,n4n5.
+#  Exemple : 15 27 40 47 48 → 15,27° N et 40,4748° E. Les étoiles ne servent pas.
+#  Quadrillage de carrés de G degrés : on compte de combien de carrés le point bouge d'un tirage à l'autre.
+# =====================================================================================
+def _geo(d): return (d[0] + d[1] / 100.0, d[2] + (d[3] * 100 + d[4]) / 10000.0)
+
+
+def _degeo(lat, lon):
+    lat = min(50.99, max(1.0, lat)); lon = min(50.9999, max(1.0, lon))
+    n1 = int(lat); n2 = int(round((lat - n1) * 100)); n3 = int(lon); r = int(round((lon - n3) * 10000))
+    b = lambda x: min(50, max(1, x))
+    return [b(n1), b(n2), b(n3), b(r // 100), b(r % 100)]
+
+
+def _geo_lire(pt, i):
+    if i >= 5: return []
+    x = _degeo(*pt)[i]; return [x % 10, (x + 1) % 10, (x - 1) % 10]
+
+
+for G in (0.1, 0.5, 1.0, 2.0, 5.0):
+    q = lambda a, b, G=G: (round((a[0] - b[0]) / G), round((a[1] - b[1]) / G))
+
+    def _m1(H, i, G=G, q=q):
+        p0, p1 = _geo(H[0]), _geo(H[1]); d = q(p0, p1)
+        return _geo_lire((p0[0] + d[0] * G, p0[1] + d[1] * G), i)
+    idee(f"Carte de Moon même trajet {G}", f"latitude n1,n2 et longitude n3,n4n5 : le point refait le même nombre de carrés de {G}° que la dernière fois")(_m1)
+
+    def _m2(H, i, G=G, q=q):
+        P = [_geo(H[t]) for t in range(min(len(H), 1500))]; der = q(P[0], P[1]); c = collections.Counter()
+        for t in range(1, len(P) - 1):
+            if q(P[t], P[t + 1]) == der: c[q(P[t - 1], P[t])] += 1
+        out = []
+        for (a, b), _ in c.most_common(3): out += _geo_lire((P[0][0] + a * G, P[0][1] + b * G), i)[:1]
+        return out
+    idee(f"Carte de Moon trajet habituel {G}", f"latitude n1,n2 et longitude n3,n4n5 : le déplacement (en carrés de {G}°) qui suit le plus souvent un déplacement comme le dernier")(_m2)
+
+    def _m3(H, i, G=G):
+        P = [_geo(H[t]) for t in range(min(len(H), 1500))]; sect = lambda a, b: round(_m.atan2(a[1] - b[1], a[0] - b[0]) / (_m.pi / 4)) % 8
+        d = round(_m.dist(P[0], P[1]) / G) * G; s0 = sect(P[0], P[1]); c = collections.Counter()
+        for t in range(1, len(P) - 1):
+            if sect(P[t], P[t + 1]) == s0: c[sect(P[t - 1], P[t])] += 1
+        out = []
+        for s, _ in c.most_common(3): out += _geo_lire((P[0][0] + d * _m.cos(s * _m.pi / 4), P[0][1] + d * _m.sin(s * _m.pi / 4)), i)[:1]
+        return out
+    idee(f"Carte de Moon même distance {G}", f"latitude n1,n2 et longitude n3,n4n5 : même nombre de carrés de {G}°, dans la direction qui suit le plus souvent la dernière")(_m3)
+
+    def _m4(H, i, G=G):
+        P = [_geo(H[t]) for t in range(min(len(H), 1500))]; case = lambda p: (int(p[0] // G), int(p[1] // G)); c = collections.Counter()
+        for t in range(1, len(P)):
+            if case(P[t]) == case(P[0]): c[H[t - 1][i]] += 1
+        return [x % 10 for x, _ in c.most_common(5)] if i < 5 else []
+    idee(f"Carte de Moon case {G}", f"latitude n1,n2 et longitude n3,n4n5 : les numéros qui sortent le plus après un point dans le même carré de {G}°")(_m4)
+
+    def _m5(H, i, G=G):
+        P = [_geo(H[t]) for t in range(min(len(H), 400))]
+        d = collections.Counter(round(_m.dist(P[t], P[t + 1]) / G) for t in range(len(P) - 1)).most_common(1)[0][0] * G
+        n = _m.dist(P[0], P[1]) or 1.0; u = ((P[0][0] - P[1][0]) / n, (P[0][1] - P[1][1]) / n)
+        return _geo_lire((P[0][0] + u[0] * d, P[0][1] + u[1] * d), i)[:1] + _geo_lire((P[0][0] - u[0] * d, P[0][1] - u[1] * d), i)[:1]
+    idee(f"Carte de Moon distance habituelle {G}", f"latitude n1,n2 et longitude n3,n4n5 : le point bouge de son nombre de carrés de {G}° le plus fréquent, dans le sens du dernier trajet puis dans l'autre")(_m5)
+for K in (2, 3, 5):
+    idee(f"Carte de Moon trajet moyen {K}", f"latitude n1,n2 et longitude n3,n4n5 : le point continue du déplacement moyen de ses {K} derniers trajets")(
+        lambda H, i, K=K: (lambda a, b: _geo_lire((a[0] + (a[0] - b[0]) / K, a[1] + (a[1] - b[1]) / K), i))(_geo(H[0]), _geo(H[K])))
+    idee(f"Carte de Moon retour au centre {K}", f"latitude n1,n2 et longitude n3,n4n5 : le point revient vers le centre de ses {K * 4} dernières positions, de la distance de son dernier trajet")(
+        lambda H, i, K=K: (lambda P: (lambda c, d, n: _geo_lire((P[0][0] + (c[0] - P[0][0]) / n * d, P[0][1] + (c[1] - P[0][1]) / n * d), i))(
+            (sum(p[0] for p in P) / len(P), sum(p[1] for p in P) / len(P)), _m.dist(P[0], P[1]),
+            _m.dist(P[0], (sum(p[0] for p in P) / len(P), sum(p[1] for p in P) / len(P))) or 1.0))([_geo(H[t]) for t in range(K * 4)]))
+idee("Carte de Moon triangle", "latitude n1,n2 et longitude n3,n4n5 : le point ferme le triangle de ses 3 dernières positions")(
+    lambda H, i: (lambda a, b, c: _geo_lire((a[0] + c[0] - b[0], a[1] + c[1] - b[1]), i))(_geo(H[0]), _geo(H[1]), _geo(H[2])))
+idee("Carte de Moon voisins", "latitude n1,n2 et longitude n3,n4n5 : les numéros sortis après les 30 points les plus proches du dernier sur la carte")(
+    lambda H, i: [] if i >= 5 else [x % 10 for x, _ in collections.Counter(H[t - 1][i] for t in sorted(range(1, min(len(H), 1500)), key=lambda t: _m.dist(_geo(H[t]), _geo(H[0])))[:30]).most_common(5)])
+
+
+# =====================================================================================
 #  SES PROPRES IDÉES : quand la réserve est finie, le cerveau en invente lui-même.
 #  Chaque invention est une recette (gardée dans donnees/idees_inventees.json) qu'il fabrique en
 #  mélangeant ou en transformant ce qui existe : fusion de 2 ou 3 idées (surtout celles qu'il a
