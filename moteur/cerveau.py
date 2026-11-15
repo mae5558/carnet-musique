@@ -692,6 +692,12 @@ def _points(m):
     return sum(p), sum(p[:h]), sum(p[h:])
 
 
+def _compte(R):
+    """Un essai de plus, compté pour la machine où il a été fait (le Mac ou GitHub)."""
+    L = R.setdefault("essais_lieux", {}); L[C.LIEU] = L.get(C.LIEU, 0) + 1
+    R["essais"] = sum(L.values())
+
+
 def ameliorer(essais=20, inventions=10):
     """Il s'améliore tout seul, en raisonnant :
       1. il invente quelques idées nouvelles et mesure TOUTES les idées sur toute sa mémoire ;
@@ -719,7 +725,7 @@ def ameliorer(essais=20, inventions=10):
         if candidats:
             q.update({k_: v for k_, v in candidats.pop().items() if k_ in DEPART and k_ not in ("ecarte", "idees")})
             ancien = P; P = q
-            pts = _points(apprendre(ecrire=False, sequences_aussi=False)); R["essais"] += 1
+            pts = _points(apprendre(ecrire=False, sequences_aussi=False)); _compte(R)
             if pts[0] >= base[0]:
                 R["journal"] = (R["journal"] + [f"{time.strftime('%d/%m %H:%M')} réglages d'une ancienne décision qui avait mieux réussi : {base[0]} → {pts[0]} points, je garde"])[-40:]
                 base = pts; R["points"] = pts[0]; R["meilleur"] = q
@@ -748,7 +754,7 @@ def ameliorer(essais=20, inventions=10):
         if sig in reg: continue
         ancien = P; P = q
         pts = _points(apprendre(ecrire=False, sequences_aussi=False))
-        R["essais"] += 1
+        _compte(R)
         reg[sig] = {"quoi": quoi, "points": pts[0], "avant": base[0], "garde": bool(pts[0] > base[0] and pts[1] >= base[1] and pts[2] >= base[2])}
         if len(reg) > 3000: [reg.pop(k) for k in list(reg)[:500]]
         if pts[0] > base[0] and pts[1] >= base[1] and pts[2] >= base[2]:

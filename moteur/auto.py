@@ -7,7 +7,7 @@ Le cerveau travaille tout seul (lancé par le Mac toutes les heures, sans rien d
  2. il pioche 120 idées ou réglages dans sa réserve sur toute sa mémoire et garde ceux qui font plus de points ;
  3. il refait sa décision pour le prochain tirage avec ce qu'il vient d'apprendre.
 Il ne fait rien si un calcul est déjà en cours."""
-import sys, time, traceback
+import os, sys, time, traceback
 from . import config as C
 
 JOURNAL = C.DONNEES / "auto.log"
@@ -28,6 +28,10 @@ def occupe():
 
 def main():
     from . import cerveau
+    if C.LIEU == "M":          # le Mac protège Téléchargements : on vérifie qu'on a bien le droit d'y lire les programmes
+        try: os.listdir(C.BACKTESTS)
+        except PermissionError: note("le Mac me refuse le dossier Téléchargements : les tests complets ne pourront pas tourner tout seuls")
+        except OSError: pass
     if occupe():
         note("un calcul tourne déjà, je passe"); return
     from . import synchro

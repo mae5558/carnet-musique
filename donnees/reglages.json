@@ -21,7 +21,7 @@
   "flou": 0.5
  },
  "points": 947,
- "essais": 12995901125,
+ "essais": 4330,
  "journal": [
   "13/11 08:13 A : 581 → 583 points, je garde",
   "13/11 15:35 A : 598 → 603 points, je garde",
@@ -4163,5 +4163,9 @@
    "avant": 947,
    "garde": false
   }
+ },
+ "essais_lieux": {
+  "M": 3010,
+  "G": 1320
  }
 }

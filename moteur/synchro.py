@@ -42,15 +42,38 @@ def melanger():
         base.setdefault("idees", {})
         for n, d in autre.get("idees", {}).items():
             if n not in base["idees"]: base["idees"][n] = {"essais": d.get("essais", 1), "adoptee": False}
-        base["essais"] = max(a.get("essais", 0), b.get("essais", 0)) + min(a.get("essais", 0), b.get("essais", 0)) // 2
+        # chaque machine compte ses propres essais : on garde le compte le plus grand de chacune, puis on additionne
+        la, lb = a.get("essais_lieux", {}), b.get("essais_lieux", {})
+        base["essais_lieux"] = {k: max(la.get(k, 0), lb.get(k, 0)) for k in set(la) | set(lb)}
+        base["essais"] = sum(base["essais_lieux"].values())
         base["journal"] = (autre.get("journal", [])[-10:] + base.get("journal", []))[-40:]
         C.ecrire(C.RACINE / FICHIERS[1], base)
     # rangs des idées sur chaque tirage : on réunit
     a, b = ici("donnees/idees_rangs.json", {}), _distant("donnees/idees_rangs.json") or {}
     for n, d in b.items(): a.setdefault(n, {}).update({k: v for k, v in d.items() if k not in a.get(n, {})})
     if b: C.ecrire(C.RACINE / "donnees/idees_rangs.json", a)
+    # notes des vrais tirages : on réunit (une note par tirage, la plus complète), dans l'ordre des dates
+    a, b = ici("donnees/notes.json", []), _distant("donnees/notes.json") or []
+    if b:
+        vus = {}
+        for n in a + b:
+            k = json.dumps(n.get("tirage"))
+            if k not in vus or len(json.dumps(n)) > len(json.dumps(vus[k])): vus[k] = n
+        jour = lambda n: tuple(reversed(str(n.get("date", "")).split("-")))
+        C.ecrire(C.RACINE / "donnees/notes.json", sorted(vus.values(), key=jour))
+    restaurer_distants()
     git("reset", "--mixed", "origin/main", ok=False)
     return True
+
+
+def restaurer_distants():
+    """Les fichiers que l'autre machine a créés et qui ne sont pas encore ici (grandes recherches LOTERIE
+    rejouées, séries, décisions…) : on les prend AVANT d'envoyer, sinon l'envoi les effacerait."""
+    r = git("ls-tree", "-r", "--name-only", "origin/main", "donnees/", ok=False)
+    manque = [f for f in r.stdout.splitlines() if f and not (C.RACINE / f).exists()]
+    for k in range(0, len(manque), 100):
+        git("checkout", "origin/main", "--", *manque[k:k + 100], ok=False)
+    return len(manque)
 
 
 def recevoir():
