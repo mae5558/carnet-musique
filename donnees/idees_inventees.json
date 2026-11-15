@@ -680,5 +680,75 @@
   "d": 2,
   "q": 5,
   "nom": "invention G75"
+ },
+ {
+  "type": "filtre",
+  "idee": "moyenne récente",
+  "garde": "glisse -2 lag 3",
+  "nom": "invention G76"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 26 tirages",
+  "garde": "Bande serrée 1x+1y+0",
+  "nom": "invention G77"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x-2y+1",
+   "Carte case chaude 5-0"
+  ],
+  "nom": "invention G78"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "les 150 plus proches sur 2 tirages",
+   "Atlas longue marche A",
+   "fois n3"
+  ],
+  "nom": "invention G79"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "après n5 deux fois"
+  ],
+  "nom": "invention G80"
+ },
+ {
+  "type": "filtre",
+  "idee": "montée",
+  "garde": "contraire de après le numéro de n1",
+  "nom": "invention G81"
+ },
+ {
+  "type": "filtre",
+  "idee": "cycle 5",
+  "garde": "il y a 2 tirages",
+  "nom": "invention G82"
+ },
+ {
+  "type": "cycle",
+  "K": 20,
+  "dec": 1,
+  "nom": "invention G83"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 26 tirages",
+   "après les chiffres de n4 et n5",
+   "glisse -2 lag 1"
+  ],
+  "nom": "invention G84"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 3,
+  "nom": "invention G85"
  }
 ]

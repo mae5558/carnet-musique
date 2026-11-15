@@ -25,8 +25,8 @@
    "13-11-2026"
   ],
   "gagne": 23,
-  "perd": 4,
-  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 23 fois et perdre 4 fois : j'en tiens compte."
+  "perd": 6,
+  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 23 fois et perdre 6 fois : j'en tiens compte."
  },
  {
   "pos": "n2",
@@ -53,9 +53,9 @@
    "10-11-2026",
    "13-11-2026"
   ],
-  "gagne": 4,
+  "gagne": 5,
   "perd": 3,
-  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 3 fois : j'en tiens compte."
+  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 3 fois : j'en tiens compte."
  },
  {
   "pos": "n3",
@@ -68,13 +68,13 @@
    "10-11-2026",
    "13-11-2026"
   ],
-  "gagne": 8,
-  "perd": 6,
-  "texte": "En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 8 fois et perdre 6 fois : j'en tiens compte."
+  "gagne": 9,
+  "perd": 7,
+  "texte": "En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 9 fois et perdre 7 fois : j'en tiens compte."
  },
  {
   "pos": "n4",
-  "fait": "ecart",
+  "fait": "retire",
   "valeur": -1,
   "fois": 3,
   "dates": [
@@ -82,9 +82,9 @@
    "06-11-2026",
    "13-11-2026"
   ],
-  "gagne": 6,
-  "perd": 6,
-  "texte": "En n4, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 6 fois : j'en tiens compte."
+  "gagne": 3,
+  "perd": 7,
+  "texte": "En n4, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 7 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n5",
@@ -111,8 +111,8 @@
    "13-11-2026"
   ],
   "gagne": 17,
-  "perd": 5,
-  "texte": "En e1, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 17 fois et perdre 5 fois : j'en tiens compte."
+  "perd": 3,
+  "texte": "En e1, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 17 fois et perdre 3 fois : j'en tiens compte."
  },
  {
   "pos": null,
