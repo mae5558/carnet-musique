@@ -25,7 +25,7 @@
   "p7": 0.0
  },
  "points": 1211,
- "essais": 4654,
+ "essais": 4723,
  "journal": [
   "14/11 14:27 prudence : 796 → 797 points, je garde",
   "14/11 14:27 bonus d'affilée (serie) = 0.8 : 797 → 799 points, je garde",
@@ -5993,8 +5993,8 @@
   }
  },
  "essais_lieux": {
-  "M": 3241,
-  "G": 1413
+  "G": 1482,
+  "M": 3241
  },
  "pistes_essayees": [
   "p2",
