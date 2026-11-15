@@ -847,5 +847,99 @@
   "idee": "plus n1",
   "garde": "les 150 plus proches",
   "nom": "invention G95"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 3,
+  "d": 1,
+  "q": 2,
+  "nom": "invention G96"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 25,
+  "nom": "invention G97"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x+0y+0",
+   "Atlas girouette double 3 B"
+  ],
+  "nom": "invention G98"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Même forme de courbe 6",
+   "Atlas girouette gauche-droite 3 A"
+  ],
+  "nom": "invention G99"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x+2y-3",
+   "en hausse 10/40"
+  ],
+  "nom": "invention G100"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 12,
+  "nom": "invention G101"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G102"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x-1y-2",
+   "contraire de jumeaux 2 étoiles"
+  ],
+  "nom": "invention G103"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G104"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "à l'heure",
+   "Atlas centre de gravité A",
+   "Réservoir nouvelle génération 3"
+  ],
+  "nom": "invention G105"
  }
 ]
