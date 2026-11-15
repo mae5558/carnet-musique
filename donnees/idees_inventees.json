@@ -941,5 +941,105 @@
    "Réservoir nouvelle génération 3"
   ],
   "nom": "invention G105"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x-1y-2",
+   "cycle 19",
+   "moins n1"
+  ],
+  "nom": "invention M1"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Information mutuelle 1000",
+   "voisinage 2"
+  ],
+  "nom": "invention M2"
+ },
+ {
+  "type": "filtre",
+  "idee": "plus e2",
+  "garde": "formule 3x-1y-3",
+  "nom": "invention M3"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 2,
+  "nom": "invention M4"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    1
+   ],
+   [
+    5,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M5"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 11 tirages",
+  "garde": "formule 1x+0y+1",
+  "nom": "invention M6"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 25,
+  "nom": "invention M7"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M8"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M9"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention M10"
  }
 ]
