@@ -21,7 +21,7 @@
   "flou": 0.5
  },
  "points": 1010,
- "essais": 4423,
+ "essais": 4433,
  "journal": [
   "13/11 20:34 A : 633 → 636 points, je garde",
   "14/11 00:27 clip : 660 → 681 points, je garde",
@@ -4723,7 +4723,7 @@
   }
  },
  "essais_lieux": {
-  "G": 1413,
-  "M": 3010
+  "M": 3020,
+  "G": 1413
  }
 }

@@ -936,61 +936,61 @@
   ]
  },
  {
-  "date": "15/11 14:55",
+  "date": "15/11 22:17",
   "sequences": [
    [
     15,
-    25,
-    34,
-    42,
-    49,
-    2,
-    11
-   ],
-   [
-    13,
     17,
-    28,
+    30,
     42,
     48,
     1,
-    11
+    12
    ],
    [
-    13,
-    17,
-    34,
-    47,
-    48,
-    1,
-    10
-   ],
-   [
-    13,
-    17,
-    34,
-    42,
-    46,
-    2,
-    11
-   ],
-   [
-    13,
-    14,
-    34,
-    42,
-    48,
-    1,
-    11
-   ],
-   [
-    13,
     15,
-    28,
+    27,
+    30,
     42,
-    46,
+    48,
     1,
-    10
+    12
+   ],
+   [
+    13,
+    17,
+    23,
+    42,
+    48,
+    1,
+    12
+   ],
+   [
+    13,
+    27,
+    30,
+    42,
+    48,
+    1,
+    9
+   ],
+   [
+    13,
+    17,
+    34,
+    42,
+    43,
+    1,
+    9
+   ],
+   [
+    5,
+    25,
+    30,
+    42,
+    48,
+    1,
+    12
    ]
   ],
   "reglages": {
@@ -1012,275 +1012,12 @@
    "seuil": 0.2,
    "serie": 0.8,
    "serie_n": 0.0,
-   "flou": 0.5
-  },
-  "pour": [
-   [
-    "Tirage d'après",
-    "Chiffre d'il y a 2 tirages",
-    "EXPLORER",
-    "LOTERIE unité",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ],
-   [
-    "LOTERIE unité",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "EXPLORER",
-    "LOTERIE unité",
-    "SURVIE"
-   ],
-   [
-    "EXPLORER",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "Niches non carrées",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "Même chiffre",
-    "EXPLORER",
-    "Niches non carrées",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "EXPLORER",
-    "LOTERIE unité",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ]
-  ]
- },
- {
-  "date": "15/11 15:03",
-  "sequences": [
-   [
-    15,
-    25,
-    44,
-    47,
-    49,
-    2,
-    11
-   ],
-   [
-    15,
-    25,
-    34,
-    47,
-    49,
-    2,
-    11
-   ],
-   [
-    13,
-    17,
-    34,
-    47,
-    48,
-    1,
-    11
-   ],
-   [
-    13,
-    17,
-    28,
-    42,
-    48,
-    1,
-    10
-   ],
-   [
-    13,
-    17,
-    34,
-    42,
-    46,
-    2,
-    11
-   ],
-   [
-    13,
-    17,
-    34,
-    37,
-    41,
-    1,
-    11
-   ]
-  ],
-  "reglages": {
-   "A": 1.92,
-   "conf": 82.67,
-   "clip": 0.56,
-   "rel": 1.12,
-   "suite": 0.5,
-   "ecarte": [],
-   "idees": [],
-   "tranches": [
-    "tranche après jumeaux",
-    "tranche du voisin",
-    "tranche cycle 4",
-    "tranche cycle 52",
-    "tranche des proches"
-   ],
-   "k_idees": 5,
-   "seuil": 0.2,
-   "serie": 0.8,
-   "serie_n": 0.0,
-   "flou": 0.5
-  },
-  "pour": [
-   [
-    "Tirage d'après",
-    "Chiffre d'il y a 2 tirages",
-    "EXPLORER",
-    "LOTERIE unité",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ],
-   [
-    "LOTERIE unité",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "EXPLORER",
-    "LOTERIE unité",
-    "SURVIE"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "Chiffre d'il y a 2 tirages",
-    "EXPLORER",
-    "Niches non carrées",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "Niches non carrées",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "Même chiffre",
-    "EXPLORER",
-    "Niches non carrées",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "EXPLORER",
-    "LOTERIE unité",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ]
-  ]
- },
- {
-  "date": "15/11 19:26",
-  "sequences": [
-   [
-    15,
-    27,
-    34,
-    42,
-    48,
-    2,
-    11
-   ],
-   [
-    15,
-    17,
-    34,
-    42,
-    48,
-    2,
-    11
-   ],
-   [
-    13,
-    17,
-    28,
-    42,
-    48,
-    1,
-    11
-   ],
-   [
-    13,
-    17,
-    34,
-    47,
-    48,
-    1,
-    10
-   ],
-   [
-    13,
-    17,
-    34,
-    42,
-    46,
-    2,
-    11
-   ],
-   [
-    13,
-    15,
-    28,
-    42,
-    47,
-    1,
-    11
-   ]
-  ],
-  "reglages": {
-   "A": 1.92,
-   "conf": 82.67,
-   "clip": 0.56,
-   "rel": 1.12,
-   "suite": 0.5,
-   "ecarte": [],
-   "idees": [],
-   "tranches": [
-    "tranche après jumeaux",
-    "tranche du voisin",
-    "tranche cycle 4",
-    "tranche cycle 52",
-    "tranche des proches"
-   ],
-   "k_idees": 5,
-   "seuil": 0.2,
-   "serie": 0.8,
-   "serie_n": 0.0,
-   "flou": 0.5
+   "flou": 0.5,
+   "p2": 1.5,
+   "p4": 0.0,
+   "p5": 1.5,
+   "p6": 0.0,
+   "p7": 0.0
   },
   "pour": [
    [
@@ -1299,11 +1036,8 @@
     "Niches non carrées"
    ],
    [
-    "Place habituelle",
     "Tirage d'après",
-    "EXPLORER",
-    "LOTERIE unité",
-    "SURVIE"
+    "LOTERIE unité"
    ],
    [
     "EXPLORER",
@@ -1317,150 +1051,19 @@
    ],
    [
     "Place habituelle",
-    "Tirage d'après",
-    "Même chiffre",
-    "EXPLORER",
-    "Niches non carrées",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "EXPLORER",
-    "LOTERIE unité",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ]
-  ]
- },
- {
-  "date": "15/11 19:31",
-  "sequences": [
-   [
-    15,
-    25,
-    34,
-    42,
-    48,
-    2,
-    11
-   ],
-   [
-    13,
-    17,
-    28,
-    42,
-    48,
-    1,
-    11
-   ],
-   [
-    13,
-    17,
-    34,
-    47,
-    48,
-    1,
-    10
-   ],
-   [
-    13,
-    15,
-    28,
-    42,
-    47,
-    2,
-    11
-   ],
-   [
-    13,
-    17,
-    34,
-    42,
-    46,
-    1,
-    11
-   ],
-   [
-    13,
-    17,
-    34,
-    37,
-    41,
-    1,
-    10
-   ]
-  ],
-  "reglages": {
-   "A": 1.92,
-   "conf": 115.74,
-   "clip": 0.56,
-   "rel": 1.12,
-   "suite": 0.5,
-   "ecarte": [],
-   "idees": [],
-   "tranches": [
-    "tranche après jumeaux",
-    "tranche du voisin",
-    "tranche cycle 4",
-    "tranche cycle 52",
-    "tranche des proches"
-   ],
-   "k_idees": 4,
-   "seuil": 0.2,
-   "serie": 0.8,
-   "serie_n": 0.0,
-   "flou": 0.5
-  },
-  "pour": [
-   [
     "Tirage d'après",
     "Chiffre d'il y a 2 tirages",
     "EXPLORER",
-    "LOTERIE unité",
     "Niches non carrées",
     "SURVIE",
     "Niches"
    ],
    [
-    "LOTERIE unité",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "EXPLORER",
-    "LOTERIE unité",
-    "SURVIE"
-   ],
-   [
-    "EXPLORER",
-    "Niches non carrées",
-    "SURVIE",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après"
-   ],
-   [
-    "Place habituelle",
     "Tirage d'après",
     "Même chiffre",
     "EXPLORER",
-    "Niches non carrées",
-    "Niches"
-   ],
-   [
-    "Place habituelle",
-    "Tirage d'après",
-    "EXPLORER",
     "LOTERIE unité",
     "Niches non carrées",
-    "SURVIE",
     "Niches"
    ]
   ]

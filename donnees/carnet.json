@@ -16,12 +16,12 @@
   "Tous les tests sont validés après coup, d'affilée, sans sauter de cible, et jamais avec le tirage cherché.",
   "Les cases des grilles ne sont pas des numéros de tirage : les niches ne donnent que des unités.",
   "PISTE 1 (la plus forte) : partir des numéros entiers de la grande recherche LOTERIE, classés par longueur de série puis nombre de méthodes. Sur 15 18 et 16 27, c'est elle qui avait le plus de justes (37, 41, 31 puis 45, 27, 16, 32, et les étoiles 1, 5, 2, 12).",
-  "PISTE 2 : la recette de la 1re version, qui avait 27 et 41 : le chiffre vient du TEST TRUC et des niches à 3/3, le numéro entier vient de LOTERIE sans place fixe qui finit par ce chiffre.",
+  "PISTE 2 : la recette de la 1re version, qui avait 27 et 41 : le chiffre vient du TEST TRUC et des niches à 3/3, le numéro entier vient de LOTERIE sans place fixe qui finit par ce chiffre. → Programmée le 15/11 : GARDÉE (force 1,5 : 947 → 954 points, en hausse sur les vieux et sur les récents tirages).",
   "PISTE 3 : les étoiles par LOTERIE exact seulement : e1 = celle qui a le plus de méthodes, e2 = celle qui a la plus longue série (2 et 12 étaient 1re et 2e).",
-  "PISTE 4 : garder les numéros LOTERIE qui reviennent dans deux séries de suite (ils tiennent encore après un nouveau tirage).",
-  "PISTE 5 : ne garder que les méthodes LOTERIE à 7 d'affilée ou plus, et celles dont la série continue de grandir.",
-  "PISTE 6 : croiser la tranche donnée par les méthodes de dizaine avec le numéro LOTERIE : s'ils sont d'accord, le numéro monte.",
-  "PISTE 7 : pour n2 et n3 (mes places les plus faibles), ne pas chercher le chiffre : prendre directement les numéros LOTERIE qui tombent d'habitude à ces places.",
+  "PISTE 4 : garder les numéros LOTERIE qui reviennent dans deux séries de suite (ils tiennent encore après un nouveau tirage). → Programmée le 15/11 : pas suivie, elle faisait perdre des points (954 → 924).",
+  "PISTE 5 : ne garder que les méthodes LOTERIE à 7 d'affilée ou plus, et celles dont la série continue de grandir. → Programmée le 15/11 : GARDÉE (force 1,5 : 954 → 959 points).",
+  "PISTE 6 : croiser la tranche donnée par les méthodes de dizaine avec le numéro LOTERIE : s'ils sont d'accord, le numéro monte. → Programmée le 15/11 : pas suivie, elle faisait perdre sur les vieux tirages (959 → 929).",
+  "PISTE 7 : pour n2 et n3 (mes places les plus faibles), ne pas chercher le chiffre : prendre directement les numéros LOTERIE qui tombent d'habitude à ces places. → Programmée le 15/11 : pas suivie pour l'instant (959 → 935 : mieux sur les récents, moins bien sur les vieux) ; il la réessaie de temps en temps.",
   "PISTE 8 : après chaque tirage, compter quel rang avaient les bons numéros dans la série, et ne proposer que les rangs qui sortent le plus."
  ],
  "methode": [

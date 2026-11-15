@@ -23,7 +23,9 @@ ETAT = C.DONNEES / "etat_cerveau.json"
 BILAN = C.DONNEES / "bilan_cerveau.json"
 
 REGLAGES = C.DONNEES / "reglages.json"
-DEPART = {"A": 6.0, "conf": 8.0, "clip": 1.2, "rel": 2.0, "suite": 0.5, "ecarte": [], "idees": [], "tranches": [], "k_idees": 6, "seuil": 0.2, "serie": 0.0, "serie_n": 0.0, "flou": 0.0}
+DEPART = {"A": 6.0, "conf": 8.0, "clip": 1.2, "rel": 2.0, "suite": 0.5, "ecarte": [], "idees": [], "tranches": [], "k_idees": 6, "seuil": 0.2, "serie": 0.0, "serie_n": 0.0, "flou": 0.0,
+          "p2": 0.0, "p4": 0.0, "p5": 0.0, "p6": 0.0, "p7": 0.0}
+#  p2 … p7 : force des pistes 2, 4, 5, 6, 7 du carnet (0 tant qu'elles n'ont pas prouvé qu'elles font gagner des points)
 #  serie / serie_n : bonus pour un test / une niche qui a eu bon plusieurs fois D'AFFILÉE à cette place
 _CACHE = {}
 #  A      : prudence (un test peu vu pèse peu)      conf : expérience qu'il faut pour faire confiance
@@ -330,6 +332,59 @@ def poids_diz(m, p):
     return w
 
 
+_EXP = {}
+
+
+def _precedente(H):
+    """La fiche du tirage d'avant : sa recherche LOTERIE a été faite un tirage plus tôt (rien du futur)."""
+    if len(H) < 2: return {}
+    if not _EXP: _EXP.update(C.charger(EXPERIENCE, {}))
+    return _EXP.get(C.cle(H[1]), {})
+
+
+def _chiffres_p2(m, e, p):
+    """PISTE 2 : les 2 chiffres que donnent les niches à 3/3 (bonnes les 3 dernières fois à cette place) et le TEST TRUC."""
+    c = collections.Counter()
+    for v, d in e.get("niches", {}).items():
+        if m["rel"].get(v, {}).get("s:" + p, 0) >= 3:
+            for r, u in enumerate((d.get(p) or [])[:4]): c[u] += 4 - r
+    for s_, d in e.get("signaux", {}).items():
+        if "TRUC" in s_:
+            for r, u in enumerate((d.get(p) or [])[:4]): c[u] += 2 * (4 - r)
+    return [u for u, _ in c.most_common(2)]
+
+
+def _pistes_numero(m, H, i, e):
+    """Pour chaque numéro de LOTERIE à cette place : les pistes du carnet qui le soutiennent.
+      2 : son chiffre vient des niches à 3/3 / du TEST TRUC et LOTERIE (sans place fixe) le donne
+      4 : LOTERIE le donnait déjà à la série d'avant (il tient encore après un nouveau tirage)
+      5 : sa méthode tient 7 fois d'affilée ou plus, ou sa série a grandi depuis la série d'avant
+      6 : la dizaine trouvée par les méthodes de dizaine LOTERIE est d'accord avec lui"""
+    p = C.POS[i]; lx = e.get("lot_exact", {}).get(p, {}); ll = e.get("lot_libre", {}) if i < 5 else {}
+    pr = _precedente(H); px = pr.get("lot_exact", {}).get(p, {}); pl = pr.get("lot_libre", {}) if i < 5 else {}
+    dz = e.get("lot_diz", {}).get(p, {}) if i < 5 else {}
+    ch2 = _chiffres_p2(m, e, p) if i < 5 else []
+    out = collections.defaultdict(set)
+    for src, prev, libre in ((lx, px, False), (ll, pl, True)):
+        for k, v in src.items():
+            x = int(k); n = v[0]
+            if libre and x % 10 in ch2: out[x].add(2)
+            if k in prev: out[x].add(4)
+            if n >= 7 or (k in prev and n > prev[k][0]): out[x].add(5)
+            if str(x // 10) in dz: out[x].add(6)
+    return out
+
+
+def _piste7(H, i, e):
+    """PISTE 7 (n2 et n3) : sans passer par le chiffre, les numéros LOTERIE qui tombent d'habitude à cette place."""
+    ll = e.get("lot_libre", {})
+    if i not in (1, 2) or not ll: return {}
+    W = H[:600]; place = collections.Counter(d[i] for d in W); tout = collections.Counter(x for d in W for x in d[:5])
+    q = {int(k): (place[int(k)] + 0.1) / (tout[int(k)] + 1.0) * max(v[0] - 4, 1) for k, v in ll.items() if int(k) in C.DOMAINES[i]}
+    z = sum(q.values())
+    return {x: v / z for x, v in q.items()} if z else {}
+
+
 def numeros(m, H, i, PU, e):
     p = C.POS[i]; lot_exact = e.get("lot_exact", {}); lot_libre = e.get("lot_libre", {})
     src = dizaines(H, i, e); w = poids_diz(m, p)
@@ -358,8 +413,14 @@ def numeros(m, H, i, PU, e):
         if i < 5:
             for r, k in enumerate(loterie._classe(lg["libre"])):
                 if int(k) in out: out[int(k)] *= 1 + 10 * taux(st["libre"][min(r // 3, 3)], 0.1)
-    z = sum(out.values())
-    return {x: v / z for x, v in out.items()}
+    if any(P.get(k_, 0) for k_ in ("p2", "p4", "p5", "p6")):      # pistes du carnet (seulement si elles ont prouvé qu'elles aident)
+        for x, ks in _pistes_numero(m, H, i, e).items():
+            if x in out:
+                for k_ in ks: out[x] *= 1 + P.get(f"p{k_}", 0)
+    z = sum(out.values()); pn = {x: v / z for x, v in out.items()}
+    q7 = _piste7(H, i, e) if P.get("p7", 0) > 0 else {}
+    if q7: pn = {x: (1 - P["p7"]) * v + P["p7"] * q7.get(x, 0.0) for x, v in pn.items()}
+    return pn
 
 
 def sequences(H, PN, nb=6):
@@ -426,7 +487,7 @@ def apprendre(ecrire=True, sequences_aussi=True):
     """Relit toute la mémoire du plus ancien au plus récent. Avant d'apprendre un tirage,
     le cerveau fait sa prédiction avec ce qu'il savait : c'est son bulletin."""
     D = C.tirages_seuls(); cles = [C.cle(t) for t in D]
-    exp = C.charger(EXPERIENCE, {})
+    exp = C.charger(EXPERIENCE, {}); _EXP.clear(); _EXP.update(exp)
     ent = sorted((e for e in exp.values() if e.get("tirage") and e["apres"] in cles), key=lambda e: -cles.index(e["apres"]))
     m = {"tables": {}, "n": {}, "rel": {}, "lot": {"exact": {}, "libre": [0, 0]}, "entrees": len(ent),
          "bulletin": {p: {"n": 0, "top1": 0, "top4": 0, "exact": 0, "exact3": 0} for p in C.POS},
@@ -631,6 +692,11 @@ def _pourquoi(m, i, x, PU, AP, PN, e, H, aff):
         n, k = e["lot_exact"][p][str(x)]; txt += f" LOTERIE le donne exactement ici ({n} d'affilée{', ' + str(k) + ' méthodes' if k > 1 else ''})."
     elif i < 5 and str(x) in e.get("lot_libre", {}):
         n, k = e["lot_libre"][str(x)]; txt += f" LOTERIE le donne aussi ({n} d'affilée{', ' + str(k) + ' méthodes' if k > 1 else ''})."
+    dits = {2: "Piste 2 : son chiffre vient des niches à 3/3 et LOTERIE le donne", 4: "Piste 4 : LOTERIE le donnait déjà à la série d'avant",
+            5: "Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit", 6: "Piste 6 : la dizaine des méthodes LOTERIE est d'accord"}
+    for k_ in sorted(_pistes_numero(m, H, i, e).get(x, set())):
+        if P.get(f"p{k_}", 0) > 0: txt += f" {dits[k_]}."
+    if P.get("p7", 0) > 0 and x in _piste7(H, i, e): txt += " Piste 7 : LOTERIE le donne et il tombe souvent à cette place."
     return txt
 
 
@@ -719,6 +785,21 @@ def ameliorer(essais=20, inventions=10):
     P = dict(DEPART); P.update(R["meilleur"]); P["ecarte"] = []; P["idees"] = []; P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0); P.setdefault("flou", 0.0)
     base = _points(apprendre(ecrire=False, sequences_aussi=False))
     R["points"] = base[0]; R["meilleur"] = dict(P)
+    # les pistes du carnet : chacune est d'abord essayée franchement (2 forces) sur toute la mémoire,
+    # et gardée seulement si elle fait gagner des points sans en perdre ni sur les vieux tirages ni sur les récents
+    faites = R.setdefault("pistes_essayees", [])
+    for k_ in ("p2", "p4", "p5", "p6", "p7"):
+        if k_ in faites: continue
+        for val in ((0.2, 0.5) if k_ == "p7" else (0.5, 1.5)):
+            q = dict(P); q["tranches"] = list(P.get("tranches", [])); q[k_] = val
+            ancien = P; P = q
+            pts = _points(apprendre(ecrire=False, sequences_aussi=False)); _compte(R)
+            garde = pts[0] > base[0] and pts[1] >= base[1] and pts[2] >= base[2]
+            R["journal"] = (R["journal"] + [f"{time.strftime('%d/%m %H:%M')} piste {k_[1]} du carnet (force {val}) : {base[0]} → {pts[0]} points"
+                                            f" (anciens {base[1]} → {pts[1]}, récents {base[2]} → {pts[2]}), {'je la garde' if garde else 'je ne la suis pas'}"])[-40:]
+            if garde: base = pts; R["points"] = pts[0]; R["meilleur"] = q
+            else: P = ancien
+        faites.append(k_); C.ecrire(REGLAGES, R)
     candidats = R.pop("candidats", [])        # réglages d'anciennes décisions qui avaient mieux réussi sur un vrai tirage
     for _ in range(essais):
         q = dict(P); q["tranches"] = list(P.get("tranches", []))
@@ -731,7 +812,7 @@ def ameliorer(essais=20, inventions=10):
                 base = pts; R["points"] = pts[0]; R["meilleur"] = q
             else: P = ancien
             C.ecrire(REGLAGES, R); continue
-        k = rng.choice(["A", "conf", "clip", "rel", "k_idees", "tranche", "serie", "serie_n", "flou", "flou", "flou"])
+        k = rng.choice(["A", "conf", "clip", "rel", "k_idees", "tranche", "serie", "serie_n", "flou", "flou", "flou", "piste", "piste"])
         quoi = {"A": "prudence", "conf": "expérience demandée", "clip": "poids maximum d'un avis", "rel": "préférence pour les niches fiables"}.get(k, k)
         if k == "A": q["A"] = round(max(1.0, P["A"] * rng.choice([0.5, 0.7, 1.4, 2.0])), 2)
         elif k == "conf": q["conf"] = round(max(1.0, P["conf"] * rng.choice([0.5, 0.7, 1.4, 2.0])), 2)
@@ -741,6 +822,10 @@ def ameliorer(essais=20, inventions=10):
             q[k] = rng.choice([x for x in (0.0, 0.1, 0.2, 0.35, 0.5) if x != P.get(k, 0)]); quoi = f"correction par mes écarts habituels = {q[k]}"
         elif k in ("serie", "serie_n"):
             q[k] = rng.choice([x for x in (0.0, 0.1, 0.2, 0.4, 0.8) if x != P.get(k, 0)]); quoi = f"bonus d'affilée ({k}) = {q[k]}"
+        elif k == "piste":
+            k2 = rng.choice(["p2", "p4", "p5", "p6", "p7"])
+            vals = (0.0, 0.1, 0.2, 0.35, 0.5) if k2 == "p7" else (0.0, 0.25, 0.5, 1.0, 2.0)
+            q[k2] = rng.choice([x for x in vals if x != P.get(k2, 0)]); quoi = f"piste {k2[1]} du carnet = {q[k2]}"
         elif k == "k_idees":
             q["k_idees"] = max(0, min(12, int(P["k_idees"]) + rng.choice([-3, -2, -1, 1, 2, 3]))); quoi = f"{q['k_idees']} idées par position"
         else:
