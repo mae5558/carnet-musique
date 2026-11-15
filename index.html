@@ -96,7 +96,7 @@ function resultat(r){
     <div>${p.pourquoi}</div>
     <div class="jauge"><i style="width:${Math.round(p.force*100)}%"></i></div>
     ${(p.memes||[]).length?`<div class="small">Même chiffre, autre dizaine possible : ${p.memes.join(", ")}</div>`:""}<div class="small">${p.tests_pour} tests sur ${p.tests_total} ont ce chiffre dans leur top 4 · mes 4 chiffres : ${p.chiffres.join(" ")} · sinon : ${p.autres.join(", ")}${p.bulletin?" · "+p.bulletin:""}</div></div></div>`).join("");
-  $("autres").innerHTML=(r.autres||[]).map((q,i)=>`<div class="mini">${i+2}. ${q.slice(0,5).join(" ")} <span>– ${q[5]} ${q[6]}</span></div>`).join("")||"<span class='dim'>…</span>";
+  $("autres").innerHTML=(r.autres||[]).map(q=>`<div class="mini">${q.slice(0,5).join(" ")} <span>– ${q[5]} ${q[6]}</span></div>`).join("")||"<span class='dim'>…</span>";
   const T=r.tests||{};
   $("tests").innerHTML=`<table><tr><th></th>${POS.map(p=>`<th>${p}</th>`).join("")}</tr>${Object.keys(T).map(s=>`<tr><td>${s}</td>${POS.map(p=>`<td>${(T[s][p]||[]).join(" ")}</td>`).join("")}</tr>`).join("")}</table>`;
 }
