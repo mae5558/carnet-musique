@@ -750,5 +750,102 @@
   "W": 18,
   "demi": 3,
   "nom": "invention G85"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x+0y-1",
+   "formule 3x-1y-1"
+  ],
+  "nom": "invention G86"
+ },
+ {
+  "type": "filtre",
+  "idee": "après une montée",
+  "garde": "présent 1",
+  "nom": "invention G87"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 6,
+  "nom": "invention G88"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    1
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G89"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x-2y+0",
+   "Même forme de courbe 10",
+   "contraire de après une montée"
+  ],
+  "nom": "invention G90"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 11 tirages",
+   "en baisse 10/40"
+  ],
+  "nom": "invention G91"
+ },
+ {
+  "type": "filtre",
+  "idee": "tendance 4",
+  "garde": "Atlas cap gardé B",
+  "nom": "invention G92"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G69",
+  "garde": "en hausse 10/40",
+  "nom": "invention G93"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G94"
+ },
+ {
+  "type": "filtre",
+  "idee": "plus n1",
+  "garde": "les 150 plus proches",
+  "nom": "invention G95"
  }
 ]
