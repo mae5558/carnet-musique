@@ -1041,5 +1041,99 @@
   "W": 9,
   "demi": 25,
   "nom": "invention M10"
+ },
+ {
+  "type": "cycle",
+  "K": 26,
+  "dec": 1,
+  "nom": "invention M11"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 11 tirages",
+   "Métronome 5"
+  ],
+  "nom": "invention M12"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "après la tranche de n4",
+   "Atlas miroir nord-sud A",
+   "Bande large 2x+2y+0"
+  ],
+  "nom": "invention M13"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "pas encore dû",
+   "Prédiction linéaire 3",
+   "Bande large 3x+1y-1"
+  ],
+  "nom": "invention M14"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M15"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 2,
+  "nom": "invention M16"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 11 tirages",
+   "formule 2x+0y+2"
+  ],
+  "nom": "invention M17"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Information mutuelle 1000",
+   "il y a 14 tirages"
+  ],
+  "nom": "invention M18"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M19"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir 13",
+   "cycle 23"
+  ],
+  "nom": "invention M20"
  }
 ]
