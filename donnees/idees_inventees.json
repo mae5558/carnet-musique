@@ -1135,5 +1135,104 @@
    "cycle 23"
   ],
   "nom": "invention M20"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "après n4 deux fois",
+   "Markov caché 2 états",
+   "contraire de cycle 7"
+  ],
+  "nom": "invention M21"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M22"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 12,
+  "nom": "invention M23"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": -2,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M24"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M25"
+ },
+ {
+  "type": "cycle",
+  "K": 5,
+  "dec": 0,
+  "nom": "invention M26"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 11 tirages",
+   "après n4 d'il y a 2 tirages",
+   "Empreinte des écarts 15"
+  ],
+  "nom": "invention M27"
+ },
+ {
+  "type": "cycle",
+  "K": 19,
+  "dec": 3,
+  "nom": "invention M28"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G77",
+   "voisin de gauche",
+   "Carte trajet moyen 8"
+  ],
+  "nom": "invention M29"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "glisse -1 lag 4",
+   "Atlas girouette haut-bas 2 B"
+  ],
+  "nom": "invention M30"
  }
 ]
