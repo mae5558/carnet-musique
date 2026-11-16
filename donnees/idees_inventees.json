@@ -2142,5 +2142,117 @@
    "formule 3x+0y+1"
   ],
   "nom": "invention M100"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G127",
+   "même nombre de tranches",
+   "contraire de après e1 deux fois"
+  ],
+  "nom": "invention G136"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+1y-2",
+   "cycle 14"
+  ],
+  "nom": "invention G137"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G138"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G139"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M6",
+   "Atlas rebond sur le bord C"
+  ],
+  "nom": "invention G140"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 50,
+  "nom": "invention G141"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G142"
+ },
+ {
+  "type": "cycle",
+  "K": 7,
+  "dec": 5,
+  "nom": "invention G143"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G144"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G145"
  }
 ]
