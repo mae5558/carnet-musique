@@ -1597,5 +1597,106 @@
   "idee": "invention G99",
   "garde": "Atlas longue marche B",
   "nom": "invention M50"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x+2y+1",
+   "Suite de Narayana",
+   "après les chiffres de n1 et n3"
+  ],
+  "nom": "invention G126"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G93",
+  "garde": "après la tranche de n5",
+  "nom": "invention G127"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G128"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G129"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 2x+1y-2",
+  "garde": "contraire de même forme",
+  "nom": "invention G130"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G131"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G132"
+ },
+ {
+  "type": "cycle",
+  "K": 46,
+  "dec": 4,
+  "nom": "invention G133"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M3",
+   "après les chiffres de n5 et e1",
+   "Bande large 2x+1y+0"
+  ],
+  "nom": "invention G134"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 1x+1y-2",
+  "garde": "Atlas girouette gauche-droite 1 B",
+  "nom": "invention G135"
  }
 ]

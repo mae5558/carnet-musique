@@ -1944,5 +1944,258 @@
     "Idée : Markov caché 2 états"
    ]
   ]
+ },
+ {
+  "date": "16/11 17:14",
+  "sequences": [
+   [
+    13,
+    23,
+    36,
+    42,
+    48,
+    1,
+    9
+   ],
+   [
+    13,
+    23,
+    26,
+    42,
+    48,
+    1,
+    9
+   ],
+   [
+    7,
+    23,
+    30,
+    42,
+    48,
+    1,
+    9
+   ],
+   [
+    13,
+    17,
+    28,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    5,
+    25,
+    30,
+    42,
+    48,
+    3,
+    9
+   ],
+   [
+    13,
+    24,
+    30,
+    42,
+    48,
+    1,
+    9
+   ]
+  ],
+  "reglages": {
+   "A": 2.0,
+   "conf": 231.48,
+   "clip": 0.56,
+   "rel": 2.52,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile"
+   ],
+   "k_idees": 11,
+   "seuil": 0.2,
+   "serie": 0.4,
+   "serie_n": 0.0,
+   "flou": 0.5,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 1.5,
+   "p6": 0.0,
+   "p7": 0.0
+  },
+  "pour": [
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [],
+   [
+    "EXPLORER",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Idée : Numéros du même jour",
+    "Idée : Markov caché 2 états"
+   ]
+  ]
+ },
+ {
+  "date": "16/11 17:22",
+  "sequences": [
+   [
+    13,
+    23,
+    36,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    13,
+    23,
+    26,
+    32,
+    48,
+    2,
+    9
+   ],
+   [
+    7,
+    23,
+    30,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    13,
+    17,
+    23,
+    42,
+    48,
+    1,
+    9
+   ],
+   [
+    23,
+    26,
+    36,
+    42,
+    48,
+    1,
+    12
+   ],
+   [
+    5,
+    25,
+    30,
+    42,
+    48,
+    2,
+    9
+   ]
+  ],
+  "reglages": {
+   "A": 2.8,
+   "conf": 231.48,
+   "clip": 0.56,
+   "rel": 1.26,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 12,
+   "seuil": 0.2,
+   "serie": 0.4,
+   "serie_n": 0.0,
+   "flou": 0.5,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 1.5,
+   "p6": 0.0,
+   "p7": 0.0
+  },
+  "pour": [
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [],
+   [
+    "EXPLORER",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre",
+    "EXPLORER",
+    "Niches non carrées",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Idée : Markov caché 2 états"
+   ]
+  ]
  }
 ]
