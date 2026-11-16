@@ -2254,5 +2254,94 @@
    ]
   ],
   "nom": "invention G145"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Escalier",
+   "Almanach",
+   "formule 1x+0y+3"
+  ],
+  "nom": "invention M101"
+ },
+ {
+  "type": "cycle",
+  "K": 33,
+  "dec": 1,
+  "nom": "invention M102"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M103"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M104"
+ },
+ {
+  "type": "cycle",
+  "K": 11,
+  "dec": 4,
+  "nom": "invention M105"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 5,
+  "nom": "invention M106"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 3",
+   "après n3 d'il y a 2 tirages"
+  ],
+  "nom": "invention M107"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M26",
+   "contraire de après n1 deux fois"
+  ],
+  "nom": "invention M108"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir 13",
+   "formule 2x-1y-2"
+  ],
+  "nom": "invention M109"
+ },
+ {
+  "type": "filtre",
+  "idee": "Empreinte de la place 20",
+  "garde": "même e1",
+  "nom": "invention M110"
  }
 ]
