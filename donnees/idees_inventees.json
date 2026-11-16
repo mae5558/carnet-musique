@@ -1513,5 +1513,89 @@
   "W": 45,
   "demi": 3,
   "nom": "invention G125"
+ },
+ {
+  "type": "cycle",
+  "K": 22,
+  "dec": 1,
+  "nom": "invention M41"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 19 tirages",
+  "garde": "Portrait trou",
+  "nom": "invention M42"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 3,
+  "nom": "invention M43"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e2",
+   "il y a 208 tirages"
+  ],
+  "nom": "invention M44"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Portrait étoiles collées",
+   "Empreinte des chiffres 100"
+  ],
+  "nom": "invention M45"
+ },
+ {
+  "type": "filtre",
+  "idee": "Progression par 3 complète",
+  "garde": "contraire de suite de e2",
+  "nom": "invention M46"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M47"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M48"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M6",
+  "garde": "il y a 2 tirages",
+  "nom": "invention M49"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G99",
+  "garde": "Atlas longue marche B",
+  "nom": "invention M50"
  }
 ]

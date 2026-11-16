@@ -1694,22 +1694,22 @@
   ]
  },
  {
-  "date": "16/11 08:07",
+  "date": "16/11 17:08",
   "sequences": [
    [
     13,
-    26,
-    30,
-    42,
+    23,
+    36,
+    43,
     48,
     2,
     9
    ],
    [
     13,
+    23,
     26,
-    30,
-    32,
+    33,
     48,
     2,
     9
@@ -1726,7 +1726,7 @@
    [
     13,
     17,
-    23,
+    28,
     42,
     48,
     1,
@@ -1765,7 +1765,7 @@
     "tranche cycle 52",
     "tranche des proches"
    ],
-   "k_idees": 6,
+   "k_idees": 8,
    "seuil": 0.2,
    "serie": 0.0,
    "serie_n": 0.0,
@@ -1785,17 +1785,18 @@
     "Niches"
    ],
    [
-    "EXPLORER"
-   ],
-   [
+    "Place habituelle",
     "Tirage d'après",
-    "LOTERIE unité"
-   ],
-   [
-    "EXPLORER",
     "Niches non carrées",
     "SURVIE",
     "Niches"
+   ],
+   [],
+   [
+    "Tirage d'après",
+    "LOTERIE unité",
+    "Niches non carrées",
+    "SURVIE"
    ],
    [
     "Place habituelle",
@@ -1813,6 +1814,134 @@
     "Place habituelle",
     "Tirage d'après",
     "Idée : Numéros du même jour"
+   ]
+  ]
+ },
+ {
+  "date": "16/11 17:21",
+  "sequences": [
+   [
+    13,
+    17,
+    30,
+    43,
+    48,
+    2,
+    9
+   ],
+   [
+    13,
+    17,
+    20,
+    23,
+    48,
+    2,
+    9
+   ],
+   [
+    13,
+    17,
+    28,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    23,
+    26,
+    30,
+    42,
+    48,
+    1,
+    9
+   ],
+   [
+    13,
+    25,
+    30,
+    42,
+    48,
+    3,
+    9
+   ],
+   [
+    23,
+    27,
+    36,
+    42,
+    48,
+    1,
+    9
+   ]
+  ],
+  "reglages": {
+   "A": 2.0,
+   "conf": 231.48,
+   "clip": 0.56,
+   "rel": 2.52,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile"
+   ],
+   "k_idees": 11,
+   "seuil": 0.2,
+   "serie": 0.4,
+   "serie_n": 0.0,
+   "flou": 0.5,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 1.5,
+   "p6": 0.0,
+   "p7": 0.0
+  },
+  "pour": [
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre",
+    "Niches non carrées"
+   ],
+   [
+    "Tirage d'après",
+    "LOTERIE unité"
+   ],
+   [
+    "Tirage d'après",
+    "LOTERIE unité",
+    "Niches non carrées",
+    "SURVIE"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre",
+    "EXPLORER",
+    "Niches non carrées",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Idée : Numéros du même jour",
+    "Idée : Markov caché 2 états"
    ]
   ]
  }
