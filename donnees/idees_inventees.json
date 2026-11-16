@@ -1898,5 +1898,76 @@
    ]
   ],
   "nom": "invention M70"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M3",
+  "garde": "contraire de jumeaux 2 numéros",
+  "nom": "invention M71"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G99",
+  "garde": "contraire de après n2 d'il y a 2 tirages",
+  "nom": "invention M72"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M11",
+   "tendance 10",
+   "formule 3x+1y-1"
+  ],
+  "nom": "invention M73"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 1,
+  "c": 2,
+  "d": -2,
+  "q": 0,
+  "nom": "invention M74"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G69",
+   "Atlas parallélogramme B",
+   "Bande serrée 2x+1y+0"
+  ],
+  "nom": "invention M75"
+ },
+ {
+  "type": "filtre",
+  "idee": "Numéros du même jour",
+  "garde": "Bande large 2x+0y+0",
+  "nom": "invention M76"
+ },
+ {
+  "type": "filtre",
+  "idee": "Même forme de courbe 6",
+  "garde": "après n4 deux fois",
+  "nom": "invention M77"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M3",
+   "Bande serrée 1x-1y+0"
+  ],
+  "nom": "invention M78"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 1x+2y-3",
+  "garde": "même nombre de suites",
+  "nom": "invention M79"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 2,
+  "nom": "invention M80"
  }
 ]

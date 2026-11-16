@@ -2197,5 +2197,255 @@
     "Idée : Markov caché 2 états"
    ]
   ]
+ },
+ {
+  "date": "16/11 21:29",
+  "sequences": [
+   [
+    13,
+    23,
+    36,
+    43,
+    48,
+    2,
+    9
+   ],
+   [
+    13,
+    23,
+    26,
+    33,
+    48,
+    2,
+    9
+   ],
+   [
+    7,
+    23,
+    30,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    23,
+    26,
+    36,
+    42,
+    48,
+    1,
+    9
+   ],
+   [
+    13,
+    17,
+    23,
+    42,
+    48,
+    3,
+    9
+   ],
+   [
+    5,
+    25,
+    30,
+    42,
+    48,
+    2,
+    9
+   ]
+  ],
+  "reglages": {
+   "A": 3.92,
+   "conf": 231.48,
+   "clip": 0.56,
+   "rel": 1.89,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 9,
+   "seuil": 0.2,
+   "serie": 0.0,
+   "serie_n": 0.0,
+   "flou": 0.5,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 1.5,
+   "p6": 0.0,
+   "p7": 0.0
+  },
+  "pour": [
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [],
+   [
+    "Tirage d'après",
+    "LOTERIE unité",
+    "Niches non carrées",
+    "SURVIE"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre",
+    "EXPLORER",
+    "Niches non carrées",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ]
+  ]
+ },
+ {
+  "date": "16/11 21:42",
+  "sequences": [
+   [
+    13,
+    23,
+    36,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    13,
+    23,
+    26,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    7,
+    23,
+    30,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    23,
+    26,
+    36,
+    42,
+    48,
+    1,
+    9
+   ],
+   [
+    13,
+    17,
+    23,
+    42,
+    48,
+    3,
+    9
+   ],
+   [
+    23,
+    24,
+    35,
+    42,
+    48,
+    2,
+    9
+   ]
+  ],
+  "reglages": {
+   "A": 3.92,
+   "conf": 231.48,
+   "clip": 0.56,
+   "rel": 1.89,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 8,
+   "seuil": 0.2,
+   "serie": 0.0,
+   "serie_n": 0.0,
+   "flou": 0.5,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 1.5,
+   "p6": 0.25,
+   "p7": 0.0
+  },
+  "pour": [
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [],
+   [
+    "EXPLORER",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre",
+    "EXPLORER",
+    "Niches non carrées",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ]
+  ]
  }
 ]
