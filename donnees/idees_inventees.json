@@ -1969,5 +1969,75 @@
   "W": 9,
   "demi": 2,
   "nom": "invention M80"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": 4,
+  "d": 0,
+  "q": 0,
+  "nom": "invention M81"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x-1y-3",
+   "en baisse 20/80"
+  ],
+  "nom": "invention M82"
+ },
+ {
+  "type": "cycle",
+  "K": 34,
+  "dec": 0,
+  "nom": "invention M83"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 2x+0y-1",
+  "garde": "Kaprekar",
+  "nom": "invention M84"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 50,
+  "nom": "invention M85"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 1x-2y+1",
+  "garde": "contraire de cycle 26",
+  "nom": "invention M86"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": -2,
+  "d": -2,
+  "q": 3,
+  "nom": "invention M87"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M11",
+  "garde": "formule 3x+0y-2",
+  "nom": "invention M88"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G22",
+   "Résonance mod 3 sur 2"
+  ],
+  "nom": "invention M89"
+ },
+ {
+  "type": "cycle",
+  "K": 47,
+  "dec": 4,
+  "nom": "invention M90"
  }
 ]

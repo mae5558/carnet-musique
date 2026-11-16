@@ -3,7 +3,7 @@
   "A": 3.92,
   "conf": 231.48,
   "clip": 0.56,
-  "rel": 1.89,
+  "rel": 2.83,
   "suite": 0.5,
   "ecarte": [],
   "idees": [],
@@ -15,26 +15,20 @@
    "tranche après étoile",
    "tranche fréquente 100"
   ],
-  "k_idees": 8,
+  "k_idees": 10,
   "seuil": 0.2,
-  "serie": 0.0,
+  "serie": 0.2,
   "serie_n": 0.0,
   "flou": 0.5,
   "p2": 0.0,
   "p4": 0.0,
-  "p5": 1.5,
+  "p5": 2.0,
   "p6": 0.25,
   "p7": 0.0
  },
- "points": 1460,
- "essais": 5171,
+ "points": 1518,
+ "essais": 5253,
  "journal": [
-  "15/11 22:25 piste 2 du carnet (force 0.5) : 1070 → 1061 points (anciens 530 → 518, récents 540 → 543), je ne la suis pas",
-  "15/11 22:25 piste 2 du carnet (force 1.5) : 1070 → 1053 points (anciens 530 → 499, récents 540 → 554), je ne la suis pas",
-  "15/11 22:25 piste 4 du carnet (force 0.5) : 1070 → 1072 points (anciens 530 → 538, récents 540 → 534), je ne la suis pas",
-  "15/11 22:25 piste 4 du carnet (force 1.5) : 1070 → 1037 points (anciens 530 → 524, récents 540 → 513), je ne la suis pas",
-  "15/11 22:25 piste 5 du carnet (force 0.5) : 1070 → 1076 points (anciens 530 → 537, récents 540 → 539), je ne la suis pas",
-  "15/11 22:25 piste 5 du carnet (force 1.5) : 1070 → 1085 points (anciens 530 → 545, récents 540 → 540), je la garde",
   "15/11 22:26 piste 6 du carnet (force 0.5) : 1085 → 1056 points (anciens 545 → 535, récents 540 → 521), je ne la suis pas",
   "15/11 22:26 piste 6 du carnet (force 1.5) : 1085 → 1024 points (anciens 545 → 497, récents 540 → 527), je ne la suis pas",
   "15/11 22:26 piste 7 du carnet (force 0.2) : 1085 → 1062 points (anciens 545 → 514, récents 540 → 548), je ne la suis pas",
@@ -68,7 +62,13 @@
   "16/11 20:39 9 idées par position : 1473 → 1475 points, je garde",
   "16/11 21:33 piste 6 du carnet = 0.25 : 1432 → 1457 points, je garde",
   "16/11 21:37 10 idées par position : 1457 → 1458 points, je garde",
-  "16/11 21:41 8 idées par position : 1458 → 1460 points, je garde"
+  "16/11 21:41 8 idées par position : 1458 → 1460 points, je garde",
+  "16/11 22:36 bonus d'affilée (serie) = 0.1 : 1473 → 1489 points, je garde",
+  "16/11 22:39 piste 5 du carnet = 2.0 : 1489 → 1497 points, je garde",
+  "16/11 22:39 9 idées par position : 1497 → 1498 points, je garde",
+  "16/11 22:41 10 idées par position : 1498 → 1499 points, je garde",
+  "16/11 22:43 préférence pour les niches fiables : 1499 → 1503 points, je garde",
+  "16/11 22:43 bonus d'affilée (serie) = 0.2 : 1503 → 1518 points, je garde"
  ],
  "idees": {
   "voisin de droite": {
@@ -8326,10 +8326,502 @@
    "points": 1448,
    "avant": 1460,
    "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.4|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.4",
+   "points": 1442,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100']": {
+   "quoi": "j'abandonne l'idée de tranche « tranche après étoile »",
+   "points": 1477,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.2|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.2",
+   "points": 1417,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.25|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 4 du carnet = 0.25",
+   "points": 1475,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.8",
+   "points": 1456,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.35|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 7 du carnet = 0.35",
+   "points": 1434,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=5|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "5 idées par position",
+   "points": 1473,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.1|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.1",
+   "points": 1473,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.35|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.35",
+   "points": 1457,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=462.96|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "expérience demandée",
+   "points": 1450,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=324.07|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "expérience demandée",
+   "points": 1454,
+   "avant": 1473,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.1",
+   "points": 1489,
+   "avant": 1473,
+   "garde": true
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=3.78|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "préférence pour les niches fiables",
+   "points": 1465,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=11|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "11 idées par position",
+   "points": 1489,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.2|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.2",
+   "points": 1442,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=5.49|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "prudence",
+   "points": 1484,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.0|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.0",
+   "points": 1467,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=162.04|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "expérience demandée",
+   "points": 1460,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.2",
+   "points": 1483,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.45|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "poids maximum d'un avis",
+   "points": 1469,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.42|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "préférence pour les niches fiables",
+   "points": 1483,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.34|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "poids maximum d'un avis",
+   "points": 1465,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.8|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.8",
+   "points": 1470,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.35|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.35",
+   "points": 1449,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=0.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 5 du carnet = 0.5",
+   "points": 1449,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=462.96|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "expérience demandée",
+   "points": 1444,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.9|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "poids maximum d'un avis",
+   "points": 1489,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=7.84|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "prudence",
+   "points": 1489,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=2.74|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "prudence",
+   "points": 1483,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=1.5|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.4|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.4",
+   "points": 1434,
+   "avant": 1489,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 5 du carnet = 2.0",
+   "points": 1497,
+   "avant": 1489,
+   "garde": true
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.8|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.8",
+   "points": 1450,
+   "avant": 1497,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=2.0|p6=1.0|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 6 du carnet = 1.0",
+   "points": 1433,
+   "avant": 1497,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "9 idées par position",
+   "points": 1498,
+   "avant": 1497,
+   "garde": true
+  },
+  "9|A=3.92|clip=0.56|conf=462.96|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "expérience demandée",
+   "points": 1442,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.35|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.35",
+   "points": 1456,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=115.74|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "expérience demandée",
+   "points": 1444,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=1.96|clip=0.56|conf=231.48|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "prudence",
+   "points": 1491,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.7|conf=231.48|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "poids maximum d'un avis",
+   "points": 1494,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.4|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.4",
+   "points": 1437,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.42|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "préférence pour les niches fiables",
+   "points": 1483,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=0.25|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 5 du carnet = 0.25",
+   "points": 1451,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.1|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.1",
+   "points": 1445,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.2|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.2",
+   "points": 1449,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.1|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.1",
+   "points": 1467,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=11|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "11 idées par position",
+   "points": 1495,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.0",
+   "points": 1484,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=9|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.8|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.8",
+   "points": 1491,
+   "avant": 1498,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "10 idées par position",
+   "points": 1499,
+   "avant": 1498,
+   "garde": true
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.1|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.1",
+   "points": 1445,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=12|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "12 idées par position",
+   "points": 1496,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.2",
+   "points": 1499,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.2|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.2",
+   "points": 1450,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=2.74|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "prudence",
+   "points": 1494,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.34|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "poids maximum d'un avis",
+   "points": 1466,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.8|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.8",
+   "points": 1449,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=7.84|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "prudence",
+   "points": 1499,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.0",
+   "points": 1486,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.0|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=1.89|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.0",
+   "points": 1464,
+   "avant": 1499,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.1|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "préférence pour les niches fiables",
+   "points": 1503,
+   "avant": 1499,
+   "garde": true
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.1|serie_n=0.8|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.8",
+   "points": 1440,
+   "avant": 1503,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.2",
+   "points": 1518,
+   "avant": 1503,
+   "garde": true
+  },
+  "9|A=3.92|clip=0.56|conf=462.96|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "expérience demandée",
+   "points": 1488,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.0|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.0",
+   "points": 1493,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.2",
+   "points": 1468,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.0|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.0",
+   "points": 1490,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.1|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.1",
+   "points": 1480,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.5|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 2 du carnet = 0.5",
+   "points": 1492,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=8|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "8 idées par position",
+   "points": 1513,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.35|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "correction par mes écarts habituels = 0.35",
+   "points": 1484,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.4|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie_n) = 0.4",
+   "points": 1453,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.4",
+   "points": 1500,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=7|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "7 idées par position",
+   "points": 1514,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=11|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "11 idées par position",
+   "points": 1513,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "préférence pour les niches fiables",
+   "points": 1522,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.8|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "bonus d'affilée (serie) = 0.8",
+   "points": 1522,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.45|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "poids maximum d'un avis",
+   "points": 1498,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.0|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 6 du carnet = 0.0",
+   "points": 1508,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.35|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 7 du carnet = 0.35",
+   "points": 1477,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=7.84|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "prudence",
+   "points": 1510,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.5|p5=2.0|p6=0.25|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 4 du carnet = 0.5",
+   "points": 1482,
+   "avant": 1518,
+   "garde": false
+  },
+  "9|A=3.92|clip=0.56|conf=231.48|flou=0.5|k_idees=10|p2=0.0|p4=0.0|p5=2.0|p6=2.0|p7=0.0|rel=2.83|serie=0.2|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche après étoile', 'tranche fréquente 100']": {
+   "quoi": "piste 6 du carnet = 2.0",
+   "points": 1410,
+   "avant": 1518,
+   "garde": false
   }
  },
  "essais_lieux": {
-  "M": 3565,
+  "M": 3647,
   "G": 1606
  },
  "pistes_essayees": [
