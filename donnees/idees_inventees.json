@@ -1795,5 +1795,108 @@
   "idee": "formule 1x+1y-2",
   "garde": "Atlas girouette gauche-droite 1 B",
   "nom": "invention G135"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M3",
+   "Atlas longue marche B",
+   "cycle 15"
+  ],
+  "nom": "invention M61"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M3",
+   "glisse +2 lag 4"
+  ],
+  "nom": "invention M62"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M63"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 50,
+  "nom": "invention M64"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M65"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Spectre 32",
+   "formule 3x+1y-1",
+   "les 25 plus proches"
+  ],
+  "nom": "invention M66"
+ },
+ {
+  "type": "filtre",
+  "idee": "Markov caché 3 états",
+  "garde": "cycle 4",
+  "nom": "invention M67"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    1
+   ],
+   [
+    3,
+    "parité",
+    1
+   ],
+   [
+    2,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M68"
+ },
+ {
+  "type": "cycle",
+  "K": 39,
+  "dec": 0,
+  "nom": "invention M69"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ],
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M70"
  }
 ]
