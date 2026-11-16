@@ -27,7 +27,7 @@
   "p7": 0.0
  },
  "points": 1432,
- "essais": 4979,
+ "essais": 5038,
  "journal": [
   "15/11 08:05 correction par mes écarts habituels = 0.5 : 926 → 937 points, je garde",
   "15/11 08:05 expérience demandée : 937 → 945 points, je garde",
@@ -7532,7 +7532,7 @@
  },
  "essais_lieux": {
   "G": 1606,
-  "M": 3373
+  "M": 3432
  },
  "pistes_essayees": [
   "p2",
