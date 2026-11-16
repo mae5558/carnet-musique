@@ -1,21 +1,6 @@
 [
  {
   "pos": "n1",
-  "fait": "ecart",
-  "valeur": -1,
-  "fois": 4,
-  "dates": [
-   "03-11-2026",
-   "06-11-2026",
-   "10-11-2026",
-   "13-11-2026"
-  ],
-  "gagne": 21,
-  "perd": 8,
-  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 21 fois et perdre 8 fois : j'en tiens compte."
- },
- {
-  "pos": "n1",
   "fait": "tranche",
   "valeur": -1,
   "fois": 3,
@@ -27,6 +12,21 @@
   "gagne": 0,
   "perd": 0,
   "texte": "En n1, j'étais 1 tranche(s) trop bas les 03-11-2026, 10-11-2026, 13-11-2026. c'est la première fois : j'en tiens compte, à vérifier."
+ },
+ {
+  "pos": "n1",
+  "fait": "ecart",
+  "valeur": -1,
+  "fois": 4,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "10-11-2026",
+   "13-11-2026"
+  ],
+  "gagne": 17,
+  "perd": 8,
+  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 17 fois et perdre 8 fois : j'en tiens compte."
  },
  {
   "pos": "n2",
@@ -73,18 +73,18 @@
   "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte."
  },
  {
-  "pos": "e2",
-  "fait": "rang_numero",
-  "valeur": 3,
+  "pos": "n4",
+  "fait": "retire",
+  "valeur": -1,
   "fois": 3,
   "dates": [
    "03-11-2026",
    "06-11-2026",
    "13-11-2026"
   ],
-  "gagne": 0,
-  "perd": 0,
-  "texte": "En e2, le bon numéro était mon 3e choix les 03-11-2026, 06-11-2026, 13-11-2026. c'est la première fois : j'en tiens compte, à vérifier."
+  "gagne": 4,
+  "perd": 6,
+  "texte": "En n4, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": null,

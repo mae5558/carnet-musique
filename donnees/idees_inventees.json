@@ -2039,5 +2039,108 @@
   "K": 47,
   "dec": 4,
   "nom": "invention M90"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M91"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 6,
+  "nom": "invention M92"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M93"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M77",
+  "garde": "Carte de Moon triangle",
+  "nom": "invention M94"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M95"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M96"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "Bande large 1x-1y+0",
+   "dû"
+  ],
+  "nom": "invention M97"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M98"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+1y-2",
+   "après le chiffre de e2"
+  ],
+  "nom": "invention M99"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M11",
+   "Pont depuis n2",
+   "formule 3x+0y+1"
+  ],
+  "nom": "invention M100"
  }
 ]
