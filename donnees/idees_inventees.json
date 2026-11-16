@@ -1429,5 +1429,89 @@
    "Carte case chaude 1-0"
   ],
   "nom": "invention M40"
+ },
+ {
+  "type": "filtre",
+  "idee": "miroir 13",
+  "garde": "Berlekamp-Massey",
+  "nom": "invention G116"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M3",
+  "garde": "Lissage de Holt",
+  "nom": "invention G117"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 2 tirages",
+  "garde": "Exposant de Hurst 128",
+  "nom": "invention G118"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G119"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du numéro",
+   "Atlas cap gardé C"
+  ],
+  "nom": "invention G120"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Numéros du même jour",
+   "Bande large 3x+0y-1",
+   "formule 3x+0y+3"
+  ],
+  "nom": "invention G121"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Escalier",
+   "Différences finies 3 chiffres"
+  ],
+  "nom": "invention G122"
+ },
+ {
+  "type": "cycle",
+  "K": 46,
+  "dec": 2,
+  "nom": "invention G123"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M40",
+   "Test des séries"
+  ],
+  "nom": "invention G124"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 3,
+  "nom": "invention G125"
  }
 ]
