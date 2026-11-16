@@ -1139,6 +1139,105 @@
  {
   "type": "fusion",
   "idees": [
+   "après n4 deux fois",
+   "Markov caché 2 états",
+   "contraire de cycle 7"
+  ],
+  "nom": "invention M21"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M22"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 12,
+  "nom": "invention M23"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": -2,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M24"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M25"
+ },
+ {
+  "type": "cycle",
+  "K": 5,
+  "dec": 0,
+  "nom": "invention M26"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 11 tirages",
+   "après n4 d'il y a 2 tirages",
+   "Empreinte des écarts 15"
+  ],
+  "nom": "invention M27"
+ },
+ {
+  "type": "cycle",
+  "K": 19,
+  "dec": 3,
+  "nom": "invention M28"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G77",
+   "voisin de gauche",
+   "Carte trajet moyen 8"
+  ],
+  "nom": "invention M29"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "glisse -1 lag 4",
+   "Atlas girouette haut-bas 2 B"
+  ],
+  "nom": "invention M30"
+ },
+ {
+  "type": "fusion",
+  "idees": [
    "Portrait étoiles collées",
    "Pas circulaire 30"
   ],
@@ -1244,102 +1343,91 @@
   "nom": "invention G115"
  },
  {
-  "type": "fusion",
-  "idees": [
-   "après n4 deux fois",
-   "Markov caché 2 états",
-   "contraire de cycle 7"
-  ],
-  "nom": "invention M21"
+  "type": "filtre",
+  "idee": "pas encore dû",
+  "garde": "Atlas plus proches 60 C",
+  "nom": "invention M31"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G82",
+  "garde": "formule 1x-1y+3",
+  "nom": "invention M32"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M3",
+  "garde": "Carte de Moon case 1.0",
+  "nom": "invention M33"
  },
  {
   "type": "apres",
   "conds": [
    [
-    6,
-    "numéro",
-    0
-   ],
-   [
-    6,
-    "chiffre",
+    2,
+    "parité",
     1
    ],
    [
-    6,
-    "tranche",
-    1
-   ]
-  ],
-  "nom": "invention M22"
- },
- {
-  "type": "fenetre",
-  "W": 70,
-  "demi": 12,
-  "nom": "invention M23"
- },
- {
-  "type": "formule",
-  "a": 4,
-  "b": -2,
-  "c": -2,
-  "d": 1,
-  "q": 0,
-  "nom": "invention M24"
- },
- {
-  "type": "apres",
-  "conds": [
-   [
-    5,
-    "numéro",
+    2,
+    "parité",
     0
    ],
    [
-    5,
-    "tranche",
+    0,
+    "numéro",
     0
    ]
   ],
-  "nom": "invention M25"
- },
- {
-  "type": "cycle",
-  "K": 5,
-  "dec": 0,
-  "nom": "invention M26"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "il y a 11 tirages",
-   "après n4 d'il y a 2 tirages",
-   "Empreinte des écarts 15"
-  ],
-  "nom": "invention M27"
- },
- {
-  "type": "cycle",
-  "K": 19,
-  "dec": 3,
-  "nom": "invention M28"
+  "nom": "invention M34"
  },
  {
   "type": "fusion",
   "idees": [
    "invention G77",
-   "voisin de gauche",
-   "Carte trajet moyen 8"
+   "suite de n5"
   ],
-  "nom": "invention M29"
+  "nom": "invention M35"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "Résonance mod 5 sur 3",
+  "nom": "invention M36"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": -4,
+  "d": -2,
+  "q": 2,
+  "nom": "invention M37"
  },
  {
   "type": "fusion",
   "idees": [
-   "glisse -1 lag 4",
-   "Atlas girouette haut-bas 2 B"
+   "les 150 plus proches",
+   "après e2 deux fois"
   ],
-  "nom": "invention M30"
+  "nom": "invention M38"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G77",
+   "après les chiffres de n2 et e1",
+   "Portrait milieu"
+  ],
+  "nom": "invention M39"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir 51",
+   "mémoire courte 4",
+   "Carte case chaude 1-0"
+  ],
+  "nom": "invention M40"
  }
 ]
