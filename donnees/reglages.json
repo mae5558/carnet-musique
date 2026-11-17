@@ -24,8 +24,8 @@
   "p6": 0.25,
   "p7": 0.0
  },
- "points": 1972,
- "essais": 5685,
+ "points": 1984,
+ "essais": 5697,
  "journal": [
   "16/11 17:19 idée de tranche « tranche fréquente 100 » : 1427 → 1431 points, je garde",
   "16/11 17:21 12 idées par position : 1431 → 1432 points, je garde",
@@ -11408,10 +11408,82 @@
    "points": 1979,
    "avant": 1972,
    "garde": false
+  },
+  "12|A=5.48|clip=1.1|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100']": {
+   "quoi": "poids maximum d'un avis",
+   "points": 1983,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100', 'tranche fréquente 10']": {
+   "quoi": "idée de tranche « tranche fréquente 10 »",
+   "points": 1975,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=2.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100']": {
+   "quoi": "piste 4 du carnet = 2.0",
+   "points": 1887,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100', 'tranche cycle 2']": {
+   "quoi": "idée de tranche « tranche cycle 2 »",
+   "points": 1977,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche fréquente 100']": {
+   "quoi": "j'abandonne l'idée de tranche « tranche des proches »",
+   "points": 1982,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100', 'tranche arbre de contextes']": {
+   "quoi": "idée de tranche « tranche arbre de contextes »",
+   "points": 1981,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100', 'tranche après celle de n1']": {
+   "quoi": "idée de tranche « tranche après celle de n1 »",
+   "points": 1981,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.35|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100']": {
+   "quoi": "piste 7 du carnet = 0.35",
+   "points": 1956,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.2|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100']": {
+   "quoi": "piste 7 du carnet = 0.2",
+   "points": 1950,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100', 'tranche motifs ordinaux']": {
+   "quoi": "idée de tranche « tranche motifs ordinaux »",
+   "points": 1974,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=3|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100']": {
+   "quoi": "3 idées par position",
+   "points": 1981,
+   "avant": 1984,
+   "garde": false
+  },
+  "12|A=5.48|clip=0.88|conf=324.07|flou=0.35|k_idees=6|p2=2.0|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=5.66|serie=0.4|serie_n=0.0|seuil=0.2|suite=0.5|tranches=['tranche du voisin', 'tranche cycle 52', 'tranche des proches', 'tranche fréquente 100']": {
+   "quoi": "piste 2 du carnet = 2.0",
+   "points": 1939,
+   "avant": 1984,
+   "garde": false
   }
  },
  "essais_lieux": {
-  "M": 3960,
+  "M": 3972,
   "G": 1725
  },
  "pistes_essayees": [

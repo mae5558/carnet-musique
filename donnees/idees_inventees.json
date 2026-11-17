@@ -2839,5 +2839,76 @@
   "K": 27,
   "dec": 1,
   "nom": "invention M150"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "cycle 5",
+   "Atlas parallélogramme A",
+   "contraire de cycle 78"
+  ],
+  "nom": "invention M151"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M27",
+  "garde": "Atlas centre de gravité B",
+  "nom": "invention M152"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 3,
+  "nom": "invention M153"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 6,
+  "nom": "invention M154"
+ },
+ {
+  "type": "filtre",
+  "idee": "plus e2",
+  "garde": "Numéros oubliés du tirage",
+  "nom": "invention M155"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G53",
+   "Bande serrée 1x-1y-1"
+  ],
+  "nom": "invention M156"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir 13",
+   "Somme de paire avec e1",
+   "Progressions de numéros"
+  ],
+  "nom": "invention M157"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M42",
+  "garde": "Atlas boussole 3 A",
+  "nom": "invention M158"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": -3,
+  "d": -2,
+  "q": 5,
+  "nom": "invention M159"
+ },
+ {
+  "type": "cycle",
+  "K": 14,
+  "dec": 3,
+  "nom": "invention M160"
  }
 ]
