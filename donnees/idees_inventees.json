@@ -3166,5 +3166,78 @@
   "K": 7,
   "dec": 3,
   "nom": "invention M180"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G158",
+  "garde": "écart habituel",
+  "nom": "invention G176"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M162",
+   "Contexte long 8",
+   "Bayes naïf 1000"
+  ],
+  "nom": "invention G177"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 1,
+  "c": -3,
+  "d": 2,
+  "q": 2,
+  "nom": "invention G178"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 12,
+  "nom": "invention G179"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G158",
+  "garde": "Atlas boussole 2 C",
+  "nom": "invention G180"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M142",
+   "après les chiffres de n3 et n4"
+  ],
+  "nom": "invention G181"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M140",
+  "garde": "cycle 39",
+  "nom": "invention G182"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G183"
+ },
+ {
+  "type": "cycle",
+  "K": 30,
+  "dec": 4,
+  "nom": "invention G184"
+ },
+ {
+  "type": "cycle",
+  "K": 11,
+  "dec": 3,
+  "nom": "invention G185"
  }
 ]
