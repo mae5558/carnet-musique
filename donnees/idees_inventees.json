@@ -3069,5 +3069,102 @@
    "après e1 deux fois"
   ],
   "nom": "invention G175"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 3,
+  "nom": "invention M171"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M6",
+  "garde": "Bande serrée 2x-1y-1",
+  "nom": "invention M172"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M173"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M86",
+   "Empreinte complète 100"
+  ],
+  "nom": "invention M174"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M175"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M176"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 12,
+  "nom": "invention M177"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M6",
+  "garde": "formule 3x+0y+1",
+  "nom": "invention M178"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "Atlas boussole 4 B",
+  "nom": "invention M179"
+ },
+ {
+  "type": "cycle",
+  "K": 7,
+  "dec": 3,
+  "nom": "invention M180"
  }
 ]
