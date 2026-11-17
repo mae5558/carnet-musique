@@ -2910,5 +2910,82 @@
   "K": 14,
   "dec": 3,
   "nom": "invention M160"
+ },
+ {
+  "type": "cycle",
+  "K": 10,
+  "dec": 1,
+  "nom": "invention M161"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M140",
+  "garde": "mémoire courte 16",
+  "nom": "invention M162"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G127",
+   "Écart de tri",
+   "le plus fréquent 8"
+  ],
+  "nom": "invention M163"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M164"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir",
+   "il y a 156 tirages",
+   "Résonance mod 3 sur 2"
+  ],
+  "nom": "invention M165"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M6",
+  "garde": "formule 2x+0y+0",
+  "nom": "invention M166"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 1,
+  "c": 2,
+  "d": 0,
+  "q": 1,
+  "nom": "invention M167"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G53",
+   "contraire de cycle 13",
+   "Atlas miroir nord-sud A"
+  ],
+  "nom": "invention M168"
+ },
+ {
+  "type": "cycle",
+  "K": 15,
+  "dec": 3,
+  "nom": "invention M169"
+ },
+ {
+  "type": "cycle",
+  "K": 43,
+  "dec": 4,
+  "nom": "invention M170"
  }
 ]

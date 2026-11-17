@@ -3,30 +3,15 @@
   "pos": "n1",
   "fait": "ecart",
   "valeur": -1,
-  "fois": 4,
-  "dates": [
-   "03-11-2026",
-   "06-11-2026",
-   "10-11-2026",
-   "13-11-2026"
-  ],
-  "gagne": 24,
-  "perd": 9,
-  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 24 fois et perdre 9 fois : j'en tiens compte."
- },
- {
-  "pos": "n1",
-  "fait": "tranche",
-  "valeur": -1,
   "fois": 3,
   "dates": [
    "03-11-2026",
-   "10-11-2026",
-   "13-11-2026"
+   "06-11-2026",
+   "10-11-2026"
   ],
-  "gagne": 0,
-  "perd": 0,
-  "texte": "En n1, j'étais 1 tranche(s) trop bas les 03-11-2026, 10-11-2026, 13-11-2026. c'est la première fois : j'en tiens compte, à vérifier."
+  "gagne": 26,
+  "perd": 9,
+  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 26 fois et perdre 9 fois : j'en tiens compte."
  },
  {
   "pos": "n2",
@@ -38,9 +23,9 @@
    "06-11-2026",
    "10-11-2026"
   ],
-  "gagne": 1,
+  "gagne": 4,
   "perd": 0,
-  "texte": "En n2, mon chiffre est sorti à une autre place les 03-11-2026, 06-11-2026, 10-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte."
+  "texte": "En n2, mon chiffre est sorti à une autre place les 03-11-2026, 06-11-2026, 10-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 0 fois : j'en tiens compte."
  },
  {
   "pos": "n3",
@@ -69,8 +54,8 @@
    "13-11-2026"
   ],
   "gagne": 1,
-  "perd": 0,
-  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte."
+  "perd": 1,
+  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte."
  },
  {
   "pos": "n4",
