@@ -2508,5 +2508,79 @@
   "K": 52,
   "dec": 4,
   "nom": "invention M130"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 25,
+  "nom": "invention G146"
+ },
+ {
+  "type": "cycle",
+  "K": 25,
+  "dec": 2,
+  "nom": "invention G147"
+ },
+ {
+  "type": "cycle",
+  "K": 11,
+  "dec": 4,
+  "nom": "invention G148"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "différence",
+   "Atlas boussole même distance 3 A",
+   "même nombre de tranches"
+  ],
+  "nom": "invention G149"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Escalier",
+   "Carte de Moon trajet moyen 5"
+  ],
+  "nom": "invention G150"
+ },
+ {
+  "type": "cycle",
+  "K": 4,
+  "dec": 1,
+  "nom": "invention G151"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 0,
+  "c": 0,
+  "d": -2,
+  "q": 4,
+  "nom": "invention G152"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Atlas girouette gauche-droite 1 B",
+   "plus n2"
+  ],
+  "nom": "invention G153"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 7 tirages",
+  "garde": "colonne récente",
+  "nom": "invention G154"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": 1,
+  "d": 1,
+  "q": 4,
+  "nom": "invention G155"
  }
 ]
