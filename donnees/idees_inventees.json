@@ -2428,5 +2428,85 @@
    ]
   ],
   "nom": "invention M120"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir 50",
+   "Bayes naïf 1000"
+  ],
+  "nom": "invention M121"
+ },
+ {
+  "type": "cycle",
+  "K": 33,
+  "dec": 3,
+  "nom": "invention M122"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M123"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G22",
+  "garde": "formule 3x+0y+0",
+  "nom": "invention M124"
+ },
+ {
+  "type": "cycle",
+  "K": 55,
+  "dec": 0,
+  "nom": "invention M125"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x+1y-3",
+   "Atlas boussole 2 A"
+  ],
+  "nom": "invention M126"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": 1,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M127"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": 2,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M128"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 19 tirages",
+  "garde": "Boomerang",
+  "nom": "invention M129"
+ },
+ {
+  "type": "cycle",
+  "K": 52,
+  "dec": 4,
+  "nom": "invention M130"
  }
 ]
