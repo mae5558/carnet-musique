@@ -2582,5 +2582,93 @@
   "d": 1,
   "q": 4,
   "nom": "invention G155"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G118",
+   "Atlas boussole 2 A",
+   "Atlas même trajet d'histoire 1 B"
+  ],
+  "nom": "invention G156"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G157"
+ },
+ {
+  "type": "filtre",
+  "idee": "Ressort",
+  "garde": "Atlas girouette haut-bas 2 A",
+  "nom": "invention G158"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 2,
+  "nom": "invention G159"
+ },
+ {
+  "type": "filtre",
+  "idee": "médiane 3",
+  "garde": "formule 3x+2y-1",
+  "nom": "invention G160"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 100,
+  "nom": "invention G161"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G162"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M86",
+   "glisse +1 lag 2"
+  ],
+  "nom": "invention G163"
+ },
+ {
+  "type": "cycle",
+  "K": 37,
+  "dec": 1,
+  "nom": "invention G164"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "formule 3x+1y-2",
+   "plus e1"
+  ],
+  "nom": "invention G165"
  }
 ]
