@@ -2751,5 +2751,93 @@
    "Atlas boussole même distance 3 C"
   ],
   "nom": "invention M140"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M141"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M6",
+  "garde": "Empreinte du mouvement 15",
+  "nom": "invention M142"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir 50",
+   "contraire de après les chiffres de n4 et e1"
+  ],
+  "nom": "invention M143"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": 2,
+  "d": 0,
+  "q": 2,
+  "nom": "invention M144"
+ },
+ {
+  "type": "cycle",
+  "K": 47,
+  "dec": 3,
+  "nom": "invention M145"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M146"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 3,
+  "c": 3,
+  "d": -2,
+  "q": 1,
+  "nom": "invention M147"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": -1,
+  "d": 0,
+  "q": 4,
+  "nom": "invention M148"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 3",
+   "moins n5"
+  ],
+  "nom": "invention M149"
+ },
+ {
+  "type": "cycle",
+  "K": 27,
+  "dec": 1,
+  "nom": "invention M150"
  }
 ]
