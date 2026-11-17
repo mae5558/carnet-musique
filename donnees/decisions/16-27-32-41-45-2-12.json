@@ -4052,5 +4052,125 @@
     "Tirage d'après"
    ]
   ]
+ },
+ {
+  "date": "17/11 17:13",
+  "sequences": [
+   [
+    23,
+    26,
+    36,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    11,
+    23,
+    30,
+    42,
+    48,
+    1,
+    9
+   ],
+   [
+    26,
+    27,
+    30,
+    42,
+    48,
+    1,
+    10
+   ],
+   [
+    13,
+    17,
+    23,
+    42,
+    48,
+    2,
+    9
+   ],
+   [
+    23,
+    26,
+    30,
+    42,
+    47,
+    1,
+    9
+   ],
+   [
+    23,
+    24,
+    29,
+    42,
+    48,
+    3,
+    9
+   ]
+  ],
+  "reglages": {
+   "A": 2.69,
+   "conf": 324.07,
+   "clip": 0.88,
+   "rel": 5.66,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche fréquente 100",
+    "tranche cycle 104"
+   ],
+   "k_idees": 8,
+   "seuil": 0.2,
+   "serie": 0.2,
+   "serie_n": 0.8,
+   "flou": 0.35,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 2.0,
+   "p6": 0.25,
+   "p7": 0.0
+  },
+  "pour": [
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "EXPLORER"
+   ],
+   [],
+   [
+    "EXPLORER",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre",
+    "EXPLORER",
+    "Niches non carrées",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ]
+  ]
  }
 ]

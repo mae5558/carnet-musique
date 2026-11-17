@@ -2987,5 +2987,87 @@
   "K": 43,
   "dec": 4,
   "nom": "invention M170"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G77",
+   "glisse -1 lag 4"
+  ],
+  "nom": "invention G166"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": -2,
+  "d": -2,
+  "q": 0,
+  "nom": "invention G167"
+ },
+ {
+  "type": "cycle",
+  "K": 38,
+  "dec": 0,
+  "nom": "invention G168"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G56",
+   "cycle 6"
+  ],
+  "nom": "invention G169"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x+0y-3",
+   "Bande serrée 1x-1y+0",
+   "cycle 5"
+  ],
+  "nom": "invention G170"
+ },
+ {
+  "type": "cycle",
+  "K": 34,
+  "dec": 2,
+  "nom": "invention G171"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": 1,
+  "d": 2,
+  "q": 2,
+  "nom": "invention G172"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G173"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M26",
+   "après les chiffres de n1 et n4"
+  ],
+  "nom": "invention G174"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M32",
+   "après e1 deux fois"
+  ],
+  "nom": "invention G175"
  }
 ]
