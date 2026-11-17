@@ -1,17 +1,32 @@
 [
  {
   "pos": "n1",
-  "fait": "ecart",
+  "fait": "tranche",
   "valeur": -1,
   "fois": 3,
   "dates": [
    "03-11-2026",
-   "06-11-2026",
-   "10-11-2026"
+   "10-11-2026",
+   "13-11-2026"
   ],
-  "gagne": 22,
-  "perd": 10,
-  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 22 fois et perdre 10 fois : j'en tiens compte."
+  "gagne": 0,
+  "perd": 0,
+  "texte": "En n1, j'étais 1 tranche(s) trop bas les 03-11-2026, 10-11-2026, 13-11-2026. c'est la première fois : j'en tiens compte, à vérifier."
+ },
+ {
+  "pos": "n1",
+  "fait": "ecart",
+  "valeur": -1,
+  "fois": 4,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "10-11-2026",
+   "13-11-2026"
+  ],
+  "gagne": 24,
+  "perd": 8,
+  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 24 fois et perdre 8 fois : j'en tiens compte."
  },
  {
   "pos": "n2",
@@ -23,9 +38,9 @@
    "06-11-2026",
    "10-11-2026"
   ],
-  "gagne": 2,
+  "gagne": 3,
   "perd": 0,
-  "texte": "En n2, mon chiffre est sorti à une autre place les 03-11-2026, 06-11-2026, 10-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 0 fois : j'en tiens compte."
+  "texte": "En n2, mon chiffre est sorti à une autre place les 03-11-2026, 06-11-2026, 10-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte."
  },
  {
   "pos": "n3",
@@ -68,8 +83,8 @@
    "13-11-2026"
   ],
   "gagne": 4,
-  "perd": 6,
-  "texte": "En n4, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place."
+  "perd": 7,
+  "texte": "En n4, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 7 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": null,
