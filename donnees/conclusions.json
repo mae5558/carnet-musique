@@ -3,34 +3,33 @@
   "pos": "n1",
   "fait": "ecart",
   "valeur": -1,
-  "fois": 4,
-  "dates": [
-   "03-11-2026",
-   "06-11-2026",
-   "10-11-2026",
-   "13-11-2026"
-  ],
-  "gagne": 23,
-  "perd": 11,
-  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 23 fois et perdre 11 fois : j'en tiens compte."
- },
- {
-  "pos": "n1",
-  "fait": "tranche",
-  "valeur": -1,
   "fois": 3,
   "dates": [
    "03-11-2026",
-   "10-11-2026",
-   "13-11-2026"
+   "06-11-2026",
+   "10-11-2026"
+  ],
+  "gagne": 23,
+  "perd": 11,
+  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 23 fois et perdre 11 fois : j'en tiens compte."
+ },
+ {
+  "pos": "n2",
+  "fait": "chiffre_ailleurs",
+  "valeur": 1,
+  "fois": 3,
+  "dates": [
+   "03-11-2026",
+   "06-11-2026",
+   "10-11-2026"
   ],
   "gagne": 0,
   "perd": 0,
-  "texte": "En n1, j'étais 1 tranche(s) trop bas les 03-11-2026, 10-11-2026, 13-11-2026. c'est la première fois : j'en tiens compte, à vérifier."
+  "texte": "En n2, mon chiffre est sorti à une autre place les 03-11-2026, 06-11-2026, 10-11-2026. c'est la première fois : j'en tiens compte, à vérifier."
  },
  {
   "pos": "n3",
-  "fait": "retire",
+  "fait": "ecart",
   "valeur": -1,
   "fois": 4,
   "dates": [
@@ -39,9 +38,9 @@
    "10-11-2026",
    "13-11-2026"
   ],
-  "gagne": 6,
-  "perd": 8,
-  "texte": "En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 8 fois : je le retire ici, seulement à cette place."
+  "gagne": 5,
+  "perd": 5,
+  "texte": "En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 5 fois : j'en tiens compte."
  },
  {
   "pos": "n3",
@@ -54,9 +53,9 @@
    "10-11-2026",
    "13-11-2026"
   ],
-  "gagne": 3,
-  "perd": 1,
-  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 1 fois : j'en tiens compte."
+  "gagne": 1,
+  "perd": 0,
+  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte."
  },
  {
   "pos": "n4",

@@ -32,15 +32,15 @@
    },
    {
     "pos": "n2",
-    "propose": 12,
+    "propose": 21,
     "sorti": 16,
     "faits": {
      "exact": 0,
-     "ecart": -1,
+     "ecart": 1,
      "a1": 0,
-     "tranche": 0,
-     "rang_chiffre": 3,
-     "rang_numero": 3,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -51,17 +51,17 @@
    },
    {
     "pos": "n3",
-    "propose": 25,
+    "propose": 27,
     "sorti": 29,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 3,
      "rang_numero": 4,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": [
       "Place habituelle"
@@ -87,15 +87,15 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 45,
     "sorti": 47,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
+     "exact": 0,
+     "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
-     "rang_numero": 1,
+     "rang_chiffre": 3,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 1,
@@ -142,8 +142,8 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": 1,
-   "bons": 1,
+   "pairs": 0,
+   "bons": 0,
    "etoiles": 1
   }
  },
@@ -168,7 +168,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -2,
-     "rang_chiffre": 3,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -204,7 +204,7 @@
      "ecart": -1,
      "a1": -1,
      "tranche": -1,
-     "rang_chiffre": 4,
+     "rang_chiffre": 3,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -271,7 +271,7 @@
    },
    {
     "pos": "e2",
-    "propose": 9,
+    "propose": 8,
     "sorti": 5,
     "faits": {
      "exact": 0,
@@ -325,17 +325,17 @@
    },
    {
     "pos": "n2",
-    "propose": 10,
+    "propose": 21,
     "sorti": 29,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
-     "tranche": -1,
-     "rang_chiffre": 0,
+     "tranche": 0,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": [
       "Tirage d'après"
@@ -344,7 +344,7 @@
    },
    {
     "pos": "n3",
-    "propose": 27,
+    "propose": 21,
     "sorti": 41,
     "faits": {
      "exact": 0,
@@ -354,7 +354,7 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "Niches"
@@ -380,7 +380,7 @@
    },
    {
     "pos": "n5",
-    "propose": 45,
+    "propose": 44,
     "sorti": 47,
     "faits": {
      "exact": 0,
@@ -388,7 +388,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -425,7 +425,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 3,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -456,11 +456,11 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 5,
+    "propose": 1,
     "sorti": 3,
     "faits": {
      "exact": 0,
-     "ecart": 1,
+     "ecart": -1,
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 3,
@@ -493,14 +493,14 @@
    },
    {
     "pos": "n3",
-    "propose": 28,
+    "propose": 21,
     "sorti": 42,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
      "tranche": -2,
-     "rang_chiffre": 3,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -530,14 +530,14 @@
    },
    {
     "pos": "n5",
-    "propose": 45,
+    "propose": 48,
     "sorti": 47,
     "faits": {
      "exact": 0,
-     "ecart": -1,
-     "a1": 0,
+     "ecart": 1,
+     "a1": 1,
      "tranche": 0,
-     "rang_chiffre": 0,
+     "rang_chiffre": 4,
      "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -558,7 +558,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 5,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -579,7 +579,7 @@
      "ecart": -1,
      "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 3,
+     "rang_chiffre": 2,
      "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -652,7 +652,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 4,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -683,7 +683,7 @@
    },
    {
     "pos": "n5",
-    "propose": 48,
+    "propose": 47,
     "sorti": 31,
     "faits": {
      "exact": 0,
@@ -693,7 +693,7 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": []
     }
@@ -735,7 +735,7 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": 0,
+   "pairs": -1,
    "bons": 1,
    "etoiles": 0
   }
@@ -778,7 +778,7 @@
      "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -791,15 +791,15 @@
    },
    {
     "pos": "n3",
-    "propose": 23,
+    "propose": 19,
     "sorti": 19,
     "faits": {
-     "exact": 0,
-     "ecart": 1,
+     "exact": 1,
+     "ecart": 0,
      "a1": 0,
-     "tranche": 1,
-     "rang_chiffre": 4,
-     "rang_numero": 0,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -818,7 +818,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 0,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -872,8 +872,8 @@
      "ecart": -1,
      "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 4,
-     "rang_numero": 4,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -887,7 +887,7 @@
   "tout": {
    "somme": 1,
    "pairs": 0,
-   "bons": 1,
+   "bons": 2,
    "etoiles": 0
   }
  },
@@ -913,7 +913,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 3,
-     "rang_numero": 2,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -929,7 +929,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 0,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -965,8 +965,8 @@
      "ecart": -1,
      "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 3,
-     "rang_numero": 3,
+     "rang_chiffre": 1,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -994,15 +994,15 @@
    },
    {
     "pos": "e1",
-    "propose": 5,
+    "propose": 1,
     "sorti": 5,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
+     "exact": 0,
+     "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 3,
-     "rang_numero": 1,
+     "rang_chiffre": 4,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -1031,7 +1031,7 @@
    "somme": -1,
    "pairs": -1,
    "bons": 0,
-   "etoiles": 1
+   "etoiles": 0
   }
  },
  {
@@ -1048,17 +1048,17 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 1,
+    "propose": 14,
     "sorti": 3,
     "faits": {
      "exact": 0,
-     "ecart": -1,
+     "ecart": 1,
      "a1": 0,
-     "tranche": 0,
+     "tranche": 1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "LOTERIE unité",
@@ -1085,14 +1085,14 @@
    },
    {
     "pos": "n3",
-    "propose": 27,
+    "propose": 24,
     "sorti": 38,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 0,
+     "rang_chiffre": 3,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -1102,15 +1102,15 @@
    },
    {
     "pos": "n4",
-    "propose": 44,
+    "propose": 41,
     "sorti": 41,
     "faits": {
-     "exact": 0,
-     "ecart": 1,
+     "exact": 1,
+     "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_chiffre": 4,
+     "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -1119,7 +1119,7 @@
    },
    {
     "pos": "n5",
-    "propose": 48,
+    "propose": 49,
     "sorti": 43,
     "faits": {
      "exact": 0,
@@ -1129,7 +1129,7 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": []
     }
@@ -1176,9 +1176,9 @@
    }
   ],
   "tout": {
-   "somme": -1,
+   "somme": 1,
    "pairs": 1,
-   "bons": 0,
+   "bons": 1,
    "etoiles": 0
   }
  },
@@ -1215,17 +1215,17 @@
    },
    {
     "pos": "n2",
-    "propose": 17,
+    "propose": 10,
     "sorti": 12,
     "faits": {
      "exact": 0,
-     "ecart": 1,
+     "ecart": -1,
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
     }
@@ -1239,7 +1239,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 3,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -1290,7 +1290,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 3,
+     "rang_chiffre": 2,
      "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -1321,7 +1321,7 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": -3,
+   "pairs": -2,
    "bons": 0,
    "etoiles": 1
   }
@@ -1385,7 +1385,7 @@
      "a1": 1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 3,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -1426,9 +1426,7 @@
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
-     "avis": [
-      "Niches"
-     ]
+     "avis": []
     }
    },
    {
@@ -1458,7 +1456,7 @@
      "a1": -1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -1540,15 +1538,15 @@
    },
    {
     "pos": "n4",
-    "propose": 38,
+    "propose": 34,
     "sorti": 35,
     "faits": {
      "exact": 0,
-     "ecart": 1,
-     "a1": 0,
+     "ecart": -1,
+     "a1": -1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -1566,8 +1564,8 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 4,
-     "rang_numero": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 1,
@@ -1613,7 +1611,7 @@
    }
   ],
   "tout": {
-   "somme": 1,
+   "somme": -1,
    "pairs": 2,
    "bons": 0,
    "etoiles": 0
@@ -1641,7 +1639,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 3,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -1650,15 +1648,15 @@
    },
    {
     "pos": "n2",
-    "propose": 17,
+    "propose": 10,
     "sorti": 14,
     "faits": {
      "exact": 0,
-     "ecart": 1,
+     "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
-     "rang_numero": 3,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -1691,7 +1689,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 0,
+     "rang_chiffre": 4,
      "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 1,
@@ -1752,7 +1750,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 3,
+     "rang_chiffre": 0,
      "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -1766,7 +1764,7 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": 0,
+   "pairs": 1,
    "bons": 0,
    "etoiles": 1
   }
@@ -1785,7 +1783,7 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 4,
+    "propose": 1,
     "sorti": 6,
     "faits": {
      "exact": 0,
@@ -1793,7 +1791,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -1805,12 +1803,12 @@
    },
    {
     "pos": "n2",
-    "propose": 10,
+    "propose": 11,
     "sorti": 9,
     "faits": {
      "exact": 0,
      "ecart": 1,
-     "a1": 1,
+     "a1": 0,
      "tranche": 1,
      "rang_chiffre": 0,
      "rang_numero": 0,
@@ -1829,7 +1827,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 2,
-     "rang_chiffre": 2,
+     "rang_chiffre": 3,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -1899,7 +1897,7 @@
      "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 3,
      "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -1913,7 +1911,7 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": -1,
+   "pairs": -3,
    "bons": 0,
    "etoiles": 1
   }
@@ -1940,7 +1938,7 @@
      "a1": -1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -1975,7 +1973,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 3,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 1,
@@ -2010,7 +2008,7 @@
      "a1": -1,
      "tranche": 0,
      "rang_chiffre": 2,
-     "rang_numero": 2,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -2026,7 +2024,7 @@
      "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 4,
      "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -2096,14 +2094,14 @@
    },
    {
     "pos": "n2",
-    "propose": 10,
+    "propose": 19,
     "sorti": 7,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 4,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -2115,13 +2113,13 @@
    },
    {
     "pos": "n3",
-    "propose": 29,
+    "propose": 19,
     "sorti": 23,
     "faits": {
      "exact": 0,
-     "ecart": 1,
+     "ecart": -1,
      "a1": 0,
-     "tranche": 0,
+     "tranche": -1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -2206,7 +2204,7 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": 0,
+   "pairs": -1,
    "bons": 0,
    "etoiles": 0
   }
@@ -2233,7 +2231,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 4,
-     "rang_numero": 4,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -2297,7 +2295,7 @@
    },
    {
     "pos": "n5",
-    "propose": 46,
+    "propose": 45,
     "sorti": 23,
     "faits": {
      "exact": 0,
@@ -2341,7 +2339,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -2351,7 +2349,7 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": 2,
+   "pairs": 1,
    "bons": 0,
    "etoiles": 0
   }
@@ -2450,7 +2448,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 3,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -2467,7 +2465,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -2552,17 +2550,17 @@
    },
    {
     "pos": "n3",
-    "propose": 29,
+    "propose": 31,
     "sorti": 39,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
-     "tranche": -1,
+     "tranche": 0,
      "rang_chiffre": 1,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": [
       "Place habituelle"
@@ -2588,7 +2586,7 @@
    },
    {
     "pos": "n5",
-    "propose": 44,
+    "propose": 49,
     "sorti": 42,
     "faits": {
      "exact": 0,
@@ -2612,7 +2610,7 @@
      "ecart": -1,
      "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -2625,14 +2623,14 @@
    },
    {
     "pos": "e2",
-    "propose": 11,
+    "propose": 9,
     "sorti": 7,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
-     "tranche": 1,
-     "rang_chiffre": 1,
+     "tranche": 0,
+     "rang_chiffre": 3,
      "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -2645,7 +2643,7 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": -1,
+   "pairs": -2,
    "bons": 0,
    "etoiles": 0
   }
@@ -2664,15 +2662,15 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 4,
+    "propose": 3,
     "sorti": 3,
     "faits": {
-     "exact": 0,
-     "ecart": 1,
-     "a1": 1,
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 2,
+     "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -2681,7 +2679,7 @@
    },
    {
     "pos": "n2",
-    "propose": 15,
+    "propose": 10,
     "sorti": 33,
     "faits": {
      "exact": 0,
@@ -2691,7 +2689,7 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "Tirage d'après"
@@ -2700,7 +2698,7 @@
    },
    {
     "pos": "n3",
-    "propose": 27,
+    "propose": 29,
     "sorti": 36,
     "faits": {
      "exact": 0,
@@ -2744,7 +2742,7 @@
      "a1": 1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -2789,7 +2787,7 @@
   "tout": {
    "somme": -1,
    "pairs": -1,
-   "bons": 0,
+   "bons": 1,
    "etoiles": 0
   }
  },
@@ -2814,8 +2812,8 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_chiffre": 4,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -2824,17 +2822,17 @@
    },
    {
     "pos": "n2",
-    "propose": 17,
+    "propose": 14,
     "sorti": 16,
     "faits": {
      "exact": 0,
-     "ecart": 1,
-     "a1": 1,
+     "ecart": -1,
+     "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
     }
@@ -2861,16 +2859,16 @@
    },
    {
     "pos": "n4",
-    "propose": 35,
+    "propose": 45,
     "sorti": 34,
     "faits": {
      "exact": 0,
      "ecart": 1,
-     "a1": 1,
-     "tranche": 0,
-     "rang_chiffre": 0,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 4,
      "rang_numero": 0,
-     "decale": 1,
+     "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
@@ -2914,13 +2912,13 @@
    },
    {
     "pos": "e2",
-    "propose": 9,
+    "propose": 10,
     "sorti": 12,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
-     "tranche": -1,
+     "tranche": 0,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -2932,8 +2930,8 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": -3,
-   "bons": 1,
+   "pairs": -2,
+   "bons": 0,
    "etoiles": 0
   }
  },
@@ -2959,7 +2957,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 4,
-     "rang_numero": 0,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -2972,7 +2970,7 @@
    },
    {
     "pos": "n2",
-    "propose": 10,
+    "propose": 17,
     "sorti": 8,
     "faits": {
      "exact": 0,
@@ -2982,24 +2980,24 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
     }
    },
    {
     "pos": "n3",
-    "propose": 25,
+    "propose": 21,
     "sorti": 37,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 0,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
     }
@@ -3013,7 +3011,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 4,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -3034,7 +3032,7 @@
      "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -3044,15 +3042,15 @@
    },
    {
     "pos": "e1",
-    "propose": 2,
+    "propose": 1,
     "sorti": 2,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
-     "a1": 0,
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 1,
-     "rang_numero": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3072,7 +3070,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 1,
+     "rang_chiffre": 2,
      "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -3085,9 +3083,9 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": 0,
+   "pairs": -1,
    "bons": 1,
-   "etoiles": 1
+   "etoiles": 0
   }
  },
  {
@@ -3112,7 +3110,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 0,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3132,7 +3130,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 4,
-     "rang_numero": 4,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3141,7 +3139,7 @@
    },
    {
     "pos": "n3",
-    "propose": 24,
+    "propose": 29,
     "sorti": 17,
     "faits": {
      "exact": 0,
@@ -3151,7 +3149,7 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": [
       "Même chiffre",
@@ -3168,7 +3166,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 2,
-     "rang_chiffre": 3,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -3189,7 +3187,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 3,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -3221,14 +3219,14 @@
    },
    {
     "pos": "e2",
-    "propose": 11,
+    "propose": 12,
     "sorti": 2,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 3,
+     "rang_chiffre": 1,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -3241,7 +3239,7 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": 2,
+   "pairs": 1,
    "bons": 0,
    "etoiles": 1
   }
@@ -3268,7 +3266,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3286,7 +3284,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 3,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -3344,7 +3342,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 3,
-     "rang_numero": 3,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3409,7 +3407,7 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 4,
+    "propose": 6,
     "sorti": 2,
     "faits": {
      "exact": 0,
@@ -3417,9 +3415,9 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 4,
+     "rang_numero": 3,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "Chiffre d'il y a 2 tirages"
@@ -3435,8 +3433,8 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_chiffre": 3,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3445,15 +3443,15 @@
    },
    {
     "pos": "n3",
-    "propose": 25,
+    "propose": 29,
     "sorti": 28,
     "faits": {
      "exact": 0,
-     "ecart": -1,
-     "a1": 0,
+     "ecart": 1,
+     "a1": 1,
      "tranche": 0,
      "rang_chiffre": 3,
-     "rang_numero": 4,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3470,7 +3468,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 2,
-     "rang_numero": 2,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 1,
@@ -3577,7 +3575,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 3,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -3627,15 +3625,15 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 48,
     "sorti": 47,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
-     "a1": 0,
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
      "tranche": 0,
      "rang_chiffre": 3,
-     "rang_numero": 1,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3682,8 +3680,8 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": 1,
-   "bons": 1,
+   "pairs": 2,
+   "bons": 0,
    "etoiles": 1
   }
  },
@@ -3708,7 +3706,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 4,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 1,
@@ -3723,7 +3721,7 @@
    },
    {
     "pos": "n2",
-    "propose": 14,
+    "propose": 16,
     "sorti": 21,
     "faits": {
      "exact": 0,
@@ -3733,7 +3731,7 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": []
     }
@@ -3759,15 +3757,15 @@
    },
    {
     "pos": "n4",
-    "propose": 34,
+    "propose": 45,
     "sorti": 34,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
+     "exact": 0,
+     "ecart": 1,
      "a1": 0,
-     "tranche": 0,
+     "tranche": 1,
      "rang_chiffre": 1,
-     "rang_numero": 1,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3783,7 +3781,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 3,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -3834,9 +3832,9 @@
    }
   ],
   "tout": {
-   "somme": -1,
-   "pairs": 0,
-   "bons": 1,
+   "somme": 1,
+   "pairs": -1,
+   "bons": 0,
    "etoiles": 1
   }
  },
@@ -3892,16 +3890,16 @@
    },
    {
     "pos": "n3",
-    "propose": 26,
+    "propose": 28,
     "sorti": 8,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
      "tranche": 2,
-     "rang_chiffre": 4,
+     "rang_chiffre": 3,
      "rang_numero": 0,
-     "decale": 0,
+     "decale": 1,
      "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
@@ -3911,7 +3909,7 @@
    },
    {
     "pos": "n4",
-    "propose": 35,
+    "propose": 31,
     "sorti": 28,
     "faits": {
      "exact": 0,
@@ -3928,7 +3926,7 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 49,
     "sorti": 39,
     "faits": {
      "exact": 0,
@@ -3966,13 +3964,13 @@
    },
    {
     "pos": "e2",
-    "propose": 10,
+    "propose": 8,
     "sorti": 11,
     "faits": {
      "exact": 0,
      "ecart": -1,
-     "a1": -1,
-     "tranche": 0,
+     "a1": 0,
+     "tranche": -1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -3988,7 +3986,7 @@
   "tout": {
    "somme": 1,
    "pairs": -1,
-   "bons": 0,
+   "bons": 1,
    "etoiles": 1
   }
  },
@@ -4025,29 +4023,29 @@
    },
    {
     "pos": "n2",
-    "propose": 10,
+    "propose": 7,
     "sorti": 10,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
+     "exact": 0,
+     "ecart": -1,
      "a1": 0,
-     "tranche": 0,
-     "rang_chiffre": 4,
-     "rang_numero": 1,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 2,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
     }
    },
    {
     "pos": "n3",
-    "propose": 25,
+    "propose": 29,
     "sorti": 30,
     "faits": {
      "exact": 0,
      "ecart": -1,
-     "a1": 0,
+     "a1": -1,
      "tranche": -1,
      "rang_chiffre": 0,
      "rang_numero": 0,
@@ -4066,8 +4064,8 @@
      "ecart": -1,
      "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 3,
-     "rang_numero": 4,
+     "rang_chiffre": 4,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -4083,8 +4081,8 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 3,
-     "rang_numero": 2,
+     "rang_chiffre": 4,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -4095,15 +4093,15 @@
    },
    {
     "pos": "e1",
-    "propose": 2,
+    "propose": 1,
     "sorti": 1,
     "faits": {
-     "exact": 0,
-     "ecart": 1,
-     "a1": 1,
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 2,
+     "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -4130,9 +4128,9 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": -2,
-   "bons": 1,
-   "etoiles": 0
+   "pairs": -3,
+   "bons": 0,
+   "etoiles": 1
   }
  },
  {
@@ -4157,7 +4155,7 @@
      "a1": -1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -4227,8 +4225,8 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
-     "rang_numero": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -4263,7 +4261,7 @@
      "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -4337,7 +4335,7 @@
      "ecart": 1,
      "a1": 1,
      "tranche": 0,
-     "rang_chiffre": 4,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -4355,7 +4353,7 @@
      "a1": 0,
      "tranche": 1,
      "rang_chiffre": 2,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -4372,7 +4370,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -4389,7 +4387,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -4435,17 +4433,17 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 6,
+    "propose": 3,
     "sorti": 25,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
      "tranche": -2,
-     "rang_chiffre": 0,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 1,
      "avis": [
       "Chiffre d'il y a 2 tirages",
@@ -4455,7 +4453,7 @@
    },
    {
     "pos": "n2",
-    "propose": 17,
+    "propose": 13,
     "sorti": 30,
     "faits": {
      "exact": 0,
@@ -4511,17 +4509,17 @@
    },
    {
     "pos": "n5",
-    "propose": 45,
+    "propose": 47,
     "sorti": 50,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
+     "rang_chiffre": 1,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "Place habituelle",
@@ -4568,7 +4566,7 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": -3,
+   "pairs": -4,
    "bons": 0,
    "etoiles": 0
   }
@@ -4657,17 +4655,17 @@
    },
    {
     "pos": "n5",
-    "propose": 48,
+    "propose": 47,
     "sorti": 47,
     "faits": {
-     "exact": 0,
-     "ecart": 1,
-     "a1": 1,
+     "exact": 1,
+     "ecart": 0,
+     "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
-     "rang_numero": 2,
+     "rang_chiffre": 2,
+     "rang_numero": 1,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "EXPLORER"
@@ -4717,8 +4715,8 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": 1,
-   "bons": 1,
+   "pairs": 0,
+   "bons": 2,
    "etoiles": 1
   }
  },
@@ -4743,8 +4741,8 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
-     "rang_numero": 4,
+     "rang_chiffre": 3,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -4791,13 +4789,13 @@
    },
    {
     "pos": "n4",
-    "propose": 42,
+    "propose": 34,
     "sorti": 46,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
-     "tranche": 0,
+     "tranche": -1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -4811,17 +4809,17 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 49,
     "sorti": 48,
     "faits": {
      "exact": 0,
-     "ecart": -1,
-     "a1": -1,
+     "ecart": 1,
+     "a1": 1,
      "tranche": 0,
      "rang_chiffre": 4,
      "rang_numero": 3,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "LOTERIE unité"
@@ -4895,15 +4893,15 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 6,
+    "propose": 3,
     "sorti": 5,
     "faits": {
      "exact": 0,
-     "ecart": 1,
-     "a1": 1,
+     "ecart": -1,
+     "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -4914,13 +4912,13 @@
    },
    {
     "pos": "n2",
-    "propose": 17,
+    "propose": 20,
     "sorti": 29,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
-     "tranche": -1,
+     "tranche": 0,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -4960,7 +4958,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -4972,15 +4970,15 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 49,
     "sorti": 49,
     "faits": {
-     "exact": 0,
-     "ecart": -1,
+     "exact": 1,
+     "ecart": 0,
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 2,
-     "rang_numero": 3,
+     "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -4996,8 +4994,8 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
-     "rang_numero": 4,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5014,7 +5012,7 @@
      "a1": 1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5025,7 +5023,7 @@
   "tout": {
    "somme": -1,
    "pairs": 2,
-   "bons": 0,
+   "bons": 1,
    "etoiles": 0
   }
  },
@@ -5140,7 +5138,7 @@
    },
    {
     "pos": "e1",
-    "propose": 1,
+    "propose": 2,
     "sorti": 6,
     "faits": {
      "exact": 0,
@@ -5165,7 +5163,7 @@
      "a1": -1,
      "tranche": -1,
      "rang_chiffre": 3,
-     "rang_numero": 2,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5337,7 +5335,7 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 3,
+    "propose": 5,
     "sorti": 8,
     "faits": {
      "exact": 0,
@@ -5362,7 +5360,7 @@
      "a1": -1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5371,17 +5369,17 @@
    },
    {
     "pos": "n3",
-    "propose": 26,
+    "propose": 29,
     "sorti": 30,
     "faits": {
      "exact": 0,
      "ecart": -1,
-     "a1": 0,
+     "a1": -1,
      "tranche": -1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": []
     }
@@ -5429,7 +5427,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -5464,7 +5462,7 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": -1,
+   "pairs": -2,
    "bons": 0,
    "etoiles": 0
   }
@@ -5491,7 +5489,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -5500,7 +5498,7 @@
    },
    {
     "pos": "n2",
-    "propose": 17,
+    "propose": 19,
     "sorti": 14,
     "faits": {
      "exact": 0,
@@ -5510,7 +5508,7 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "Chiffre d'il y a 2 tirages"
@@ -5519,13 +5517,13 @@
    },
    {
     "pos": "n3",
-    "propose": 29,
+    "propose": 19,
     "sorti": 28,
     "faits": {
      "exact": 0,
-     "ecart": 1,
-     "a1": 1,
-     "tranche": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -5544,7 +5542,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 3,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -5597,7 +5595,7 @@
      "a1": 0,
      "tranche": 1,
      "rang_chiffre": 3,
-     "rang_numero": 3,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 1,
@@ -5609,7 +5607,7 @@
    }
   ],
   "tout": {
-   "somme": 1,
+   "somme": -1,
    "pairs": 0,
    "bons": 0,
    "etoiles": 0
@@ -5629,15 +5627,15 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 5,
+    "propose": 2,
     "sorti": 2,
     "faits": {
-     "exact": 0,
-     "ecart": 1,
+     "exact": 1,
+     "ecart": 0,
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 0,
+     "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5684,15 +5682,15 @@
    },
    {
     "pos": "n4",
-    "propose": 39,
+    "propose": 37,
     "sorti": 37,
     "faits": {
-     "exact": 0,
-     "ecart": 1,
+     "exact": 1,
+     "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 0,
-     "rang_numero": 2,
+     "rang_chiffre": 4,
+     "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5703,15 +5701,15 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 49,
     "sorti": 47,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
+     "exact": 0,
+     "ecart": 1,
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 1,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5727,7 +5725,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
+     "rang_chiffre": 0,
      "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -5755,8 +5753,8 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": -2,
-   "bons": 1,
+   "pairs": -1,
+   "bons": 2,
    "etoiles": 0
   }
  },
@@ -5794,15 +5792,15 @@
    },
    {
     "pos": "n2",
-    "propose": 14,
+    "propose": 12,
     "sorti": 12,
     "faits": {
-     "exact": 0,
-     "ecart": 1,
+     "exact": 1,
+     "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 0,
-     "rang_numero": 0,
+     "rang_chiffre": 4,
+     "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5813,17 +5811,17 @@
    },
    {
     "pos": "n3",
-    "propose": 24,
+    "propose": 21,
     "sorti": 19,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 2,
+     "rang_chiffre": 3,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": [
       "Place habituelle",
@@ -5861,7 +5859,7 @@
      "a1": 1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 3,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -5878,7 +5876,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 4,
-     "rang_numero": 4,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5896,8 +5894,8 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 3,
-     "rang_numero": 5,
+     "rang_chiffre": 2,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5907,8 +5905,8 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": 0,
-   "bons": 0,
+   "pairs": -1,
+   "bons": 1,
    "etoiles": 0
   }
  },
@@ -5926,7 +5924,7 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 2,
+    "propose": 3,
     "sorti": 13,
     "faits": {
      "exact": 0,
@@ -6010,7 +6008,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 1,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 1,
@@ -6020,7 +6018,7 @@
    },
    {
     "pos": "e1",
-    "propose": 4,
+    "propose": 2,
     "sorti": 7,
     "faits": {
      "exact": 0,
@@ -6046,7 +6044,7 @@
      "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 3,
      "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -6060,7 +6058,7 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": 3,
+   "pairs": 2,
    "bons": 0,
    "etoiles": 1
   }
@@ -6086,7 +6084,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 2,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -6122,17 +6120,17 @@
    },
    {
     "pos": "n3",
-    "propose": 25,
+    "propose": 21,
     "sorti": 15,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 1,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": [
       "Tirage d'après"
@@ -6148,8 +6146,8 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
-     "rang_numero": 0,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 1,
@@ -6160,17 +6158,17 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 48,
     "sorti": 50,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 1,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "Place habituelle",
@@ -6181,15 +6179,15 @@
    },
    {
     "pos": "e1",
-    "propose": 3,
+    "propose": 1,
     "sorti": 1,
     "faits": {
-     "exact": 0,
-     "ecart": 1,
+     "exact": 1,
+     "ecart": 0,
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 3,
+     "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -6208,7 +6206,7 @@
      "a1": 1,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 4,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -6218,9 +6216,9 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": 0,
+   "pairs": 1,
    "bons": 0,
-   "etoiles": 0
+   "etoiles": 1
   }
  },
  {
@@ -6254,15 +6252,15 @@
    },
    {
     "pos": "n2",
-    "propose": 16,
+    "propose": 14,
     "sorti": 16,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
+     "exact": 0,
+     "ecart": -1,
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 2,
-     "rang_numero": 1,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -6274,7 +6272,7 @@
    },
    {
     "pos": "n3",
-    "propose": 24,
+    "propose": 25,
     "sorti": 18,
     "faits": {
      "exact": 0,
@@ -6308,7 +6306,7 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 49,
     "sorti": 28,
     "faits": {
      "exact": 0,
@@ -6344,15 +6342,15 @@
    },
    {
     "pos": "e2",
-    "propose": 10,
+    "propose": 9,
     "sorti": 10,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
-     "a1": 0,
-     "tranche": 0,
-     "rang_chiffre": 1,
-     "rang_numero": 1,
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": -1,
+     "rang_chiffre": 2,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -6362,9 +6360,9 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": -3,
-   "bons": 1,
-   "etoiles": 1
+   "pairs": -4,
+   "bons": 0,
+   "etoiles": 0
   }
  },
  {
@@ -6398,17 +6396,17 @@
    },
    {
     "pos": "n2",
-    "propose": 16,
+    "propose": 10,
     "sorti": 17,
     "faits": {
      "exact": 0,
      "ecart": -1,
-     "a1": -1,
+     "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
      "rang_numero": 2,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": [
       "Place habituelle",
@@ -6492,7 +6490,7 @@
    },
    {
     "pos": "e2",
-    "propose": 10,
+    "propose": 11,
     "sorti": 3,
     "faits": {
      "exact": 0,
@@ -6536,7 +6534,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 4,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -6554,7 +6552,7 @@
      "a1": 0,
      "tranche": 1,
      "rang_chiffre": 4,
-     "rang_numero": 4,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -6570,7 +6568,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 3,
+     "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -6587,7 +6585,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -2,
-     "rang_chiffre": 4,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -6606,14 +6604,15 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 1,
+     "rang_chiffre": 3,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "Place habituelle",
-      "Tirage d'après"
+      "Tirage d'après",
+      "Niches"
      ]
     }
    },
@@ -6675,7 +6674,7 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 7,
+    "propose": 5,
     "sorti": 11,
     "faits": {
      "exact": 0,
@@ -6685,7 +6684,7 @@
      "rang_chiffre": 2,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": [
       "Place habituelle",
@@ -6714,13 +6713,13 @@
    },
    {
     "pos": "n3",
-    "propose": 29,
+    "propose": 19,
     "sorti": 15,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
-     "tranche": 1,
+     "tranche": 0,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -6743,7 +6742,7 @@
      "a1": 0,
      "tranche": 1,
      "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -6755,17 +6754,17 @@
    },
    {
     "pos": "n5",
-    "propose": 50,
+    "propose": 48,
     "sorti": 49,
     "faits": {
      "exact": 0,
-     "ecart": 1,
-     "a1": 1,
+     "ecart": -1,
+     "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 2,
-     "rang_numero": 3,
+     "rang_chiffre": 3,
+     "rang_numero": 2,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": [
       "LOTERIE unité"
@@ -6800,7 +6799,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -6849,7 +6848,7 @@
    },
    {
     "pos": "n2",
-    "propose": 17,
+    "propose": 10,
     "sorti": 7,
     "faits": {
      "exact": 0,
@@ -6870,7 +6869,7 @@
    },
    {
     "pos": "n3",
-    "propose": 26,
+    "propose": 28,
     "sorti": 12,
     "faits": {
      "exact": 0,
@@ -6887,13 +6886,13 @@
    },
    {
     "pos": "n4",
-    "propose": 32,
+    "propose": 42,
     "sorti": 31,
     "faits": {
      "exact": 0,
      "ecart": 1,
-     "a1": 1,
-     "tranche": 0,
+     "a1": 0,
+     "tranche": 1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -6945,8 +6944,8 @@
      "ecart": 1,
      "a1": 1,
      "tranche": 0,
-     "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -6958,7 +6957,7 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": -1,
+   "pairs": 0,
    "bons": 0,
    "etoiles": 0
   }
@@ -6984,7 +6983,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 0,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 1,
@@ -6994,7 +6993,7 @@
    },
    {
     "pos": "n2",
-    "propose": 17,
+    "propose": 10,
     "sorti": 8,
     "faits": {
      "exact": 0,
@@ -7003,7 +7002,7 @@
      "tranche": 1,
      "rang_chiffre": 0,
      "rang_numero": 0,
-     "decale": 0,
+     "decale": 1,
      "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
@@ -7011,13 +7010,13 @@
    },
    {
     "pos": "n3",
-    "propose": 26,
+    "propose": 19,
     "sorti": 10,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
-     "tranche": 1,
+     "tranche": 0,
      "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
@@ -7028,7 +7027,7 @@
    },
    {
     "pos": "n4",
-    "propose": 38,
+    "propose": 31,
     "sorti": 22,
     "faits": {
      "exact": 0,
@@ -7038,24 +7037,24 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": []
     }
    },
    {
     "pos": "n5",
-    "propose": 48,
+    "propose": 46,
     "sorti": 35,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 4,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": []
     }
@@ -7100,8 +7099,8 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": 1,
-   "bons": 0,
+   "pairs": 0,
+   "bons": 1,
    "etoiles": 1
   }
  },
@@ -7148,7 +7147,9 @@
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 1,
-     "avis": []
+     "avis": [
+      "Niches"
+     ]
     }
    },
    {
@@ -7275,8 +7276,8 @@
      "ecart": -1,
      "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 4,
-     "rang_numero": 3,
+     "rang_chiffre": 0,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
@@ -7293,7 +7294,7 @@
      "a1": 0,
      "tranche": -1,
      "rang_chiffre": 0,
-     "rang_numero": 0,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -7447,7 +7448,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 2,
+     "rang_chiffre": 3,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -7464,7 +7465,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 0,
      "decale": -2,
      "chiffre_ailleurs": 1,
@@ -7494,14 +7495,14 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 48,
     "sorti": 49,
     "faits": {
      "exact": 0,
      "ecart": -1,
-     "a1": 0,
+     "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -7548,7 +7549,7 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": 1,
+   "pairs": 2,
    "bons": 1,
    "etoiles": 0
   }
@@ -7591,7 +7592,7 @@
      "ecart": 1,
      "a1": 1,
      "tranche": 0,
-     "rang_chiffre": 4,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 1,
      "chiffre_ailleurs": 1,
@@ -7635,7 +7636,7 @@
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 49,
     "sorti": 35,
     "faits": {
      "exact": 0,
@@ -7645,7 +7646,7 @@
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
       "Chiffre d'il y a 2 tirages",
@@ -7736,8 +7737,8 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 4,
-     "rang_numero": 4,
+     "rang_chiffre": 2,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 1,
@@ -7750,7 +7751,7 @@
    },
    {
     "pos": "n3",
-    "propose": 25,
+    "propose": 24,
     "sorti": 16,
     "faits": {
      "exact": 0,
@@ -7760,7 +7761,7 @@
      "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 1,
      "avis": [
       "Même chiffre"
@@ -7769,14 +7770,14 @@
    },
    {
     "pos": "n4",
-    "propose": 34,
+    "propose": 24,
     "sorti": 37,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
-     "tranche": 0,
-     "rang_chiffre": 0,
+     "tranche": -1,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -7827,7 +7828,7 @@
      "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 1,
      "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -7837,8 +7838,8 @@
    }
   ],
   "tout": {
-   "somme": 0,
-   "pairs": 0,
+   "somme": -1,
+   "pairs": 1,
    "bons": 0,
    "etoiles": 1
   }
@@ -7893,7 +7894,7 @@
    },
    {
     "pos": "n3",
-    "propose": 24,
+    "propose": 25,
     "sorti": 35,
     "faits": {
      "exact": 0,
@@ -7902,56 +7903,56 @@
      "tranche": -1,
      "rang_chiffre": 2,
      "rang_numero": 0,
-     "decale": -2,
-     "chiffre_ailleurs": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": []
     }
    },
    {
     "pos": "n4",
-    "propose": 32,
+    "propose": 45,
     "sorti": 44,
     "faits": {
      "exact": 0,
-     "ecart": -1,
-     "a1": 0,
-     "tranche": -1,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
      "rang_chiffre": 2,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
     }
    },
    {
     "pos": "n5",
-    "propose": 47,
+    "propose": 45,
     "sorti": 47,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
+     "exact": 0,
+     "ecart": -1,
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 1,
+     "rang_numero": 2,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
     }
    },
    {
     "pos": "e1",
-    "propose": 4,
+    "propose": 2,
     "sorti": 7,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
+     "rang_chiffre": 3,
      "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -7970,8 +7971,8 @@
      "ecart": -1,
      "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 1,
-     "rang_numero": 2,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -7983,8 +7984,8 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": 2,
-   "bons": 2,
+   "pairs": 0,
+   "bons": 0,
    "etoiles": 0
   }
  },
@@ -8039,15 +8040,15 @@
    },
    {
     "pos": "n3",
-    "propose": 29,
+    "propose": 35,
     "sorti": 32,
     "faits": {
      "exact": 0,
-     "ecart": -1,
+     "ecart": 1,
      "a1": 0,
-     "tranche": -1,
+     "tranche": 0,
      "rang_chiffre": 4,
-     "rang_numero": 4,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -8116,7 +8117,7 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 2,
+     "rang_chiffre": 3,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -8153,7 +8154,7 @@
      "ecart": 1,
      "a1": 1,
      "tranche": 0,
-     "rang_chiffre": 2,
+     "rang_chiffre": 3,
      "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 1,
@@ -8163,48 +8164,48 @@
    },
    {
     "pos": "n2",
-    "propose": 17,
+    "propose": 21,
     "sorti": 12,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
-     "tranche": 0,
+     "tranche": 1,
      "rang_chiffre": 0,
      "rang_numero": 0,
-     "decale": 2,
-     "chiffre_ailleurs": 1,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": []
     }
    },
    {
     "pos": "n3",
-    "propose": 33,
+    "propose": 29,
     "sorti": 14,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
-     "tranche": 2,
+     "tranche": 1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 1,
+     "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": []
     }
    },
    {
     "pos": "n4",
-    "propose": 32,
+    "propose": 42,
     "sorti": 17,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
-     "tranche": 2,
-     "rang_chiffre": 4,
+     "tranche": 3,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 1,
@@ -8240,7 +8241,7 @@
      "ecart": 0,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 1,
+     "rang_chiffre": 2,
      "rang_numero": 1,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -8260,7 +8261,7 @@
      "ecart": -1,
      "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 0,
+     "rang_chiffre": 3,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -8272,7 +8273,7 @@
   "tout": {
    "somme": 1,
    "pairs": 0,
-   "bons": 1,
+   "bons": 0,
    "etoiles": 1
   }
  },
@@ -8316,12 +8317,14 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 0,
+     "rang_chiffre": 4,
      "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,
-     "avis": []
+     "avis": [
+      "Niches"
+     ]
     }
    },
    {
@@ -8343,17 +8346,17 @@
    },
    {
     "pos": "n4",
-    "propose": 32,
+    "propose": 28,
     "sorti": 39,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
-     "tranche": 0,
+     "tranche": -1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 0,
      "avis": []
     }
@@ -8403,8 +8406,8 @@
      "ecart": 1,
      "a1": 0,
      "tranche": 1,
-     "rang_chiffre": 0,
-     "rang_numero": 3,
+     "rang_chiffre": 4,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -8433,7 +8436,7 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 1,
+    "propose": 2,
     "sorti": 7,
     "faits": {
      "exact": 0,
@@ -8450,17 +8453,17 @@
    },
    {
     "pos": "n2",
-    "propose": 15,
+    "propose": 17,
     "sorti": 13,
     "faits": {
      "exact": 0,
      "ecart": 1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
+     "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
-     "chiffre_ailleurs": 0,
+     "chiffre_ailleurs": 1,
      "recopie": 1,
      "avis": [
       "Même chiffre",
@@ -8489,13 +8492,13 @@
    },
    {
     "pos": "n4",
-    "propose": 35,
+    "propose": 41,
     "sorti": 47,
     "faits": {
      "exact": 0,
      "ecart": -1,
      "a1": 0,
-     "tranche": -1,
+     "tranche": 0,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -8562,7 +8565,7 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": 0,
+   "pairs": 1,
    "bons": 1,
    "etoiles": 1
   }
@@ -8728,13 +8731,13 @@
   "obs": [
    {
     "pos": "n1",
-    "propose": 3,
+    "propose": 24,
     "sorti": 16,
     "faits": {
      "exact": 0,
-     "ecart": -1,
+     "ecart": 1,
      "a1": 0,
-     "tranche": -1,
+     "tranche": 1,
      "rang_chiffre": 0,
      "rang_numero": 0,
      "decale": 0,
@@ -8753,7 +8756,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 4,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -8844,7 +8847,7 @@
      "ecart": -1,
      "a1": 0,
      "tranche": -1,
-     "rang_chiffre": 0,
+     "rang_chiffre": 3,
      "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
@@ -8855,7 +8858,7 @@
   ],
   "tout": {
    "somme": -1,
-   "pairs": 1,
+   "pairs": 2,
    "bons": 0,
    "etoiles": 0
   }

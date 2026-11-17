@@ -2670,5 +2670,86 @@
    "plus e1"
   ],
   "nom": "invention G165"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M3",
+  "garde": "somme des étoiles",
+  "nom": "invention M131"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 25,
+  "nom": "invention M132"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G140",
+   "Restes chinois 10",
+   "Bande serrée 2x-1y+0"
+  ],
+  "nom": "invention M133"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir",
+   "Kneser-Ney 3"
+  ],
+  "nom": "invention M134"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 3",
+   "Carte de Moon même trajet 5.0",
+   "formule 2x-2y-2"
+  ],
+  "nom": "invention M135"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Numéros du même jour",
+   "Graphe de visibilité 40",
+   "Lempel-Ziv récent"
+  ],
+  "nom": "invention M136"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir 50",
+   "plus e2"
+  ],
+  "nom": "invention M137"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M3",
+   "Carte de Moon trajet moyen 2",
+   "cycle 104"
+  ],
+  "nom": "invention M138"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 4,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M139"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G53",
+   "Atlas boussole même distance 3 C"
+  ],
+  "nom": "invention M140"
  }
 ]
