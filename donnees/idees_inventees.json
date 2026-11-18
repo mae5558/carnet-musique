@@ -3553,6 +3553,97 @@
   "nom": "invention M190"
  },
  {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 3,
+  "nom": "invention M191"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M179",
+   "glisse -1 lag 3",
+   "formule 1x-2y+0"
+  ],
+  "nom": "invention M192"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M179",
+  "garde": "formule 2x-1y-1",
+  "nom": "invention M193"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 25,
+  "nom": "invention M194"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M195"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M142",
+   "Carte de Moon distance habituelle 2.0",
+   "après n1 d'il y a 2 tirages"
+  ],
+  "nom": "invention M196"
+ },
+ {
+  "type": "filtre",
+  "idee": "Escalier",
+  "garde": "Numéros oubliés du tirage",
+  "nom": "invention M197"
+ },
+ {
+  "type": "cycle",
+  "K": 6,
+  "dec": 1,
+  "nom": "invention M198"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    1
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M199"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M200"
+ },
+ {
   "type": "filtre",
   "idee": "invention G160",
   "garde": "contraire de après e1 deux fois",

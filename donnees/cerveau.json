@@ -10337,14 +10337,14 @@
    "top1": 24,
    "top4": 118,
    "exact": 11,
-   "exact3": 35
+   "exact3": 34
   },
   "n3": {
    "n": 290,
    "top1": 30,
    "top4": 127,
-   "exact": 13,
-   "exact3": 34
+   "exact": 14,
+   "exact3": 33
   },
   "n4": {
    "n": 290,
@@ -10355,52 +10355,52 @@
   },
   "n5": {
    "n": 290,
-   "top1": 32,
+   "top1": 31,
    "top4": 135,
    "exact": 25,
-   "exact3": 67
+   "exact3": 68
   },
   "e1": {
    "n": 290,
    "top1": 42,
-   "top4": 162,
+   "top4": 163,
    "exact": 37,
-   "exact3": 117
+   "exact3": 116
   },
   "e2": {
    "n": 290,
    "top1": 46,
-   "top4": 134,
+   "top4": 136,
    "exact": 34,
-   "exact3": 106
+   "exact3": 107
   }
  },
  "sequence": {
   "n": 290,
-  "numeros": 155,
-  "etoiles": 91,
-  "meilleur": 449
+  "numeros": 154,
+  "etoiles": 95,
+  "meilleur": 451
  },
  "accord": {
   "0": [
-   67,
-   620
+   66,
+   615
   ],
   "3": [
-   34,
-   225
+   36,
+   232
   ],
   "2": [
-   63,
-   512
+   60,
+   502
   ],
   "1": [
    69,
-   579
+   578
   ],
   "4": [
-   12,
-   94
+   13,
+   103
   ]
  },
  "derniers": [
@@ -10479,8 +10479,8 @@
     "e2": {
      "top4": [
       1,
-      6,
       2,
+      0,
       9
      ],
      "numero": 10,
@@ -10563,12 +10563,12 @@
     "e2": {
      "top4": [
       0,
-      6,
       1,
-      9
+      9,
+      2
      ],
      "numero": 10,
-     "ok": true
+     "ok": false
     }
    }
   },
@@ -10631,7 +10631,7 @@
       0,
       9
      ],
-     "numero": 48,
+     "numero": 47,
      "ok": true
     },
     "e1": {
@@ -10648,8 +10648,8 @@
      "top4": [
       1,
       2,
-      8,
-      0
+      0,
+      8
      ],
      "numero": 11,
      "ok": true
@@ -10899,9 +10899,9 @@
     "e2": {
      "top4": [
       1,
-      6,
+      2,
       8,
-      7
+      0
      ],
      "numero": 12,
      "ok": false
@@ -10985,10 +10985,10 @@
       1,
       0,
       8,
-      9
+      2
      ],
      "numero": 11,
-     "ok": false
+     "ok": true
     }
    }
   },
@@ -11299,9 +11299,9 @@
    "rate": 170
   },
   "n3": {
-   "exact": 13,
+   "exact": 14,
    "dizaine": 18,
-   "top4": 100,
+   "top4": 99,
    "rate": 159
   },
   "n4": {
@@ -11312,21 +11312,21 @@
   },
   "n5": {
    "exact": 25,
-   "dizaine": 13,
-   "top4": 99,
+   "dizaine": 14,
+   "top4": 98,
    "rate": 153
   },
   "e1": {
    "exact": 37,
    "dizaine": 2,
-   "top4": 124,
-   "rate": 127
+   "top4": 125,
+   "rate": 126
   },
   "e2": {
    "exact": 34,
    "dizaine": 2,
-   "top4": 101,
-   "rate": 153
+   "top4": 103,
+   "rate": 151
   }
  },
  "affilee": {
@@ -11478,12 +11478,12 @@
    "tranche": 112,
    "autre_place": 21,
    "chiffre_ailleurs": 93,
-   "biais": -553,
+   "biais": -556,
    "ecarts": {
     "-9": 7,
     "4": 13,
     "-3": 13,
-    "-14": 7,
+    "-14": 6,
     "-12": 6,
     "15": 4,
     "3": 13,
@@ -11517,7 +11517,7 @@
     "11": 2,
     "10": 5,
     "-19": 3,
-    "-17": 6,
+    "-17": 7,
     "6": 5,
     "-23": 3,
     "-28": 1,
@@ -11535,10 +11535,10 @@
   "n3": {
    "n": 290,
    "a1": 20,
-   "tranche": 85,
+   "tranche": 86,
    "autre_place": 24,
-   "chiffre_ailleurs": 96,
-   "biais": 100,
+   "chiffre_ailleurs": 94,
+   "biais": 96,
    "ecarts": {
     "-7": 11,
     "5": 12,
@@ -11555,7 +11555,7 @@
     "-23": 3,
     "-8": 9,
     "-14": 8,
-    "0": 13,
+    "0": 14,
     "15": 3,
     "-10": 7,
     "-19": 4,
@@ -11571,7 +11571,7 @@
     "19": 7,
     "-1": 10,
     "-16": 5,
-    "4": 15,
+    "4": 14,
     "3": 7,
     "-6": 8,
     "25": 2,
@@ -11606,7 +11606,7 @@
    "a1": 28,
    "tranche": 107,
    "autre_place": 18,
-   "chiffre_ailleurs": 102,
+   "chiffre_ailleurs": 103,
    "biais": 468,
    "ecarts": {
     "1": 15,
@@ -11673,20 +11673,20 @@
    "tranche": 211,
    "autre_place": 2,
    "chiffre_ailleurs": 90,
-   "biais": 1187,
+   "biais": 1190,
    "ecarts": {
     "-4": 7,
-    "-1": 22,
+    "-1": 21,
     "19": 4,
     "-2": 18,
     "28": 2,
     "16": 3,
-    "10": 8,
-    "4": 17,
+    "10": 9,
+    "4": 18,
     "14": 7,
     "6": 12,
     "-5": 4,
-    "1": 29,
+    "1": 30,
     "9": 11,
     "0": 25,
     "-3": 10,
@@ -11701,7 +11701,7 @@
     "3": 11,
     "-15": 1,
     "-9": 1,
-    "2": 20,
+    "2": 19,
     "-13": 1,
     "17": 1,
     "20": 1,
@@ -11710,7 +11710,7 @@
     "-19": 1,
     "-6": 1,
     "-7": 2,
-    "11": 3,
+    "11": 2,
     "27": 1,
     "31": 1,
     "15": 1,
@@ -11725,22 +11725,22 @@
   },
   "e1": {
    "n": 290,
-   "a1": 63,
+   "a1": 62,
    "tranche": 280,
    "autre_place": 0,
    "chiffre_ailleurs": 0,
-   "biais": -446,
+   "biais": -451,
    "ecarts": {
     "-6": 16,
     "5": 2,
     "0": 37,
-    "2": 27,
-    "-4": 25,
+    "2": 26,
+    "-4": 26,
     "6": 1,
     "3": 14,
-    "-3": 27,
-    "-2": 36,
-    "-1": 31,
+    "-3": 25,
+    "-2": 39,
+    "-1": 30,
     "4": 6,
     "-5": 17,
     "1": 32,
@@ -11752,22 +11752,22 @@
   },
   "e2": {
    "n": 290,
-   "a1": 72,
-   "tranche": 146,
+   "a1": 73,
+   "tranche": 147,
    "autre_place": 0,
    "chiffre_ailleurs": 0,
-   "biais": 64,
+   "biais": 72,
    "ecarts": {
-    "-1": 38,
+    "-1": 39,
     "1": 34,
     "7": 7,
     "5": 6,
     "-5": 14,
-    "3": 24,
+    "3": 25,
     "2": 26,
     "-2": 34,
     "-4": 17,
-    "-3": 19,
+    "-3": 17,
     "4": 19,
     "8": 4,
     "0": 34,
@@ -11788,7 +11788,7 @@
   5,
   5,
   9,
-  3,
+  4,
   5,
   5,
   10,
@@ -11829,13 +11829,13 @@
   13,
   12,
   10,
-  9,
-  10,
+  14,
+  11,
   6,
   7,
-  12,
-  1,
-  18,
+  11,
+  0,
+  16,
   17,
   4,
   10,
@@ -11848,7 +11848,7 @@
   1,
   8,
   5,
-  10,
+  7,
   14,
   6,
   16,
@@ -11889,7 +11889,7 @@
   2,
   0,
   4,
-  10,
+  13,
   14,
   2,
   9,
@@ -11922,8 +11922,8 @@
   10,
   7,
   3,
-  6,
-  6,
+  9,
+  4,
   8,
   8,
   6,
@@ -11931,14 +11931,14 @@
   11,
   12,
   10,
-  9,
-  4,
+  10,
+  7,
   9,
   12,
   8,
   8,
   5,
-  12,
+  9,
   4,
   7,
   8,
@@ -11948,11 +11948,11 @@
   11,
   10,
   3,
-  8,
+  10,
   17,
   9,
   9,
-  8,
+  6,
   6,
   8,
   9,
@@ -11977,7 +11977,7 @@
   12,
   17,
   6,
-  2,
+  3,
   2,
   19,
   19,
@@ -11988,7 +11988,7 @@
   6,
   6,
   10,
-  3,
+  2,
   7,
   9,
   5,
@@ -11996,7 +11996,7 @@
   6,
   13,
   5,
-  19,
+  20,
   18,
   8,
   6,
@@ -12012,7 +12012,7 @@
   0,
   13,
   2,
-  13,
+  11,
   6,
   2,
   5,
@@ -12024,7 +12024,7 @@
   5,
   5,
   4,
-  12,
+  10,
   8,
   5,
   16,
@@ -12038,7 +12038,7 @@
   11,
   2,
   3,
-  7,
+  9,
   14,
   7,
   10,
@@ -12061,12 +12061,12 @@
   12,
   7,
   12,
+  8,
   11,
-  9,
   2,
   16,
   7,
-  13,
+  14,
   12
  ],
  "plan_final": {
@@ -14462,40 +14462,6 @@
     150
    ],
    [
-    "invention G214",
-    [
-     [
-      19,
-      150
-     ],
-     [
-      20,
-      150
-     ],
-     [
-      23,
-      150
-     ],
-     [
-      24,
-      150
-     ],
-     [
-      41,
-      450
-     ],
-     [
-      23,
-      433
-     ],
-     [
-      0,
-      17
-     ]
-    ],
-    150
-   ],
-   [
     "invention G145",
     [
      [
@@ -14525,6 +14491,40 @@
      [
       0,
       0
+     ]
+    ],
+    150
+   ],
+   [
+    "invention G133",
+    [
+     [
+      16,
+      150
+     ],
+     [
+      22,
+      150
+     ],
+     [
+      24,
+      150
+     ],
+     [
+      17,
+      150
+     ],
+     [
+      42,
+      447
+     ],
+     [
+      24,
+      300
+     ],
+     [
+      5,
+      153
      ]
     ],
     150
@@ -14944,38 +14944,38 @@
  "serie_rangs": {
   "exact": [
    [
-    24,
-    248
+    22,
+    240
    ],
    [
     20,
-    188
+    183
    ],
    [
-    21,
-    162
+    20,
+    157
    ],
    [
     60,
-    881
+    861
    ]
   ],
   "libre": [
    [
     18,
-    201
+    195
+   ],
+   [
+    20,
+    195
    ],
    [
     21,
-    201
+    195
    ],
    [
-    22,
-    201
-   ],
-   [
-    207,
-    2153
+    201,
+    2090
    ]
   ]
  },
@@ -15002,7 +15002,7 @@
   "En e2, je me méfie de LOTERIE : seulement 37 fois sur 98.",
   "En e2, la niche la plus fiable est « 4 cases, 11 bons, 2 cibles » : 6 fois sur 11.",
   "Mon erreur en n2 : j'ai eu le bon chiffre mais la mauvaise dizaine 12 fois (numéro exact 11 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
-  "Mon erreur en n3 : j'ai eu le bon chiffre mais la mauvaise dizaine 18 fois (numéro exact 13 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+  "Mon erreur en n3 : j'ai eu le bon chiffre mais la mauvaise dizaine 18 fois (numéro exact 14 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
   "Mon erreur en n4 : j'ai eu le bon chiffre mais la mauvaise dizaine 20 fois (numéro exact 9 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
   "En n1, je propose en moyenne 5 trop bas : j'en tiens compte.",
   "En n1, quand mon numéro sort ailleurs, c'est le plus souvent 2 place(s) plus loin (4 fois).",
@@ -15010,18 +15010,18 @@
   "En n2, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (9 fois).",
   "En n2, bonne tranche 112 fois sur 290.",
   "En n3, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (10 fois).",
-  "En n3, bonne tranche 85 fois sur 290.",
-  "En n4, mon 1er chiffre est sorti à une autre place 102 fois sur 290 : le chiffre est bon, c'est la place qui est fausse.",
+  "En n3, bonne tranche 86 fois sur 290.",
+  "En n4, mon 1er chiffre est sorti à une autre place 103 fois sur 290 : le chiffre est bon, c'est la place qui est fausse.",
   "En n4, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (9 fois).",
   "En n4, bonne tranche 107 fois sur 290.",
   "En n5, je propose en moyenne 4 trop haut : j'en tiens compte.",
   "En n5, je suis tombé à 1 près 51 fois sur 290 : je regarde aussi les voisins de mon numéro.",
   "En n5, quand mon numéro sort ailleurs, c'est le plus souvent 2 place(s) plus tôt (1 fois).",
   "En n5, bonne tranche 211 fois sur 290.",
-  "En e1, je suis tombé à 1 près 63 fois sur 290 : je regarde aussi les voisins de mon numéro.",
+  "En e1, je suis tombé à 1 près 62 fois sur 290 : je regarde aussi les voisins de mon numéro.",
   "En e1, bonne tranche 280 fois sur 290.",
-  "En e2, je suis tombé à 1 près 72 fois sur 290 : je regarde aussi les voisins de mon numéro.",
-  "En e2, bonne tranche 146 fois sur 290.",
+  "En e2, je suis tombé à 1 près 73 fois sur 290 : je regarde aussi les voisins de mon numéro.",
+  "En e2, bonne tranche 147 fois sur 290.",
   "Ma position la plus difficile est n4 : raté 171 fois sur 290. J'y mets moins de poids quand je classe mes séquences.",
   "Pour la dizaine en n1, je me fie d'abord à la place habituelle : bon numéro 199 fois sur 300 (contre 186 sur 300 pour Idée : tranche analogues).",
   "Pour la dizaine en n2, je me fie d'abord aux numéros qui suivent d'habitude ce tirage : bon numéro 132 fois sur 300 (contre 95 sur 300 pour Idée : tranche analogues).",
@@ -15029,23 +15029,23 @@
   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 129 fois sur 300 (contre 80 sur 300 pour Idée : tranche du voisin).",
   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 221 fois sur 300 (contre 158 sur 300 pour Idée : tranche du voisin).",
   "En n1, mon idée la mieux prouvée : le dernier chiffre de 3 × dernier numéro +0 × avant-dernier -3. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 22 fois sur 150.",
-  "En n2, mon idée la mieux prouvée : « formule 1x+2y-3 », mais seulement les chiffres que « même nombre de suites » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 8 fois sur 71.",
+  "En n2, mon idée la mieux prouvée : le dernier chiffre de 50 moins le dernier numéro de cette place. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 18 fois sur 150.",
   "En n3, mon idée la mieux prouvée : « invention M140 », mais seulement les chiffres que « mémoire courte 16 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 16.",
   "En n4, mon idée la mieux prouvée : « il y a 19 tirages », mais seulement les chiffres que « Boomerang » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 10 fois sur 63.",
   "En n5, mon idée la mieux prouvée : « médiane 3 », mais seulement les chiffres que « formule 3x+2y-1 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 8.",
   "En e1, mon idée la mieux prouvée : le chiffre le plus sorti ici tous les 7 tirages, décalé de 5. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 25 fois sur 150.",
   "En e2, mon idée la mieux prouvée : le numéro entier le plus sorti à cette place sur 160 tirages, puis les suivants. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 32 fois sur 150.",
-  "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 34 fois sur 225.",
-  "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 12 fois sur 94.",
+  "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 36 fois sur 232.",
+  "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 13 fois sur 103.",
   "En relisant mes notes : En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 6 fois : j'en tiens compte.",
   "En relisant mes notes : En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 8 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte.",
+  "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
   "En relisant mes notes : En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
-  "Mon registre : 1918 changements essayés et notés, 115 m'ont aidé, 1803 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+  "Mon registre : 1949 changements essayés et notés, 116 m'ont aidé, 1833 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
   "Mes idées : 1514 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "Les numéros LOTERIE « sans place fixe » sont sortis 324 fois sur 3315.",
