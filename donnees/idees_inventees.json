@@ -3329,5 +3329,114 @@
   "W": 45,
   "demi": 25,
   "nom": "invention G195"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G196"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G197"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M79",
+   "après les chiffres de n2 et n5"
+  ],
+  "nom": "invention G198"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M162",
+   "formule 1x+1y-2",
+   "même somme des unités"
+  ],
+  "nom": "invention G199"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G200"
+ },
+ {
+  "type": "filtre",
+  "idee": "médiane 3",
+  "garde": "Van Eck",
+  "nom": "invention G201"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "même nombre de multiples de 3",
+   "Boomerang",
+   "Résonance mod 5 sur 2"
+  ],
+  "nom": "invention G202"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G72",
+   "Cartographie croisée depuis n5",
+   "médiane 3"
+  ],
+  "nom": "invention G203"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G72",
+   "Carte triangle",
+   "glisse -1 lag 2"
+  ],
+  "nom": "invention G204"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    1
+   ],
+   [
+    4,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G205"
  }
 ]

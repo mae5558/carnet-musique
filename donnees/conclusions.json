@@ -10,23 +10,9 @@
    "13-11-2026",
    "17-11-2026"
   ],
-  "gagne": 31,
-  "perd": 7,
-  "texte": "En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 31 fois et perdre 7 fois : j'en tiens compte."
- },
- {
-  "pos": "n1",
-  "fait": "tranche",
-  "valeur": -1,
-  "fois": 3,
-  "dates": [
-   "10-11-2026",
-   "13-11-2026",
-   "17-11-2026"
-  ],
-  "gagne": 1,
-  "perd": 0,
-  "texte": "En n1, j'étais 1 tranche(s) trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte."
+  "gagne": 24,
+  "perd": 6,
+  "texte": "En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 24 fois et perdre 6 fois : j'en tiens compte."
  },
  {
   "pos": "n2",
@@ -38,13 +24,13 @@
    "13-11-2026",
    "17-11-2026"
   ],
-  "gagne": 9,
+  "gagne": 6,
   "perd": 10,
-  "texte": "En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 9 fois et perdre 10 fois : je le retire ici, seulement à cette place."
+  "texte": "En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 10 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n3",
-  "fait": "ecart",
+  "fait": "retire",
   "valeur": -1,
   "fois": 3,
   "dates": [
@@ -52,9 +38,9 @@
    "10-11-2026",
    "13-11-2026"
   ],
-  "gagne": 7,
-  "perd": 7,
-  "texte": "En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 7 fois et perdre 7 fois : j'en tiens compte."
+  "gagne": 5,
+  "perd": 6,
+  "texte": "En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 6 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n3",
