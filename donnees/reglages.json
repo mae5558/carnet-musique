@@ -27,7 +27,7 @@
   "p7": 0.0
  },
  "points": 2297,
- "essais": 6207,
+ "essais": 6213,
  "journal": [
   "17/11 02:43 7 idées par position : 1824 → 1826 points, je garde",
   "17/11 02:43 piste 2 du carnet = 0.25 : 1826 → 1839 points, je garde",
@@ -14488,11 +14488,47 @@
    "points": 2262,
    "avant": 2297,
    "garde": false
+  },
+  "15|A=5.38|clip=0.42|conf=60.26|flou=0.5|k_idees=8|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.35|rel=0.56|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 4', 'tranche fréquente 40', 'tranche analogues', 'tranche après celle de n1']": {
+   "quoi": "piste 7 du carnet = 0.35",
+   "points": 2249,
+   "avant": 2297,
+   "garde": false
+  },
+  "15|A=5.38|clip=0.42|conf=60.26|flou=0.5|k_idees=8|p2=0.5|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=0.56|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 4', 'tranche fréquente 40', 'tranche analogues', 'tranche après celle de n1']": {
+   "quoi": "piste 2 du carnet = 0.5",
+   "points": 2272,
+   "avant": 2297,
+   "garde": false
+  },
+  "15|A=5.38|clip=0.42|conf=60.26|flou=0.5|k_idees=8|p2=0.25|p4=0.0|p5=2.0|p6=0.0|p7=0.0|rel=0.56|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 4', 'tranche fréquente 40', 'tranche analogues', 'tranche après celle de n1']": {
+   "quoi": "piste 6 du carnet = 0.0",
+   "points": 2265,
+   "avant": 2297,
+   "garde": false
+  },
+  "15|A=5.38|clip=0.42|conf=60.26|flou=0.5|k_idees=8|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=0.56|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 4', 'tranche fréquente 40', 'tranche après celle de n1']": {
+   "quoi": "j'abandonne l'idée de tranche « tranche analogues »",
+   "points": 2273,
+   "avant": 2297,
+   "garde": false
+  },
+  "15|A=5.38|clip=0.42|conf=60.26|flou=0.5|k_idees=8|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=0.56|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 4', 'tranche analogues', 'tranche après celle de n1']": {
+   "quoi": "j'abandonne l'idée de tranche « tranche fréquente 40 »",
+   "points": 2276,
+   "avant": 2297,
+   "garde": false
+  },
+  "15|A=5.38|clip=0.42|conf=60.26|flou=0.5|k_idees=8|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.1|rel=0.56|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche du voisin', 'tranche cycle 4', 'tranche fréquente 40', 'tranche analogues', 'tranche après celle de n1']": {
+   "quoi": "piste 7 du carnet = 0.1",
+   "points": 2264,
+   "avant": 2297,
+   "garde": false
   }
  },
  "essais_lieux": {
-  "G": 2003,
-  "M": 4204
+  "M": 4210,
+  "G": 2003
  },
  "pistes_essayees": [
   "p2",

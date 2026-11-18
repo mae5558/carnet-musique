@@ -3794,5 +3794,89 @@
    "formule 1x+2y+2"
   ],
   "nom": "invention M210"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "moins e2"
+  ],
+  "nom": "invention M211"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x+2y-2",
+   "formule 3x+0y+3"
+  ],
+  "nom": "invention M212"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention M213"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G72",
+   "contraire de après la tranche de n1",
+   "plus n5"
+  ],
+  "nom": "invention M214"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M140",
+   "Ornstein-Uhlenbeck"
+  ],
+  "nom": "invention M215"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M216"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G53",
+   "formule 1x-2y-2",
+   "SINDy"
+  ],
+  "nom": "invention M217"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M218"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G53",
+  "garde": "après la tranche de e1",
+  "nom": "invention M219"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Bande serrée 2x+0y-1"
+  ],
+  "nom": "invention M220"
  }
 ]
