@@ -4077,5 +4077,85 @@
    "plus n2"
   ],
   "nom": "invention M240"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M140",
+   "contraire de cycle 104"
+  ],
+  "nom": "invention G216"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": -1,
+  "d": -2,
+  "q": 2,
+  "nom": "invention G217"
+ },
+ {
+  "type": "cycle",
+  "K": 50,
+  "dec": 1,
+  "nom": "invention G218"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G158",
+   "le plus fréquent 5"
+  ],
+  "nom": "invention G219"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M3",
+  "garde": "contraire de après les chiffres de n2 et e2",
+  "nom": "invention G220"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 100,
+  "nom": "invention G221"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G117",
+  "garde": "Kaprekar",
+  "nom": "invention G222"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G223"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G53",
+   "Numéros chauds",
+   "Résonance mod 3 sur 2"
+  ],
+  "nom": "invention G224"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G225"
  }
 ]
