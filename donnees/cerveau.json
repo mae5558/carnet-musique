@@ -13438,6 +13438,40 @@
     63
    ],
    [
+    "invention M204",
+    [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      150,
+      1497
+     ]
+    ],
+    3
+   ],
+   [
     "invention M155",
     [
      [
@@ -13671,40 +13705,6 @@
      [
       137,
       1350
-     ]
-    ],
-    150
-   ],
-   [
-    "rare 120",
-    [
-     [
-      20,
-      150
-     ],
-     [
-      14,
-      150
-     ],
-     [
-      14,
-      150
-     ],
-     [
-      20,
-      150
-     ],
-     [
-      49,
-      450
-     ],
-     [
-      33,
-      450
-     ],
-     [
-      0,
-      0
      ]
     ],
     150
@@ -14428,6 +14428,40 @@
     150
    ],
    [
+    "invention M206",
+    [
+     [
+      20,
+      150
+     ],
+     [
+      19,
+      150
+     ],
+     [
+      24,
+      150
+     ],
+     [
+      21,
+      150
+     ],
+     [
+      38,
+      300
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      28,
+      600
+     ]
+    ],
+    150
+   ],
+   [
     "invention G99",
     [
      [
@@ -14462,14 +14496,10 @@
     150
    ],
    [
-    "invention G145",
+    "invention G214",
     [
      [
-      18,
-      150
-     ],
-     [
-      25,
+      19,
       150
      ],
      [
@@ -14477,54 +14507,24 @@
       150
      ],
      [
-      22,
+      23,
       150
      ],
      [
-      45,
+      24,
+      150
+     ],
+     [
+      41,
       450
      ],
      [
-      20,
-      450
+      23,
+      433
      ],
      [
       0,
-      0
-     ]
-    ],
-    150
-   ],
-   [
-    "invention G133",
-    [
-     [
-      16,
-      150
-     ],
-     [
-      22,
-      150
-     ],
-     [
-      24,
-      150
-     ],
-     [
-      17,
-      150
-     ],
-     [
-      42,
-      447
-     ],
-     [
-      24,
-      300
-     ],
-     [
-      5,
-      153
+      17
      ]
     ],
     150
@@ -14944,38 +14944,38 @@
  "serie_rangs": {
   "exact": [
    [
+    24,
+    251
+   ],
+   [
+    20,
+    190
+   ],
+   [
     22,
-    240
-   ],
-   [
-    20,
-    183
-   ],
-   [
-    20,
-    157
+    164
    ],
    [
     60,
-    861
+    894
    ]
   ],
   "libre": [
    [
     18,
-    195
+    204
    ],
    [
-    20,
-    195
+    22,
+    204
    ],
    [
-    21,
-    195
+    22,
+    204
    ],
    [
-    201,
-    2090
+    209,
+    2186
    ]
   ]
  },
@@ -15039,14 +15039,14 @@
   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 13 fois sur 103.",
   "En relisant mes notes : En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 6 fois : j'en tiens compte.",
   "En relisant mes notes : En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 8 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
-  "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
+  "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte.",
+  "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
   "En relisant mes notes : En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
-  "Mon registre : 1949 changements essayés et notés, 116 m'ont aidé, 1833 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 1514 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
+  "Mon registre : 1962 changements essayés et notés, 116 m'ont aidé, 1846 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+  "Mes idées : 1534 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "Les numéros LOTERIE « sans place fixe » sont sortis 324 fois sur 3315.",
   "Les numéros LOTERIE exacts en e1 sont sortis 111 fois sur 999.",

@@ -3718,5 +3718,81 @@
   "W": 25,
   "demi": 25,
   "nom": "invention G215"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M162",
+  "garde": "Atlas vent dominant B",
+  "nom": "invention M201"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "le plus fréquent 8",
+   "formule 3x+1y-2",
+   "Atlas même trajet d'histoire 60 A"
+  ],
+  "nom": "invention M202"
+ },
+ {
+  "type": "cycle",
+  "K": 15,
+  "dec": 3,
+  "nom": "invention M203"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M3",
+  "garde": "contraire de après e1 d'il y a 2 tirages",
+  "nom": "invention M204"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M179",
+   "cycle 8"
+  ],
+  "nom": "invention M205"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G127",
+   "Atlas boussole 1 B",
+   "jumeaux même place"
+  ],
+  "nom": "invention M206"
+ },
+ {
+  "type": "cycle",
+  "K": 32,
+  "dec": 2,
+  "nom": "invention M207"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 6,
+  "nom": "invention M208"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M209"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "Retracement de Fibonacci 38",
+   "formule 1x+2y+2"
+  ],
+  "nom": "invention M210"
  }
 ]
