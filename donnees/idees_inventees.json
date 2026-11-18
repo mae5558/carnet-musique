@@ -3878,5 +3878,100 @@
    "Bande serrée 2x+0y-1"
   ],
   "nom": "invention M220"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M129",
+  "garde": "Filtre de Kalman lent",
+  "nom": "invention M221"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M222"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M223"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": 2,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M224"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 25,
+  "nom": "invention M225"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": -2,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M226"
+ },
+ {
+  "type": "cycle",
+  "K": 47,
+  "dec": 5,
+  "nom": "invention M227"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M162",
+   "Empreinte complète 100"
+  ],
+  "nom": "invention M228"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M229"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M6",
+   "contraire de après le chiffre de n5"
+  ],
+  "nom": "invention M230"
  }
 ]

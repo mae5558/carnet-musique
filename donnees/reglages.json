@@ -26,8 +26,8 @@
   "p6": 0.25,
   "p7": 0.0
  },
- "points": 2297,
- "essais": 6213,
+ "points": 2292,
+ "essais": 6214,
  "journal": [
   "17/11 02:43 7 idées par position : 1824 → 1826 points, je garde",
   "17/11 02:43 piste 2 du carnet = 0.25 : 1826 → 1839 points, je garde",
@@ -14524,10 +14524,16 @@
    "points": 2264,
    "avant": 2297,
    "garde": false
+  },
+  "15|A=5.38|clip=0.42|conf=60.26|flou=0.5|k_idees=8|p2=0.25|p4=0.0|p5=2.0|p6=0.25|p7=0.0|rel=0.56|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=['tranche après jumeaux', 'tranche cycle 4', 'tranche fréquente 40', 'tranche analogues', 'tranche après celle de n1']": {
+   "quoi": "j'abandonne l'idée de tranche « tranche du voisin »",
+   "points": 2255,
+   "avant": 2292,
+   "garde": false
   }
  },
  "essais_lieux": {
-  "M": 4210,
+  "M": 4211,
   "G": 2003
  },
  "pistes_essayees": [

@@ -9,7 +9,7 @@
   2
  ],
  "apres_cle": "35-37-38-46-48-1-2",
- "date": "18/11/2026 20:15",
+ "date": "18/11/2026 21:14",
  "sequence": [
   16,
   18,
@@ -216,7 +216,7 @@
    "tests_pour": 2,
    "tests_total": 7,
    "force": 0.097,
-   "pourquoi": "Chiffre 4 : 2 avis pour, 5 contre. Ce qui suit d'habitude ce tirage le met 4e : dans ce cas, il est sorti 39 fois sur 300. L'historique de cette place le met 4e : dans ce cas, il est sorti 33 fois sur 300. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 42 fois sur 290, et le bon était dans mes 4 premiers 163 fois. LOTERIE le donne exactement ici (7 d'affilée, 13 méthodes). Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit.",
+   "pourquoi": "Chiffre 4 : 2 avis pour, 5 contre. Ce qui suit d'habitude ce tirage le met 4e : dans ce cas, il est sorti 39 fois sur 300. L'historique de cette place le met 4e : dans ce cas, il est sorti 33 fois sur 300. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 43 fois sur 290, et le bon était dans mes 4 premiers 163 fois. LOTERIE le donne exactement ici (7 d'affilée, 13 méthodes). Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit.",
    "bulletin": "Sur les 290 derniers tirages rejoués, le bon chiffre était dans mon top 4 163 fois."
   },
   {
@@ -597,9 +597,9 @@
     "rate": 153
    },
    "e1": {
-    "exact": 37,
+    "exact": 36,
     "dizaine": 2,
-    "top4": 125,
+    "top4": 126,
     "rate": 126
    },
    "e2": {
@@ -647,10 +647,10 @@
    },
    "e1": {
     "n": 290,
-    "top1": 42,
+    "top1": 43,
     "top4": 163,
-    "exact": 37,
-    "exact3": 116
+    "exact": 36,
+    "exact3": 115
    },
    "e2": {
     "n": 290,
@@ -664,7 +664,7 @@
    "n": 290,
    "numeros": 154,
    "etoiles": 94,
-   "meilleur": 451
+   "meilleur": 446
   },
   "lecons": [
    "En n1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 148 fois sur 300.",
@@ -705,7 +705,7 @@
    "En n5, je suis tombé à 1 près 51 fois sur 290 : je regarde aussi les voisins de mon numéro.",
    "En n5, quand mon numéro sort ailleurs, c'est le plus souvent 2 place(s) plus tôt (1 fois).",
    "En n5, bonne tranche 211 fois sur 290.",
-   "En e1, je suis tombé à 1 près 62 fois sur 290 : je regarde aussi les voisins de mon numéro.",
+   "En e1, je suis tombé à 1 près 60 fois sur 290 : je regarde aussi les voisins de mon numéro.",
    "En e1, bonne tranche 280 fois sur 290.",
    "En e2, je suis tombé à 1 près 73 fois sur 290 : je regarde aussi les voisins de mon numéro.",
    "En e2, bonne tranche 147 fois sur 290.",
@@ -722,18 +722,18 @@
    "En n5, mon idée la mieux prouvée : « médiane 3 », mais seulement les chiffres que « formule 3x+2y-1 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 8.",
    "En e1, mon idée la mieux prouvée : le chiffre le plus sorti ici tous les 7 tirages, décalé de 5. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 25 fois sur 150.",
    "En e2, mon idée la mieux prouvée : le numéro entier le plus sorti à cette place sur 160 tirages, puis les suivants. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 32 fois sur 150.",
-   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 36 fois sur 231.",
-   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 13 fois sur 103.",
+   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 35 fois sur 227.",
+   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 14 fois sur 106.",
    "En relisant mes notes : En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 6 fois : j'en tiens compte.",
    "En relisant mes notes : En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 8 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
    "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
    "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte.",
+   "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
    "En relisant mes notes : En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
    "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
-   "Mon registre : 1968 changements essayés et notés, 116 m'ont aidé, 1852 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-   "Mes idées : 1544 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+   "Mon registre : 1969 changements essayés et notés, 116 m'ont aidé, 1853 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+   "Mes idées : 1554 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
    "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
    "Les numéros LOTERIE « sans place fixe » sont sortis 324 fois sur 3315.",
    "Les numéros LOTERIE exacts en e1 sont sortis 111 fois sur 999.",
