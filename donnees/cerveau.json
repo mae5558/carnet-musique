@@ -10370,7 +10370,7 @@
   "e2": {
    "n": 290,
    "top1": 46,
-   "top4": 136,
+   "top4": 137,
    "exact": 34,
    "exact3": 107
   }
@@ -10378,7 +10378,7 @@
  "sequence": {
   "n": 290,
   "numeros": 154,
-  "etoiles": 94,
+  "etoiles": 93,
   "meilleur": 446
  },
  "accord": {
@@ -10388,11 +10388,11 @@
   ],
   "3": [
    35,
-   227
+   226
   ],
   "2": [
    59,
-   506
+   508
   ],
   "1": [
    71,
@@ -10400,7 +10400,7 @@
   ],
   "4": [
    14,
-   106
+   105
   ]
  },
  "derniers": [
@@ -10563,12 +10563,12 @@
     "e2": {
      "top4": [
       0,
+      6,
       1,
-      9,
-      2
+      9
      ],
      "numero": 10,
-     "ok": false
+     "ok": true
     }
    }
   },
@@ -10648,8 +10648,8 @@
      "top4": [
       1,
       2,
-      0,
-      8
+      8,
+      0
      ],
      "numero": 11,
      "ok": true
@@ -11325,8 +11325,8 @@
   "e2": {
    "exact": 34,
    "dizaine": 2,
-   "top4": 103,
-   "rate": 151
+   "top4": 104,
+   "rate": 150
   }
  },
  "affilee": {
@@ -11753,10 +11753,10 @@
   "e2": {
    "n": 290,
    "a1": 73,
-   "tranche": 147,
+   "tranche": 146,
    "autre_place": 0,
    "chiffre_ailleurs": 0,
-   "biais": 72,
+   "biais": 68,
    "ecarts": {
     "-1": 39,
     "1": 34,
@@ -11764,8 +11764,8 @@
     "5": 6,
     "-5": 14,
     "3": 25,
-    "2": 26,
-    "-2": 34,
+    "2": 25,
+    "-2": 35,
     "-4": 17,
     "-3": 17,
     "4": 19,
@@ -12012,7 +12012,7 @@
   0,
   13,
   2,
-  11,
+  13,
   6,
   2,
   5,
@@ -12061,8 +12061,8 @@
   12,
   7,
   12,
-  8,
-  11,
+  9,
+  9,
   2,
   16,
   7,
@@ -14945,37 +14945,37 @@
   "exact": [
    [
     25,
-    259
+    264
    ],
    [
     21,
-    196
+    199
    ],
    [
     22,
-    169
+    172
    ],
    [
-    62,
-    926
+    64,
+    943
    ]
   ],
   "libre": [
    [
     18,
-    210
+    213
    ],
    [
-    22,
-    210
+    23,
+    213
    ],
    [
-    22,
-    210
+    24,
+    213
    ],
    [
-    218,
-    2261
+    220,
+    2301
    ]
   ]
  },
@@ -15021,7 +15021,7 @@
   "En e1, je suis tombé à 1 près 60 fois sur 290 : je regarde aussi les voisins de mon numéro.",
   "En e1, bonne tranche 280 fois sur 290.",
   "En e2, je suis tombé à 1 près 73 fois sur 290 : je regarde aussi les voisins de mon numéro.",
-  "En e2, bonne tranche 147 fois sur 290.",
+  "En e2, bonne tranche 146 fois sur 290.",
   "Ma position la plus difficile est n4 : raté 171 fois sur 290. J'y mets moins de poids quand je classe mes séquences.",
   "Pour la dizaine en n1, je me fie d'abord à la place habituelle : bon numéro 199 fois sur 300 (contre 186 sur 300 pour Idée : tranche analogues).",
   "Pour la dizaine en n2, je me fie d'abord aux numéros qui suivent d'habitude ce tirage : bon numéro 132 fois sur 300 (contre 95 sur 300 pour Idée : tranche analogues).",
@@ -15035,18 +15035,18 @@
   "En n5, mon idée la mieux prouvée : « médiane 3 », mais seulement les chiffres que « formule 3x+2y-1 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 8.",
   "En e1, mon idée la mieux prouvée : le chiffre le plus sorti ici tous les 7 tirages, décalé de 5. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 25 fois sur 150.",
   "En e2, mon idée la mieux prouvée : le numéro entier le plus sorti à cette place sur 160 tirages, puis les suivants. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 32 fois sur 150.",
-  "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 35 fois sur 227.",
-  "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 14 fois sur 106.",
+  "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 35 fois sur 226.",
+  "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 14 fois sur 105.",
   "En relisant mes notes : En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 6 fois : j'en tiens compte.",
   "En relisant mes notes : En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 8 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte.",
+  "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
   "En relisant mes notes : En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "Mon registre : 1969 changements essayés et notés, 116 m'ont aidé, 1853 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 1554 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 1564 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "Les numéros LOTERIE « sans place fixe » sont sortis 324 fois sur 3315.",
   "Les numéros LOTERIE exacts en e1 sont sortis 111 fois sur 999.",

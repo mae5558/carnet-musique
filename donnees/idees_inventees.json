@@ -3973,5 +3973,109 @@
    "contraire de après le chiffre de n5"
   ],
   "nom": "invention M230"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 25,
+  "nom": "invention M231"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M219",
+   "glisse -2 lag 4"
+  ],
+  "nom": "invention M232"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M233"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M234"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G72",
+   "présent 8"
+  ],
+  "nom": "invention M235"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Numéros du même jour",
+   "Bande serrée 3x+1y+0"
+  ],
+  "nom": "invention M236"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G127",
+  "garde": "médiane 5",
+  "nom": "invention M237"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M238"
+ },
+ {
+  "type": "cycle",
+  "K": 50,
+  "dec": 3,
+  "nom": "invention M239"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Numéros du même jour",
+   "contraire de cycle 78",
+   "plus n2"
+  ],
+  "nom": "invention M240"
  }
 ]

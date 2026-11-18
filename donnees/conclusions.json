@@ -30,20 +30,6 @@
  },
  {
   "pos": "n3",
-  "fait": "chiffre_ailleurs",
-  "valeur": 1,
-  "fois": 3,
-  "dates": [
-   "06-11-2026",
-   "10-11-2026",
-   "17-11-2026"
-  ],
-  "gagne": 1,
-  "perd": 0,
-  "texte": "En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte."
- },
- {
-  "pos": "n3",
   "fait": "tranche",
   "valeur": -1,
   "fois": 3,
@@ -55,6 +41,20 @@
   "gagne": 1,
   "perd": 1,
   "texte": "En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte."
+ },
+ {
+  "pos": "n3",
+  "fait": "chiffre_ailleurs",
+  "valeur": 1,
+  "fois": 3,
+  "dates": [
+   "06-11-2026",
+   "10-11-2026",
+   "17-11-2026"
+  ],
+  "gagne": 1,
+  "perd": 0,
+  "texte": "En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte."
  },
  {
   "pos": "n3",
