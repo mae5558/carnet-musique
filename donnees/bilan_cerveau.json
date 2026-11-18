@@ -46,13 +46,11 @@
   },
   {
    "pos": "n3",
-   "propose": 39,
+   "propose": 36,
    "sorti": 38,
-   "verdict": "le bon chiffre était dans mon top 4 (à 1 près, bonne tranche)",
+   "verdict": "le bon chiffre était dans mon top 4 (bonne tranche)",
    "avaient_raison": [],
-   "m_ont_trompe": [
-    "Place habituelle"
-   ]
+   "m_ont_trompe": []
   },
   {
    "pos": "n4",
@@ -95,7 +93,7 @@
    "pos": "e2",
    "propose": 9,
    "sorti": 2,
-   "verdict": "le bon chiffre était dans mon top 4 (bonne tranche)",
+   "verdict": "raté (bonne tranche)",
    "avaient_raison": [
     "Tirage d'après",
     "Même chiffre",
@@ -110,32 +108,6 @@
   }
  ],
  "sequences": [
-  {
-   "sequence": [
-    23,
-    26,
-    39,
-    42,
-    48,
-    2,
-    9
-   ],
-   "numeros": 1,
-   "etoiles": 1
-  },
-  {
-   "sequence": [
-    23,
-    36,
-    39,
-    42,
-    48,
-    2,
-    9
-   ],
-   "numeros": 1,
-   "etoiles": 1
-  },
   {
    "sequence": [
     23,
@@ -164,7 +136,7 @@
   },
   {
    "sequence": [
-    11,
+    7,
     23,
     30,
     42,
@@ -177,16 +149,42 @@
   },
   {
    "sequence": [
-    23,
-    24,
     26,
-    47,
+    27,
+    30,
+    42,
     48,
-    2,
+    1,
     9
    ],
    "numeros": 1,
    "etoiles": 1
+  },
+  {
+   "sequence": [
+    5,
+    21,
+    23,
+    42,
+    48,
+    1,
+    9
+   ],
+   "numeros": 1,
+   "etoiles": 1
+  },
+  {
+   "sequence": [
+    23,
+    26,
+    30,
+    42,
+    47,
+    3,
+    9
+   ],
+   "numeros": 0,
+   "etoiles": 0
   }
  ],
  "decisions": [
@@ -336,10 +334,10 @@
  ],
  "lecon": "Ma décision du 14/11 13:04 était meilleure que la dernière : je réessaie ses réglages.",
  "conclusions": [
-  "En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 22 fois et perdre 10 fois : j'en tiens compte.",
-  "En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 11 fois et perdre 10 fois : j'en tiens compte.",
-  "En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 7 fois et perdre 8 fois : je le retire ici, seulement à cette place.",
+  "En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 25 fois et perdre 9 fois : j'en tiens compte.",
+  "En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 10 fois et perdre 10 fois : j'en tiens compte.",
   "En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
+  "En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 5 fois : j'en tiens compte.",
   "En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 8 fois : je le retire ici, seulement à cette place.",
   "Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte."
  ]

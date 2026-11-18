@@ -3438,5 +3438,118 @@
    ]
   ],
   "nom": "invention G205"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir 13",
+   "formule 2x-1y-2"
+  ],
+  "nom": "invention M181"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M182"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M183"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G117",
+  "garde": "cycle 6",
+  "nom": "invention M184"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    1
+   ],
+   [
+    4,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M185"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G72",
+   "Numéros oubliés du tirage",
+   "formule 2x-2y+0"
+  ],
+  "nom": "invention M186"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 6,
+  "nom": "invention M187"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G118",
+   "Almanach racine",
+   "après les chiffres de n1 et e2"
+  ],
+  "nom": "invention M188"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M189"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M190"
  }
 ]
