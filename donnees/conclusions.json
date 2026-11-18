@@ -5,58 +5,70 @@
   "valeur": -1,
   "fois": 4,
   "dates": [
-   "03-11-2026",
    "06-11-2026",
    "10-11-2026",
-   "13-11-2026"
+   "13-11-2026",
+   "17-11-2026"
   ],
-  "gagne": 21,
+  "gagne": 31,
+  "perd": 7,
+  "texte": "En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 31 fois et perdre 7 fois : j'en tiens compte."
+ },
+ {
+  "pos": "n1",
+  "fait": "tranche",
+  "valeur": -1,
+  "fois": 3,
+  "dates": [
+   "10-11-2026",
+   "13-11-2026",
+   "17-11-2026"
+  ],
+  "gagne": 1,
+  "perd": 0,
+  "texte": "En n1, j'étais 1 tranche(s) trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte."
+ },
+ {
+  "pos": "n2",
+  "fait": "retire",
+  "valeur": -1,
+  "fois": 3,
+  "dates": [
+   "10-11-2026",
+   "13-11-2026",
+   "17-11-2026"
+  ],
+  "gagne": 9,
   "perd": 10,
-  "texte": "En n1, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 21 fois et perdre 10 fois : j'en tiens compte."
+  "texte": "En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 9 fois et perdre 10 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n3",
   "fait": "ecart",
   "valeur": -1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "03-11-2026",
    "06-11-2026",
    "10-11-2026",
    "13-11-2026"
   ],
   "gagne": 7,
   "perd": 7,
-  "texte": "En n3, j'étais trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 7 fois et perdre 7 fois : j'en tiens compte."
+  "texte": "En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 7 fois et perdre 7 fois : j'en tiens compte."
  },
  {
   "pos": "n3",
   "fait": "tranche",
   "valeur": -1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "03-11-2026",
    "06-11-2026",
    "10-11-2026",
    "13-11-2026"
   ],
   "gagne": 1,
-  "perd": 0,
-  "texte": "En n3, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte."
- },
- {
-  "pos": "n4",
-  "fait": "retire",
-  "valeur": -1,
-  "fois": 3,
-  "dates": [
-   "03-11-2026",
-   "06-11-2026",
-   "13-11-2026"
-  ],
-  "gagne": 0,
   "perd": 1,
-  "texte": "En n4, j'étais 1 tranche(s) trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 1 fois : je le retire ici, seulement à cette place."
+  "texte": "En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte."
  },
  {
   "pos": "n4",
@@ -64,13 +76,13 @@
   "valeur": -1,
   "fois": 3,
   "dates": [
-   "03-11-2026",
    "06-11-2026",
-   "13-11-2026"
+   "13-11-2026",
+   "17-11-2026"
   ],
-  "gagne": 5,
-  "perd": 8,
-  "texte": "En n4, j'étais trop bas les 03-11-2026, 06-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 8 fois : je le retire ici, seulement à cette place."
+  "gagne": 4,
+  "perd": 6,
+  "texte": "En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": null,
@@ -78,11 +90,11 @@
   "valeur": -1,
   "fois": 4,
   "dates": [
-   "03-11-2026",
    "06-11-2026",
    "10-11-2026",
-   "13-11-2026"
+   "13-11-2026",
+   "17-11-2026"
   ],
-  "texte": "Sur le tirage entier, ma somme était trop basse les 03-11-2026, 06-11-2026, 10-11-2026, 13-11-2026 : j'en tiens compte."
+  "texte": "Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte."
  }
 ]

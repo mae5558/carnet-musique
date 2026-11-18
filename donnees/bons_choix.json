@@ -1,0 +1,70 @@
+{
+ "par": {},
+ "retires": 1,
+ "gardes": 1,
+ "liste": [
+  "n5 = 48 trouvé le 14/11 13:04",
+  "e1 = 1 trouvé le 14/11 13:04, puis retiré"
+ ],
+ "contre": {
+  "n1": {
+   "Place habituelle": 1,
+   "Niches": 1,
+   "LOTERIE unité": 1,
+   "Niches non carrées": 1,
+   "Tirage d'après": 1,
+   "SURVIE": 1
+  },
+  "n3": {
+   "Place habituelle": 1,
+   "Tirage d'après": 1,
+   "EXPLORER": 1,
+   "LOTERIE unité": 1,
+   "SURVIE": 1
+  },
+  "n4": {
+   "Place habituelle": 1,
+   "Tirage d'après": 1,
+   "Chiffre d'il y a 2 tirages": 1,
+   "EXPLORER": 1,
+   "Niches non carrées": 1,
+   "Niches": 1,
+   "SURVIE": 1,
+   "LOTERIE unité": 1
+  },
+  "n5": {
+   "LOTERIE unité": 1,
+   "Place habituelle": 1,
+   "Tirage d'après": 1,
+   "Niches non carrées": 1,
+   "Niches": 1
+  },
+  "e2": {
+   "Place habituelle": 1,
+   "Tirage d'après": 1,
+   "EXPLORER": 1,
+   "LOTERIE unité": 1,
+   "Niches non carrées": 1,
+   "SURVIE": 1,
+   "Niches": 1,
+   "Idée : Numéros du même jour": 1,
+   "Idée : Markov caché 2 états": 1
+  },
+  "e1": {
+   "Place habituelle": 1,
+   "Tirage d'après": 1,
+   "Même chiffre": 1,
+   "EXPLORER": 1,
+   "Niches non carrées": 1,
+   "Niches": 1
+  },
+  "n2": {
+   "Place habituelle": 1,
+   "Tirage d'après": 1,
+   "Niches non carrées": 1,
+   "SURVIE": 1,
+   "Niches": 1,
+   "EXPLORER": 1
+  }
+ }
+}

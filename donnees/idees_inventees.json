@@ -3239,5 +3239,95 @@
   "K": 11,
   "dec": 3,
   "nom": "invention G185"
+ },
+ {
+  "type": "cycle",
+  "K": 53,
+  "dec": 1,
+  "nom": "invention G186"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M140",
+   "après le chiffre de n4"
+  ],
+  "nom": "invention G187"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G182",
+   "Bande large 2x+1y+1",
+   "Retracement de Fibonacci 38"
+  ],
+  "nom": "invention G188"
+ },
+ {
+  "type": "cycle",
+  "K": 14,
+  "dec": 3,
+  "nom": "invention G189"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G190"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G191"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G192"
+ },
+ {
+  "type": "filtre",
+  "idee": "Carte case chaude 1-0",
+  "garde": "écart des voisins",
+  "nom": "invention G193"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 50,
+  "nom": "invention G194"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 25,
+  "nom": "invention G195"
  }
 ]
