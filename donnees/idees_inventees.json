@@ -4616,5 +4616,128 @@
    "formule 1x+0y+3"
   ],
   "nom": "invention G255"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G256"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G257"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G53",
+  "garde": "Carte de Moon retour au centre 5",
+  "nom": "invention G258"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G259"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G118",
+   "Bande serrée 3x-1y-1"
+  ],
+  "nom": "invention G260"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G154",
+  "garde": "dû",
+  "nom": "invention G261"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M140",
+   "jumeaux même place",
+   "Somme constante"
+  ],
+  "nom": "invention G262"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G263"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G264"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 3,
+  "c": 1,
+  "d": 0,
+  "q": 4,
+  "nom": "invention G265"
  }
 ]
