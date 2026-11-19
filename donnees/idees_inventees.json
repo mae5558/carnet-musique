@@ -4271,5 +4271,94 @@
    ]
   ],
   "nom": "invention G235"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    1
+   ],
+   [
+    4,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G236"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 1,
+  "nom": "invention G237"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 50,
+  "nom": "invention G238"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G56",
+   "après le chiffre de n2",
+   "Carte retour au centre 3"
+  ],
+  "nom": "invention G239"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G240"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 3",
+   "Empreinte des chiffres 100"
+  ],
+  "nom": "invention G241"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Carte case chaude 1-1",
+   "écart des voisins"
+  ],
+  "nom": "invention G242"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M142",
+   "en hausse 5/20"
+  ],
+  "nom": "invention G243"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x+0y-3",
+  "garde": "Carte de Moon trajet habituel 5.0",
+  "nom": "invention G244"
+ },
+ {
+  "type": "cycle",
+  "K": 50,
+  "dec": 1,
+  "nom": "invention G245"
  }
 ]
