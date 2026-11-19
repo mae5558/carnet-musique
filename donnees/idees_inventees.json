@@ -4360,5 +4360,71 @@
   "K": 50,
   "dec": 1,
   "nom": "invention G245"
+ },
+ {
+  "type": "filtre",
+  "idee": "même nombre de premiers",
+  "garde": "plus e1",
+  "nom": "invention M241"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas girouette double 2 B",
+  "garde": "formule 3x+2y-3",
+  "nom": "invention M242"
+ },
+ {
+  "type": "cycle",
+  "K": 5,
+  "dec": 1,
+  "nom": "invention M243"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Résonance mod 2 sur 3",
+   "Numéros fidèles",
+   "cycle 104"
+  ],
+  "nom": "invention M244"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas girouette gauche-droite 3 C",
+   "formule 2x-1y-3",
+   "contraire de même nombre de premiers"
+  ],
+  "nom": "invention M245"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 3,
+  "nom": "invention M246"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x-2y+0",
+  "garde": "Carte trajet moyen 3",
+  "nom": "invention M247"
+ },
+ {
+  "type": "cycle",
+  "K": 58,
+  "dec": 5,
+  "nom": "invention M248"
+ },
+ {
+  "type": "filtre",
+  "idee": "Projection simplex 2",
+  "garde": "Carte trajet habituel 5-0",
+  "nom": "invention M249"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 12,
+  "nom": "invention M250"
  }
 ]
