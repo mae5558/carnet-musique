@@ -4428,6 +4428,91 @@
   "nom": "invention M250"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M251"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G77",
+  "garde": "Boomerang",
+  "nom": "invention M252"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G56",
+   "écart avec le voisin 1",
+   "après n1 deux fois"
+  ],
+  "nom": "invention M253"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G158",
+  "garde": "les 60 plus proches sur 2 tirages",
+  "nom": "invention M254"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M255"
+ },
+ {
+  "type": "filtre",
+  "idee": "Escalier",
+  "garde": "Motifs ordinaux 4",
+  "nom": "invention M256"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G53",
+   "après les chiffres de n4 et e1"
+  ],
+  "nom": "invention M257"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 3,
+  "nom": "invention M258"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G127",
+   "formule 3x-2y-2"
+  ],
+  "nom": "invention M259"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G154",
+   "formule 3x+2y+2",
+   "Carte de Moon même trajet 5.0"
+  ],
+  "nom": "invention M260"
+ },
+ {
   "type": "filtre",
   "idee": "invention G53",
   "garde": "pas encore dû",

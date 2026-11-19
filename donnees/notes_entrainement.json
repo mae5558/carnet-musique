@@ -276,13 +276,14 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 0,
+     "rang_chiffre": 4,
      "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
-      "Place habituelle"
+      "Place habituelle",
+      "Idée : invention M252"
      ]
     }
    }
@@ -410,7 +411,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 1,
-     "rang_numero": 2,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -2030,7 +2031,7 @@
      "a1": -1,
      "tranche": 0,
      "rang_chiffre": 3,
-     "rang_numero": 4,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3370,15 +3371,15 @@
    },
    {
     "pos": "e2",
-    "propose": 10,
+    "propose": 9,
     "sorti": 10,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
-     "a1": 0,
-     "tranche": 0,
+     "exact": 0,
+     "ecart": -1,
+     "a1": -1,
+     "tranche": -1,
      "rang_chiffre": 2,
-     "rang_numero": 1,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -3390,7 +3391,7 @@
    "somme": 1,
    "pairs": -3,
    "bons": 0,
-   "etoiles": 1
+   "etoiles": 0
   }
  },
  {
@@ -5432,7 +5433,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 5,
+     "rang_numero": 0,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -5441,15 +5442,15 @@
    },
    {
     "pos": "e2",
-    "propose": 9,
+    "propose": 12,
     "sorti": 9,
     "faits": {
-     "exact": 1,
-     "ecart": 0,
+     "exact": 0,
+     "ecart": 1,
      "a1": 0,
-     "tranche": 0,
+     "tranche": 1,
      "rang_chiffre": 2,
-     "rang_numero": 1,
+     "rang_numero": 2,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 1,
@@ -5464,7 +5465,7 @@
    "somme": -1,
    "pairs": -1,
    "bons": 0,
-   "etoiles": 1
+   "etoiles": 0
   }
  },
  {
@@ -6041,7 +6042,7 @@
      "a1": 1,
      "tranche": 0,
      "rang_chiffre": 2,
-     "rang_numero": 2,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
@@ -6912,12 +6913,12 @@
    },
    {
     "pos": "e1",
-    "propose": 1,
+    "propose": 4,
     "sorti": 2,
     "faits": {
      "exact": 0,
-     "ecart": -1,
-     "a1": -1,
+     "ecart": 1,
+     "a1": 0,
      "tranche": 0,
      "rang_chiffre": 3,
      "rang_numero": 3,
@@ -7244,7 +7245,8 @@
      "recopie": 1,
      "avis": [
       "Même chiffre",
-      "Chiffre d'il y a 2 tirages"
+      "Chiffre d'il y a 2 tirages",
+      "Idée : invention M252"
      ]
     }
    }
@@ -7525,7 +7527,7 @@
    },
    {
     "pos": "e2",
-    "propose": 12,
+    "propose": 10,
     "sorti": 6,
     "faits": {
      "exact": 0,
@@ -8697,14 +8699,12 @@
      "ecart": -1,
      "a1": -1,
      "tranche": 0,
-     "rang_chiffre": 4,
-     "rang_numero": 2,
+     "rang_chiffre": 0,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
-     "avis": [
-      "Idée : le plus fréquent 8"
-     ]
+     "avis": []
     }
    }
   ],
