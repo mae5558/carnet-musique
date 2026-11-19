@@ -4426,5 +4426,110 @@
   "W": 150,
   "demi": 12,
   "nom": "invention M250"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G53",
+  "garde": "pas encore dû",
+  "nom": "invention G246"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x-2y+0",
+   "mêmes tranches"
+  ],
+  "nom": "invention G247"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M247",
+   "contraire de cycle 8",
+   "Période 160"
+  ],
+  "nom": "invention G248"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M247",
+  "garde": "Bande serrée 2x+2y-1",
+  "nom": "invention G249"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G56",
+  "garde": "Graphe de visibilité 80",
+  "nom": "invention G250"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    1
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G251"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G252"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G253"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 1,
+  "c": 2,
+  "d": -2,
+  "q": 2,
+  "nom": "invention G254"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 78 tirages",
+   "formule 1x+0y+3"
+  ],
+  "nom": "invention G255"
  }
 ]
