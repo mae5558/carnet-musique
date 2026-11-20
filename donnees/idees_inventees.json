@@ -5510,5 +5510,109 @@
   "W": 150,
   "demi": 100,
   "nom": "invention G295"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": -4,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M321"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": -2,
+  "d": 1,
+  "q": 3,
+  "nom": "invention M322"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M269",
+   "contraire de même nombre de suites",
+   "formule 3x+1y-2"
+  ],
+  "nom": "invention M323"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M324"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M262",
+   "Mot sturmien haut-bas"
+  ],
+  "nom": "invention M325"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M162",
+  "garde": "absent 1",
+  "nom": "invention M326"
+ },
+ {
+  "type": "cycle",
+  "K": 48,
+  "dec": 2,
+  "nom": "invention M327"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": 3,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M328"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M329"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M330"
  }
 ]

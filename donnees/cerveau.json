@@ -10388,7 +10388,7 @@
   ],
   "3": [
    33,
-   224
+   225
   ],
   "2": [
    59,
@@ -10396,7 +10396,7 @@
   ],
   "1": [
    69,
-   582
+   581
   ],
   "4": [
    14,
@@ -11537,7 +11537,7 @@
    "a1": 20,
    "tranche": 85,
    "autre_place": 24,
-   "chiffre_ailleurs": 94,
+   "chiffre_ailleurs": 95,
    "biais": 100,
    "ecarts": {
     "-7": 11,
@@ -14395,6 +14395,40 @@
     88
    ],
    [
+    "invention G293",
+    [
+     [
+      2,
+      12
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      148,
+      1488
+     ]
+    ],
+    12
+   ],
+   [
     "invention G77",
     [
      [
@@ -14463,72 +14497,38 @@
     27
    ],
    [
-    "invention G143",
+    "invention M326",
     [
      [
-      25,
-      150
+      1,
+      9
      ],
      [
-      23,
-      150
+      0,
+      0
      ],
      [
-      17,
-      150
+      0,
+      0
      ],
      [
-      16,
-      150
+      0,
+      0
      ],
      [
-      46,
-      450
+      0,
+      0
      ],
      [
-      21,
-      393
+      0,
+      0
      ],
      [
-      2,
-      57
+      149,
+      1491
      ]
     ],
-    150
-   ],
-   [
-    "invention G171",
-    [
-     [
-      21,
-      150
-     ],
-     [
-      25,
-      150
-     ],
-     [
-      22,
-      150
-     ],
-     [
-      18,
-      150
-     ],
-     [
-      43,
-      450
-     ],
-     [
-      18,
-      320
-     ],
-     [
-      3,
-      130
-     ]
-    ],
-    150
+    9
    ]
   ],
   "e2": [
@@ -14945,38 +14945,38 @@
  "serie_rangs": {
   "exact": [
    [
-    34,
-    374
+    35,
+    387
    ],
    [
-    34,
-    283
+    36,
+    294
    ],
    [
     33,
-    249
+    258
    ],
    [
-    96,
-    1349
+    101,
+    1407
    ]
   ],
   "libre": [
    [
     32,
-    300
+    309
    ],
    [
-    31,
-    300
+    33,
+    309
    ],
    [
     30,
-    300
+    309
    ],
    [
-    314,
-    3278
+    323,
+    3384
    ]
   ]
  },
@@ -15036,18 +15036,18 @@
   "En n5, mon idée la mieux prouvée : « médiane 3 », mais seulement les chiffres que « formule 3x+2y-1 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 8.",
   "En e1, mon idée la mieux prouvée : « invention G53 », mais seulement les chiffres que « Résonance mod 3 sur 3 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 17.",
   "En e2, mon idée la mieux prouvée : « invention G77 », mais seulement les chiffres que « Boomerang » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 23.",
-  "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 33 fois sur 224.",
+  "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 33 fois sur 225.",
   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 14 fois sur 101.",
   "En relisant mes notes : En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 6 fois : j'en tiens compte.",
   "En relisant mes notes : En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 8 fois : je le retire ici, seulement à cette place.",
+  "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
-  "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte.",
   "En relisant mes notes : En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
+  "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "Mon registre : 1971 changements essayés et notés, 116 m'ont aidé, 1855 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 1714 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 1734 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "Les numéros LOTERIE « sans place fixe » sont sortis 324 fois sur 3315.",
   "Les numéros LOTERIE exacts en e1 sont sortis 111 fois sur 999.",
