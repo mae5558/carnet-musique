@@ -276,14 +276,13 @@
      "ecart": -1,
      "a1": 0,
      "tranche": 0,
-     "rang_chiffre": 4,
+     "rang_chiffre": 0,
      "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,
      "avis": [
-      "Place habituelle",
-      "Idée : invention M252"
+      "Place habituelle"
      ]
     }
    }
@@ -518,7 +517,7 @@
    },
    {
     "pos": "n4",
-    "propose": 44,
+    "propose": 43,
     "sorti": 20,
     "faits": {
      "exact": 0,
@@ -589,7 +588,7 @@
   ],
   "tout": {
    "somme": 1,
-   "pairs": 0,
+   "pairs": -1,
    "bons": 1,
    "etoiles": 0
   }
@@ -3326,7 +3325,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 3,
-     "rang_numero": 4,
+     "rang_numero": 3,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 1,
@@ -4501,7 +4500,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 0,
-     "rang_numero": 0,
+     "rang_numero": 5,
      "decale": 0,
      "chiffre_ailleurs": 1,
      "recopie": 0,

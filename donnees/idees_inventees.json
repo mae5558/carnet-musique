@@ -5692,5 +5692,103 @@
   "K": 32,
   "dec": 5,
   "nom": "invention M340"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G160",
+  "garde": "Atlas girouette haut-bas 2 B",
+  "nom": "invention G296"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 6,
+  "nom": "invention G297"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G298"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": -1,
+  "d": 2,
+  "q": 3,
+  "nom": "invention G299"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G300"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 5,
+  "nom": "invention G301"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G302"
+ },
+ {
+  "type": "filtre",
+  "idee": "le plus fréquent 8",
+  "garde": "contraire de même unité la plus présente",
+  "nom": "invention G303"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G127",
+  "garde": "cycle 26",
+  "nom": "invention G304"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M86",
+  "garde": "contraire de après e2 deux fois",
+  "nom": "invention G305"
  }
 ]
