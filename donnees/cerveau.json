@@ -14395,40 +14395,6 @@
     88
    ],
    [
-    "invention G293",
-    [
-     [
-      2,
-      12
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      148,
-      1488
-     ]
-    ],
-    12
-   ],
-   [
     "invention G77",
     [
      [
@@ -14526,6 +14492,40 @@
      [
       2,
       57
+     ]
+    ],
+    150
+   ],
+   [
+    "invention G171",
+    [
+     [
+      21,
+      150
+     ],
+     [
+      25,
+      150
+     ],
+     [
+      22,
+      150
+     ],
+     [
+      18,
+      150
+     ],
+     [
+      43,
+      450
+     ],
+     [
+      18,
+      320
+     ],
+     [
+      3,
+      130
      ]
     ],
     150
@@ -14945,38 +14945,38 @@
  "serie_rangs": {
   "exact": [
    [
-    35,
-    382
+    34,
+    374
    ],
    [
-    35,
-    290
+    34,
+    283
    ],
    [
     33,
-    255
+    249
    ],
    [
-    99,
-    1390
+    96,
+    1349
    ]
   ],
   "libre": [
    [
     32,
-    306
+    300
    ],
    [
-    32,
-    306
+    31,
+    300
    ],
    [
     30,
-    306
+    300
    ],
    [
-    320,
-    3350
+    314,
+    3278
    ]
   ]
  },
@@ -15041,8 +15041,8 @@
   "En relisant mes notes : En n1, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 6 fois : j'en tiens compte.",
   "En relisant mes notes : En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 5 fois et perdre 8 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
-  "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
+  "En relisant mes notes : En n3, j'étais 1 tranche(s) trop bas les 06-11-2026, 10-11-2026, 13-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 1 fois : j'en tiens compte.",
   "En relisant mes notes : En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",

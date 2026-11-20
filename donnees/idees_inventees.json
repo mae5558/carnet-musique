@@ -5335,6 +5335,89 @@
   "conds": [
    [
     5,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M311"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M262",
+   "même étendue"
+  ],
+  "nom": "invention M312"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G117",
+  "garde": "médiane 3",
+  "nom": "invention M313"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M269",
+   "Portrait étoile dans les numéros",
+   "après les chiffres de n1 et e2"
+  ],
+  "nom": "invention M314"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": 4,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M315"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M142",
+   "Portrait de la montée"
+  ],
+  "nom": "invention M316"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 3,
+  "nom": "invention M317"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 6,
+  "nom": "invention M318"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G250",
+   "suite du voisin de droite",
+   "montée"
+  ],
+  "nom": "invention M319"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 100,
+  "nom": "invention M320"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
     "tranche",
     0
    ],
