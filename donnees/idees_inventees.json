@@ -5080,5 +5080,95 @@
   "d": 1,
   "q": 5,
   "nom": "invention M290"
+ },
+ {
+  "type": "cycle",
+  "K": 45,
+  "dec": 4,
+  "nom": "invention G276"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 25,
+  "nom": "invention G277"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": 0,
+  "d": 2,
+  "q": 4,
+  "nom": "invention G278"
+ },
+ {
+  "type": "filtre",
+  "idee": "même nombre de multiples de 3",
+  "garde": "Koopman 8 délais",
+  "nom": "invention G279"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G280"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G281"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G282"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention G283"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M219",
+   "formule 1x-2y-2"
+  ],
+  "nom": "invention G284"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 100,
+  "nom": "invention G285"
  }
 ]
