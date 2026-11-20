@@ -5614,5 +5614,83 @@
    ]
   ],
   "nom": "invention M330"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 6,
+  "nom": "invention M331"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M142",
+  "garde": "après le numéro de n2",
+  "nom": "invention M332"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": 4,
+  "d": -2,
+  "q": 3,
+  "nom": "invention M333"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 50,
+  "nom": "invention M334"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M252",
+   "après les chiffres de n4 et e2"
+  ],
+  "nom": "invention M335"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": 4,
+  "d": 1,
+  "q": 4,
+  "nom": "invention M336"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 50,
+  "nom": "invention M337"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M162",
+  "garde": "Van Eck",
+  "nom": "invention M338"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M339"
+ },
+ {
+  "type": "cycle",
+  "K": 32,
+  "dec": 5,
+  "nom": "invention M340"
  }
 ]

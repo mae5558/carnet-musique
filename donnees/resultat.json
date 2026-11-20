@@ -9,14 +9,14 @@
   2
  ],
  "apres_cle": "35-37-38-46-48-1-2",
- "date": "20/11/2026 18:31",
+ "date": "20/11/2026 21:36",
  "sequence": [
   16,
   18,
   39,
   44,
   50,
-  4,
+  2,
   12
  ],
  "autres": [
@@ -26,7 +26,7 @@
    29,
    44,
    50,
-   4,
+   2,
    12
   ],
   [
@@ -35,7 +35,7 @@
    39,
    44,
    50,
-   4,
+   2,
    12
   ],
   [
@@ -44,7 +44,7 @@
    29,
    44,
    50,
-   2,
+   4,
    12
   ],
   [
@@ -58,7 +58,7 @@
   ],
   [
    11,
-   20,
+   37,
    39,
    44,
    50,
@@ -137,7 +137,7 @@
     34,
     29,
     35,
-    19
+    37
    ],
    "tests_pour": 1,
    "tests_total": 7,
@@ -189,7 +189,7 @@
     48,
     49,
     37,
-    44
+    39
    ],
    "tests_pour": 3,
    "tests_total": 8,
@@ -199,8 +199,10 @@
   },
   {
    "pos": "e1",
-   "numero": 4,
-   "memes": [],
+   "numero": 2,
+   "memes": [
+    12
+   ],
    "chiffres": [
     1,
     2,
@@ -208,15 +210,15 @@
     4
    ],
    "autres": [
-    2,
+    4,
     1,
     3,
     5
    ],
-   "tests_pour": 2,
+   "tests_pour": 6,
    "tests_total": 7,
-   "force": 0.097,
-   "pourquoi": "Chiffre 4 : 2 avis pour, 5 contre. Ce qui suit d'habitude ce tirage le met 4e : dans ce cas, il est sorti 39 fois sur 300. L'historique de cette place le met 4e : dans ce cas, il est sorti 33 fois sur 300. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 40 fois sur 290, et le bon était dans mes 4 premiers 161 fois. LOTERIE le donne exactement ici (7 d'affilée, 13 méthodes). Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit.",
+   "force": 0.254,
+   "pourquoi": "Chiffre 2 : 6 avis pour, 1 contre. L'historique de cette place le met 1er : dans ce cas, il est sorti 46 fois sur 300. Ce qui suit d'habitude ce tirage le met 2e : dans ce cas, il est sorti 45 fois sur 300. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 40 fois sur 290, et le bon était dans mes 4 premiers 161 fois. Numéro 2 : choisi par la place habituelle (bonne dizaine 98 fois sur 102 en e1). LOTERIE le donne exactement ici (6 d'affilée, 20 méthodes).",
    "bulletin": "Sur les 290 derniers tirages rejoués, le bon chiffre était dans mon top 4 161 fois."
   },
   {
@@ -747,10 +749,10 @@
    "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
    "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
    "En relisant mes notes : En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
    "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
+   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
    "Mon registre : 1971 changements essayés et notés, 116 m'ont aidé, 1855 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-   "Mes idées : 1734 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+   "Mes idées : 1744 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
    "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
    "Les numéros LOTERIE « sans place fixe » sont sortis 324 fois sur 3315.",
    "Les numéros LOTERIE exacts en e1 sont sortis 111 fois sur 999.",

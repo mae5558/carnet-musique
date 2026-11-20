@@ -12311,6 +12311,40 @@
     32
    ],
    [
+    "invention M333",
+    [
+     [
+      16,
+      150
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      134,
+      1350
+     ]
+    ],
+    150
+   ],
+   [
     "invention M277",
     [
      [
@@ -12414,40 +12448,6 @@
    ],
    [
     "formule 1x-2y+1",
-    [
-     [
-      12,
-      150
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      138,
-      1350
-     ]
-    ],
-    150
-   ],
-   [
-    "différence",
     [
      [
       12,
@@ -13029,6 +13029,40 @@
     23
    ],
    [
+    "invention M338",
+    [
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      149,
+      1496
+     ]
+    ],
+    4
+   ],
+   [
     "invention M308",
     [
      [
@@ -13265,40 +13299,6 @@
      ]
     ],
     16
-   ],
-   [
-    "invention G72",
-    [
-     [
-      2,
-      23
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      148,
-      1477
-     ]
-    ],
-    23
    ]
   ],
   "n4": [
@@ -14946,37 +14946,37 @@
   "exact": [
    [
     35,
-    387
+    391
    ],
    [
     36,
-    294
+    297
    ],
    [
-    33,
-    258
+    34,
+    261
    ],
    [
-    101,
-    1407
+    103,
+    1424
    ]
   ],
   "libre": [
    [
-    32,
-    309
+    33,
+    312
    ],
    [
     33,
-    309
+    312
    ],
    [
-    30,
-    309
+    31,
+    312
    ],
    [
-    323,
-    3384
+    324,
+    3414
    ]
   ]
  },
@@ -15044,10 +15044,10 @@
   "En relisant mes notes : En n3, j'étais trop bas les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 06-11-2026, 10-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 0 fois : j'en tiens compte.",
   "En relisant mes notes : En n4, j'étais trop bas les 06-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 06-11-2026, 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
+  "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "Mon registre : 1971 changements essayés et notés, 116 m'ont aidé, 1855 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 1734 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 1744 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "Les numéros LOTERIE « sans place fixe » sont sortis 324 fois sur 3315.",
   "Les numéros LOTERIE exacts en e1 sont sortis 111 fois sur 999.",

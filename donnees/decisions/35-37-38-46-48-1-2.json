@@ -1112,5 +1112,132 @@
     "Idée : le plus fréquent 8"
    ]
   ]
+ },
+ {
+  "date": "20/11 21:36",
+  "sequences": [
+   [
+    16,
+    18,
+    39,
+    44,
+    50,
+    2,
+    12
+   ],
+   [
+    16,
+    18,
+    29,
+    44,
+    50,
+    2,
+    12
+   ],
+   [
+    13,
+    18,
+    39,
+    44,
+    50,
+    2,
+    12
+   ],
+   [
+    13,
+    19,
+    29,
+    44,
+    50,
+    4,
+    12
+   ],
+   [
+    13,
+    17,
+    35,
+    44,
+    50,
+    4,
+    10
+   ],
+   [
+    11,
+    37,
+    39,
+    44,
+    50,
+    4,
+    12
+   ]
+  ],
+  "reglages": {
+   "A": 5.38,
+   "conf": 60.26,
+   "clip": 0.42,
+   "rel": 0.56,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 4",
+    "tranche fréquente 40",
+    "tranche analogues",
+    "tranche après celle de n1"
+   ],
+   "k_idees": 8,
+   "seuil": 0.2,
+   "serie": 0.2,
+   "serie_n": 0.2,
+   "flou": 0.5,
+   "p2": 0.25,
+   "p4": 0.0,
+   "p5": 2.0,
+   "p6": 0.25,
+   "p7": 0.0
+  },
+  "pour": [
+   [
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "LOTERIE unité",
+    "Niches"
+   ],
+   [
+    "Niches"
+   ],
+   [
+    "Place habituelle"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "TEST TRUC"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "TEST TRUC"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "LOTERIE unité",
+    "Niches"
+   ],
+   [
+    "Tirage d'après",
+    "Même chiffre",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "LOTERIE unité",
+    "Niches",
+    "Idée : le plus fréquent 8"
+   ]
+  ]
  }
 ]
