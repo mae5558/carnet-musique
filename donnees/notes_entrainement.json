@@ -3208,7 +3208,7 @@
    },
    {
     "pos": "e1",
-    "propose": 1,
+    "propose": 2,
     "sorti": 5,
     "faits": {
      "exact": 0,
@@ -7063,7 +7063,7 @@
    },
    {
     "pos": "e1",
-    "propose": 1,
+    "propose": 2,
     "sorti": 8,
     "faits": {
      "exact": 0,

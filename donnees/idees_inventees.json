@@ -5170,5 +5170,87 @@
   "W": 250,
   "demi": 100,
   "nom": "invention G285"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M291"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 3,
+  "nom": "invention M292"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Numéros du même jour",
+   "Empreinte de la place 20",
+   "Carte trajet moyen 8"
+  ],
+  "nom": "invention M293"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M276",
+  "garde": "contraire de après n1 deux fois",
+  "nom": "invention M294"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G154",
+   "formule 3x+0y-3",
+   "rare 15"
+  ],
+  "nom": "invention M295"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M262",
+   "zigzag",
+   "miroir"
+  ],
+  "nom": "invention M296"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -2,
+  "c": 4,
+  "d": -2,
+  "q": 5,
+  "nom": "invention M297"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M298"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G53",
+  "garde": "Résonance mod 3 sur 3",
+  "nom": "invention M299"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 50,
+  "nom": "invention M300"
  }
 ]
