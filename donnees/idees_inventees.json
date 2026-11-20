@@ -4914,5 +4914,91 @@
    "après les chiffres de n4 et n5"
   ],
   "nom": "invention M280"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G266"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": 1,
+  "d": 1,
+  "q": 4,
+  "nom": "invention G267"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G127",
+   "cycle 7",
+   "Carte de Moon trajet moyen 5"
+  ],
+  "nom": "invention G268"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M142",
+   "il y a 9 tirages",
+   "Atlas longue marche C"
+  ],
+  "nom": "invention G269"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 3,
+  "c": 4,
+  "d": 0,
+  "q": 5,
+  "nom": "invention G270"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Escalier",
+   "Almanach jour plus mois"
+  ],
+  "nom": "invention G271"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M269",
+  "garde": "Atlas centre de gravité C",
+  "nom": "invention G272"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G160",
+   "formule 1x-1y+1"
+  ],
+  "nom": "invention G273"
+ },
+ {
+  "type": "cycle",
+  "K": 17,
+  "dec": 0,
+  "nom": "invention G274"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G246",
+  "garde": "Atlas rebond sur le bord B",
+  "nom": "invention G275"
  }
 ]
