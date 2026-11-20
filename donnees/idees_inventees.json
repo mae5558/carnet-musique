@@ -5252,5 +5252,82 @@
   "W": 9,
   "demi": 50,
   "nom": "invention M300"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M282",
+  "garde": "les 150 plus proches",
+  "nom": "invention M301"
+ },
+ {
+  "type": "cycle",
+  "K": 29,
+  "dec": 4,
+  "nom": "invention M302"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+1y-2",
+   "Holt-Winters mardi-vendredi",
+   "contraire de après les chiffres de e1 et e2"
+  ],
+  "nom": "invention M303"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G249",
+   "Graphe de visibilité 80",
+   "diagonale gauche"
+  ],
+  "nom": "invention M304"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 100,
+  "nom": "invention M305"
+ },
+ {
+  "type": "cycle",
+  "K": 55,
+  "dec": 0,
+  "nom": "invention M306"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M179",
+   "Carte de Moon retour au centre 2",
+   "Depuis la dernière rupture"
+  ],
+  "nom": "invention M307"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G140",
+   "Atlas boussole 3 C"
+  ],
+  "nom": "invention M308"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": 3,
+  "d": 1,
+  "q": 6,
+  "nom": "invention M309"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Escalier",
+   "contraire de suite de e2",
+   "les 10 plus proches"
+  ],
+  "nom": "invention M310"
  }
 ]
