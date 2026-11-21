@@ -35,7 +35,9 @@ P = dict(DEPART); P.update(C.charger(REGLAGES, {}).get("meilleur", {}))
 P.setdefault("tranches", []); P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0); P.setdefault("flou", 0.0)
 P["ecarte"] = []; P["idees"] = []      # nos tests ne sont plus jamais écartés ; les idées passent par la preuve
 RANGS = C.DONNEES / "idees_rangs.json"
-PREUVE_MIN = 50     # une idée n'est crue qu'avec au moins 50 cas de preuve (5 sur 20 ou 3 sur 8, c'est trop peu)
+FENETRE = 50        # il ne se juge que sur ses 50 tirages rejoués les plus récents (les anciens sont trop anciens, dit Moon)
+PREUVE_MIN = 20     # une idée n'est crue qu'avec au moins 20 cas de preuve sur les 25 tirages de preuve de cette fenêtre
+SEUIL = 0.25        # … et si son 1er chiffre sort assez souvent : au moins 8 fois sur 25 (5 sur 20, c'est trop peu)
 _PLAN = {}
 _CH = "0123456789a"
 RANG = [1.0, .85, .72, .6]
@@ -250,7 +252,8 @@ def plan_idees(ent):
     """Pour chaque tirage rejoué (et pour le prochain) : les meilleures idées par position.
     Raisonnement en deux temps pour ne pas se tromper soi-même :
       - CHOIX  : sur les tirages passés de rang pair, on classe les idées (leurs 2 premiers chiffres sortent-ils ?)
-      - PREUVE : on ne croit une idée choisie que d'après les tirages passés de rang impair, qu'elle n'a pas servi à choisir."""
+      - PREUVE : on ne croit une idée choisie que d'après les tirages passés de rang impair, qu'elle n'a pas servi à choisir.
+    Seulement sur les 50 tirages rejoués les plus récents (FENETRE) : 25 pour choisir, 25 pour prouver."""
     from . import idees
     cle = (len(ent), ent[-1]["apres"] if ent else "", len(idees.IDEES))
     if cle in _PLAN: return _PLAN[cle]
@@ -268,8 +271,8 @@ def plan_idees(ent):
             out[p] = [[nom, [list(x) for x in hist[nom][1][i]], hist[nom][1][i][0][1]] for _, nom in l[:12]]
         return out
 
-    for k, e in enumerate(ent):
-        plan.append(choisir()); par = k % 2
+    def compte(e, k, sg):          # sg = +1 : le tirage entre dans la fenêtre ; -1 : il en sort (trop ancien)
+        par = k % 2
         for nom, d in R.items():
             t = d.get(e["apres"])
             if not t or nom not in idees.IDEES: continue
@@ -277,9 +280,14 @@ def plan_idees(ent):
             if hh is None: hh = hist[nom] = [[[[0, 0] for _ in range(7)] for _ in range(7)] for _ in range(2)]
             for i in range(7):
                 L = _CH.index(t[2 * i + 1]); tb = hh[par][i]
-                for b in range(4): tb[b][1] += L > b
-                tb[4][1] += min(max(L - 4, 0), 3); tb[5][1] += max(L - 7, 0); tb[6][1] += 10 - L
-                r = t[2 * i]; tb[6 if r == "a" else bucket(int(r))][0] += 1
+                for b in range(4): tb[b][1] += sg * (L > b)
+                tb[4][1] += sg * min(max(L - 4, 0), 3); tb[5][1] += sg * max(L - 7, 0); tb[6][1] += sg * (10 - L)
+                r = t[2 * i]; tb[6 if r == "a" else bucket(int(r))][0] += sg
+
+    for k, e in enumerate(ent):
+        plan.append(choisir())
+        compte(e, k, 1)
+        if k >= FENETRE: compte(ent[k - FENETRE], k - FENETRE, -1)
     plan.append(choisir())
     _PLAN.clear(); _PLAN[cle] = plan
     return plan
@@ -465,7 +473,7 @@ def predire(m, e, H, plan=None):
         for nom, tab, n in (plan or {}).get(p, [])[:int(P["k_idees"])]:
             if nom not in idees.IDEES: continue
             # une idée n'est écoutée que si elle est PROUVÉE : sur la moitié « preuve », son 1er chiffre doit sortir assez souvent
-            if tab[0][1] < PREUVE_MIN or (tab[0][0] + 1.0) / (tab[0][1] + 10.0) < P.get("seuil", 0.2): continue
+            if tab[0][1] < PREUVE_MIN or (tab[0][0] + 1.0) / (tab[0][1] + 10.0) < SEUIL: continue
             o = _ordre_idee(nom, H, i); extras.append((nom, o, tab, n))
             aff.setdefault("Idée : " + nom, {})[p] = o
         pu, ap = scores_unites(m, sig, p, extras)
@@ -498,7 +506,7 @@ def apprendre(ecrire=True, sequences_aussi=True):
     for k, e in enumerate(ent):
         H = D[cles.index(e["apres"]):]; vrai = e["tirage"]
         sig, PU, AP, PN, aff = predire(m, e, H, plan[k])
-        if k >= 10:                                   # bulletin : seulement quand il a déjà un peu d'expérience
+        if k >= max(10, len(ent) - FENETRE):          # bulletin et points : seulement ses 50 tirages les plus récents
             ligne = {"apres": e["apres"], "tirage": vrai, "pos": {}}; pts = 0
             for i, p in enumerate(C.POS):
                 o = sorted(PU[i], key=lambda u: -PU[i][u]); on = sorted(PN[i], key=lambda x: -PN[i][x])
@@ -753,8 +761,8 @@ def penser(e, D):
 
 # ------------------------------------------------------------------ il s'améliore tout seul
 def _points(m):
-    """Ses points : bon chiffre dans le top 4 (1 point), numéro exact dans ses 3 premiers (2), exact en 1er (3).
-    Rendus en 3 nombres : total, moitié la plus ancienne, moitié la plus récente."""
+    """Ses points sur ses 50 tirages les plus récents : bon chiffre dans le top 4 (1 point), numéro exact dans ses
+    3 premiers (2), exact en 1er (3). Rendus en 3 nombres : total, 25 plus anciens, 25 plus récents."""
     p = m.get("pts", []); h = len(p) // 2
     return sum(p), sum(p[:h]), sum(p[h:])
 
@@ -788,7 +796,7 @@ def ameliorer(essais=20, inventions=10):
     R["points"] = base[0]; R["meilleur"] = dict(P)
     # les pistes du carnet : chacune est d'abord essayée franchement (2 forces) sur toute la mémoire,
     # et gardée seulement si elle fait gagner des points sans en perdre ni sur les vieux tirages ni sur les récents
-    faites = R.setdefault("pistes_essayees", [])
+    faites = R.setdefault("pistes_essayees_50", [])
     for k_ in ("p2", "p4", "p5", "p6", "p7"):
         if k_ in faites: continue
         for val in ((0.2, 0.5) if k_ == "p7" else (0.5, 1.5)):
@@ -860,7 +868,7 @@ def resume_idees():
     ret = []
     for p in C.POS:
         for nom, t, n in m.get("plan_final", {}).get(p, [])[:int(P["k_idees"])]:
-            if nom in idees.IDEES and t[0][1] >= PREUVE_MIN and (t[0][0] + 1.0) / (t[0][1] + 10.0) >= P.get("seuil", 0.2): ret.append({"pos": p, "texte": idees.IDEES[nom][0], "h": t[0][0], "e": t[0][1]})
+            if nom in idees.IDEES and t[0][1] >= PREUVE_MIN and (t[0][0] + 1.0) / (t[0][1] + 10.0) >= SEUIL: ret.append({"pos": p, "texte": idees.IDEES[nom][0], "h": t[0][0], "e": t[0][1]})
     return {"total": len(idees.IDEES) + len(idees.TRANCHES), "mesurees": sum(1 for n in idees.IDEES if n in R),
             "inventees": sum(1 for n in idees.IDEES if n.startswith("invention")), "retenues": ret}
 
