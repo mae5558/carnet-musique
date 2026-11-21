@@ -1008,6 +1008,9 @@ def retenir(resultat, tirage):
     if not e.get("niches") and anc.get("niches"): e["niches"] = anc["niches"]
     exp[e["apres"]] = e; C.ecrire(EXPERIENCE, exp)
     lignes = []
+    from . import loterie as _L                 # ce que LOTERIE a donné sur TOUTES ses anciennes séries, pas seulement celle-ci
+    D_ = C.tirages_seuls(); ST = _L.rang_stats(D_); cl_ = [C.cle(t) for t in D_]
+    NS = sum(1 for s_ in _L.series() + _L.passees() if s_["apres_cle"] in cl_ and cl_.index(s_["apres_cle"]) > 0)
     for i, pos in enumerate(resultat.get("positions", [])):
         p = pos["pos"]; v = tirage[i]
         if pos["numero"] == v: verdict = "numéro exact"
@@ -1017,7 +1020,9 @@ def retenir(resultat, tirage):
         raison = [s for s, d in resultat.get("tests", {}).items() if v % 10 in (d.get(p) or [])[:2]]
         lg = resultat.get("entree", {}).get("lot_grand") or {}
         if str(v) in lg.get("exact", {}).get(p, {}) or (i < 5 and str(v) in lg.get("libre", {})):
-            raison.append("la série LOTERIE (elle avait le numéro entier : elle comptera davantage la prochaine fois)")
+            k_ = "exact" if str(v) in lg.get("exact", {}).get(p, {}) else "libre"
+            raison.append(f"la série LOTERIE (elle avait le numéro entier ; sur ses {NS} anciennes séries, ses numéros {'à place fixe' if k_ == 'exact' else 'sans place'} "
+                          f"sont sortis {sum(b[0] for b in ST[k_])} fois sur {sum(b[1] for b in ST[k_])} : c'est tout ça qui décide combien je l'écoute)")
         tort = [s for s, d in resultat.get("tests", {}).items() if (d.get(p) or [None])[0] == pos["numero"] % 10 and pos["numero"] % 10 != v % 10]
         if verdict != "numéro exact":
             det = []
