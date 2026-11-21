@@ -11836,6 +11836,40 @@
     25
    ],
    [
+    "invention M419",
+    [
+     [
+      3,
+      25
+     ],
+     [
+      2,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      2,
+      25
+     ],
+     [
+      12,
+      75
+     ],
+     [
+      2,
+      36
+     ],
+     [
+      3,
+      39
+     ]
+    ],
+    25
+   ],
+   [
     "écart max-min",
     [
      [
@@ -12102,40 +12136,6 @@
      ],
      [
       25,
-      225
-     ]
-    ],
-    25
-   ],
-   [
-    "N-ième premier",
-    [
-     [
-      1,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      24,
       225
      ]
     ],
@@ -13304,6 +13304,40 @@
     25
    ],
    [
+    "invention M411",
+    [
+     [
+      1,
+      25
+     ],
+     [
+      3,
+      25
+     ],
+     [
+      4,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      7,
+      55
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      9,
+      95
+     ]
+    ],
+    25
+   ],
+   [
     "invention G64",
     [
      [
@@ -13333,40 +13367,6 @@
      [
       9,
       82
-     ]
-    ],
-    25
-   ],
-   [
-    "formule 2x-2y+3",
-    [
-     [
-      2,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      23,
-      225
      ]
     ],
     25
@@ -13988,6 +13988,40 @@
     25
    ],
    [
+    "invention M420",
+    [
+     [
+      1,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      2,
+      25
+     ],
+     [
+      4,
+      25
+     ],
+     [
+      10,
+      58
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      7,
+      80
+     ]
+    ],
+    25
+   ],
+   [
     "invention M364",
     [
      [
@@ -14153,40 +14187,6 @@
      [
       0,
       0
-     ]
-    ],
-    25
-   ],
-   [
-    "invention M258",
-    [
-     [
-      2,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      1,
-      25
-     ],
-     [
-      6,
-      74
-     ],
-     [
-      3,
-      29
-     ],
-     [
-      8,
-      47
      ]
     ],
     25
@@ -14607,37 +14607,37 @@
   "exact": [
    [
     40,
-    456
+    458
    ],
    [
     40,
-    352
+    354
    ],
    [
     36,
-    311
+    313
    ],
    [
-    134,
-    1700
+    136,
+    1716
    ]
   ],
   "libre": [
    [
     41,
-    369
+    372
    ],
    [
     38,
-    369
+    372
    ],
    [
     38,
-    369
+    372
    ],
    [
-    378,
-    3995
+    382,
+    4028
    ]
   ]
  },
@@ -14689,7 +14689,7 @@
   "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 101 fois sur 301 (contre 83 sur 295 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 130 fois sur 301 (contre 80 sur 301 pour Idée : tranche du voisin).",
   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 222 fois sur 301 (contre 159 sur 301 pour Idée : tranche du voisin).",
-  "En n1, mon idée la mieux prouvée : le dernier chiffre de 2 × dernier numéro +2 × avant-dernier +1 × n4 +4. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 25.",
+  "En n1, mon idée la mieux prouvée : le mélange de : « Atlas échange C » + « après n1 d'il y a 2 tirages » + « présent 20 ». Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
   "En n2, mon idée la mieux prouvée : « Almanach semaine », mais seulement les chiffres que « en baisse 10/100 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 14.",
   "En n3, mon idée la mieux prouvée : le dernier chiffre de 3 × dernier numéro -1 × avant-dernier +3. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 25.",
   "En n4, mon idée la mieux prouvée : le chiffre sorti à cette place il y a 39 tirages. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 25.",
@@ -14709,7 +14709,7 @@
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026, 20-11-2026 : j'en tiens compte.",
   "Mon registre : 2156 changements essayés et notés, 122 m'ont aidé, 2034 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 1864 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 1874 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n1, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",
   "En n3, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",

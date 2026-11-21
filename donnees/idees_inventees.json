@@ -6707,5 +6707,95 @@
   "idee": "même écart d'étoiles",
   "garde": "Carte trajet moyen 5",
   "nom": "invention M410"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "après les chiffres de n1 et n5"
+  ],
+  "nom": "invention M411"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "Métronome 3",
+   "contraire de après les chiffres de n3 et n4"
+  ],
+  "nom": "invention M412"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M413"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G324",
+   "formule 2x+1y+3"
+  ],
+  "nom": "invention M414"
+ },
+ {
+  "type": "cycle",
+  "K": 40,
+  "dec": 0,
+  "nom": "invention M415"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 50,
+  "nom": "invention M416"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M417"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "suite du voisin de gauche"
+  ],
+  "nom": "invention M418"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "après n1 d'il y a 2 tirages",
+   "présent 20"
+  ],
+  "nom": "invention M419"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M136",
+   "Atlas demi-tour B",
+   "répété 2 fois"
+  ],
+  "nom": "invention M420"
  }
 ]
