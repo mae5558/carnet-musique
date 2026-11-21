@@ -6631,5 +6631,81 @@
   "idee": "Almanach semaine",
   "garde": "en baisse 10/100",
   "nom": "invention G345"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G81",
+   "Atlas boussole 2 B",
+   "contraire de cycle 156"
+  ],
+  "nom": "invention M401"
+ },
+ {
+  "type": "cycle",
+  "K": 5,
+  "dec": 1,
+  "nom": "invention M402"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M403"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "contraire de suite du voisin de gauche",
+   "même n1"
+  ],
+  "nom": "invention M404"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x+1y-2",
+   "Bande large 3x+1y+0",
+   "Métronome 4"
+  ],
+  "nom": "invention M405"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x-1y+0",
+  "garde": "formule 1x-2y+0",
+  "nom": "invention M406"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "Carte de Moon trajet habituel 0.1",
+  "nom": "invention M407"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Motifs ordinaux 5",
+  "nom": "invention M408"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M167",
+   "contraire de suite de 2 chiffres"
+  ],
+  "nom": "invention M409"
+ },
+ {
+  "type": "filtre",
+  "idee": "même écart d'étoiles",
+  "garde": "Carte trajet moyen 5",
+  "nom": "invention M410"
  }
 ]

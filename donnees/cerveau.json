@@ -12212,6 +12212,40 @@
     12
    ],
    [
+    "invention G345",
+    [
+     [
+      4,
+      14
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      21,
+      236
+     ]
+    ],
+    14
+   ],
+   [
     "racine du tirage",
     [
      [
@@ -12348,6 +12382,40 @@
     9
    ],
    [
+    "invention M405",
+    [
+     [
+      1,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      3,
+      25
+     ],
+     [
+      8,
+      74
+     ],
+     [
+      4,
+      20
+     ],
+     [
+      7,
+      56
+     ]
+    ],
+    25
+   ],
+   [
     "cycle 26",
     [
      [
@@ -12478,74 +12546,6 @@
      ],
      [
       23,
-      225
-     ]
-    ],
-    25
-   ],
-   [
-    "invention M79",
-    [
-     [
-      2,
-      8
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      23,
-      242
-     ]
-    ],
-    8
-   ],
-   [
-    "il y a 6 tirages",
-    [
-     [
-      3,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      22,
       225
      ]
     ],
@@ -13100,6 +13100,40 @@
     25
    ],
    [
+    "invention G337",
+    [
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      25,
+      240
+     ]
+    ],
+    10
+   ],
+   [
     "invention G153",
     [
      [
@@ -13332,40 +13366,6 @@
      ],
      [
       23,
-      225
-     ]
-    ],
-    25
-   ],
-   [
-    "formule 1x-2y-2",
-    [
-     [
-      6,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      19,
       225
      ]
     ],
@@ -14607,37 +14607,37 @@
   "exact": [
    [
     40,
-    448
+    456
    ],
    [
     40,
-    345
+    352
    ],
    [
-    35,
-    304
+    36,
+    311
    ],
    [
-    129,
-    1662
+    134,
+    1700
    ]
   ],
   "libre": [
    [
+    41,
+    369
+   ],
+   [
     38,
-    360
+    369
    ],
    [
-    37,
-    360
+    38,
+    369
    ],
    [
-    37,
-    360
-   ],
-   [
-    369,
-    3889
+    378,
+    3995
    ]
   ]
  },
@@ -14690,7 +14690,7 @@
   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 130 fois sur 301 (contre 80 sur 301 pour Idée : tranche du voisin).",
   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 222 fois sur 301 (contre 159 sur 301 pour Idée : tranche du voisin).",
   "En n1, mon idée la mieux prouvée : le dernier chiffre de 2 × dernier numéro +2 × avant-dernier +1 × n4 +4. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 25.",
-  "En n2, mon idée la mieux prouvée : le mélange de : « invention M129 » + « médiane 8 ». Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 25.",
+  "En n2, mon idée la mieux prouvée : « Almanach semaine », mais seulement les chiffres que « en baisse 10/100 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 14.",
   "En n3, mon idée la mieux prouvée : le dernier chiffre de 3 × dernier numéro -1 × avant-dernier +3. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 25.",
   "En n4, mon idée la mieux prouvée : le chiffre sorti à cette place il y a 39 tirages. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 25.",
   "En n5, mon idée la mieux prouvée : « formule 3x-1y+0 », mais seulement les chiffres que « Moyenne circulaire 5 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 11.",
@@ -14709,7 +14709,7 @@
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026, 20-11-2026 : j'en tiens compte.",
   "Mon registre : 2156 changements essayés et notés, 122 m'ont aidé, 2034 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 1844 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 1864 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n1, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",
   "En n3, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",
