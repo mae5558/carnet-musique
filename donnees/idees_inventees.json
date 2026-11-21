@@ -6366,5 +6366,98 @@
    "cycle 3"
   ],
   "nom": "invention M380"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "Bande large 3x+0y-1",
+  "nom": "invention M381"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 100,
+  "nom": "invention M382"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "contraire de mémoire courte 8"
+  ],
+  "nom": "invention M383"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 12,
+  "nom": "invention M384"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M385"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M386"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M387"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G153",
+   "Carte de Moon retour au centre 5",
+   "contraire de mémoire courte 4"
+  ],
+  "nom": "invention M388"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": 1,
+  "d": 1,
+  "q": 1,
+  "nom": "invention M389"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 50,
+  "nom": "invention M390"
  }
 ]
