@@ -6461,6 +6461,90 @@
   "nom": "invention M390"
  },
  {
+  "type": "filtre",
+  "idee": "Van Eck du chiffre",
+  "garde": "dizaine devient unité",
+  "nom": "invention M391"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -3,
+  "c": 0,
+  "d": 2,
+  "q": 2,
+  "nom": "invention M392"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M393"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M136",
+   "cycle 9"
+  ],
+  "nom": "invention M394"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M43",
+  "garde": "Pont depuis n2",
+  "nom": "invention M395"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M396"
+ },
+ {
+  "type": "filtre",
+  "idee": "moins n5",
+  "garde": "Carte case chaude 1-0",
+  "nom": "invention M397"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "Miroir 9"
+  ],
+  "nom": "invention M398"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "cycle 6"
+  ],
+  "nom": "invention M399"
+ },
+ {
+  "type": "cycle",
+  "K": 24,
+  "dec": 3,
+  "nom": "invention M400"
+ },
+ {
   "type": "apres",
   "conds": [
    [
