@@ -6292,5 +6292,79 @@
   "idee": "invention G93",
   "garde": "contraire de après n1 d'il y a 2 tirages",
   "nom": "invention G335"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G93",
+   "Processus gaussien long",
+   "Bande large 3x+2y+0"
+  ],
+  "nom": "invention M371"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G318",
+  "garde": "Marée 2",
+  "nom": "invention M372"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M155",
+  "garde": "après n2 deux fois",
+  "nom": "invention M373"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M364",
+   "Atlas plus proches 5 B",
+   "contraire de jumeaux 1 numéro(s)"
+  ],
+  "nom": "invention M374"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M375"
+ },
+ {
+  "type": "cycle",
+  "K": 12,
+  "dec": 3,
+  "nom": "invention M376"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 50,
+  "nom": "invention M377"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x-1y+3",
+  "garde": "après les chiffres de n2 et e2",
+  "nom": "invention M378"
+ },
+ {
+  "type": "cycle",
+  "K": 39,
+  "dec": 1,
+  "nom": "invention M379"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G303",
+   "Produit des chiffres",
+   "cycle 3"
+  ],
+  "nom": "invention M380"
  }
 ]
