@@ -158,5 +158,150 @@
    "bons": 1,
    "etoiles": 1
   }
+ },
+ {
+  "date": "20-11-2026",
+  "tirage": [
+   8,
+   21,
+   24,
+   36,
+   49,
+   1,
+   8
+  ],
+  "obs": [
+   {
+    "pos": "n1",
+    "propose": 16,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n2",
+    "propose": 18,
+    "sorti": 21,
+    "faits": {
+     "exact": 0,
+     "ecart": -1,
+     "a1": 0,
+     "tranche": -1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n3",
+    "propose": 39,
+    "sorti": 24,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 2,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "n4",
+    "propose": 44,
+    "sorti": 36,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 0,
+     "decale": 0,
+     "chiffre_ailleurs": 1,
+     "recopie": 0,
+     "avis": [
+      "Même chiffre"
+     ]
+    }
+   },
+   {
+    "pos": "n5",
+    "propose": 50,
+    "sorti": 49,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 3,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   },
+   {
+    "pos": "e1",
+    "propose": 2,
+    "sorti": 1,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 1,
+     "tranche": 0,
+     "rang_chiffre": 1,
+     "rang_numero": 3,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 1,
+     "avis": [
+      "Tirage d'après",
+      "Même chiffre",
+      "LOTERIE unité"
+     ]
+    }
+   },
+   {
+    "pos": "e2",
+    "propose": 12,
+    "sorti": 8,
+    "faits": {
+     "exact": 0,
+     "ecart": 1,
+     "a1": 0,
+     "tranche": 1,
+     "rang_chiffre": 0,
+     "rang_numero": 5,
+     "decale": 0,
+     "chiffre_ailleurs": 0,
+     "recopie": 0,
+     "avis": []
+    }
+   }
+  ],
+  "tout": {
+   "somme": 1,
+   "pairs": 1,
+   "bons": 0,
+   "etoiles": 0
+  }
  }
 ]

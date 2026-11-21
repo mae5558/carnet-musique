@@ -8,63 +8,77 @@
  ],
  "contre": {
   "n1": {
-   "Place habituelle": 1,
-   "Niches": 1,
-   "LOTERIE unité": 1,
+   "Place habituelle": 2,
+   "Niches": 2,
+   "LOTERIE unité": 2,
    "Niches non carrées": 1,
    "Tirage d'après": 1,
-   "SURVIE": 1
+   "SURVIE": 1,
+   "TEST TRUC": 1,
+   "Chiffre d'il y a 2 tirages": 1,
+   "EXPLORER": 1
   },
   "n3": {
-   "Place habituelle": 1,
+   "Place habituelle": 2,
    "Tirage d'après": 1,
-   "EXPLORER": 1,
-   "LOTERIE unité": 1,
-   "SURVIE": 1
+   "EXPLORER": 2,
+   "LOTERIE unité": 2,
+   "SURVIE": 1,
+   "Niches": 1
   },
   "n4": {
-   "Place habituelle": 1,
-   "Tirage d'après": 1,
+   "Place habituelle": 2,
+   "Tirage d'après": 2,
    "Chiffre d'il y a 2 tirages": 1,
    "EXPLORER": 1,
    "Niches non carrées": 1,
    "Niches": 1,
    "SURVIE": 1,
-   "LOTERIE unité": 1
+   "LOTERIE unité": 1,
+   "TEST TRUC": 1
   },
   "n5": {
    "LOTERIE unité": 1,
-   "Place habituelle": 1,
-   "Tirage d'après": 1,
+   "Place habituelle": 2,
+   "Tirage d'après": 2,
    "Niches non carrées": 1,
-   "Niches": 1
+   "Niches": 1,
+   "TEST TRUC": 1
   },
   "e2": {
-   "Place habituelle": 1,
-   "Tirage d'après": 1,
-   "EXPLORER": 1,
-   "LOTERIE unité": 1,
+   "Place habituelle": 2,
+   "Tirage d'après": 2,
+   "EXPLORER": 2,
+   "LOTERIE unité": 2,
    "Niches non carrées": 1,
    "SURVIE": 1,
-   "Niches": 1,
+   "Niches": 2,
    "Idée : Numéros du même jour": 1,
-   "Idée : Markov caché 2 états": 1
+   "Idée : Markov caché 2 états": 1,
+   "Même chiffre": 1,
+   "Chiffre d'il y a 2 tirages": 1,
+   "Idée : le plus fréquent 8": 1
   },
   "e1": {
-   "Place habituelle": 1,
-   "Tirage d'après": 1,
+   "Place habituelle": 2,
+   "Tirage d'après": 2,
    "Même chiffre": 1,
-   "EXPLORER": 1,
+   "EXPLORER": 2,
    "Niches non carrées": 1,
-   "Niches": 1
+   "Niches": 2,
+   "Chiffre d'il y a 2 tirages": 1,
+   "LOTERIE unité": 1
   },
   "n2": {
-   "Place habituelle": 1,
-   "Tirage d'après": 1,
+   "Place habituelle": 2,
+   "Tirage d'après": 2,
    "Niches non carrées": 1,
    "SURVIE": 1,
-   "Niches": 1,
-   "EXPLORER": 1
+   "Niches": 2,
+   "EXPLORER": 1,
+   "LOTERIE unité": 1,
+   "Même chiffre": 1,
+   "Chiffre d'il y a 2 tirages": 1
   }
  }
 }

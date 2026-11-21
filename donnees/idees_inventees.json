@@ -5792,6 +5792,82 @@
   "nom": "invention G305"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "invention M79",
+   "Atlas virage répété C",
+   "contraire de suite du chiffre"
+  ],
+  "nom": "invention M341"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M129",
+   "médiane 8"
+  ],
+  "nom": "invention M342"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": 2,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M343"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M308",
+   "cycle 28",
+   "Bande serrée 2x+1y+1"
+  ],
+  "nom": "invention M344"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 3,
+  "nom": "invention M345"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M308",
+  "garde": "Atlas miroir est-ouest B",
+  "nom": "invention M346"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 25,
+  "nom": "invention M347"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M348"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 50,
+  "nom": "invention M349"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M219",
+  "garde": "contraire de même nombre de tranches",
+  "nom": "invention M350"
+ },
+ {
   "type": "formule",
   "a": 2,
   "b": -2,
