@@ -6044,5 +6044,79 @@
    "Test des séries"
   ],
   "nom": "invention G325"
+ },
+ {
+  "type": "cycle",
+  "K": 12,
+  "dec": 2,
+  "nom": "invention G326"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G327"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M24",
+   "les 60 plus proches",
+   "Carte retour au centre 5"
+  ],
+  "nom": "invention G328"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G153",
+   "même n5"
+  ],
+  "nom": "invention G329"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G59",
+   "Test des séries"
+  ],
+  "nom": "invention G330"
+ },
+ {
+  "type": "cycle",
+  "K": 25,
+  "dec": 3,
+  "nom": "invention G331"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M136",
+  "garde": "après les chiffres de n2 et n3",
+  "nom": "invention G332"
+ },
+ {
+  "type": "cycle",
+  "K": 40,
+  "dec": 3,
+  "nom": "invention G333"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "cycle 25",
+   "Atlas vent dominant C"
+  ],
+  "nom": "invention G334"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G93",
+  "garde": "contraire de après n1 d'il y a 2 tirages",
+  "nom": "invention G335"
  }
 ]
