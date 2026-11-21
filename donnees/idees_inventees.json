@@ -5954,6 +5954,86 @@
   "nom": "invention G315"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "invention G154",
+   "contraire de même écart d'étoiles",
+   "formule 1x-1y+1"
+  ],
+  "nom": "invention M351"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 3,
+  "c": 2,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M352"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G153",
+   "Atlas demi-tour C"
+  ],
+  "nom": "invention M353"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": -2,
+  "d": 2,
+  "q": 2,
+  "nom": "invention M354"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 1,
+  "c": 0,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M355"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": 2,
+  "d": 2,
+  "q": 0,
+  "nom": "invention M356"
+ },
+ {
+  "type": "cycle",
+  "K": 45,
+  "dec": 5,
+  "nom": "invention M357"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G153",
+   "Bande serrée 2x-1y+0",
+   "même forme"
+  ],
+  "nom": "invention M358"
+ },
+ {
+  "type": "filtre",
+  "idee": "Almanach semaine",
+  "garde": "Homologie persistante",
+  "nom": "invention M359"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x-1y+0",
+  "garde": "Bande serrée 2x+0y+0",
+  "nom": "invention M360"
+ },
+ {
   "type": "filtre",
   "idee": "écart max-min",
   "garde": "Atlas même trajet d'histoire 60 A",
@@ -6044,6 +6124,100 @@
    "Test des séries"
   ],
   "nom": "invention G325"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "cycle 25",
+  "nom": "invention M361"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "miroir 13",
+   "Atlas virage à droite C",
+   "Atlas girouette gauche-droite 3 C"
+  ],
+  "nom": "invention M362"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Atlas girouette gauche-droite 2 B",
+   "Atlas boussole 1 B"
+  ],
+  "nom": "invention M363"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 3,
+  "nom": "invention M364"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M365"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G81",
+   "Cartographie croisée depuis n1",
+   "formule 3x-2y+3"
+  ],
+  "nom": "invention M366"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M367"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x-1y+0",
+  "garde": "Moyenne circulaire 5",
+  "nom": "invention M368"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M369"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G59",
+  "garde": "contraire de suite du voisin de droite",
+  "nom": "invention M370"
  },
  {
   "type": "cycle",
