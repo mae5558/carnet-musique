@@ -727,7 +727,7 @@ def penser(e, D):
         nb = sum(1 for d in aff.values() if x % 10 in (d.get(p) or [])[:4])
         b = m["bulletin"][p]
         memes = sorted((y for y in C.DOMAINES[i] if y % 10 == x % 10 and y != x), key=lambda y: -PN[i][y])[:3]
-        positions.append({"pos": p, "numero": x, "memes": memes, "chiffres": ou[:4], "autres": [y for y in on if y != x][:4],
+        positions.append({"pos": p, "numero": x, "memes": memes, "chiffres": ou[:4], "autres": [y for y in on if y != x][:4], "top4": on[:4],
                           "tests_pour": nb, "tests_total": sum(1 for d in aff.values() if d.get(p)),
                           "force": round(PU[i][x % 10], 3),
                           "pourquoi": _pourquoi(m, i, x, PU[i], AP[i], PN[i], e, D, aff),
@@ -1017,7 +1017,7 @@ def retenir(resultat, tirage):
         raison = [s for s, d in resultat.get("tests", {}).items() if v % 10 in (d.get(p) or [])[:2]]
         lg = resultat.get("entree", {}).get("lot_grand") or {}
         if str(v) in lg.get("exact", {}).get(p, {}) or (i < 5 and str(v) in lg.get("libre", {})):
-            raison.append("la série LOTERIE (elle avait ce numéro entier : je dois plus l'écouter)")
+            raison.append("la série LOTERIE (elle avait le numéro entier : elle comptera davantage la prochaine fois)")
         tort = [s for s, d in resultat.get("tests", {}).items() if (d.get(p) or [None])[0] == pos["numero"] % 10 and pos["numero"] % 10 != v % 10]
         if verdict != "numéro exact":
             det = []
