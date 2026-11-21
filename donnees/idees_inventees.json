@@ -5790,5 +5790,91 @@
   "idee": "invention M86",
   "garde": "contraire de après e2 deux fois",
   "nom": "invention G305"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -2,
+  "c": -2,
+  "d": 2,
+  "q": 3,
+  "nom": "invention G306"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "frequent 120"
+  ],
+  "nom": "invention G307"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 12,
+  "nom": "invention G308"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 2x+1y-2",
+  "garde": "Portrait serré",
+  "nom": "invention G309"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G310"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 0,
+  "c": -2,
+  "d": 1,
+  "q": 4,
+  "nom": "invention G311"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G312"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention G313"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 2,
+  "nom": "invention G314"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "le plus fréquent 12",
+   "contraire de après le chiffre de n2",
+   "Lempel-Ziv lissé"
+  ],
+  "nom": "invention G315"
  }
 ]

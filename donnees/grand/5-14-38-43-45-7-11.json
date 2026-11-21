@@ -1,0 +1,328 @@
+{
+ "apres_cle": "5-14-38-43-45-7-11",
+ "apres": [
+  5,
+  14,
+  38,
+  43,
+  45,
+  7,
+  11
+ ],
+ "nb_methodes": 272,
+ "resume": {
+  "exact": {
+   "n1": {
+    "1": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "6": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "18": {
+     "n_max": 5,
+     "methodes": 1
+    }
+   },
+   "n2": {},
+   "n3": {},
+   "n4": {},
+   "n5": {
+    "40": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "43": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "28": {
+     "n_max": 5,
+     "methodes": 1
+    }
+   },
+   "e1": {
+    "2": {
+     "n_max": 6,
+     "methodes": 13
+    },
+    "8": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "5": {
+     "n_max": 5,
+     "methodes": 4
+    },
+    "9": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "11": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "4": {
+     "n_max": 6,
+     "methodes": 6
+    },
+    "3": {
+     "n_max": 6,
+     "methodes": 5
+    },
+    "1": {
+     "n_max": 5,
+     "methodes": 4
+    },
+    "6": {
+     "n_max": 5,
+     "methodes": 2
+    }
+   },
+   "e2": {
+    "11": {
+     "n_max": 5,
+     "methodes": 7
+    },
+    "6": {
+     "n_max": 6,
+     "methodes": 12
+    },
+    "8": {
+     "n_max": 7,
+     "methodes": 5
+    },
+    "12": {
+     "n_max": 5,
+     "methodes": 12
+    },
+    "7": {
+     "n_max": 6,
+     "methodes": 7
+    },
+    "4": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "5": {
+     "n_max": 5,
+     "methodes": 6
+    },
+    "10": {
+     "n_max": 5,
+     "methodes": 4
+    },
+    "9": {
+     "n_max": 6,
+     "methodes": 6
+    },
+    "3": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "2": {
+     "n_max": 5,
+     "methodes": 1
+    }
+   }
+  },
+  "libre": {
+   "15": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "38": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "5": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "6": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "1": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "32": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "29": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "46": {
+    "n_max": 5,
+    "methodes": 8
+   },
+   "20": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "37": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "47": {
+    "n_max": 5,
+    "methodes": 9
+   },
+   "45": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "41": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "8": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "49": {
+    "n_max": 6,
+    "methodes": 11
+   },
+   "35": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "10": {
+    "n_max": 6,
+    "methodes": 2
+   },
+   "3": {
+    "n_max": 6,
+    "methodes": 1
+   },
+   "25": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "33": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "18": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "12": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "26": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "30": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "44": {
+    "n_max": 5,
+    "methodes": 6
+   },
+   "42": {
+    "n_max": 5,
+    "methodes": 9
+   },
+   "48": {
+    "n_max": 5,
+    "methodes": 9
+   },
+   "31": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "14": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "34": {
+    "n_max": 5,
+    "methodes": 9
+   },
+   "27": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "24": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "40": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "50": {
+    "n_max": 5,
+    "methodes": 7
+   },
+   "43": {
+    "n_max": 5,
+    "methodes": 5
+   },
+   "23": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "39": {
+    "n_max": 5,
+    "methodes": 6
+   },
+   "2": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "28": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "21": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "13": {
+    "n_max": 6,
+    "methodes": 2
+   },
+   "19": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "22": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "16": {
+    "n_max": 5,
+    "methodes": 1
+   }
+  },
+  "unite": {
+   "n1": {},
+   "n2": {},
+   "n3": {},
+   "n4": {},
+   "n5": {},
+   "e1": {},
+   "e2": {}
+  },
+  "dizaine": {
+   "n1": {},
+   "n2": {},
+   "n3": {},
+   "n4": {},
+   "n5": {},
+   "e1": {},
+   "e2": {}
+  }
+ }
+}

@@ -86,11 +86,9 @@ def evaluer(e, tirage, journal=print):
     """Le tirage `tirage` est sorti après e['apres'] : on retire les règles ratées."""
     bons, rates = [], []; gardees = []
     for r in e["regles"]:
-        if not r.get("pred"):          # elle n'avait rien prédit (ses tables n'étaient pas calculées) : ni bonne ni ratée
-            gardees.append(r); continue
         u = tirage[C.POS.index(r["pos"])] % 10
         txt = f"{r['pos']} : {nom(r)} → {' '.join(map(str, r['pred'][:7]))}"
-        if u in r["pred"][:4]:
+        if r["pred"] and u in r["pred"][:4]:
             r["serie"] += 1; gardees.append(r); bons.append(txt + f" ({r['serie']} d'affilée)")
         else:
             rates.append(txt)

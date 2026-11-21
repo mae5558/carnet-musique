@@ -55,13 +55,6 @@ def main():
                 pipeline._maj(en_cours=False, fin=time.time(), erreur=str(ex)); note(f"ERREUR pendant les tests : {ex}")
     except Exception as ex:
         note(f"vérification du tirage impossible : {ex}")
-    if C.LIEU == "M":          # le TEST TRUC du tirage en cours manque (il avait planté) : il le refait tout seul
-        try:
-            from . import truc, pipeline
-            et = truc.etat(); r = C.charger(C.RESULTAT, None); cle = C.cle(C.tirages_seuls()[0])
-            if et and et.get("apres") != cle and r and r.get("apres_cle") == cle:
-                note("je refais le TEST TRUC pour le prochain tirage"); pipeline.truc_seul(); note("TEST TRUC refait")
-        except Exception as ex: note(f"TEST TRUC impossible : {ex}")
     D = C.tirages_seuls()
     exp = C.charger(cerveau.EXPERIENCE, {})
     n = min(MAX_PASSE, sum(1 for e in exp.values() if "lot_diz" in e) + 6)

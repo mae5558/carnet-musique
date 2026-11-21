@@ -537,8 +537,7 @@ def apprendre(ecrire=True, sequences_aussi=True):
                 s["numeros"] += len(set(seqs[0][:5]) & set(vrai[:5])); s["etoiles"] += len(set(seqs[0][5:]) & set(vrai[5:]))
                 s["meilleur"] += max(len(set(q[:5]) & set(vrai[:5])) + len(set(q[5:]) & set(vrai[5:])) for q in seqs)
             m["derniers"] = (m["derniers"] + [ligne])[-8:]; m.setdefault("pts", []).append(pts)
-        if k >= 10 and ecrire:
-            # il prend une note complète pour CHAQUE tirage rejoué (même ancien), exactement comme pour un vrai tirage
+            # il prend une note complète pour ce tirage rejoué, exactement comme pour un vrai tirage
             ords = [(sorted(PU[i], key=lambda u: -PU[i][u]), sorted(PN[i], key=lambda x: -PN[i][x])) for i in range(7)]
             notes_e.append(_note({"apres": H[0], "sequence": [on_[0] for _, on_ in ords],
                                   "positions": [{"pos": C.POS[i], "numero": on_[0], "chiffres": ou_[:4], "autres": on_[1:5]} for i, (ou_, on_) in enumerate(ords)],
@@ -577,7 +576,7 @@ def apprendre(ecrire=True, sequences_aussi=True):
     m["serie_rangs"] = _L.rang_stats(D)
     m["lecons"] = [x.replace("de les ", "des ").replace("à les ", "aux ").replace("de le ", "du ").replace("à le ", "au ") for x in lecons(m)]
     if ecrire:
-        C.ecrire(C.DONNEES / "notes_entrainement.json", notes_e); relire()
+        C.ecrire(C.DONNEES / "notes_entrainement.json", notes_e[-60:]); relire()
         m["lecons"] = [x.replace("de les ", "des ").replace("à les ", "aux ").replace("de le ", "du ").replace("à le ", "au ") for x in lecons(m)]
         C.ecrire(MODELE, m)
     return m
