@@ -6459,5 +6459,93 @@
   "W": 18,
   "demi": 50,
   "nom": "invention M390"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G336"
+ },
+ {
+  "type": "filtre",
+  "idee": "plus e2",
+  "garde": "Exposant de Hurst 512",
+  "nom": "invention G337"
+ },
+ {
+  "type": "cycle",
+  "K": 56,
+  "dec": 5,
+  "nom": "invention G338"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G339"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -3,
+  "c": -1,
+  "d": 0,
+  "q": 4,
+  "nom": "invention G340"
+ },
+ {
+  "type": "cycle",
+  "K": 55,
+  "dec": 5,
+  "nom": "invention G341"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 50,
+  "nom": "invention G342"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G343"
+ },
+ {
+  "type": "cycle",
+  "K": 11,
+  "dec": 1,
+  "nom": "invention G344"
+ },
+ {
+  "type": "filtre",
+  "idee": "Almanach semaine",
+  "garde": "en baisse 10/100",
+  "nom": "invention G345"
  }
 ]
