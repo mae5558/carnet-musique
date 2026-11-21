@@ -5952,5 +5952,97 @@
    "Lempel-Ziv lissé"
   ],
   "nom": "invention G315"
+ },
+ {
+  "type": "filtre",
+  "idee": "écart max-min",
+  "garde": "Atlas même trajet d'histoire 60 A",
+  "nom": "invention G316"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "tendance 6",
+  "nom": "invention G317"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Almanach semaine",
+   "Atlas vent dominant C"
+  ],
+  "nom": "invention G318"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x-1y+3",
+   "formule 2x+0y+1",
+   "contraire de même tranche n2 n4"
+  ],
+  "nom": "invention G319"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M136",
+   "Restes chinois 40",
+   "Carte milieu"
+  ],
+  "nom": "invention G320"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M136",
+   "contraire de jumeaux 2 étoiles"
+  ],
+  "nom": "invention G321"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G322"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G323"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G154",
+  "garde": "après le chiffre de n2",
+  "nom": "invention G324"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "cycle 26",
+   "Test des séries"
+  ],
+  "nom": "invention G325"
  }
 ]

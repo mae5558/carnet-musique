@@ -9,24 +9,37 @@
    "13-11-2026",
    "17-11-2026"
   ],
-  "gagne": 28,
-  "perd": 8,
-  "texte": "En n1, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 8 fois : j'en tiens compte."
+  "gagne": 89,
+  "perd": 45,
+  "texte": "En n1, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 89 fois et perdre 45 fois : j'en tiens compte."
  },
  {
   "pos": "n2",
   "fait": "retire",
   "valeur": -1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "10-11-2026",
    "13-11-2026",
    "17-11-2026",
    "20-11-2026"
   ],
-  "gagne": 7,
-  "perd": 11,
-  "texte": "En n2, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 7 fois et perdre 11 fois : je le retire ici, seulement à cette place."
+  "gagne": 35,
+  "perd": 42,
+  "texte": "En n2, j'étais trop bas les 13-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 42 fois : je le retire ici, seulement à cette place."
+ },
+ {
+  "pos": "n3",
+  "fait": "retire",
+  "valeur": -1,
+  "fois": 3,
+  "dates": [
+   "10-11-2026",
+   "13-11-2026",
+   "17-11-2026"
+  ],
+  "gagne": 35,
+  "perd": 38,
+  "texte": "En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n3",
@@ -38,23 +51,9 @@
    "17-11-2026",
    "20-11-2026"
   ],
-  "gagne": 2,
+  "gagne": 3,
   "perd": 0,
-  "texte": "En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 0 fois : j'en tiens compte."
- },
- {
-  "pos": "n3",
-  "fait": "ecart",
-  "valeur": -1,
-  "fois": 3,
-  "dates": [
-   "10-11-2026",
-   "13-11-2026",
-   "17-11-2026"
-  ],
-  "gagne": 6,
-  "perd": 5,
-  "texte": "En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 5 fois : j'en tiens compte."
+  "texte": "En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte."
  },
  {
   "pos": "n5",
@@ -66,13 +65,13 @@
    "13-11-2026",
    "20-11-2026"
   ],
-  "gagne": 21,
-  "perd": 7,
-  "texte": "En n5, j'étais trop haut les 10-11-2026, 13-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 21 fois et perdre 7 fois : j'en tiens compte."
+  "gagne": 77,
+  "perd": 40,
+  "texte": "En n5, j'étais trop haut les 10-11-2026, 13-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 77 fois et perdre 40 fois : j'en tiens compte."
  },
  {
   "pos": "e1",
-  "fait": "ecart",
+  "fait": "retire",
   "valeur": 1,
   "fois": 3,
   "dates": [
@@ -80,9 +79,9 @@
    "17-11-2026",
    "20-11-2026"
   ],
-  "gagne": 0,
-  "perd": 0,
-  "texte": "En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. c'est la première fois : j'en tiens compte, à vérifier."
+  "gagne": 1,
+  "perd": 6,
+  "texte": "En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 6 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "e1",
@@ -108,9 +107,9 @@
    "17-11-2026",
    "20-11-2026"
   ],
-  "gagne": 4,
-  "perd": 7,
-  "texte": "En e2, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 4 fois et perdre 7 fois : je le retire ici, seulement à cette place."
+  "gagne": 35,
+  "perd": 37,
+  "texte": "En e2, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 37 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": null,
