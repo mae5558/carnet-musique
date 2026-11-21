@@ -35,6 +35,7 @@ P = dict(DEPART); P.update(C.charger(REGLAGES, {}).get("meilleur", {}))
 P.setdefault("tranches", []); P.setdefault("k_idees", 6); P.setdefault("seuil", 0.2); P.setdefault("serie", 0.0); P.setdefault("serie_n", 0.0); P.setdefault("flou", 0.0)
 P["ecarte"] = []; P["idees"] = []      # nos tests ne sont plus jamais écartés ; les idées passent par la preuve
 RANGS = C.DONNEES / "idees_rangs.json"
+PREUVE_MIN = 50     # une idée n'est crue qu'avec au moins 50 cas de preuve (5 sur 20 ou 3 sur 8, c'est trop peu)
 _PLAN = {}
 _CH = "0123456789a"
 RANG = [1.0, .85, .72, .6]
@@ -464,7 +465,7 @@ def predire(m, e, H, plan=None):
         for nom, tab, n in (plan or {}).get(p, [])[:int(P["k_idees"])]:
             if nom not in idees.IDEES: continue
             # une idée n'est écoutée que si elle est PROUVÉE : sur la moitié « preuve », son 1er chiffre doit sortir assez souvent
-            if (tab[0][0] + 1.0) / (tab[0][1] + 10.0) < P.get("seuil", 0.2): continue
+            if tab[0][1] < PREUVE_MIN or (tab[0][0] + 1.0) / (tab[0][1] + 10.0) < P.get("seuil", 0.2): continue
             o = _ordre_idee(nom, H, i); extras.append((nom, o, tab, n))
             aff.setdefault("Idée : " + nom, {})[p] = o
         pu, ap = scores_unites(m, sig, p, extras)
@@ -859,7 +860,7 @@ def resume_idees():
     ret = []
     for p in C.POS:
         for nom, t, n in m.get("plan_final", {}).get(p, [])[:int(P["k_idees"])]:
-            if nom in idees.IDEES and (t[0][0] + 1.0) / (t[0][1] + 10.0) >= P.get("seuil", 0.2): ret.append({"pos": p, "texte": idees.IDEES[nom][0], "h": t[0][0], "e": t[0][1]})
+            if nom in idees.IDEES and t[0][1] >= PREUVE_MIN and (t[0][0] + 1.0) / (t[0][1] + 10.0) >= P.get("seuil", 0.2): ret.append({"pos": p, "texte": idees.IDEES[nom][0], "h": t[0][0], "e": t[0][1]})
     return {"total": len(idees.IDEES) + len(idees.TRANCHES), "mesurees": sum(1 for n in idees.IDEES if n in R),
             "inventees": sum(1 for n in idees.IDEES if n.startswith("invention")), "retenues": ret}
 
