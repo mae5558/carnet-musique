@@ -11768,6 +11768,40 @@
     25
    ],
    [
+    "invention M435",
+    [
+     [
+      2,
+      25
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      23,
+      225
+     ]
+    ],
+    25
+   ],
+   [
     "Atlas échange C",
     [
      [
@@ -12102,40 +12136,6 @@
      ],
      [
       24,
-      225
-     ]
-    ],
-    25
-   ],
-   [
-    "formule 2x-2y+0",
-    [
-     [
-      0,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      25,
       225
      ]
     ],
@@ -12554,6 +12554,74 @@
   ],
   "n3": [
    [
+    "invention M439",
+    [
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      25,
+      242
+     ]
+    ],
+    8
+   ],
+   [
+    "invention M433",
+    [
+     [
+      1,
+      11
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      239
+     ]
+    ],
+    11
+   ],
+   [
     "somme du tirage",
     [
      [
@@ -12892,74 +12960,6 @@
      ]
     ],
     10
-   ],
-   [
-    "invention M259",
-    [
-     [
-      0,
-      25
-     ],
-     [
-      0,
-      8
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      25,
-      217
-     ]
-    ],
-    25
-   ],
-   [
-    "le plus fréquent 8",
-    [
-     [
-      1,
-      25
-     ],
-     [
-      1,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      1,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      18,
-      125
-     ]
-    ],
-    25
    ]
   ],
   "n4": [
@@ -13304,6 +13304,40 @@
     25
    ],
    [
+    "invention M434",
+    [
+     [
+      3,
+      25
+     ],
+     [
+      4,
+      25
+     ],
+     [
+      4,
+      25
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      167
+     ]
+    ],
+    25
+   ],
+   [
     "invention G165",
     [
      [
@@ -13333,40 +13367,6 @@
      [
       24,
       196
-     ]
-    ],
-    25
-   ],
-   [
-    "invention M411",
-    [
-     [
-      1,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      4,
-      25
-     ],
-     [
-      1,
-      25
-     ],
-     [
-      7,
-      55
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      9,
-      95
      ]
     ],
     25
@@ -14606,38 +14606,38 @@
  "serie_rangs": {
   "exact": [
    [
-    40,
-    460
-   ],
-   [
     41,
-    356
+    467
    ],
    [
-    36,
-    315
+    42,
+    362
    ],
    [
-    137,
-    1729
+    38,
+    321
+   ],
+   [
+    139,
+    1760
    ]
   ],
   "libre": [
    [
     41,
-    375
+    384
    ],
    [
-    38,
-    375
+    40,
+    384
    ],
    [
-    38,
-    375
+    40,
+    384
    ],
    [
-    385,
-    4055
+    395,
+    4142
    ]
   ]
  },
@@ -14703,13 +14703,13 @@
   "En relisant mes notes : En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
   "En relisant mes notes : En n5, j'étais trop haut les 10-11-2026, 13-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 75 fois et perdre 42 fois : j'en tiens compte.",
-  "En relisant mes notes : En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En e1, j'étais 1 trop haut les 10-11-2026, 17-11-2026, 20-11-2026. c'est la première fois : j'en tiens compte, à vérifier.",
+  "En relisant mes notes : En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En e2, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 37 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026, 20-11-2026 : j'en tiens compte.",
-  "Mon registre : 2156 changements essayés et notés, 122 m'ont aidé, 2034 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 1884 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
+  "Mon registre : 2157 changements essayés et notés, 122 m'ont aidé, 2035 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+  "Mes idées : 1904 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n1, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",
   "En n3, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",

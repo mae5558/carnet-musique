@@ -6990,5 +6990,86 @@
    "continuation"
   ],
   "nom": "invention G355"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M431"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention M432"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M24",
+  "garde": "contraire de cycle 7",
+  "nom": "invention M433"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Bande serrée 1x+1y+1"
+  ],
+  "nom": "invention M434"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 3,
+  "c": -4,
+  "d": 0,
+  "q": 2,
+  "nom": "invention M435"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Van Eck du chiffre",
+   "Motifs ordinaux 4",
+   "après la tranche de n2"
+  ],
+  "nom": "invention M436"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G81",
+   "contraire de les 10 plus proches sur 2 tirages",
+   "Atlas pays le plus visité B"
+  ],
+  "nom": "invention M437"
+ },
+ {
+  "type": "filtre",
+  "idee": "même écart d'étoiles",
+  "garde": "Kaprekar",
+  "nom": "invention M438"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G345",
+  "garde": "contraire de même somme des unités",
+  "nom": "invention M439"
+ },
+ {
+  "type": "filtre",
+  "idee": "somme du tirage",
+  "garde": "glisse -2 lag 1",
+  "nom": "invention M440"
  }
 ]
