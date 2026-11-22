@@ -7297,5 +7297,78 @@
    ]
   ],
   "nom": "invention G365"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 50,
+  "nom": "invention G366"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M433",
+  "garde": "formule 2x+1y-1",
+  "nom": "invention G367"
+ },
+ {
+  "type": "cycle",
+  "K": 40,
+  "dec": 2,
+  "nom": "invention G368"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": 3,
+  "d": 0,
+  "q": 5,
+  "nom": "invention G369"
+ },
+ {
+  "type": "cycle",
+  "K": 27,
+  "dec": 5,
+  "nom": "invention G370"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G371"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "Bande large 2x+0y-1",
+   "Atlas plus proches 60 A"
+  ],
+  "nom": "invention G372"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "cycle 25",
+   "même parité place par place"
+  ],
+  "nom": "invention G373"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G318",
+  "garde": "après les chiffres de n1 et n5",
+  "nom": "invention G374"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 1x+2y-3",
+  "garde": "contraire de mémoire courte 16",
+  "nom": "invention G375"
  }
 ]
