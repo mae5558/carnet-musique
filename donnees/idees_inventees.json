@@ -7539,5 +7539,84 @@
    ]
   ],
   "nom": "invention M470"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M471"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G81",
+   "Portrait étoile recopiée",
+   "formule 2x+1y-3"
+  ],
+  "nom": "invention M472"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 3,
+  "nom": "invention M473"
+ },
+ {
+  "type": "cycle",
+  "K": 8,
+  "dec": 5,
+  "nom": "invention M474"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "écart max-min",
+   "Atlas miroir nord-sud B",
+   "Pas circulaire 30"
+  ],
+  "nom": "invention M475"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M24",
+  "garde": "formule 2x+0y+2",
+  "nom": "invention M476"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "formule 3x+2y+0",
+  "nom": "invention M477"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M478"
+ },
+ {
+  "type": "cycle",
+  "K": 45,
+  "dec": 5,
+  "nom": "invention M479"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "contraire de cycle 16",
+   "formule 3x+0y+1"
+  ],
+  "nom": "invention M480"
  }
 ]
