@@ -7618,5 +7618,103 @@
    "formule 3x+0y+1"
   ],
   "nom": "invention M480"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G93",
+  "garde": "écart des voisins",
+  "nom": "invention M481"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -3,
+  "c": -2,
+  "d": 1,
+  "q": 6,
+  "nom": "invention M482"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": -3,
+  "d": 0,
+  "q": 0,
+  "nom": "invention M483"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "Atlas parallélogramme B"
+  ],
+  "nom": "invention M484"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M444",
+  "garde": "contraire de cycle 28",
+  "nom": "invention M485"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 50,
+  "nom": "invention M486"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G81",
+  "garde": "formule 3x+0y+2",
+  "nom": "invention M487"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M488"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M489"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M490"
  }
 ]
