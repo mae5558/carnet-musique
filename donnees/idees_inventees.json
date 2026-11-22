@@ -7450,5 +7450,94 @@
    "contraire de après les chiffres de n4 et e2"
   ],
   "nom": "invention M460"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G334",
+  "garde": "après le chiffre de e2",
+  "nom": "invention M461"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M462"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": 1,
+  "d": 1,
+  "q": 6,
+  "nom": "invention M463"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 2,
+  "nom": "invention M464"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "plus n5",
+   "après les chiffres de n1 et n2"
+  ],
+  "nom": "invention M465"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M433",
+   "après le numéro de n3",
+   "contraire de mêmes étoiles paires"
+  ],
+  "nom": "invention M466"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 100,
+  "nom": "invention M467"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "formule 1x+0y+3",
+  "nom": "invention M468"
+ },
+ {
+  "type": "cycle",
+  "K": 37,
+  "dec": 4,
+  "nom": "invention M469"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M470"
  }
 ]
