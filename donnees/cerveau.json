@@ -12998,6 +12998,40 @@
     11
    ],
    [
+    "invention M421",
+    [
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      25,
+      242
+     ]
+    ],
+    8
+   ],
+   [
     "plus e2",
     [
      [
@@ -13333,40 +13367,6 @@
      [
       9,
       95
-     ]
-    ],
-    25
-   ],
-   [
-    "invention G64",
-    [
-     [
-      5,
-      25
-     ],
-     [
-      0,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      6,
-      67
-     ],
-     [
-      1,
-      1
-     ],
-     [
-      9,
-      82
      ]
     ],
     25
@@ -13988,6 +13988,40 @@
     25
    ],
    [
+    "invention M427",
+    [
+     [
+      2,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      4,
+      25
+     ],
+     [
+      2,
+      24
+     ],
+     [
+      2,
+      37
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      114
+     ]
+    ],
+    25
+   ],
+   [
     "invention M420",
     [
      [
@@ -14153,40 +14187,6 @@
      [
       0,
       13
-     ]
-    ],
-    25
-   ],
-   [
-    "invention M292",
-    [
-     [
-      2,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      1,
-      25
-     ],
-     [
-      6,
-      75
-     ],
-     [
-      11,
-      75
-     ],
-     [
-      0,
-      0
      ]
     ],
     25
@@ -14606,38 +14606,38 @@
  "serie_rangs": {
   "exact": [
    [
+    40,
+    460
+   ],
+   [
     41,
-    465
+    356
    ],
    [
-    42,
-    360
+    36,
+    315
    ],
    [
-    37,
-    319
-   ],
-   [
-    138,
-    1749
+    137,
+    1729
    ]
   ],
   "libre": [
    [
     41,
-    381
+    375
    ],
    [
-    39,
-    381
+    38,
+    375
    ],
    [
-    39,
-    381
+    38,
+    375
    ],
    [
-    392,
-    4115
+    385,
+    4055
    ]
   ]
  },
@@ -14703,8 +14703,8 @@
   "En relisant mes notes : En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
   "En relisant mes notes : En n5, j'étais trop haut les 10-11-2026, 13-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 75 fois et perdre 42 fois : j'en tiens compte.",
-  "En relisant mes notes : En e1, j'étais 1 trop haut les 10-11-2026, 17-11-2026, 20-11-2026. c'est la première fois : j'en tiens compte, à vérifier.",
   "En relisant mes notes : En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
+  "En relisant mes notes : En e1, j'étais 1 trop haut les 10-11-2026, 17-11-2026, 20-11-2026. c'est la première fois : j'en tiens compte, à vérifier.",
   "En relisant mes notes : En e2, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 37 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026, 20-11-2026 : j'en tiens compte.",
