@@ -7071,5 +7071,108 @@
   "idee": "somme du tirage",
   "garde": "glisse -2 lag 1",
   "nom": "invention M440"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M441"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M167",
+   "Almanach racine",
+   "même nombre de tranches"
+  ],
+  "nom": "invention M442"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M443"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 1x+2y-3",
+  "garde": "Horloge de Fourier 120",
+  "nom": "invention M444"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M445"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M446"
+ },
+ {
+  "type": "filtre",
+  "idee": "somme du tirage",
+  "garde": "Bande large 2x+1y+1",
+  "nom": "invention M447"
+ },
+ {
+  "type": "filtre",
+  "idee": "cycle 25",
+  "garde": "Pont depuis n5",
+  "nom": "invention M448"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 1x+2y-3",
+  "garde": "moyenne récente",
+  "nom": "invention M449"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 12,
+  "nom": "invention M450"
  }
 ]
