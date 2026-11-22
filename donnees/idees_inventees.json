@@ -7174,5 +7174,128 @@
   "W": 70,
   "demi": 12,
   "nom": "invention M450"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": -1,
+  "d": 1,
+  "q": 1,
+  "nom": "invention G356"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "formule 1x+2y-3"
+  ],
+  "nom": "invention G357"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 8",
+   "Carte trajet habituel 2-1",
+   "Atlas virage répété C"
+  ],
+  "nom": "invention G358"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "après un grand saut"
+  ],
+  "nom": "invention G359"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G360"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G361"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "contraire de cycle 156",
+   "Almanach jour de l'année"
+  ],
+  "nom": "invention G362"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    1
+   ],
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G363"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G364"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G365"
  }
 ]
