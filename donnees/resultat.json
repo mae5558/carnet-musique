@@ -9,13 +9,13 @@
   8
  ],
  "apres_cle": "8-21-24-36-49-1-8",
- "date": "22/11/2026 20:34",
+ "date": "22/11/2026 21:36",
  "sequence": [
   17,
   20,
   30,
   47,
-  48,
+  49,
   1,
   12
  ],
@@ -25,7 +25,7 @@
    20,
    30,
    37,
-   48,
+   49,
    1,
    12
   ],
@@ -197,11 +197,11 @@
   },
   {
    "pos": "n5",
-   "numero": 48,
+   "numero": 49,
    "memes": [
-    38,
-    28,
-    18
+    39,
+    29,
+    19
    ],
    "chiffres": [
     9,
@@ -210,21 +210,21 @@
     8
    ],
    "autres": [
-    49,
     50,
     30,
+    48,
     40
    ],
    "top4": [
     49,
     50,
-    48,
-    30
+    30,
+    48
    ],
-   "tests_pour": 7,
+   "tests_pour": 6,
    "tests_total": 10,
-   "force": 0.062,
-   "pourquoi": "Chiffre 8 : 7 avis pour, 3 contre. Ce qui suit d'habitude ce tirage le met 3e : dans ce cas, il est sorti 43 fois sur 301. L'historique de cette place le met 3e : dans ce cas, il est sorti 38 fois sur 301. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 4 fois sur 50, et le bon était dans mes 4 premiers 28 fois. Numéro 48 : choisi par la place habituelle (bonne dizaine 222 fois sur 301 en n5). LOTERIE le donne aussi (6 d'affilée, 28 méthodes). Piste 4 : LOTERIE le donnait déjà à la série d'avant. Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit. Piste 6 : la dizaine des méthodes LOTERIE est d'accord.",
+   "force": 0.327,
+   "pourquoi": "Chiffre 9 : 6 avis pour, 4 contre. L'historique de cette place le met 2e : dans ce cas, il est sorti 45 fois sur 301. Ce qui suit d'habitude ce tirage le met 1er : dans ce cas, il est sorti 41 fois sur 301. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 4 fois sur 50, et le bon était dans mes 4 premiers 28 fois. Numéro 49 : choisi par la place habituelle (bonne dizaine 222 fois sur 301 en n5). LOTERIE le donne exactement ici (5 d'affilée, 2 méthodes). Piste 4 : LOTERIE le donnait déjà à la série d'avant. Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit. Piste 6 : la dizaine des méthodes LOTERIE est d'accord.",
    "bulletin": "Sur les 50 derniers tirages rejoués, le bon chiffre était dans mon top 4 28 fois."
   },
   {
@@ -290,7 +290,6 @@
  ],
  "relecture": [
   "n1 : 16 → 17 (j'étais trop bas)",
-  "n5 : 49 → 48 (j'étais trop haut)",
   "e1 : 2 → 1 (j'étais 1 trop haut)"
  ],
  "tests": {
@@ -827,7 +826,7 @@
    "En n1, mon idée la mieux prouvée : le mélange de : « Atlas échange C » + « après n1 d'il y a 2 tirages » + « présent 20 ». Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
    "En n2, mon idée la mieux prouvée : « Almanach semaine », mais seulement les chiffres que « en baisse 10/100 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 14.",
    "En n3, mon idée la mieux prouvée : le dernier chiffre de 3 × dernier numéro -1 × avant-dernier +3. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 25.",
-   "En n4, mon idée la mieux prouvée : le chiffre sorti à cette place il y a 39 tirages. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 6 fois sur 25.",
+   "En n4, mon idée la mieux prouvée : le dernier chiffre de (numéro de cette place + e2) du dernier tirage. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
    "En n5, mon idée la mieux prouvée : « formule 3x-1y+0 », mais seulement les chiffres que « Moyenne circulaire 5 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 11.",
    "En e1, mon idée la mieux prouvée : après les tirages dont l'écart entre les 2 étoiles était le même. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
    "En e2, mon idée la mieux prouvée : le mélange de : « Numéros du même jour » + « Graphe de visibilité 40 » + « Lempel-Ziv récent ». Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 25.",
@@ -835,15 +834,15 @@
    "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 5 fois sur 22.",
    "En relisant mes notes : En n1, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 89 fois et perdre 45 fois : j'en tiens compte.",
    "En relisant mes notes : En n2, j'étais trop bas les 13-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 36 fois et perdre 44 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
    "En relisant mes notes : En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
+   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
    "En relisant mes notes : En n5, j'étais trop haut les 10-11-2026, 13-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 75 fois et perdre 42 fois : j'en tiens compte.",
-   "En relisant mes notes : En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : En e1, j'étais 1 trop haut les 10-11-2026, 17-11-2026, 20-11-2026. c'est la première fois : j'en tiens compte, à vérifier.",
+   "En relisant mes notes : En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : En e2, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 37 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026, 20-11-2026 : j'en tiens compte.",
    "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
-   "Mon registre : 2157 changements essayés et notés, 122 m'ont aidé, 2035 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026, 20-11-2026 : j'en tiens compte.",
+   "Mon registre : 2158 changements essayés et notés, 122 m'ont aidé, 2036 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
    "Mes idées : 1984 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
    "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
    "En n1, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",

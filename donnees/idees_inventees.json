@@ -7719,6 +7719,94 @@
  },
  {
   "type": "fenetre",
+  "W": 150,
+  "demi": 100,
+  "nom": "invention M491"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "formule 1x+2y-3"
+  ],
+  "nom": "invention M492"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Atlas girouette haut-bas 2 A",
+   "Bande serrée 3x+0y+1"
+  ],
+  "nom": "invention M493"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "Pont de l'écart avec n4",
+   "Analogues de Lorenz 4"
+  ],
+  "nom": "invention M494"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "écart max-min"
+  ],
+  "nom": "invention M495"
+ },
+ {
+  "type": "cycle",
+  "K": 46,
+  "dec": 5,
+  "nom": "invention M496"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "moyenne 5"
+  ],
+  "nom": "invention M497"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M498"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": -4,
+  "d": -2,
+  "q": 3,
+  "nom": "invention M499"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M433",
+   "Filtre de Kalman rapide",
+   "glisse +2 lag 4"
+  ],
+  "nom": "invention M500"
+ },
+ {
+  "type": "fenetre",
   "W": 6,
   "demi": 50,
   "nom": "invention G376"
