@@ -7716,5 +7716,92 @@
    ]
   ],
   "nom": "invention M490"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 50,
+  "nom": "invention G376"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G377"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "Koopman du tirage entier",
+   "contraire de les 60 plus proches"
+  ],
+  "nom": "invention G378"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M136",
+   "contraire de après e1 deux fois",
+   "fois e2"
+  ],
+  "nom": "invention G379"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G337",
+   "somme étoiles plus numéro"
+  ],
+  "nom": "invention G380"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 15 tirages",
+  "garde": "Van Eck du chiffre",
+  "nom": "invention G381"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Pont de l'écart avec n3"
+  ],
+  "nom": "invention G382"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 25,
+  "nom": "invention G383"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G384"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Bande large 1x+2y-1"
+  ],
+  "nom": "invention G385"
  }
 ]
