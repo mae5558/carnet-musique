@@ -7370,5 +7370,85 @@
   "idee": "formule 1x+2y-3",
   "garde": "contraire de mémoire courte 16",
   "nom": "invention G375"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "contraire de après n5 d'il y a 2 tirages"
+  ],
+  "nom": "invention M451"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "Portrait étoile dans les numéros",
+   "Atlas miroir du centre A"
+  ],
+  "nom": "invention M452"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G127",
+  "garde": "cycle 12",
+  "nom": "invention M453"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M136",
+  "garde": "Somme constante",
+  "nom": "invention M454"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M24",
+   "formule 2x+1y+0"
+  ],
+  "nom": "invention M455"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G81",
+  "garde": "formule 1x-1y+2",
+  "nom": "invention M456"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M43",
+   "Atlas même trajet d'histoire 5 C",
+   "médiane du tirage"
+  ],
+  "nom": "invention M457"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M458"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G93",
+   "Écart de tri"
+  ],
+  "nom": "invention M459"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M79",
+   "Atlas quadrant B",
+   "contraire de après les chiffres de n4 et e2"
+  ],
+  "nom": "invention M460"
  }
 ]
