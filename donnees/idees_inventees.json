@@ -7982,5 +7982,89 @@
   "W": 250,
   "demi": 100,
   "nom": "invention G395"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G303",
+   "Atlas spirale A"
+  ],
+  "nom": "invention M501"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M502"
+ },
+ {
+  "type": "cycle",
+  "K": 23,
+  "dec": 0,
+  "nom": "invention M503"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 25,
+  "nom": "invention M504"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G303",
+   "jumeaux 2 étoiles",
+   "Cartographie croisée depuis n4"
+  ],
+  "nom": "invention M505"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "Almanach du mois",
+   "contraire de cycle 22"
+  ],
+  "nom": "invention M506"
+ },
+ {
+  "type": "cycle",
+  "K": 24,
+  "dec": 1,
+  "nom": "invention M507"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "formule 2x-2y-1",
+  "nom": "invention M508"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M37",
+   "Koopman du tirage entier",
+   "Tête d'induction du tirage"
+  ],
+  "nom": "invention M509"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 2,
+  "c": 4,
+  "d": 1,
+  "q": 2,
+  "nom": "invention M510"
  }
 ]
