@@ -9,7 +9,7 @@
   8
  ],
  "apres_cle": "8-21-24-36-49-1-8",
- "date": "23/11/2026 17:29",
+ "date": "23/11/2026 18:59",
  "sequence": [
   17,
   20,
@@ -212,14 +212,14 @@
    "autres": [
     50,
     30,
-    48,
-    40
+    40,
+    48
    ],
    "top4": [
     49,
     50,
     30,
-    48
+    40
    ],
    "tests_pour": 6,
    "tests_total": 10,
@@ -834,8 +834,8 @@
    "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 5 fois sur 22.",
    "En relisant mes notes : En n1, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 89 fois et perdre 45 fois : j'en tiens compte.",
    "En relisant mes notes : En n2, j'étais trop bas les 13-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 36 fois et perdre 44 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
+   "En relisant mes notes : En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : En n5, j'étais trop haut les 10-11-2026, 13-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 75 fois et perdre 42 fois : j'en tiens compte.",
    "En relisant mes notes : En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : En e1, j'étais 1 trop haut les 10-11-2026, 17-11-2026, 20-11-2026. c'est la première fois : j'en tiens compte, à vérifier.",
@@ -843,7 +843,7 @@
    "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
    "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026, 20-11-2026 : j'en tiens compte.",
    "Mon registre : 2158 changements essayés et notés, 122 m'ont aidé, 2036 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-   "Mes idées : 2044 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+   "Mes idées : 2054 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
    "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
    "En n1, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",
    "En n3, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",

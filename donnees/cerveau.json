@@ -14500,6 +14500,40 @@
     14
    ],
    [
+    "invention M533",
+    [
+     [
+      3,
+      15
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      22,
+      235
+     ]
+    ],
+    15
+   ],
+   [
     "le plus fréquent 12",
     [
      [
@@ -14566,40 +14600,6 @@
      ]
     ],
     25
-   ],
-   [
-    "invention M307",
-    [
-     [
-      6,
-      25
-     ],
-     [
-      4,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      4,
-      25
-     ],
-     [
-      2,
-      50
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      6,
-      100
-     ]
-    ],
-    25
    ]
   ]
  },
@@ -14607,37 +14607,37 @@
   "exact": [
    [
     49,
-    552
+    555
    ],
    [
     45,
-    426
+    428
    ],
    [
     47,
-    374
+    376
    ],
    [
-    163,
-    2052
+    165,
+    2065
    ]
   ],
   "libre": [
    [
     45,
-    453
+    456
    ],
    [
     46,
-    453
+    456
    ],
    [
-    47,
-    453
+    49,
+    456
    ],
    [
-    470,
-    4825
+    473,
+    4852
    ]
   ]
  },
@@ -14700,8 +14700,8 @@
   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 5 fois sur 22.",
   "En relisant mes notes : En n1, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 89 fois et perdre 45 fois : j'en tiens compte.",
   "En relisant mes notes : En n2, j'étais trop bas les 13-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 36 fois et perdre 44 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
+  "En relisant mes notes : En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n5, j'étais trop haut les 10-11-2026, 13-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 75 fois et perdre 42 fois : j'en tiens compte.",
   "En relisant mes notes : En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En e1, j'étais 1 trop haut les 10-11-2026, 17-11-2026, 20-11-2026. c'est la première fois : j'en tiens compte, à vérifier.",
@@ -14709,7 +14709,7 @@
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 10-11-2026, 13-11-2026, 17-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 10-11-2026, 13-11-2026, 17-11-2026, 20-11-2026 : j'en tiens compte.",
   "Mon registre : 2158 changements essayés et notés, 122 m'ont aidé, 2036 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 2044 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 2054 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 2 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 1 et retiré 1. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n1, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",
   "En n3, ce qui m'a le plus souvent poussé vers un mauvais choix : Place habituelle (2 tirages). Je lui fais moins confiance à cette place.",

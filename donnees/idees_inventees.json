@@ -8349,5 +8349,90 @@
    ]
   ],
   "nom": "invention M530"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "Atlas échange B"
+  ],
+  "nom": "invention M531"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M459",
+  "garde": "contraire de suite de e2",
+  "nom": "invention M532"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G334",
+  "garde": "formule 2x+2y+0",
+  "nom": "invention M533"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M534"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 12,
+  "nom": "invention M535"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Atlas boussole 3 A",
+   "moins n3"
+  ],
+  "nom": "invention M536"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M419",
+  "garde": "plus n1",
+  "nom": "invention M537"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G318",
+   "tendance 10",
+   "Carte même trajet 2-1"
+  ],
+  "nom": "invention M538"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G337",
+   "Atlas échange A"
+  ],
+  "nom": "invention M539"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 0,
+  "nom": "invention M540"
  }
 ]
