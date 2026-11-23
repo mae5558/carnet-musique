@@ -8434,5 +8434,101 @@
   "K": 41,
   "dec": 0,
   "nom": "invention M540"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "Balance 4"
+  ],
+  "nom": "invention M541"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange B",
+  "garde": "Van Eck",
+  "nom": "invention M542"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M37",
+   "moyenne 12"
+  ],
+  "nom": "invention M543"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x-1y+3",
+   "Almanach semaine"
+  ],
+  "nom": "invention M544"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M545"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M546"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M547"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Ornstein-Uhlenbeck"
+  ],
+  "nom": "invention M548"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "contraire de après les chiffres de n1 et n2",
+   "Carte même trajet 5-1"
+  ],
+  "nom": "invention M549"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 3,
+  "nom": "invention M550"
  }
 ]
