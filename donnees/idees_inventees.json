@@ -8066,5 +8066,88 @@
   "d": 1,
   "q": 2,
   "nom": "invention M510"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "même écart d'étoiles",
+   "le plus fréquent 8",
+   "Atlas miroir est-ouest B"
+  ],
+  "nom": "invention M511"
+ },
+ {
+  "type": "filtre",
+  "idee": "cycle 25",
+  "garde": "médiane 5",
+  "nom": "invention M512"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M37",
+  "garde": "formule 2x-2y-1",
+  "nom": "invention M513"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M514"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": -3,
+  "d": -1,
+  "q": 5,
+  "nom": "invention M515"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M459",
+   "en hausse 10/40"
+  ],
+  "nom": "invention M516"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M517"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M459",
+   "après les chiffres de n2 et e1",
+   "Pont depuis n3"
+  ],
+  "nom": "invention M518"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M492",
+  "garde": "Moyenne circulaire 12",
+  "nom": "invention M519"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G127",
+   "Carte même trajet 1-1"
+  ],
+  "nom": "invention M520"
  }
 ]
