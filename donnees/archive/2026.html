@@ -153,8 +153,10 @@
 					<span class="openSub mobile">+</span>
 					<ul>
 						<li><a href="/fr/resultats/20-11-2026" title="Dernier résultat de l'EuroMillions">Dernier résultat</a></li>
-						 
-							<li><a href="/fr/millionaire-maker" title="EuroMillions Millionaire Maker">UK Millionaire Maker</a></li>
+						
+							<li><a href="/fr/my-million" title="My Million de l'EuroMillions">My Million</a></li>
+							<li><a href="/fr/etoile-plus" title="Etoile+">Etoile+</a></li>
+							<li><a href="/fr/pluies-de-millionnaires" title="Pluies de millionnaires">Pluies de millionnaires</a></li>
 						
 						<li><a href="/fr/eurodreams/resultats" title="Résultats d'EuroDreams">EuroDreams</a></li>
 					</ul>
@@ -281,6 +283,112 @@
 	</div>
 	
 	
+
+	<form class="box bannerBox j1 fx btwn acen wrapSM" id="widgetForm" name="widgetForm" action="/fr/jouer/euromillions?AS=3&AR=59" rel="nofollow noopener" target="_blank" onsubmit="submitWidget(this); return this.result;">
+
+		<div>
+	
+			L'estimation du prochain jackpot pour le mardi est de:
+				
+		
+				<div class="jackpot">46 millions €</div>
+		
+				
+		
+		</div>
+	
+		<script>
+			var m = 5; 		//Main Balls
+			var b = 2;		//Bonus Balls
+			var mp = 50;	//Main ball pool
+			var bp = 12;	//Bonus ball pool
+
+			function submitWidget(form) {
+				if(window.ga) ga('send','event','WidgetBnr','submit','/fr/archive-resultats-2026');
+				form.result = submitForm(form);
+			}
+		</script>
+
+		
+			<script src="/js/widget-jackpot.js"></script>
+		
+		
+		<div class="centred">
+
+			<p>Sélectionnez cinq numéros (1-50) et deux étoiles (1-12):</p>
+
+			
+				<div id="widget-line-1" class="widget-line">
+					<input class="quickpick-input input-number" id="jn_1_1" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_1_2" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_1_3" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_1_4" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_1_5" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-joker" id="jn_1_6" name="BonusNumbers" type="tel">
+					<input class="quickpick-input input-joker" id="jn_1_7" name="BonusNumbers" type="tel">
+					<div class="inline">
+						<a href="javascript:void(0);" onclick="quickPick(1)" class="wand"></a>
+						<a href="javascript:void(0);" onclick="clearLine(1);" class="trash"></a>
+					</div>
+				</div>
+			
+				<div id="widget-line-2" class="widget-line">
+					<input class="quickpick-input input-number" id="jn_2_1" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_2_2" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_2_3" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_2_4" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_2_5" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-joker" id="jn_2_6" name="BonusNumbers" type="tel">
+					<input class="quickpick-input input-joker" id="jn_2_7" name="BonusNumbers" type="tel">
+					<div class="inline">
+						<a href="javascript:void(0);" onclick="quickPick(2)" class="wand"></a>
+						<a href="javascript:void(0);" onclick="clearLine(2);" class="trash"></a>
+					</div>
+				</div>
+			
+		
+		</div>
+
+		<div class="centred">
+
+			<div class="tmrTop">
+				<span>Temps restant:</span>
+				<div id="timer"></div>
+			</div>
+
+			<script>
+				addLoadEvent(function(){
+					let drawDate = new Date("2026-11-24T19:30:00"), 
+					now = new Date("2026-11-23T15:28:20"), 
+					s = (drawDate-now)/1000;
+					timerDisplay("timer",s>0?s--:0);
+				});
+				function timerDisplay(eID,seconds) {
+					var el = document.getElementById(eID);
+					if (el) {
+						el.innerHTML = 
+						Math.floor(seconds / 86400) + "<span>j</span> " + 
+						Math.floor(seconds % 86400 / 3600) + "<span>h</span> " + 
+						Math.floor(seconds % 3600 / 60) + "<span>m</span> " + 
+						Math.floor(seconds % 60) + "<span>s</span>";
+						if (seconds > 0) setTimeout(function(){seconds--;timerDisplay(eID,seconds)},1000);
+					}
+				}
+			</script>
+		
+			
+		
+			<input id="BrandID" name="BrandID" value="1" type="hidden">
+			<input id="ticket" name="ticket" value="" type="hidden">
+			<input id="AS" name="AS" value="3" type="hidden">
+			<input id="AR" name="AR" value="59" type="hidden">
+			<input type="submit" value="Acheter des billets" class="btn cta">
+
+		</div>
+
+	</form>
+	
+
 	
 	<div class="box">
 	

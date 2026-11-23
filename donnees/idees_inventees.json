@@ -8233,5 +8233,121 @@
    ]
   ],
   "nom": "invention G405"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M521"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M522"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "Atlas boussole même distance 2 C",
+   "contraire de après les chiffres de n2 et e1"
+  ],
+  "nom": "invention M523"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M433",
+  "garde": "Carte même trajet 1-0",
+  "nom": "invention M524"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "Savitzky-Golay",
+  "nom": "invention M525"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 6,
+  "nom": "invention M526"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    1
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M527"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M79",
+  "garde": "Carte de Moon case 2.0",
+  "nom": "invention M528"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": -2,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M529"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    1
+   ],
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M530"
  }
 ]
