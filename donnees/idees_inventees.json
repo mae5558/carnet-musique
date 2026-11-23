@@ -8532,6 +8532,91 @@
   "nom": "invention M550"
  },
  {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "Carte de Moon trajet habituel 2.0",
+  "nom": "invention M551"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M552"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G334",
+   "Pont de l'écart avec e1"
+  ],
+  "nom": "invention M553"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M554"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "même écart d'étoiles",
+   "Milieu des voisins",
+   "cycle 24"
+  ],
+  "nom": "invention M555"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 2,
+  "d": -1,
+  "q": 1,
+  "nom": "invention M556"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange B",
+  "garde": "Bande large 2x+2y+0",
+  "nom": "invention M557"
+ },
+ {
+  "type": "cycle",
+  "K": 17,
+  "dec": 5,
+  "nom": "invention M558"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M37",
+   "Savitzky-Golay"
+  ],
+  "nom": "invention M559"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M544",
+  "garde": "Portrait somme haute",
+  "nom": "invention M560"
+ },
+ {
   "type": "formule",
   "a": 3,
   "b": 2,
