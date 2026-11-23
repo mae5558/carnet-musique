@@ -8149,5 +8149,89 @@
    "Carte même trajet 1-1"
   ],
   "nom": "invention M520"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M421",
+  "garde": "Carte de Moon distance habituelle 0.5",
+  "nom": "invention G396"
+ },
+ {
+  "type": "cycle",
+  "K": 19,
+  "dec": 1,
+  "nom": "invention G397"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G398"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M439",
+   "cycle 26",
+   "contraire de après la tranche de n2"
+  ],
+  "nom": "invention G399"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "voisinage 4",
+   "Bande serrée 1x+2y+0"
+  ],
+  "nom": "invention G400"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "même écart d'étoiles",
+   "après le numéro de e2",
+   "glisse +1 lag 4"
+  ],
+  "nom": "invention G401"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 15 tirages",
+  "garde": "contraire de cycle 208",
+  "nom": "invention G402"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M419",
+  "garde": "Portrait étoiles collées",
+  "nom": "invention G403"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M492",
+  "garde": "Attention numéros 1",
+  "nom": "invention G404"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G405"
  }
 ]
