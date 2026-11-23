@@ -7891,5 +7891,96 @@
    "Bande large 1x+2y-1"
   ],
   "nom": "invention G385"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G386"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M444",
+   "après le chiffre de n2",
+   "contraire de suite de e1"
+  ],
+  "nom": "invention G387"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G388"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 1,
+  "c": 0,
+  "d": -1,
+  "q": 6,
+  "nom": "invention G389"
+ },
+ {
+  "type": "filtre",
+  "idee": "médiane 8",
+  "garde": "contraire de les 60 plus proches sur 2 tirages",
+  "nom": "invention G390"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 50,
+  "nom": "invention G391"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G392"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G334",
+  "garde": "Carte case chaude 2-0",
+  "nom": "invention G393"
+ },
+ {
+  "type": "cycle",
+  "K": 2,
+  "dec": 5,
+  "nom": "invention G394"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 100,
+  "nom": "invention G395"
  }
 ]
