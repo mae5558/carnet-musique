@@ -9166,5 +9166,110 @@
   "idee": "formule 1x+2y-3",
   "garde": "formule 1x+1y+1",
   "nom": "invention M580"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "contraire de après le numéro de e2",
+  "nom": "invention M581"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "Bande serrée 1x+1y-1"
+  ],
+  "nom": "invention M582"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M583"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    1
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M584"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "Pont depuis e1",
+   "contraire de cycle 10"
+  ],
+  "nom": "invention M585"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    1
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M586"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "après les chiffres de n2 et n3",
+   "formule 1x+2y+1"
+  ],
+  "nom": "invention M587"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "Portrait double tranche"
+  ],
+  "nom": "invention M588"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 100,
+  "nom": "invention M589"
+ },
+ {
+  "type": "cycle",
+  "K": 42,
+  "dec": 2,
+  "nom": "invention M590"
  }
 ]
