@@ -9073,5 +9073,98 @@
   "K": 43,
   "dec": 4,
   "nom": "invention M570"
+ },
+ {
+  "type": "cycle",
+  "K": 6,
+  "dec": 3,
+  "nom": "invention M571"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "même somme par 10",
+   "Carte trajet moyen 3"
+  ],
+  "nom": "invention M572"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G318",
+   "les 25 plus proches",
+   "Bande serrée 2x+0y+1"
+  ],
+  "nom": "invention M573"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "après n3 d'il y a 2 tirages"
+  ],
+  "nom": "invention M574"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "Anniversaire de la quinzaine"
+  ],
+  "nom": "invention M575"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M459",
+   "moins n2",
+   "Bande serrée 2x-1y+1"
+  ],
+  "nom": "invention M576"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M492",
+   "Bande large 2x-1y+0",
+   "Graphe de visibilité 40"
+  ],
+  "nom": "invention M577"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "cycle 25",
+   "Analogues de Lorenz 3"
+  ],
+  "nom": "invention M578"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M579"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 1x+2y-3",
+  "garde": "formule 1x+1y+1",
+  "nom": "invention M580"
  }
 ]

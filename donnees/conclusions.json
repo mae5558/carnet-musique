@@ -29,20 +29,6 @@
  },
  {
   "pos": "n3",
-  "fait": "chiffre_ailleurs",
-  "valeur": 1,
-  "fois": 3,
-  "dates": [
-   "10-11-2026",
-   "17-11-2026",
-   "20-11-2026"
-  ],
-  "gagne": 3,
-  "perd": 0,
-  "texte": "En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte."
- },
- {
-  "pos": "n3",
   "fait": "retire",
   "valeur": -1,
   "fois": 3,
@@ -54,6 +40,20 @@
   "gagne": 35,
   "perd": 38,
   "texte": "En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place."
+ },
+ {
+  "pos": "n3",
+  "fait": "chiffre_ailleurs",
+  "valeur": 1,
+  "fois": 3,
+  "dates": [
+   "10-11-2026",
+   "17-11-2026",
+   "20-11-2026"
+  ],
+  "gagne": 3,
+  "perd": 0,
+  "texte": "En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte."
  },
  {
   "pos": "n5",
