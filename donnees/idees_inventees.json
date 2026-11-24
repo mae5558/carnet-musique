@@ -8901,5 +8901,101 @@
    "formule 2x+2y+2"
   ],
   "nom": "invention G435"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "Ressort",
+   "formule 1x+1y+2"
+  ],
+  "nom": "invention G436"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G437"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G438"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "Carte de Moon trajet habituel 5.0",
+   "Numéros fidèles"
+  ],
+  "nom": "invention G439"
+ },
+ {
+  "type": "cycle",
+  "K": 8,
+  "dec": 1,
+  "nom": "invention G440"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M79",
+  "garde": "formule 1x-2y+0",
+  "nom": "invention G441"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G442"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G443"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G444"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "Atlas vent dominant C",
+  "nom": "invention G445"
  }
 ]
