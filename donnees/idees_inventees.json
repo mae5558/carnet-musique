@@ -9273,6 +9273,114 @@
   "nom": "invention M590"
  },
  {
+  "type": "filtre",
+  "idee": "il y a 15 tirages",
+  "garde": "Empreinte du mouvement 100",
+  "nom": "invention M591"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 1,
+  "nom": "invention M592"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M593"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M585",
+   "les 150 plus proches"
+  ],
+  "nom": "invention M594"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "après le chiffre de e1"
+  ],
+  "nom": "invention M595"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    1
+   ],
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M596"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M597"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    1
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M598"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 8",
+   "plus e1"
+  ],
+  "nom": "invention M599"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "après le chiffre de n1"
+  ],
+  "nom": "invention M600"
+ },
+ {
   "type": "cycle",
   "K": 47,
   "dec": 3,

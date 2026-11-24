@@ -12040,6 +12040,40 @@
     25
    ],
    [
+    "invention M595",
+    [
+     [
+      2,
+      25
+     ],
+     [
+      5,
+      25
+     ],
+     [
+      3,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      7,
+      57
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      7,
+      93
+     ]
+    ],
+    25
+   ],
+   [
     "invention M356",
     [
      [
@@ -12103,40 +12137,6 @@
      [
       19,
       225
-     ]
-    ],
-    25
-   ],
-   [
-    "invention G247",
-    [
-     [
-      0,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      6,
-      25
-     ],
-     [
-      4,
-      24
-     ],
-     [
-      4,
-      53
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      8,
-      98
      ]
     ],
     25
@@ -14262,6 +14262,40 @@
     17
    ],
    [
+    "invention M591",
+    [
+     [
+      1,
+      18
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      232
+     ]
+    ],
+    18
+   ],
+   [
     "invention G334",
     [
      [
@@ -14566,40 +14600,6 @@
      ]
     ],
     15
-   ],
-   [
-    "le plus fréquent 12",
-    [
-     [
-      6,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      4,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      4,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      6,
-      125
-     ]
-    ],
-    25
    ]
   ]
  },
@@ -14607,37 +14607,37 @@
   "exact": [
    [
     58,
-    629
+    622
    ],
    [
     50,
-    489
+    483
    ],
    [
     50,
-    431
+    426
    ],
    [
-    192,
-    2394
+    188,
+    2364
    ]
   ],
   "libre": [
    [
-    51,
-    513
+    49,
+    507
    ],
    [
     55,
-    513
+    507
    ],
    [
     55,
-    513
+    507
    ],
    [
-    527,
-    5443
+    522,
+    5385
    ]
   ]
  },
@@ -14695,13 +14695,13 @@
   "En n4, mon idée la mieux prouvée : le dernier chiffre de (numéro de cette place + e2) du dernier tirage. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
   "En n5, mon idée la mieux prouvée : « formule 3x-1y+0 », mais seulement les chiffres que « Moyenne circulaire 5 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 11.",
   "En e1, mon idée la mieux prouvée : le mélange de : « invention M392 » + « Pont depuis e1 » + « contraire de cycle 10 ». Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 25.",
-  "En e2, mon idée la mieux prouvée : le mélange de : « Numéros du même jour » + « Graphe de visibilité 40 » + « Lempel-Ziv récent ». Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 25.",
+  "En e2, mon idée la mieux prouvée : le mélange de : « invention G303 » + « Atlas spirale A ». Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 17.",
   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 10 fois sur 41.",
   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 5 fois sur 22.",
   "En relisant mes notes : En n1, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 89 fois et perdre 45 fois : j'en tiens compte.",
   "En relisant mes notes : En n2, j'étais trop bas les 13-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 36 fois et perdre 44 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
+  "En relisant mes notes : En n3, j'étais trop bas les 10-11-2026, 13-11-2026, 17-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 35 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n5, j'étais trop haut les 10-11-2026, 13-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 75 fois et perdre 42 fois : j'en tiens compte.",
   "En relisant mes notes : En e1, j'étais 1 trop haut les 10-11-2026, 17-11-2026, 20-11-2026. c'est la première fois : j'en tiens compte, à vérifier.",
   "En relisant mes notes : En e1, j'étais trop haut les 10-11-2026, 17-11-2026, 20-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
