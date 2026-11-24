@@ -8816,5 +8816,90 @@
    ]
   ],
   "nom": "invention G425"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 2,
+  "nom": "invention G426"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 1,
+  "nom": "invention G427"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Carte trajet habituel 2-0"
+  ],
+  "nom": "invention G428"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M419",
+  "garde": "Horloge de Fourier 120",
+  "nom": "invention G429"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    2,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G430"
+ },
+ {
+  "type": "filtre",
+  "idee": "plus e2",
+  "garde": "formule 2x+0y-3",
+  "nom": "invention G431"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "Empreinte du mouvement 15",
+   "formule 2x-2y-3"
+  ],
+  "nom": "invention G432"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G433"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "Anniversaire de la quinzaine"
+  ],
+  "nom": "invention G434"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "cycle 14",
+   "formule 2x+2y+2"
+  ],
+  "nom": "invention G435"
  }
 ]
