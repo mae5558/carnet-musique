@@ -1,84 +1,105 @@
 {
- "par": {},
- "retires": 1,
- "gardes": 1,
+ "par": {
+  "n3": {
+   "Place habituelle": 1,
+   "Tirage d'après": 1
+  },
+  "n5": {
+   "Place habituelle": 1,
+   "Tirage d'après": 1,
+   "Même chiffre": 1,
+   "EXPLORER": 1,
+   "LOTERIE unité": 1,
+   "TEST TRUC": 1
+  }
+ },
+ "retires": 2,
+ "gardes": 2,
  "liste": [
   "n5 = 48 trouvé le 14/11 13:04",
-  "e1 = 1 trouvé le 14/11 13:04, puis retiré"
+  "e1 = 1 trouvé le 14/11 13:04, puis retiré",
+  "n3 = 37 trouvé le 21/11 01:24, puis retiré ; avis pour : Place habituelle, Tirage d'après",
+  "n5 = 49 trouvé le 22/11 21:36 ; avis pour : Place habituelle, Tirage d'après, Même chiffre, EXPLORER, LOTERIE unité"
  ],
  "contre": {
   "n1": {
    "Place habituelle": 2,
    "Niches": 2,
-   "LOTERIE unité": 2,
+   "LOTERIE unité": 3,
    "Niches non carrées": 1,
    "Tirage d'après": 1,
-   "SURVIE": 1,
-   "TEST TRUC": 1,
+   "SURVIE": 2,
+   "TEST TRUC": 2,
    "Chiffre d'il y a 2 tirages": 1,
-   "EXPLORER": 1
+   "EXPLORER": 2
   },
   "n3": {
    "Place habituelle": 2,
    "Tirage d'après": 1,
-   "EXPLORER": 2,
-   "LOTERIE unité": 2,
+   "EXPLORER": 3,
+   "LOTERIE unité": 3,
    "SURVIE": 1,
-   "Niches": 1
+   "Niches": 2,
+   "Chiffre d'il y a 2 tirages": 1,
+   "Niches non carrées": 1
   },
   "n4": {
-   "Place habituelle": 2,
-   "Tirage d'après": 2,
+   "Place habituelle": 3,
+   "Tirage d'après": 3,
    "Chiffre d'il y a 2 tirages": 1,
-   "EXPLORER": 1,
-   "Niches non carrées": 1,
-   "Niches": 1,
-   "SURVIE": 1,
-   "LOTERIE unité": 1,
+   "EXPLORER": 2,
+   "Niches non carrées": 2,
+   "Niches": 2,
+   "SURVIE": 2,
+   "LOTERIE unité": 2,
    "TEST TRUC": 1
   },
   "n5": {
    "LOTERIE unité": 1,
-   "Place habituelle": 2,
-   "Tirage d'après": 2,
-   "Niches non carrées": 1,
-   "Niches": 1,
-   "TEST TRUC": 1
+   "Place habituelle": 3,
+   "Tirage d'après": 3,
+   "Niches non carrées": 2,
+   "Niches": 2,
+   "TEST TRUC": 1,
+   "EXPLORER": 1,
+   "Chiffre d'il y a 2 tirages": 1,
+   "SURVIE": 1
   },
   "e2": {
-   "Place habituelle": 2,
-   "Tirage d'après": 2,
-   "EXPLORER": 2,
+   "Place habituelle": 3,
+   "Tirage d'après": 3,
+   "EXPLORER": 3,
    "LOTERIE unité": 2,
-   "Niches non carrées": 1,
+   "Niches non carrées": 2,
    "SURVIE": 1,
-   "Niches": 2,
+   "Niches": 3,
    "Idée : Numéros du même jour": 1,
    "Idée : Markov caché 2 états": 1,
    "Même chiffre": 1,
-   "Chiffre d'il y a 2 tirages": 1,
-   "Idée : le plus fréquent 8": 1
+   "Chiffre d'il y a 2 tirages": 2,
+   "Idée : le plus fréquent 8": 2
   },
   "e1": {
-   "Place habituelle": 2,
-   "Tirage d'après": 2,
-   "Même chiffre": 1,
-   "EXPLORER": 2,
-   "Niches non carrées": 1,
-   "Niches": 2,
-   "Chiffre d'il y a 2 tirages": 1,
-   "LOTERIE unité": 1
+   "Place habituelle": 3,
+   "Tirage d'après": 3,
+   "Même chiffre": 2,
+   "EXPLORER": 3,
+   "Niches non carrées": 2,
+   "Niches": 3,
+   "Chiffre d'il y a 2 tirages": 2,
+   "LOTERIE unité": 2,
+   "SURVIE": 1
   },
   "n2": {
-   "Place habituelle": 2,
-   "Tirage d'après": 2,
+   "Place habituelle": 3,
+   "Tirage d'après": 3,
    "Niches non carrées": 1,
    "SURVIE": 1,
-   "Niches": 2,
-   "EXPLORER": 1,
-   "LOTERIE unité": 1,
+   "Niches": 3,
+   "EXPLORER": 2,
+   "LOTERIE unité": 2,
    "Même chiffre": 1,
-   "Chiffre d'il y a 2 tirages": 1
+   "Chiffre d'il y a 2 tirages": 2
   }
  }
 }

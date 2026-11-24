@@ -9472,5 +9472,93 @@
    "Filtre de Kalman moyen"
   ],
   "nom": "invention G455"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M585",
+  "garde": "Arbre de contextes 1",
+  "nom": "invention G456"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "différence"
+  ],
+  "nom": "invention G457"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G458"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G459"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 100,
+  "nom": "invention G460"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M79",
+  "garde": "contraire de après les chiffres de n3 et n5",
+  "nom": "invention G461"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "Arbre de contextes 3"
+  ],
+  "nom": "invention G462"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "après les chiffres de n2 et e2",
+   "contraire de cycle 26"
+  ],
+  "nom": "invention G463"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "moyenne 12",
+   "Atlas virage à gauche C"
+  ],
+  "nom": "invention G464"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": 2,
+  "d": -2,
+  "q": 1,
+  "nom": "invention G465"
  }
 ]
