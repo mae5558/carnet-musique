@@ -8997,5 +8997,81 @@
   "idee": "Atlas échange C",
   "garde": "Atlas vent dominant C",
   "nom": "invention G445"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 3,
+  "d": 0,
+  "q": 3,
+  "nom": "invention M561"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 8",
+   "contraire de après n1 d'il y a 2 tirages",
+   "Carte de Moon retour au centre 3"
+  ],
+  "nom": "invention M562"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M563"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G334",
+  "garde": "cycle 21",
+  "nom": "invention M564"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 3,
+  "nom": "invention M565"
+ },
+ {
+  "type": "cycle",
+  "K": 33,
+  "dec": 4,
+  "nom": "invention M566"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "glisse -1 lag 1"
+  ],
+  "nom": "invention M567"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "Atlas girouette double 1 A",
+  "nom": "invention M568"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "contraire de après la tranche de e1",
+   "les 25 plus proches sur 2 tirages"
+  ],
+  "nom": "invention M569"
+ },
+ {
+  "type": "cycle",
+  "K": 43,
+  "dec": 4,
+  "nom": "invention M570"
  }
 ]
