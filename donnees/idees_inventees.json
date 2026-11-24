@@ -9271,5 +9271,98 @@
   "K": 42,
   "dec": 2,
   "nom": "invention M590"
+ },
+ {
+  "type": "cycle",
+  "K": 47,
+  "dec": 3,
+  "nom": "invention G446"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G447"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G390",
+  "garde": "formule 3x-1y+3",
+  "nom": "invention G448"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G93",
+   "même nombre de suites",
+   "après les chiffres de e1 et e2"
+  ],
+  "nom": "invention G449"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G450"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 1,
+  "d": 2,
+  "q": 5,
+  "nom": "invention G451"
+ },
+ {
+  "type": "cycle",
+  "K": 22,
+  "dec": 4,
+  "nom": "invention G452"
+ },
+ {
+  "type": "cycle",
+  "K": 56,
+  "dec": 4,
+  "nom": "invention G453"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 15 tirages",
+  "garde": "Écart le plus fidèle",
+  "nom": "invention G454"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G334",
+   "Filtre de Kalman moyen"
+  ],
+  "nom": "invention G455"
  }
 ]
