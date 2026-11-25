@@ -9919,6 +9919,108 @@
   "nom": "invention M620"
  },
  {
+  "type": "cycle",
+  "K": 40,
+  "dec": 4,
+  "nom": "invention M621"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": 4,
+  "d": -2,
+  "q": 0,
+  "nom": "invention M622"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M623"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M591",
+   "contraire de après les chiffres de n3 et e2",
+   "formule 2x-2y+1"
+  ],
+  "nom": "invention M624"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": 0,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M625"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "contraire de après les chiffres de e1 et e2",
+   "même n1"
+  ],
+  "nom": "invention M626"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    1
+   ],
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M627"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 12,
+  "nom": "invention M628"
+ },
+ {
+  "type": "filtre",
+  "idee": "somme du tirage",
+  "garde": "contraire de après le numéro de e1",
+  "nom": "invention M629"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M591",
+  "garde": "suite du numéro",
+  "nom": "invention M630"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention M449",
