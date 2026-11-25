@@ -22381,7 +22381,7 @@
    },
    {
     "pos": "e1",
-    "propose": 4,
+    "propose": 2,
     "sorti": 9,
     "faits": {
      "exact": 0,
@@ -22676,7 +22676,7 @@
      "a1": 0,
      "tranche": 0,
      "rang_chiffre": 4,
-     "rang_numero": 5,
+     "rang_numero": 4,
      "decale": 0,
      "chiffre_ailleurs": 0,
      "recopie": 0,

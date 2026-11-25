@@ -13921,6 +13921,40 @@
     6
    ],
    [
+    "invention M643",
+    [
+     [
+      3,
+      25
+     ],
+     [
+      3,
+      25
+     ],
+     [
+      4,
+      25
+     ],
+     [
+      3,
+      25
+     ],
+     [
+      7,
+      53
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      97
+     ]
+    ],
+    25
+   ],
+   [
     "invention M585",
     [
      [
@@ -14154,40 +14188,6 @@
      [
       15,
       145
-     ]
-    ],
-    25
-   ],
-   [
-    "invention M619",
-    [
-     [
-      4,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      6,
-      75
-     ],
-     [
-      5,
-      51
-     ],
-     [
-      2,
-      24
      ]
     ],
     25
@@ -14608,37 +14608,37 @@
   "exact": [
    [
     68,
-    696
+    700
    ],
    [
     56,
-    548
+    552
    ],
    [
-    57,
-    480
+    58,
+    483
    ],
    [
-    208,
-    2680
+    209,
+    2696
    ]
   ],
   "libre": [
    [
     53,
-    567
-   ],
-   [
-    60,
-    567
+    570
    ],
    [
     61,
-    567
+    570
    ],
    [
-    585,
-    6001
+    61,
+    570
+   ],
+   [
+    588,
+    6035
    ]
   ]
  },
@@ -14703,7 +14703,7 @@
   "En relisant mes notes : En e2, j'étais trop haut les 17-11-2026, 20-11-2026, 24-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 36 fois et perdre 36 fois : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 13-11-2026, 17-11-2026, 20-11-2026, 24-11-2026 : j'en tiens compte.",
   "Mon registre : 2159 changements essayés et notés, 122 m'ont aidé, 2037 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 2254 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 2264 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 4 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 2. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",

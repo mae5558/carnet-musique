@@ -10288,5 +10288,105 @@
   "idee": "formule 1x+2y-3",
   "garde": "Atlas parallélogramme B",
   "nom": "invention G505"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G390",
+  "garde": "Atlas plus proches 20 C",
+  "nom": "invention M641"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M433",
+   "formule 2x-2y-1"
+  ],
+  "nom": "invention M642"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "même e1"
+  ],
+  "nom": "invention M643"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M644"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M439",
+  "garde": "Atlas boussole 3 C",
+  "nom": "invention M645"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M646"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M591",
+  "garde": "Bande large 1x-1y+1",
+  "nom": "invention M647"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M648"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 2,
+  "c": -4,
+  "d": -2,
+  "q": 5,
+  "nom": "invention M649"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": -4,
+  "d": 1,
+  "q": 2,
+  "nom": "invention M650"
  }
 ]
