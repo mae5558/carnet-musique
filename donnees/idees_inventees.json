@@ -9560,5 +9560,91 @@
   "d": -2,
   "q": 1,
   "nom": "invention G465"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G324",
+   "après la tranche de n1",
+   "glisse +2 lag 2"
+  ],
+  "nom": "invention G466"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M419",
+  "garde": "contraire de cycle 156",
+  "nom": "invention G467"
+ },
+ {
+  "type": "cycle",
+  "K": 55,
+  "dec": 3,
+  "nom": "invention G468"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "contraire de après les chiffres de n1 et e1",
+   "il y a 10 tirages"
+  ],
+  "nom": "invention G469"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G470"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": -2,
+  "d": 0,
+  "q": 1,
+  "nom": "invention G471"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 6,
+  "nom": "invention G472"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 12,
+  "nom": "invention G473"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M419",
+   "contraire de après e2 deux fois"
+  ],
+  "nom": "invention G474"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "il y a 39 tirages",
+  "nom": "invention G475"
  }
 ]
