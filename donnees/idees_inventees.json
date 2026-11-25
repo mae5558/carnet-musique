@@ -9646,5 +9646,106 @@
   "idee": "invention M392",
   "garde": "il y a 39 tirages",
   "nom": "invention G475"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G476"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "contraire de jumeaux 2 numéros",
+   "retour à la moyenne"
+  ],
+  "nom": "invention G477"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G478"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M459",
+   "contraire de après les chiffres de n3 et n5",
+   "Miroir 9"
+  ],
+  "nom": "invention G479"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G480"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M585",
+   "après e1 deux fois"
+  ],
+  "nom": "invention G481"
+ },
+ {
+  "type": "cycle",
+  "K": 15,
+  "dec": 4,
+  "nom": "invention G482"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "Atlas pays le plus visité C",
+   "Numéros dus"
+  ],
+  "nom": "invention G483"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M79",
+   "mémoire courte 32",
+   "absent 20"
+  ],
+  "nom": "invention G484"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "après le chiffre de n3"
+  ],
+  "nom": "invention G485"
  }
 ]
