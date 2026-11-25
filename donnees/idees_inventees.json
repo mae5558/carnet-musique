@@ -10105,5 +10105,112 @@
   "W": 9,
   "demi": 2,
   "nom": "invention G495"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e2",
+   "présent 12"
+  ],
+  "nom": "invention M631"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M632"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "contraire de suite de 2 chiffres"
+  ],
+  "nom": "invention M633"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M634"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "contraire de après n5 deux fois"
+  ],
+  "nom": "invention M635"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M37",
+   "glisse +1 lag 2",
+   "Koopman du tirage entier"
+  ],
+  "nom": "invention M636"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "fois n3",
+   "contraire de mémoire courte 64"
+  ],
+  "nom": "invention M637"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e2",
+   "glisse -1 lag 4"
+  ],
+  "nom": "invention M638"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M639"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G419",
+   "le plus fréquent 5",
+   "Carte de Moon même distance 1.0"
+  ],
+  "nom": "invention M640"
  }
 ]
