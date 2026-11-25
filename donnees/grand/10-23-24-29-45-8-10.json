@@ -1,0 +1,291 @@
+{
+ "apres_cle": "10-23-24-29-45-8-10",
+ "apres": [
+  10,
+  23,
+  24,
+  29,
+  45,
+  8,
+  10
+ ],
+ "nb_methodes": 353,
+ "resume": {
+  "exact": {
+   "n1": {},
+   "n2": {},
+   "n3": {},
+   "n4": {},
+   "n5": {
+    "50": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "43": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "38": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "49": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "45": {
+     "n_max": 5,
+     "methodes": 1
+    },
+    "46": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "40": {
+     "n_max": 5,
+     "methodes": 1
+    }
+   },
+   "e1": {
+    "3": {
+     "n_max": 6,
+     "methodes": 14
+    },
+    "7": {
+     "n_max": 6,
+     "methodes": 2
+    },
+    "8": {
+     "n_max": 6,
+     "methodes": 3
+    },
+    "1": {
+     "n_max": 8,
+     "methodes": 11
+    },
+    "2": {
+     "n_max": 6,
+     "methodes": 18
+    },
+    "6": {
+     "n_max": 6,
+     "methodes": 6
+    },
+    "5": {
+     "n_max": 5,
+     "methodes": 11
+    },
+    "4": {
+     "n_max": 6,
+     "methodes": 8
+    },
+    "9": {
+     "n_max": 5,
+     "methodes": 4
+    },
+    "10": {
+     "n_max": 5,
+     "methodes": 2
+    },
+    "11": {
+     "n_max": 6,
+     "methodes": 2
+    }
+   },
+   "e2": {
+    "10": {
+     "n_max": 6,
+     "methodes": 11
+    },
+    "7": {
+     "n_max": 6,
+     "methodes": 10
+    },
+    "9": {
+     "n_max": 7,
+     "methodes": 15
+    },
+    "11": {
+     "n_max": 5,
+     "methodes": 12
+    },
+    "8": {
+     "n_max": 5,
+     "methodes": 12
+    },
+    "12": {
+     "n_max": 5,
+     "methodes": 7
+    },
+    "5": {
+     "n_max": 5,
+     "methodes": 3
+    },
+    "6": {
+     "n_max": 5,
+     "methodes": 6
+    },
+    "3": {
+     "n_max": 5,
+     "methodes": 4
+    },
+    "4": {
+     "n_max": 5,
+     "methodes": 1
+    }
+   }
+  },
+  "libre": {
+   "40": {
+    "n_max": 5,
+    "methodes": 8
+   },
+   "41": {
+    "n_max": 5,
+    "methodes": 5
+   },
+   "39": {
+    "n_max": 5,
+    "methodes": 11
+   },
+   "26": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "37": {
+    "n_max": 6,
+    "methodes": 5
+   },
+   "28": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "46": {
+    "n_max": 6,
+    "methodes": 7
+   },
+   "48": {
+    "n_max": 6,
+    "methodes": 13
+   },
+   "31": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "50": {
+    "n_max": 6,
+    "methodes": 20
+   },
+   "19": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "36": {
+    "n_max": 5,
+    "methodes": 5
+   },
+   "38": {
+    "n_max": 5,
+    "methodes": 7
+   },
+   "43": {
+    "n_max": 5,
+    "methodes": 10
+   },
+   "45": {
+    "n_max": 5,
+    "methodes": 14
+   },
+   "42": {
+    "n_max": 5,
+    "methodes": 9
+   },
+   "44": {
+    "n_max": 5,
+    "methodes": 9
+   },
+   "49": {
+    "n_max": 6,
+    "methodes": 11
+   },
+   "47": {
+    "n_max": 5,
+    "methodes": 7
+   },
+   "32": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "16": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "23": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "21": {
+    "n_max": 5,
+    "methodes": 2
+   },
+   "34": {
+    "n_max": 5,
+    "methodes": 3
+   },
+   "18": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "35": {
+    "n_max": 6,
+    "methodes": 4
+   },
+   "33": {
+    "n_max": 5,
+    "methodes": 4
+   },
+   "10": {
+    "n_max": 6,
+    "methodes": 1
+   },
+   "30": {
+    "n_max": 6,
+    "methodes": 2
+   },
+   "24": {
+    "n_max": 6,
+    "methodes": 2
+   },
+   "29": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "7": {
+    "n_max": 5,
+    "methodes": 1
+   },
+   "27": {
+    "n_max": 6,
+    "methodes": 1
+   }
+  },
+  "unite": {
+   "n1": {},
+   "n2": {},
+   "n3": {},
+   "n4": {},
+   "n5": {},
+   "e1": {},
+   "e2": {}
+  },
+  "dizaine": {
+   "n1": {},
+   "n2": {},
+   "n3": {},
+   "n4": {},
+   "n5": {},
+   "e1": {},
+   "e2": {}
+  }
+ }
+}
