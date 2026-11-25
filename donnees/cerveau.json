@@ -12109,10 +12109,10 @@
     25
    ],
    [
-    "invention G38",
+    "invention G487",
     [
      [
-      6,
+      2,
       25
      ],
      [
@@ -12136,7 +12136,7 @@
       0
      ],
      [
-      19,
+      23,
       225
      ]
     ],
@@ -12861,6 +12861,40 @@
     25
    ],
    [
+    "invention G492",
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      241
+     ]
+    ],
+    9
+   ],
+   [
     "invention M136",
     [
      [
@@ -12927,40 +12961,6 @@
      ]
     ],
     25
-   ],
-   [
-    "invention G22",
-    [
-     [
-      2,
-      14
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      23,
-      236
-     ]
-    ],
-    14
    ]
   ],
   "n4": [
@@ -14607,38 +14607,38 @@
  "serie_rangs": {
   "exact": [
    [
-    64,
-    673
+    66,
+    684
+   ],
+   [
+    56,
+    536
    ],
    [
     55,
-    525
+    469
    ],
    [
-    53,
-    460
-   ],
-   [
-    202,
-    2561
+    203,
+    2613
    ]
   ],
   "libre": [
    [
     53,
-    546
+    555
    ],
    [
     59,
-    546
+    555
    ],
    [
-    59,
-    546
+    60,
+    555
    ],
    [
-    560,
-    5798
+    571,
+    5895
    ]
   ]
  },
@@ -14703,7 +14703,7 @@
   "En relisant mes notes : En e2, j'étais trop haut les 17-11-2026, 20-11-2026, 24-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 36 fois et perdre 36 fois : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 13-11-2026, 17-11-2026, 20-11-2026, 24-11-2026 : j'en tiens compte.",
   "Mon registre : 2159 changements essayés et notés, 122 m'ont aidé, 2037 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 2214 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 2224 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 4 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 2. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",

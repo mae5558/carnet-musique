@@ -9917,5 +9917,91 @@
    "Bande large 1x+1y+0"
   ],
   "nom": "invention M620"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M449",
+   "après la tranche de e2",
+   "il y a 4 tirages"
+  ],
+  "nom": "invention G486"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": 0,
+  "d": 2,
+  "q": 1,
+  "nom": "invention G487"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M439",
+  "garde": "Atlas échange C",
+  "nom": "invention G488"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "contraire de après les chiffres de n1 et n3"
+  ],
+  "nom": "invention G489"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "formule 1x-2y+3",
+  "nom": "invention G490"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G491"
+ },
+ {
+  "type": "filtre",
+  "idee": "somme du tirage",
+  "garde": "cycle 12",
+  "nom": "invention G492"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": -3,
+  "d": 0,
+  "q": 1,
+  "nom": "invention G493"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G494"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 2,
+  "nom": "invention G495"
  }
 ]
