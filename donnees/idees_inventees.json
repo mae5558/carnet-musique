@@ -9820,5 +9820,102 @@
    "après le chiffre de n3"
   ],
   "nom": "invention G485"
+ },
+ {
+  "type": "cycle",
+  "K": 44,
+  "dec": 1,
+  "nom": "invention M611"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M612"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "cycle 104",
+   "contraire de après les chiffres de n2 et n5"
+  ],
+  "nom": "invention M613"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M439",
+  "garde": "suite de n3",
+  "nom": "invention M614"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "cycle 52"
+  ],
+  "nom": "invention M615"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M616"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    1
+   ],
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M617"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "il y a 8 tirages",
+  "nom": "invention M618"
+ },
+ {
+  "type": "cycle",
+  "K": 53,
+  "dec": 0,
+  "nom": "invention M619"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "Bande large 1x+1y+0"
+  ],
+  "nom": "invention M620"
  }
 ]
