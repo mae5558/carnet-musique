@@ -10913,5 +10913,133 @@
    ]
   ],
   "nom": "invention M680"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 3,
+  "nom": "invention M681"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M155",
+  "garde": "tendance 10",
+  "nom": "invention M682"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "après le numéro de e1",
+   "Réservoir nouvelle génération 2"
+  ],
+  "nom": "invention M683"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M684"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M685"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M686"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M687"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M688"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M689"
+ },
+ {
+  "type": "cycle",
+  "K": 36,
+  "dec": 3,
+  "nom": "invention M690"
  }
 ]
