@@ -11209,5 +11209,101 @@
    ]
   ],
   "nom": "invention G545"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M701"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M433",
+   "cycle 13"
+  ],
+  "nom": "invention M702"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "Carte de Moon case 1.0"
+  ],
+  "nom": "invention M703"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M704"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M705"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "Atlas plus proches 5 A",
+   "plus n3"
+  ],
+  "nom": "invention M706"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 6,
+  "nom": "invention M707"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "Analogues de Lorenz 3"
+  ],
+  "nom": "invention M708"
+ },
+ {
+  "type": "cycle",
+  "K": 10,
+  "dec": 2,
+  "nom": "invention M709"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "même écart d'étoiles"
+  ],
+  "nom": "invention M710"
  }
 ]
