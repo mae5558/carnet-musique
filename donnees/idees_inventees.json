@@ -11041,5 +11041,81 @@
   "K": 36,
   "dec": 3,
   "nom": "invention M690"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "contraire de après la tranche de e2",
+  "nom": "invention M691"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": 3,
+  "d": 0,
+  "q": 0,
+  "nom": "invention M692"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 2,
+  "c": -2,
+  "d": -2,
+  "q": 4,
+  "nom": "invention M693"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "même nombre de suites",
+  "nom": "invention M694"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G498",
+   "cycle 9"
+  ],
+  "nom": "invention M695"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 100,
+  "nom": "invention M696"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "même nombre de suites",
+   "Carte trajet habituel 5-0"
+  ],
+  "nom": "invention M697"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M433",
+   "glisse +2 lag 4"
+  ],
+  "nom": "invention M698"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "contraire de même tranche n2 n4",
+   "dû"
+  ],
+  "nom": "invention M699"
+ },
+ {
+  "type": "cycle",
+  "K": 57,
+  "dec": 1,
+  "nom": "invention M700"
  }
 ]
