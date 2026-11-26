@@ -10651,6 +10651,90 @@
   "nom": "invention G525"
  },
  {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 25,
+  "nom": "invention M661"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M662"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M663"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "les 150 plus proches",
+   "après les chiffres de n5 et e1"
+  ],
+  "nom": "invention M664"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 6,
+  "nom": "invention M665"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 100,
+  "nom": "invention M666"
+ },
+ {
+  "type": "cycle",
+  "K": 43,
+  "dec": 5,
+  "nom": "invention M667"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 1,
+  "c": 1,
+  "d": -2,
+  "q": 5,
+  "nom": "invention M668"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "contraire de après le même sens",
+  "nom": "invention M669"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M492",
+   "contraire de après le numéro de n4",
+   "Même forme de courbe 10"
+  ],
+  "nom": "invention M670"
+ },
+ {
   "type": "apres",
   "conds": [
    [
