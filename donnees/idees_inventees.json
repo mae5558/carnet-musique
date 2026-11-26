@@ -10388,5 +10388,90 @@
   "d": 1,
   "q": 2,
   "nom": "invention M650"
+ },
+ {
+  "type": "cycle",
+  "K": 60,
+  "dec": 4,
+  "nom": "invention M651"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 100,
+  "nom": "invention M652"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M653"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M643",
+   "Carte même trajet 2-1"
+  ],
+  "nom": "invention M654"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 1x+2y-3",
+  "garde": "Bande serrée 3x+1y+0",
+  "nom": "invention M655"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "médiane du tirage",
+   "Atlas cap gardé B"
+  ],
+  "nom": "invention M656"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M657"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G498",
+  "garde": "contraire de cycle 9",
+  "nom": "invention M658"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 25,
+  "nom": "invention M659"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G127",
+  "garde": "fois n4",
+  "nom": "invention M660"
  }
 ]
