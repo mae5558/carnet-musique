@@ -11117,5 +11117,97 @@
   "K": 57,
   "dec": 1,
   "nom": "invention M700"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "Anniversaire de la saison"
+  ],
+  "nom": "invention G536"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M643",
+  "garde": "formule 1x-2y+0",
+  "nom": "invention G537"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M591",
+  "garde": "rare 8",
+  "nom": "invention G538"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "glisse -2 lag 3"
+  ],
+  "nom": "invention G539"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 8",
+   "contraire de après n4 d'il y a 2 tirages"
+  ],
+  "nom": "invention G540"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "fois n5",
+  "nom": "invention G541"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G542"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": 3,
+  "d": 2,
+  "q": 3,
+  "nom": "invention G543"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "il y a 18 tirages",
+   "Analogues de Lorenz 3"
+  ],
+  "nom": "invention G544"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G545"
  }
 ]
