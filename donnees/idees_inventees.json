@@ -10816,5 +10816,102 @@
   "idee": "il y a 208 tirages",
   "garde": "cycle 15",
   "nom": "invention G535"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": -4,
+  "d": 0,
+  "q": 0,
+  "nom": "invention M671"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M672"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "Atlas virage à gauche A",
+  "nom": "invention M673"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "moins un",
+   "Atlas miroir est-ouest A"
+  ],
+  "nom": "invention M674"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G390",
+  "garde": "il y a 52 tirages",
+  "nom": "invention M675"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M676"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G303",
+  "garde": "retard rang 2",
+  "nom": "invention M677"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e2",
+   "Carte retour au centre 8",
+   "formule 1x-2y-2"
+  ],
+  "nom": "invention M678"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G303",
+   "Carte de Moon retour au centre 2",
+   "après le chiffre de n2"
+  ],
+  "nom": "invention M679"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M680"
  }
 ]
