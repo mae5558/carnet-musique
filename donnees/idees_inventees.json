@@ -10562,5 +10562,92 @@
   "d": 1,
   "q": 3,
   "nom": "invention G515"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": 2,
+  "d": 2,
+  "q": 2,
+  "nom": "invention G516"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "Attention numéros 1",
+  "nom": "invention G517"
+ },
+ {
+  "type": "cycle",
+  "K": 37,
+  "dec": 5,
+  "nom": "invention G518"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G519"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M433",
+   "suite de n1"
+  ],
+  "nom": "invention G520"
+ },
+ {
+  "type": "cycle",
+  "K": 49,
+  "dec": 3,
+  "nom": "invention G521"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M449",
+   "Somme de paire avec n4",
+   "contraire de cycle 39"
+  ],
+  "nom": "invention G522"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G523"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G498",
+   "contraire de jumeaux 2 numéros"
+  ],
+  "nom": "invention G524"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "différence"
+  ],
+  "nom": "invention G525"
  }
 ]
