@@ -12116,5 +12116,96 @@
   "idee": "invention M591",
   "garde": "présent 6",
   "nom": "invention M770"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M711",
+   "Atlas centre de gravité C",
+   "Bande large 1x-1y+0"
+  ],
+  "nom": "invention G576"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G577"
+ },
+ {
+  "type": "cycle",
+  "K": 29,
+  "dec": 3,
+  "nom": "invention G578"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": -4,
+  "d": 2,
+  "q": 2,
+  "nom": "invention G579"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 2x+1y-2",
+   "Pont de l'écart avec n2",
+   "contraire de jumeaux 2 numéros"
+  ],
+  "nom": "invention G580"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G581"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "Bande serrée 1x+0y+1",
+  "nom": "invention G582"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "chiffres des étoiles"
+  ],
+  "nom": "invention G583"
+ },
+ {
+  "type": "filtre",
+  "idee": "Van Eck du chiffre",
+  "garde": "après les chiffres de n4 et e1",
+  "nom": "invention G584"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M459",
+  "garde": "Atlas spirale A",
+  "nom": "invention G585"
  }
 ]
