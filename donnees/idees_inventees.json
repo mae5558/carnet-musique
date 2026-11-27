@@ -11309,6 +11309,91 @@
  {
   "type": "fusion",
   "idees": [
+   "invention G390",
+   "Carte de Moon case 0.1"
+  ],
+  "nom": "invention M711"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M712"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 3,
+  "nom": "invention M713"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Carte de Moon case 5.0",
+   "frequent 30"
+  ],
+  "nom": "invention M714"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": 2,
+  "d": 0,
+  "q": 1,
+  "nom": "invention M715"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G127",
+   "Carré"
+  ],
+  "nom": "invention M716"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": -4,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M717"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 12,
+  "nom": "invention M718"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 100,
+  "nom": "invention M719"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "Carte de Moon même trajet 2.0"
+  ],
+  "nom": "invention M720"
+ },
+ {
+  "type": "fusion",
+  "idees": [
    "Atlas échange C",
    "Atlas miroir est-ouest B",
    "Bande serrée 1x-1y-1"
