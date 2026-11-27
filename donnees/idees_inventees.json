@@ -11716,6 +11716,85 @@
   "nom": "invention M740"
  },
  {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "Carte même distance 5-1",
+  "nom": "invention M741"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "cycle 29",
+  "nom": "invention M742"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "même n1",
+   "chiffres des étoiles"
+  ],
+  "nom": "invention M743"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "formule 2x-1y+2"
+  ],
+  "nom": "invention M744"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M745"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M492",
+   "Atlas rebond sur le bord A",
+   "formule 3x+1y+0"
+  ],
+  "nom": "invention M746"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "formule 1x+2y+0",
+  "nom": "invention M747"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "formule 1x-1y+1",
+   "Pont depuis e1"
+  ],
+  "nom": "invention M748"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 4,
+  "nom": "invention M749"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": 3,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M750"
+ },
+ {
   "type": "apres",
   "conds": [
    [
@@ -11837,82 +11916,101 @@
   "nom": "invention G575"
  },
  {
-  "type": "filtre",
-  "idee": "Atlas échange C",
-  "garde": "Carte même distance 5-1",
-  "nom": "invention M741"
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    1
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M751"
  },
  {
-  "type": "filtre",
-  "idee": "Atlas échange C",
-  "garde": "cycle 29",
-  "nom": "invention M742"
+  "type": "fenetre",
+  "W": 6,
+  "demi": 6,
+  "nom": "invention M752"
  },
  {
   "type": "fusion",
   "idees": [
-   "invention G496",
-   "même n1",
-   "chiffres des étoiles"
+   "invention M439",
+   "Marée 5"
   ],
-  "nom": "invention M743"
+  "nom": "invention M753"
  },
  {
   "type": "fusion",
   "idees": [
-   "invention G496",
-   "formule 2x-1y+2"
+   "invention G390",
+   "rare 60",
+   "Motifs ordinaux 5"
   ],
-  "nom": "invention M744"
+  "nom": "invention M754"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G127",
+   "cycle 39",
+   "rang plus place"
+  ],
+  "nom": "invention M755"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "même nombre de tranches",
+  "nom": "invention M756"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G498",
+  "garde": "contraire de après n2 d'il y a 2 tirages",
+  "nom": "invention M757"
  },
  {
   "type": "apres",
   "conds": [
    [
     5,
-    "tranche",
+    "parité",
     0
+   ],
+   [
+    2,
+    "tranche",
+    1
    ]
   ],
-  "nom": "invention M745"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention M492",
-   "Atlas rebond sur le bord A",
-   "formule 3x+1y+0"
-  ],
-  "nom": "invention M746"
+  "nom": "invention M758"
  },
  {
   "type": "filtre",
-  "idee": "Atlas échange C",
-  "garde": "formule 1x+2y+0",
-  "nom": "invention M747"
+  "idee": "invention M421",
+  "garde": "contraire de après la tranche de n5",
+  "nom": "invention M759"
  },
  {
-  "type": "fusion",
-  "idees": [
-   "formule 1x+2y-3",
-   "formule 1x-1y+1",
-   "Pont depuis e1"
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ]
   ],
-  "nom": "invention M748"
- },
- {
-  "type": "cycle",
-  "K": 16,
-  "dec": 4,
-  "nom": "invention M749"
- },
- {
-  "type": "formule",
-  "a": 4,
-  "b": 3,
-  "c": 3,
-  "d": 2,
-  "q": 1,
-  "nom": "invention M750"
+  "nom": "invention M760"
  }
 ]
