@@ -11714,5 +11714,84 @@
    "frequent 120"
   ],
   "nom": "invention M740"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "Carte même distance 5-1",
+  "nom": "invention M741"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "cycle 29",
+  "nom": "invention M742"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "même n1",
+   "chiffres des étoiles"
+  ],
+  "nom": "invention M743"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "formule 2x-1y+2"
+  ],
+  "nom": "invention M744"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M745"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M492",
+   "Atlas rebond sur le bord A",
+   "formule 3x+1y+0"
+  ],
+  "nom": "invention M746"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "formule 1x+2y+0",
+  "nom": "invention M747"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "formule 1x-1y+1",
+   "Pont depuis e1"
+  ],
+  "nom": "invention M748"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 4,
+  "nom": "invention M749"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": 3,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M750"
  }
 ]
