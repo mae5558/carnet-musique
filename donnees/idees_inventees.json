@@ -11633,5 +11633,86 @@
   "d": 0,
   "q": 1,
   "nom": "invention M730"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "contraire de après le numéro de n2",
+  "nom": "invention M731"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M439",
+   "Bande large 3x+0y+1"
+  ],
+  "nom": "invention M732"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "Koopman du tirage entier",
+   "formule 2x-1y+2"
+  ],
+  "nom": "invention M733"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": 1,
+  "d": 2,
+  "q": 4,
+  "nom": "invention M734"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M735"
+ },
+ {
+  "type": "cycle",
+  "K": 4,
+  "dec": 5,
+  "nom": "invention M736"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M24",
+   "Contexte long 3",
+   "Atlas girouette double 1 C"
+  ],
+  "nom": "invention M737"
+ },
+ {
+  "type": "cycle",
+  "K": 31,
+  "dec": 4,
+  "nom": "invention M738"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "Atlas boussole même distance 1 B"
+  ],
+  "nom": "invention M739"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M449",
+   "après n2 deux fois",
+   "frequent 120"
+  ],
+  "nom": "invention M740"
  }
 ]
