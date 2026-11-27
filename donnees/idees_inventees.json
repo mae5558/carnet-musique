@@ -11380,5 +11380,88 @@
   "K": 19,
   "dec": 4,
   "nom": "invention G555"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 3,
+  "c": -3,
+  "d": 1,
+  "q": 5,
+  "nom": "invention G556"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 12,
+  "nom": "invention G557"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "médiane 8",
+   "après les chiffres de e1 et e2"
+  ],
+  "nom": "invention G558"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G481",
+  "garde": "moins n5",
+  "nom": "invention G559"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M492",
+   "Anniversaire du mois",
+   "présent 3"
+  ],
+  "nom": "invention G560"
+ },
+ {
+  "type": "cycle",
+  "K": 54,
+  "dec": 3,
+  "nom": "invention G561"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    5,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G562"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "contraire de les 60 plus proches sur 2 tirages",
+   "Pendule"
+  ],
+  "nom": "invention G563"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G553",
+   "Carte distance habituelle 8"
+  ],
+  "nom": "invention G564"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 2,
+  "nom": "invention G565"
  }
 ]
