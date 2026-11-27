@@ -11548,5 +11548,90 @@
   "W": 12,
   "demi": 2,
   "nom": "invention G565"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M24",
+   "Bande large 1x+2y-1"
+  ],
+  "nom": "invention M721"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 12,
+  "nom": "invention M722"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": -2,
+  "d": -1,
+  "q": 6,
+  "nom": "invention M723"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    1
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M724"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "formule 3x-2y+3"
+  ],
+  "nom": "invention M725"
+ },
+ {
+  "type": "cycle",
+  "K": 15,
+  "dec": 1,
+  "nom": "invention M726"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "formule 3x-2y+2",
+  "nom": "invention M727"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M728"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M24",
+  "garde": "contraire de mémoire courte 8",
+  "nom": "invention M729"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": 3,
+  "d": 0,
+  "q": 1,
+  "nom": "invention M730"
  }
 ]
