@@ -11716,6 +11716,127 @@
   "nom": "invention M740"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G566"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G303",
+   "Atlas girouette haut-bas 2 B",
+   "Kneser-Ney 4"
+  ],
+  "nom": "invention G567"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "après n4 d'il y a 2 tirages",
+   "formule 1x-1y-1"
+  ],
+  "nom": "invention G568"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 100,
+  "nom": "invention G569"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G570"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "après le numéro de n3",
+   "jumeaux même place"
+  ],
+  "nom": "invention G571"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 1x+2y-3",
+   "Atlas parallélogramme A"
+  ],
+  "nom": "invention G572"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G573"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G574"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M37",
+  "garde": "Bande large 3x+1y+0",
+  "nom": "invention G575"
+ },
+ {
   "type": "filtre",
   "idee": "Atlas échange C",
   "garde": "Carte même distance 5-1",
