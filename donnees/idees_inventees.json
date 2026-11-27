@@ -11305,5 +11305,80 @@
    "même écart d'étoiles"
   ],
   "nom": "invention M710"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "Atlas miroir est-ouest B",
+   "Bande serrée 1x-1y-1"
+  ],
+  "nom": "invention G546"
+ },
+ {
+  "type": "cycle",
+  "K": 40,
+  "dec": 5,
+  "nom": "invention G547"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 50,
+  "nom": "invention G548"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "en baisse 10/100",
+  "nom": "invention G549"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M435",
+  "garde": "Homologie persistante",
+  "nom": "invention G550"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "Pont de l'écart avec n3",
+  "nom": "invention G551"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G552"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "contraire de après le numéro de n4",
+  "nom": "invention G553"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M679",
+   "Bande large 3x+1y+0"
+  ],
+  "nom": "invention G554"
+ },
+ {
+  "type": "cycle",
+  "K": 19,
+  "dec": 4,
+  "nom": "invention G555"
  }
 ]
