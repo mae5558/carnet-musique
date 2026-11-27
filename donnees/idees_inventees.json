@@ -12012,5 +12012,109 @@
    ]
   ],
   "nom": "invention M760"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M761"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G498",
+   "Restes chinois 40"
+  ],
+  "nom": "invention M762"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": 4,
+  "d": 0,
+  "q": 5,
+  "nom": "invention M763"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M764"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M24",
+   "contraire de même somme d'étoiles",
+   "formule 1x+1y+1"
+  ],
+  "nom": "invention M765"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M766"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 25,
+  "nom": "invention M767"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": -2,
+  "d": 1,
+  "q": 6,
+  "nom": "invention M768"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "cycle 9",
+   "plus e2"
+  ],
+  "nom": "invention M769"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M591",
+  "garde": "présent 6",
+  "nom": "invention M770"
  }
 ]
