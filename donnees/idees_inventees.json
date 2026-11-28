@@ -13268,5 +13268,80 @@
    "après la tranche de n3"
   ],
   "nom": "invention G625"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Information mutuelle 1000"
+  ],
+  "nom": "invention M851"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 25,
+  "nom": "invention M852"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "après la tranche de n3",
+   "Boomerang"
+  ],
+  "nom": "invention M853"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M854"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 3,
+  "nom": "invention M855"
+ },
+ {
+  "type": "cycle",
+  "K": 40,
+  "dec": 3,
+  "nom": "invention M856"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M739",
+   "cycle 6"
+  ],
+  "nom": "invention M857"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": -1,
+  "d": -1,
+  "q": 3,
+  "nom": "invention M858"
+ },
+ {
+  "type": "cycle",
+  "K": 57,
+  "dec": 3,
+  "nom": "invention M859"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G498",
+  "garde": "Horloge de Fourier 300",
+  "nom": "invention M860"
  }
 ]
