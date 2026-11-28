@@ -12366,5 +12366,90 @@
   "d": 2,
   "q": 2,
   "nom": "invention G595"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M679",
+   "Cartographie croisée depuis n3",
+   "Koopman 4 délais"
+  ],
+  "nom": "invention M781"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M595",
+  "garde": "contraire de après la tranche de e2",
+  "nom": "invention M782"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M439",
+   "formule 2x-1y+2",
+   "Bande large 3x+1y+0"
+  ],
+  "nom": "invention M783"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M784"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "Projection simplex 3",
+   "rare 15"
+  ],
+  "nom": "invention M785"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "montée",
+  "nom": "invention M786"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 25,
+  "nom": "invention M787"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "Atlas quadrant A",
+   "Bande large 1x+2y+0"
+  ],
+  "nom": "invention M788"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G309",
+   "formule 3x+0y-1",
+   "Atlas plus proches 20 B"
+  ],
+  "nom": "invention M789"
+ },
+ {
+  "type": "cycle",
+  "K": 9,
+  "dec": 2,
+  "nom": "invention M790"
  }
 ]
