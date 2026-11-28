@@ -12712,5 +12712,95 @@
   "d": 2,
   "q": 1,
   "nom": "invention G615"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "contraire de après n3 deux fois"
+  ],
+  "nom": "invention M801"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "tendance 4",
+   "Progression par 3 évite"
+  ],
+  "nom": "invention M802"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G553",
+  "garde": "fois n1",
+  "nom": "invention M803"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e2",
+   "cycle 30"
+  ],
+  "nom": "invention M804"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": -3,
+  "d": -2,
+  "q": 0,
+  "nom": "invention M805"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "formule 3x-1y+0"
+  ],
+  "nom": "invention M806"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G318",
+   "formule 1x-1y+0",
+   "contraire de suite de n1"
+  ],
+  "nom": "invention M807"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 2,
+  "c": -2,
+  "d": 2,
+  "q": 2,
+  "nom": "invention M808"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "contraire de cycle 104"
+  ],
+  "nom": "invention M809"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    1
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M810"
  }
 ]
