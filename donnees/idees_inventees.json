@@ -12209,6 +12209,91 @@
   "nom": "invention G585"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M771"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "Atlas plus proches 5 C",
+  "nom": "invention M772"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G303",
+   "formule 3x-1y-3",
+   "frequent 120"
+  ],
+  "nom": "invention M773"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "après les chiffres de n1 et e2",
+  "nom": "invention M774"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "Bande serrée 1x+1y+1",
+   "après les chiffres de n2 et n3"
+  ],
+  "nom": "invention M775"
+ },
+ {
+  "type": "cycle",
+  "K": 50,
+  "dec": 4,
+  "nom": "invention M776"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M777"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M595",
+  "garde": "jamais suivi",
+  "nom": "invention M778"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M711",
+   "après la tranche de n3"
+  ],
+  "nom": "invention M779"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "contraire de suite de n3"
+  ],
+  "nom": "invention M780"
+ },
+ {
   "type": "fenetre",
   "W": 25,
   "demi": 12,
