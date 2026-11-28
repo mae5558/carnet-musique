@@ -13069,5 +13069,106 @@
   "W": 6,
   "demi": 25,
   "nom": "invention M840"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G498",
+  "garde": "Suite de Narayana",
+  "nom": "invention G616"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M711",
+   "après e1 d'il y a 2 tirages",
+   "Bande large 2x+0y+0"
+  ],
+  "nom": "invention G617"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 12,
+  "nom": "invention G618"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ],
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G619"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G303",
+  "garde": "Empreinte de la place 20",
+  "nom": "invention G620"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M739",
+   "contraire de cycle 2",
+   "Carte de Moon triangle"
+  ],
+  "nom": "invention G621"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": -3,
+  "d": -1,
+  "q": 2,
+  "nom": "invention G622"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G623"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G624"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "après la tranche de n3"
+  ],
+  "nom": "invention G625"
  }
 ]
