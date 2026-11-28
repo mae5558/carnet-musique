@@ -12451,5 +12451,94 @@
   "K": 9,
   "dec": 2,
   "nom": "invention M790"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": -1,
+  "d": -1,
+  "q": 3,
+  "nom": "invention G596"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G597"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 12,
+  "nom": "invention G598"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G81",
+   "Moyenne circulaire 12",
+   "Carte même trajet 5-0"
+  ],
+  "nom": "invention G599"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G318",
+  "garde": "contraire de cycle 24",
+  "nom": "invention G600"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G498",
+  "garde": "il y a 17 tirages",
+  "nom": "invention G601"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "Atlas virage à gauche C",
+   "Bande large 1x-1y+0"
+  ],
+  "nom": "invention G602"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 100,
+  "nom": "invention G603"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G604"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M435",
+  "garde": "cycle 52",
+  "nom": "invention G605"
  }
 ]
