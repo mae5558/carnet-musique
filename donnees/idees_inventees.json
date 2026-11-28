@@ -12802,5 +12802,99 @@
    ]
   ],
   "nom": "invention M810"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M811"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 12,
+  "nom": "invention M812"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 25,
+  "nom": "invention M813"
+ },
+ {
+  "type": "filtre",
+  "idee": "racine du tirage",
+  "garde": "Marée 5",
+  "nom": "invention M814"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 12,
+  "nom": "invention M815"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e2",
+   "Risque instantané"
+  ],
+  "nom": "invention M816"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 25,
+  "nom": "invention M817"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M739",
+   "contraire de jumeaux 3 numéro(s)"
+  ],
+  "nom": "invention M818"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M819"
+ },
+ {
+  "type": "cycle",
+  "K": 56,
+  "dec": 1,
+  "nom": "invention M820"
  }
 ]
