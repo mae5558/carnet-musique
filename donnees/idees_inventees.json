@@ -12207,5 +12207,79 @@
   "idee": "invention M459",
   "garde": "Atlas spirale A",
   "nom": "invention G585"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 12,
+  "nom": "invention G586"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "même tranche n1 n5"
+  ],
+  "nom": "invention G587"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 25,
+  "nom": "invention G588"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M739",
+  "garde": "Portrait étoiles et départ",
+  "nom": "invention G589"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "jumeaux 2 numéros",
+   "Exposant de Hurst 128"
+  ],
+  "nom": "invention G590"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M711",
+  "garde": "Bande serrée 2x-1y+1",
+  "nom": "invention G591"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 6,
+  "nom": "invention G592"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": -3,
+  "d": 1,
+  "q": 5,
+  "nom": "invention G593"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e2",
+   "Almanach du mois",
+   "contraire de les 150 plus proches sur 2 tirages"
+  ],
+  "nom": "invention G594"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 2,
+  "c": 1,
+  "d": 2,
+  "q": 2,
+  "nom": "invention G595"
  }
 ]
