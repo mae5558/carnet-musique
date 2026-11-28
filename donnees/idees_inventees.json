@@ -12990,5 +12990,84 @@
   "d": 1,
   "q": 6,
   "nom": "invention M830"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 3,
+  "nom": "invention M831"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G496",
+  "garde": "formule 3x-1y-2",
+  "nom": "invention M832"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "Atlas girouette gauche-droite 1 C"
+  ],
+  "nom": "invention M833"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "formule 2x-1y-3",
+   "après le chiffre de n4"
+  ],
+  "nom": "invention M834"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 50,
+  "nom": "invention M835"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "formule 2x+1y+1",
+   "Même forme de courbe 6"
+  ],
+  "nom": "invention M836"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "Atlas longue marche B",
+   "contraire de cycle 8"
+  ],
+  "nom": "invention M837"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M838"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": -1,
+  "d": -2,
+  "q": 0,
+  "nom": "invention M839"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 25,
+  "nom": "invention M840"
  }
 ]
