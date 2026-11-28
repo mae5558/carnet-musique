@@ -13343,5 +13343,105 @@
   "idee": "invention G498",
   "garde": "Horloge de Fourier 300",
   "nom": "invention M860"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Carte retour au centre 5"
+  ],
+  "nom": "invention M861"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M862"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 12 tirages",
+   "Atlas boussole 4 C"
+  ],
+  "nom": "invention M863"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "moyenne du tirage"
+  ],
+  "nom": "invention M864"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M865"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "les 25 plus proches",
+  "nom": "invention M866"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M867"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "Atlas miroir du centre A"
+  ],
+  "nom": "invention M868"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Bande large 3x-1y+0"
+  ],
+  "nom": "invention M869"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M870"
  }
 ]
