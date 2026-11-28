@@ -12625,5 +12625,92 @@
   "idee": "invention G419",
   "garde": "en hausse 5/20",
   "nom": "invention M800"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 12 tirages",
+   "Extrapolation de Newton 3"
+  ],
+  "nom": "invention G606"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention G607"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G608"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M37",
+   "Mot sturmien haut-bas"
+  ],
+  "nom": "invention G609"
+ },
+ {
+  "type": "cycle",
+  "K": 23,
+  "dec": 2,
+  "nom": "invention G610"
+ },
+ {
+  "type": "cycle",
+  "K": 12,
+  "dec": 1,
+  "nom": "invention G611"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G612"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "fois n4"
+  ],
+  "nom": "invention G613"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 2,
+  "c": -4,
+  "d": 0,
+  "q": 6,
+  "nom": "invention G614"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": 0,
+  "d": 2,
+  "q": 1,
+  "nom": "invention G615"
  }
 ]
