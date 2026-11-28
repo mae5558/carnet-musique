@@ -12896,5 +12896,99 @@
   "K": 56,
   "dec": 1,
   "nom": "invention M820"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "Analyse spectrale singulière"
+  ],
+  "nom": "invention M821"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "Atlas boussole 4 B"
+  ],
+  "nom": "invention M822"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "même jour",
+   "Carte de Moon case 2.0"
+  ],
+  "nom": "invention M823"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "contraire de après les chiffres de n2 et n3",
+   "Van Eck"
+  ],
+  "nom": "invention M824"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "contraire de mêmes chiffres",
+   "contraire de suite du voisin de droite"
+  ],
+  "nom": "invention M825"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M826"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": -4,
+  "d": -1,
+  "q": 6,
+  "nom": "invention M827"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 4,
+  "nom": "invention M828"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M711",
+  "garde": "même e1",
+  "nom": "invention M829"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 2,
+  "c": -4,
+  "d": 1,
+  "q": 6,
+  "nom": "invention M830"
  }
 ]
