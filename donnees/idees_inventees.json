@@ -12540,5 +12540,90 @@
   "idee": "invention M435",
   "garde": "cycle 52",
   "nom": "invention G605"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G318",
+   "Portrait de la montée"
+  ],
+  "nom": "invention M791"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 1,
+  "c": -4,
+  "d": -1,
+  "q": 4,
+  "nom": "invention M792"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M679",
+   "Atlas cap gardé B",
+   "Carte distance habituelle 8"
+  ],
+  "nom": "invention M793"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M794"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G553",
+   "Métronome 5"
+  ],
+  "nom": "invention M795"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "Atlas spirale B",
+   "addition"
+  ],
+  "nom": "invention M796"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "Carte de Moon trajet habituel 2.0"
+  ],
+  "nom": "invention M797"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "Atlas parallélogramme B",
+   "Carte même distance 5-0"
+  ],
+  "nom": "invention M798"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "voisinage 4"
+  ],
+  "nom": "invention M799"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G419",
+  "garde": "en hausse 5/20",
+  "nom": "invention M800"
  }
 ]
