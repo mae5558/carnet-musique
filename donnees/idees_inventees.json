@@ -13443,5 +13443,87 @@
    ]
   ],
   "nom": "invention M870"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G553",
+   "après les chiffres de n5 et e1",
+   "Progressions de van der Waerden 3"
+  ],
+  "nom": "invention M871"
+ },
+ {
+  "type": "cycle",
+  "K": 54,
+  "dec": 3,
+  "nom": "invention M872"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "formule 1x+0y-1",
+  "nom": "invention M873"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G303",
+  "garde": "cycle 15",
+  "nom": "invention M874"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M739",
+   "formule 2x-1y-2",
+   "Motifs ordinaux 4"
+  ],
+  "nom": "invention M875"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "Extrapolation de Newton 4",
+  "nom": "invention M876"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M877"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": 1,
+  "d": -1,
+  "q": 5,
+  "nom": "invention M878"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M711",
+   "Marée 3",
+   "Analyse spectrale singulière"
+  ],
+  "nom": "invention M879"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G309",
+  "garde": "contraire de même nombre de multiples de 3",
+  "nom": "invention M880"
  }
 ]

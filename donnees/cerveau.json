@@ -13789,6 +13789,40 @@
   ],
   "e1": [
    [
+    "invention M876",
+    [
+     [
+      1,
+      12
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      238
+     ]
+    ],
+    12
+   ],
+   [
     "invention M720",
     [
      [
@@ -14161,43 +14195,43 @@
      ]
     ],
     25
-   ],
-   [
-    "Regarde-et-dis",
-    [
-     [
-      4,
-      25
-     ],
-     [
-      2,
-      20
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      19,
-      205
-     ]
-    ],
-    25
    ]
   ],
   "e2": [
+   [
+    "invention M874",
+    [
+     [
+      3,
+      16
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      22,
+      233
+     ]
+    ],
+    16
+   ],
    [
     "invention M868",
     [
@@ -14571,40 +14605,6 @@
      ]
     ],
     10
-   ],
-   [
-    "invention M136",
-    [
-     [
-      5,
-      25
-     ],
-     [
-      1,
-      25
-     ],
-     [
-      5,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      7,
-      71
-     ],
-     [
-      0,
-      24
-     ],
-     [
-      4,
-      55
-     ]
-    ],
-    25
    ]
   ]
  },
@@ -14698,19 +14698,19 @@
   "En n4, mon idée la mieux prouvée : le dernier chiffre de (numéro de cette place + e2) du dernier tirage. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 25.",
   "En n5, mon idée la mieux prouvée : « formule 3x-1y+0 », mais seulement les chiffres que « Moyenne circulaire 5 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 12.",
   "En e1, mon idée la mieux prouvée : « invention M392 », mais seulement les chiffres que « Savitzky-Golay » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 13.",
-  "En e2, mon idée la mieux prouvée : « invention G303 », mais seulement les chiffres que « Empreinte de la place 20 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 16.",
+  "En e2, mon idée la mieux prouvée : « invention G303 », mais seulement les chiffres que « cycle 15 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 16.",
   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 11 fois sur 46.",
   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 4 fois sur 24.",
   "En relisant mes notes : En n1, j'étais trop haut les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 10 fois et perdre 15 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n1, j'étais 1 tranche(s) trop haut les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 1 fois : j'en tiens compte.",
   "En relisant mes notes : En n3, mon chiffre est sorti à une autre place les 17-11-2026, 20-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
-  "En relisant mes notes : En n4, mon chiffre est sorti à une autre place les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
   "En relisant mes notes : En n4, j'étais trop haut les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 40 fois et perdre 39 fois : j'en tiens compte.",
+  "En relisant mes notes : En n4, mon chiffre est sorti à une autre place les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 0 fois : j'en tiens compte.",
   "En relisant mes notes : En e2, j'étais trop haut les 17-11-2026, 20-11-2026, 24-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 36 fois et perdre 36 fois : j'en tiens compte.",
-  "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 20-11-2026, 24-11-2026, 27-11-2026 : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, j'avais 1 numéro(s) pair(s) en trop les 17-11-2026, 20-11-2026, 24-11-2026 : j'en tiens compte.",
+  "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 20-11-2026, 24-11-2026, 27-11-2026 : j'en tiens compte.",
   "Mon registre : 2159 changements essayés et notés, 122 m'ont aidé, 2037 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 2604 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 2614 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 4 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 2. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",
