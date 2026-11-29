@@ -13797,5 +13797,92 @@
   "d": 1,
   "q": 1,
   "nom": "invention G645"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M891"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 0,
+  "c": 0,
+  "d": 2,
+  "q": 0,
+  "nom": "invention M892"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "en hausse 10/100",
+   "Milieu des voisins"
+  ],
+  "nom": "invention M893"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G498",
+   "Miroir 9",
+   "formule 2x-2y+3"
+  ],
+  "nom": "invention M894"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "même jour",
+  "nom": "invention M895"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 3,
+  "c": 4,
+  "d": 2,
+  "q": 6,
+  "nom": "invention M896"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M37",
+   "contraire de cycle 8"
+  ],
+  "nom": "invention M897"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M439",
+   "même forme",
+   "mémoire courte 4"
+  ],
+  "nom": "invention M898"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 2,
+  "nom": "invention M899"
+ },
+ {
+  "type": "cycle",
+  "K": 19,
+  "dec": 5,
+  "nom": "invention M900"
  }
 ]
