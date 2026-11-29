@@ -13525,5 +13525,105 @@
   "idee": "invention G309",
   "garde": "contraire de même nombre de multiples de 3",
   "nom": "invention M880"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "Résonance mod 5 sur 2",
+   "suite de e1"
+  ],
+  "nom": "invention G626"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": -4,
+  "d": 0,
+  "q": 3,
+  "nom": "invention G627"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": -2,
+  "d": -2,
+  "q": 4,
+  "nom": "invention G628"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G629"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "formule 1x-2y-1"
+  ],
+  "nom": "invention G630"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G631"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "cycle 19"
+  ],
+  "nom": "invention G632"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "mémoire courte 16"
+  ],
+  "nom": "invention G633"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G634"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 6,
+  "nom": "invention G635"
  }
 ]
