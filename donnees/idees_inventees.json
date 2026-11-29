@@ -14470,5 +14470,101 @@
    "formule 1x+1y+3"
   ],
   "nom": "invention G665"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M941"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 25,
+  "nom": "invention M942"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "contraire de après le chiffre de e2",
+   "Carte trajet habituel 1-0"
+  ],
+  "nom": "invention M943"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M944"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 3,
+  "nom": "invention M945"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M946"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G553",
+   "Somme des diviseurs",
+   "jumeaux 2 numéros"
+  ],
+  "nom": "invention M947"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G127",
+  "garde": "Marche aléatoire avec retour",
+  "nom": "invention M948"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 3,
+  "nom": "invention M949"
+ },
+ {
+  "type": "cycle",
+  "K": 32,
+  "dec": 2,
+  "nom": "invention M950"
  }
 ]
