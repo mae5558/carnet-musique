@@ -14056,5 +14056,102 @@
    "Atlas girouette gauche-droite 1 B"
   ],
   "nom": "invention G655"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M911"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M912"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G498",
+   "formule 2x-2y-1"
+  ],
+  "nom": "invention M913"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": 2,
+  "d": 0,
+  "q": 5,
+  "nom": "invention M914"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "contraire de suite de e2"
+  ],
+  "nom": "invention M915"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M739",
+   "contraire de après la tranche de n3",
+   "contraire de jumeaux numéro et étoile"
+  ],
+  "nom": "invention M916"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M917"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "fois n2"
+  ],
+  "nom": "invention M918"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "Carte de Moon même distance 0.5",
+   "Graphe de visibilité 40"
+  ],
+  "nom": "invention M919"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "formule 2x-1y-2"
+  ],
+  "nom": "invention M920"
  }
 ]
