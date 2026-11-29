@@ -14295,6 +14295,93 @@
   "nom": "invention M930"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M931"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "contraire de même somme d'étoiles"
+  ],
+  "nom": "invention M932"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M711",
+  "garde": "formule 3x-2y-1",
+  "nom": "invention M933"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M739",
+   "contraire de même nombre de suites"
+  ],
+  "nom": "invention M934"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 50,
+  "nom": "invention M935"
+ },
+ {
+  "type": "cycle",
+  "K": 13,
+  "dec": 2,
+  "nom": "invention M936"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "formule 1x+0y-1",
+  "nom": "invention M937"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    1
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M938"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 0,
+  "c": 0,
+  "d": 1,
+  "q": 4,
+  "nom": "invention M939"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 100,
+  "nom": "invention M940"
+ },
+ {
   "type": "formule",
   "a": 4,
   "b": -3,
