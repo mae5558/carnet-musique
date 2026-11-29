@@ -14293,5 +14293,95 @@
    ]
   ],
   "nom": "invention M930"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": 1,
+  "d": 0,
+  "q": 1,
+  "nom": "invention G656"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G390",
+  "garde": "formule 3x+1y+0",
+  "nom": "invention G657"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G658"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G659"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "mémoire courte 32"
+  ],
+  "nom": "invention G660"
+ },
+ {
+  "type": "cycle",
+  "K": 51,
+  "dec": 1,
+  "nom": "invention G661"
+ },
+ {
+  "type": "cycle",
+  "K": 47,
+  "dec": 3,
+  "nom": "invention G662"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G81",
+   "Bande serrée 3x+2y-1",
+   "formule 1x+1y-2"
+  ],
+  "nom": "invention G663"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "Atlas boussole même distance 1 B",
+  "nom": "invention G664"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "formule 1x+1y+3"
+  ],
+  "nom": "invention G665"
  }
 ]
