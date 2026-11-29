@@ -13627,6 +13627,88 @@
   "nom": "invention G635"
  },
  {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 2,
+  "nom": "invention M881"
+ },
+ {
+  "type": "cycle",
+  "K": 34,
+  "dec": 1,
+  "nom": "invention M882"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "Almanach jour plus mois"
+  ],
+  "nom": "invention M883"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "Atlas pas doublé B",
+  "nom": "invention M884"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M711",
+   "présent 8"
+  ],
+  "nom": "invention M885"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M800",
+   "formule 3x+2y+0",
+   "il y a 104 tirages"
+  ],
+  "nom": "invention M886"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M887"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M888"
+ },
+ {
+  "type": "cycle",
+  "K": 38,
+  "dec": 4,
+  "nom": "invention M889"
+ },
+ {
+  "type": "cycle",
+  "K": 32,
+  "dec": 0,
+  "nom": "invention M890"
+ },
+ {
   "type": "cycle",
   "K": 18,
   "dec": 2,
