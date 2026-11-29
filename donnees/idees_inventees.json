@@ -13884,5 +13884,95 @@
   "K": 19,
   "dec": 5,
   "nom": "invention M900"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 6,
+  "nom": "invention G646"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 2,
+  "nom": "invention G647"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "formule 2x-1y-1"
+  ],
+  "nom": "invention G648"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M800",
+  "garde": "contraire de cycle 28",
+  "nom": "invention G649"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 0,
+  "c": -3,
+  "d": 0,
+  "q": 6,
+  "nom": "invention G650"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G651"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "contraire de cycle 3"
+  ],
+  "nom": "invention G652"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G653"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M155",
+  "garde": "Carte de Moon retour au centre 5",
+  "nom": "invention G654"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "Atlas boussole 3 A",
+   "Atlas girouette gauche-droite 1 B"
+  ],
+  "nom": "invention G655"
  }
 ]
