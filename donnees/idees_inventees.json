@@ -13886,6 +13886,88 @@
   "nom": "invention M900"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M901"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "Empreinte complète 40"
+  ],
+  "nom": "invention M902"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "en baisse 10/40",
+  "nom": "invention M903"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Trace de la place",
+   "Almanach jour plus mois"
+  ],
+  "nom": "invention M904"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M833",
+  "garde": "même n5",
+  "nom": "invention M905"
+ },
+ {
+  "type": "cycle",
+  "K": 24,
+  "dec": 3,
+  "nom": "invention M906"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": -2,
+  "d": -2,
+  "q": 1,
+  "nom": "invention M907"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "après les chiffres de n1 et n3"
+  ],
+  "nom": "invention M908"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Atlas échange C"
+  ],
+  "nom": "invention M909"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "formule 1x+2y-2",
+  "nom": "invention M910"
+ },
+ {
   "type": "fenetre",
   "W": 250,
   "demi": 6,
