@@ -14841,5 +14841,84 @@
   "d": -2,
   "q": 2,
   "nom": "invention G675"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M711",
+  "garde": "contraire de après les chiffres de n1 et e2",
+  "nom": "invention M971"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Atlas boussole 1 B"
+  ],
+  "nom": "invention M972"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M973"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "contraire de même nombre de suites",
+  "nom": "invention M974"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "Pont depuis n4"
+  ],
+  "nom": "invention M975"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "Bande serrée 3x+2y+0",
+   "cycle 27"
+  ],
+  "nom": "invention M976"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "formule 2x+2y+0"
+  ],
+  "nom": "invention M977"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G498",
+  "garde": "Carte de Moon retour au centre 2",
+  "nom": "invention M978"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M37",
+   "formule 2x+2y+0"
+  ],
+  "nom": "invention M979"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "cycle 13",
+   "Carte trajet habituel 1-1"
+  ],
+  "nom": "invention M980"
  }
 ]
