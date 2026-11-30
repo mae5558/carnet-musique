@@ -15164,5 +15164,92 @@
   "idee": "invention M966",
   "garde": "Bande large 2x+2y+1",
   "nom": "invention M1000"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M966",
+   "même tranche n1 n5",
+   "fois n5"
+  ],
+  "nom": "invention M1001"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1002"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M800",
+  "garde": "Carte retour au centre 5",
+  "nom": "invention M1003"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M739",
+  "garde": "Atlas parallélogramme A",
+  "nom": "invention M1004"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "après les chiffres de n3 et n4",
+  "nom": "invention M1005"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1006"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "après les chiffres de n3 et n4"
+  ],
+  "nom": "invention M1007"
+ },
+ {
+  "type": "cycle",
+  "K": 38,
+  "dec": 4,
+  "nom": "invention M1008"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M966",
+   "Pont depuis n5"
+  ],
+  "nom": "invention M1009"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x-1y+0",
+  "garde": "contraire de les 25 plus proches",
+  "nom": "invention M1010"
  }
 ]
