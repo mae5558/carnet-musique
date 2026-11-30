@@ -15067,5 +15067,102 @@
   "W": 25,
   "demi": 50,
   "nom": "invention G685"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "contraire de même somme d'étoiles",
+   "formule 3x+1y+1"
+  ],
+  "nom": "invention M991"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "après les chiffres de n5 et e2"
+  ],
+  "nom": "invention M992"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "fois e2"
+  ],
+  "nom": "invention M993"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M994"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ],
+   [
+    1,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M995"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "le plus fréquent 12",
+  "nom": "invention M996"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M997"
+ },
+ {
+  "type": "cycle",
+  "K": 4,
+  "dec": 4,
+  "nom": "invention M998"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 12,
+  "nom": "invention M999"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M966",
+  "garde": "Bande large 2x+2y+1",
+  "nom": "invention M1000"
  }
 ]
