@@ -14920,5 +14920,72 @@
    "Carte trajet habituel 1-1"
   ],
   "nom": "invention M980"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M501",
+  "garde": "formule 1x-1y+3",
+  "nom": "invention M981"
+ },
+ {
+  "type": "cycle",
+  "K": 23,
+  "dec": 3,
+  "nom": "invention M982"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "Carte même trajet 2-0"
+  ],
+  "nom": "invention M983"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 12,
+  "nom": "invention M984"
+ },
+ {
+  "type": "cycle",
+  "K": 3,
+  "dec": 0,
+  "nom": "invention M985"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M439",
+   "Atlas boussole 4 B"
+  ],
+  "nom": "invention M986"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M971",
+  "garde": "Projection simplex 4",
+  "nom": "invention M987"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention M988"
+ },
+ {
+  "type": "cycle",
+  "K": 36,
+  "dec": 2,
+  "nom": "invention M989"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "Atlas girouette gauche-droite 3 B",
+   "Discrépance d'Erdős"
+  ],
+  "nom": "invention M990"
  }
 ]
