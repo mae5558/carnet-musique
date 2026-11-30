@@ -15353,6 +15353,121 @@
  {
   "type": "fusion",
   "idees": [
+   "Atlas échange C",
+   "formule 2x+2y+1"
+  ],
+  "nom": "invention M1021"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "frequent 15",
+   "Atlas girouette haut-bas 1 C"
+  ],
+  "nom": "invention M1022"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1023"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1024"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1025"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "contraire de après les chiffres de n2 et e1",
+   "cycle 3"
+  ],
+  "nom": "invention M1026"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M966",
+  "garde": "Cartographie croisée depuis e2",
+  "nom": "invention M1027"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "formule 2x+1y-3"
+  ],
+  "nom": "invention M1028"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    1
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1029"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1030"
+ },
+ {
+  "type": "fusion",
+  "idees": [
    "invention M903",
    "même nombre de multiples de 5",
    "après e1 deux fois"
