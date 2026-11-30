@@ -15349,5 +15349,102 @@
    ]
   ],
   "nom": "invention M1020"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M903",
+   "même nombre de multiples de 5",
+   "après e1 deux fois"
+  ],
+  "nom": "invention G686"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G687"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -3,
+  "c": 3,
+  "d": 1,
+  "q": 5,
+  "nom": "invention G688"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 100,
+  "nom": "invention G689"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G690"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": -4,
+  "d": 0,
+  "q": 3,
+  "nom": "invention G691"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G692"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": -4,
+  "d": 1,
+  "q": 0,
+  "nom": "invention G693"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "Carte de Moon distance habituelle 2.0",
+  "nom": "invention G694"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Suite de Tribonacci",
+  "nom": "invention G695"
  }
 ]
