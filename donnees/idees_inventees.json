@@ -14657,5 +14657,96 @@
   "K": 51,
   "dec": 2,
   "nom": "invention M960"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G666"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G667"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "il y a 52 tirages"
+  ],
+  "nom": "invention G668"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G309",
+   "voisin de droite",
+   "Progressions de van der Waerden 4"
+  ],
+  "nom": "invention G669"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "Bande large 3x+1y+1"
+  ],
+  "nom": "invention G670"
+ },
+ {
+  "type": "cycle",
+  "K": 13,
+  "dec": 1,
+  "nom": "invention G671"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "dû",
+   "le plus fréquent 5"
+  ],
+  "nom": "invention G672"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G498",
+   "Cartographie croisée depuis e2",
+   "somme des étoiles"
+  ],
+  "nom": "invention G673"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange B",
+  "garde": "formule 1x-2y+2",
+  "nom": "invention G674"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 0,
+  "c": -1,
+  "d": -2,
+  "q": 2,
+  "nom": "invention G675"
  }
 ]
