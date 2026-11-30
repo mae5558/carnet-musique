@@ -14659,6 +14659,99 @@
   "nom": "invention M960"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "Période 160"
+  ],
+  "nom": "invention M961"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M962"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M501",
+  "garde": "Carte spirale",
+  "nom": "invention M963"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 2,
+  "nom": "invention M964"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M965"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "Attention numéros 1",
+  "nom": "invention M966"
+ },
+ {
+  "type": "filtre",
+  "idee": "somme du tirage",
+  "garde": "plus n3",
+  "nom": "invention M967"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "Bande large 3x+2y-1",
+   "Numéros fidèles"
+  ],
+  "nom": "invention M968"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M833",
+   "Moyenne circulaire 5",
+   "moyenne 12"
+  ],
+  "nom": "invention M969"
+ },
+ {
+  "type": "cycle",
+  "K": 48,
+  "dec": 0,
+  "nom": "invention M970"
+ },
+ {
   "type": "apres",
   "conds": [
    [

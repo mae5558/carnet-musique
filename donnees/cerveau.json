@@ -13481,6 +13481,40 @@
     20
    ],
    [
+    "invention M966",
+    [
+     [
+      3,
+      10
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      22,
+      240
+     ]
+    ],
+    10
+   ],
+   [
     "formule 3x-1y+0",
     [
      [
@@ -13747,40 +13781,6 @@
      ],
      [
       24,
-      225
-     ]
-    ],
-    25
-   ],
-   [
-    "formule 1x+0y+1",
-    [
-     [
-      4,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      21,
       225
      ]
     ],
@@ -14505,6 +14505,40 @@
     16
    ],
    [
+    "invention M963",
+    [
+     [
+      3,
+      11
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      22,
+      239
+     ]
+    ],
+    11
+   ],
+   [
     "invention M814",
     [
      [
@@ -14571,40 +14605,6 @@
      ]
     ],
     25
-   ],
-   [
-    "invention G324",
-    [
-     [
-      0,
-      10
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      25,
-      240
-     ]
-    ],
-    10
    ]
   ]
  },
@@ -14696,7 +14696,7 @@
   "En n2, mon idée la mieux prouvée : « Almanach semaine », mais seulement les chiffres que « en baisse 10/100 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 14.",
   "En n3, mon idée la mieux prouvée : le dernier chiffre de la somme des 5 numéros du dernier tirage. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
   "En n4, mon idée la mieux prouvée : le dernier chiffre de (numéro de cette place + e2) du dernier tirage. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 25.",
-  "En n5, mon idée la mieux prouvée : « formule 3x-1y+0 », mais seulement les chiffres que « Moyenne circulaire 5 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 12.",
+  "En n5, mon idée la mieux prouvée : « invention M368 », mais seulement les chiffres que « Attention numéros 1 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 10.",
   "En e1, mon idée la mieux prouvée : « invention M392 », mais seulement les chiffres que « Savitzky-Golay » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 13.",
   "En e2, mon idée la mieux prouvée : « invention G303 », mais seulement les chiffres que « cycle 15 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 16.",
   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 11 fois sur 46.",
