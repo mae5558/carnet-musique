@@ -15251,5 +15251,103 @@
   "idee": "formule 3x-1y+0",
   "garde": "contraire de les 25 plus proches",
   "nom": "invention M1010"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 6,
+  "nom": "invention M1011"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M903",
+   "colonne récente",
+   "Atlas miroir du centre B"
+  ],
+  "nom": "invention M1012"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 50,
+  "nom": "invention M1013"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 6,
+  "nom": "invention M1014"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1015"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Bayes naïf 300",
+   "retour à la moyenne"
+  ],
+  "nom": "invention M1016"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1017"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "Pont depuis n4"
+  ],
+  "nom": "invention M1018"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "Bande serrée 1x+1y-1",
+  "nom": "invention M1019"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1020"
  }
 ]
