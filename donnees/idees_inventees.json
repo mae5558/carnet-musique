@@ -14987,5 +14987,85 @@
    "Discrépance d'Erdős"
   ],
   "nom": "invention M990"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e2",
+   "contraire de même nombre de multiples de 3",
+   "glisse +1 lag 2"
+  ],
+  "nom": "invention G676"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "cycle 17"
+  ],
+  "nom": "invention G677"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 25,
+  "nom": "invention G678"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": -4,
+  "d": 2,
+  "q": 6,
+  "nom": "invention G679"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 2,
+  "nom": "invention G680"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "médiane 12"
+  ],
+  "nom": "invention G681"
+ },
+ {
+  "type": "filtre",
+  "idee": "somme du tirage",
+  "garde": "suite de 2 chiffres",
+  "nom": "invention G682"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G683"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 2,
+  "nom": "invention G684"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 50,
+  "nom": "invention G685"
  }
 ]
