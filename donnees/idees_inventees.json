@@ -15658,6 +15658,85 @@
   "nom": "invention M1040"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "formule 3x-1y+0",
+   "Empreinte des écarts 40",
+   "rare 120"
+  ],
+  "nom": "invention M1041"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "formule 3x-1y+0",
+   "formule 3x+0y+1"
+  ],
+  "nom": "invention M1042"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": -3,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M1043"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "somme du tirage",
+  "nom": "invention M1044"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "cycle 16",
+  "nom": "invention M1045"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": -2,
+  "d": 2,
+  "q": 3,
+  "nom": "invention M1046"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M711",
+   "contraire de après n1 d'il y a 2 tirages"
+  ],
+  "nom": "invention M1047"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "contraire de cycle 28",
+   "Tiers"
+  ],
+  "nom": "invention M1048"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 2,
+  "nom": "invention M1049"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "Empreinte du mouvement 40",
+   "Analyse spectrale singulière fine"
+  ],
+  "nom": "invention M1050"
+ },
+ {
   "type": "fenetre",
   "W": 18,
   "demi": 100,
