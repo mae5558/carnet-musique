@@ -15656,5 +15656,94 @@
    ]
   ],
   "nom": "invention M1040"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 100,
+  "nom": "invention G696"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Métronome 2"
+  ],
+  "nom": "invention G697"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M841",
+   "Bande large 3x+0y+1"
+  ],
+  "nom": "invention G698"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G699"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 3,
+  "nom": "invention G700"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": 3,
+  "d": 2,
+  "q": 2,
+  "nom": "invention G701"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G702"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "Analogues de Lorenz 3 délai 2",
+  "nom": "invention G703"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M966",
+   "Bande large 3x+1y-1"
+  ],
+  "nom": "invention G704"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "formule 2x+2y-1",
+  "nom": "invention G705"
  }
 ]
