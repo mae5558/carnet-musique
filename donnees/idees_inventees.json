@@ -15980,6 +15980,101 @@
   "nom": "invention M1060"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1061"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M37",
+  "garde": "contraire de après les chiffres de n2 et n5",
+  "nom": "invention M1062"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "Atlas boussole 2 B"
+  ],
+  "nom": "invention M1063"
+ },
+ {
+  "type": "cycle",
+  "K": 54,
+  "dec": 4,
+  "nom": "invention M1064"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 3,
+  "c": 4,
+  "d": 1,
+  "q": 6,
+  "nom": "invention M1065"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M971",
+  "garde": "Empreinte complète 100",
+  "nom": "invention M1066"
+ },
+ {
+  "type": "cycle",
+  "K": 15,
+  "dec": 4,
+  "nom": "invention M1067"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1068"
+ },
+ {
+  "type": "cycle",
+  "K": 35,
+  "dec": 3,
+  "nom": "invention M1069"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1070"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention M841",
