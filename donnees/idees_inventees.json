@@ -15561,5 +15561,100 @@
   "idee": "invention G130",
   "garde": "Suite de Tribonacci",
   "nom": "invention G695"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "contraire de cycle 78",
+   "glisse +2 lag 1"
+  ],
+  "nom": "invention M1031"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1032"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 3,
+  "c": -2,
+  "d": 1,
+  "q": 3,
+  "nom": "invention M1033"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M800",
+  "garde": "Bande large 2x+1y-1",
+  "nom": "invention M1034"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 3,
+  "nom": "invention M1035"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "Restes chinois 40"
+  ],
+  "nom": "invention M1036"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 3,
+  "nom": "invention M1037"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "contraire de cycle 52"
+  ],
+  "nom": "invention M1038"
+ },
+ {
+  "type": "cycle",
+  "K": 13,
+  "dec": 2,
+  "nom": "invention M1039"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1040"
  }
 ]
