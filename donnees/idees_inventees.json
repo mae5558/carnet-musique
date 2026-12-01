@@ -15745,5 +15745,84 @@
   "idee": "invention M874",
   "garde": "formule 2x+2y-1",
   "nom": "invention G705"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 6,
+  "nom": "invention G706"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M800",
+   "SINDy",
+   "contraire de cycle 208"
+  ],
+  "nom": "invention G707"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M155",
+  "garde": "Atlas boussole même distance 4 B",
+  "nom": "invention G708"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": 4,
+  "d": 0,
+  "q": 4,
+  "nom": "invention G709"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "contraire de après n1 deux fois",
+  "nom": "invention G710"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G711"
+ },
+ {
+  "type": "cycle",
+  "K": 24,
+  "dec": 5,
+  "nom": "invention G712"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M876",
+  "garde": "Regarde-et-dis",
+  "nom": "invention G713"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "plus e1",
+   "même forme"
+  ],
+  "nom": "invention G714"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G496",
+  "garde": "diagonale gauche",
+  "nom": "invention G715"
  }
 ]
