@@ -16235,5 +16235,89 @@
   "idee": "plus e2",
   "garde": "Carte de Moon même distance 2.0",
   "nom": "invention M1080"
+ },
+ {
+  "type": "cycle",
+  "K": 44,
+  "dec": 2,
+  "nom": "invention M1081"
+ },
+ {
+  "type": "filtre",
+  "idee": "formule 3x-1y+0",
+  "garde": "Résonance mod 3 sur 4",
+  "nom": "invention M1082"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "Atlas girouette haut-bas 2 C",
+  "nom": "invention M1083"
+ },
+ {
+  "type": "cycle",
+  "K": 42,
+  "dec": 0,
+  "nom": "invention M1084"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 25,
+  "nom": "invention M1085"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange C",
+   "diagonale droite",
+   "après les chiffres de n1 et n2"
+  ],
+  "nom": "invention M1086"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M711",
+   "Mot sturmien haut-bas",
+   "contraire de cycle 16"
+  ],
+  "nom": "invention M1087"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "Atlas virage répété B",
+   "Numéros oubliés du tirage"
+  ],
+  "nom": "invention M1088"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 100,
+  "nom": "invention M1089"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1090"
  }
 ]
