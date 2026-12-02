@@ -11946,6 +11946,40 @@
     15
    ],
    [
+    "invention G726",
+    [
+     [
+      2,
+      14
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      23,
+      236
+     ]
+    ],
+    14
+   ],
+   [
     "invention M595",
     [
      [
@@ -12114,40 +12148,6 @@
      ]
     ],
     9
-   ],
-   [
-    "invention M778",
-    [
-     [
-      1,
-      25
-     ],
-     [
-      0,
-      14
-     ],
-     [
-      0,
-      1
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      24,
-      210
-     ]
-    ],
-    25
    ]
   ],
   "n2": [
@@ -12936,10 +12936,18 @@
     25
    ],
    [
-    "invention G332",
+    "invention G734",
     [
      [
       1,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      2,
       25
      ],
      [
@@ -12947,24 +12955,16 @@
       25
      ],
      [
-      0,
-      25
+      10,
+      75
+     ],
+     [
+      3,
+      34
      ],
      [
       5,
-      23
-     ],
-     [
-      1,
-      14
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      15,
-      138
+      41
      ]
     ],
     25
@@ -14696,7 +14696,7 @@
   "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 102 fois sur 304 (contre 84 sur 298 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 131 fois sur 304 (contre 80 sur 304 pour Idée : tranche du voisin).",
   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 223 fois sur 304 (contre 160 sur 304 pour Idée : tranche du voisin).",
-  "En n1, mon idée la mieux prouvée : le mélange de : « Atlas échange C » + « après n1 d'il y a 2 tirages » + « présent 20 ». Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
+  "En n1, mon idée la mieux prouvée : « Atlas échange B », mais seulement les chiffres que « après les chiffres de n5 et e1 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 14.",
   "En n2, mon idée la mieux prouvée : « Almanach semaine », mais seulement les chiffres que « en baisse 10/100 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 15.",
   "En n3, mon idée la mieux prouvée : le mélange de : « Almanach semaine » + « Atlas vent dominant C ». Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
   "En n4, mon idée la mieux prouvée : le dernier chiffre de (numéro de cette place + e2) du dernier tirage. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 25.",
@@ -14716,7 +14716,7 @@
   "En relisant mes notes : En e1, j'étais trop bas les 24-11-2026, 27-11-2026, 01-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 100 fois et perdre 36 fois : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 20-11-2026, 24-11-2026, 27-11-2026, 01-12-2026 : j'en tiens compte.",
   "Mon registre : 2159 changements essayés et notés, 122 m'ont aidé, 2037 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 2924 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 2934 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 4 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 2. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",

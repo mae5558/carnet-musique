@@ -16319,5 +16319,81 @@
    ]
   ],
   "nom": "invention M1090"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange B",
+  "garde": "après les chiffres de n5 et e1",
+  "nom": "invention G726"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "présent 6"
+  ],
+  "nom": "invention G727"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Suite de Narayana"
+  ],
+  "nom": "invention G728"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M439",
+  "garde": "Atlas plus proches 1 B",
+  "nom": "invention G729"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "Portrait étoiles collées",
+  "nom": "invention G730"
+ },
+ {
+  "type": "cycle",
+  "K": 54,
+  "dec": 1,
+  "nom": "invention G731"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "contraire de après les chiffres de n2 et e2",
+   "formule 3x-1y+0"
+  ],
+  "nom": "invention G732"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "après e1 d'il y a 2 tirages",
+   "Atlas girouette haut-bas 2 B"
+  ],
+  "nom": "invention G733"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G127",
+   "cycle 4",
+   "après les chiffres de n3 et e1"
+  ],
+  "nom": "invention G734"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "après les chiffres de n2 et e1",
+   "formule 2x+1y-2"
+  ],
+  "nom": "invention G735"
  }
 ]
