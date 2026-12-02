@@ -26,10 +26,9 @@
   "p6": 0.5,
   "p7": 0.5
  },
- "points": 456,
- "essais": 6483,
+ "points": 431,
+ "essais": 6484,
  "journal": [
-  "17/11 18:41 11 idées par position : 2097 → 2101 points, je garde",
   "17/11 18:41 prudence : 2101 → 2106 points, je garde",
   "17/11 18:49 piste 2 du carnet = 0.25 : 2106 → 2112 points, je garde",
   "17/11 21:58 préférence pour les niches fiables : 2086 → 2111 points, je garde",
@@ -68,7 +67,8 @@
   "21/11 08:29 correction par mes écarts habituels = 0.35 : 443 → 451 points, je garde",
   "21/11 08:35 poids maximum d'un avis : 451 → 452 points, je garde",
   "21/11 16:20 expérience demandée : 452 → 454 points, je garde",
-  "21/11 16:25 poids maximum d'un avis : 454 → 456 points, je garde"
+  "21/11 16:25 poids maximum d'un avis : 454 → 456 points, je garde",
+  "02/12 01:14 réglages d'une ancienne décision qui avait mieux réussi : 431 → 431 points, je garde"
  ],
  "idees": {
   "voisin de droite": {
@@ -15673,8 +15673,8 @@
   }
  },
  "essais_lieux": {
-  "M": 4314,
-  "G": 2169
+  "G": 2169,
+  "M": 4315
  },
  "pistes_essayees": [
   "p2",

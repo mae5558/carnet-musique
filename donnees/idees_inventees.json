@@ -16153,5 +16153,87 @@
   "d": 0,
   "q": 4,
   "nom": "invention G725"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1071"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "cycle 26",
+  "nom": "invention M1072"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 6,
+  "nom": "invention M1073"
+ },
+ {
+  "type": "cycle",
+  "K": 31,
+  "dec": 3,
+  "nom": "invention M1074"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "jumeaux étoile"
+  ],
+  "nom": "invention M1075"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1076"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "cycle 15"
+  ],
+  "nom": "invention M1077"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "formule 2x-1y+1",
+   "Atlas plus proches 1 B"
+  ],
+  "nom": "invention M1078"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 3,
+  "nom": "invention M1079"
+ },
+ {
+  "type": "filtre",
+  "idee": "plus e2",
+  "garde": "Carte de Moon même distance 2.0",
+  "nom": "invention M1080"
  }
 ]
