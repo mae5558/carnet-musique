@@ -16484,5 +16484,90 @@
   "idee": "Atlas échange C",
   "garde": "cycle 30",
   "nom": "invention G745"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "formule 3x-1y+0"
+  ],
+  "nom": "invention G746"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Balance 2",
+  "nom": "invention G747"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 6,
+  "nom": "invention G748"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange B",
+  "garde": "contraire de même n5",
+  "nom": "invention G749"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G750"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G751"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 6,
+  "nom": "invention G752"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "formule 3x+0y-1",
+   "cycle 39"
+  ],
+  "nom": "invention G753"
+ },
+ {
+  "type": "cycle",
+  "K": 57,
+  "dec": 2,
+  "nom": "invention G754"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M739",
+  "garde": "Atlas rebond sur le bord B",
+  "nom": "invention G755"
  }
 ]
