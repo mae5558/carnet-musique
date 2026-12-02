@@ -16395,5 +16395,94 @@
    "formule 2x+1y-2"
   ],
   "nom": "invention G735"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "écart inverse",
+  "nom": "invention G736"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 100,
+  "nom": "invention G737"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "Empreinte des chiffres 15",
+   "Atlas plus proches 1 B"
+  ],
+  "nom": "invention G738"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "Métronome 5",
+   "Bande large 1x+2y-1"
+  ],
+  "nom": "invention G739"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 4,
+  "d": -1,
+  "q": 2,
+  "nom": "invention G740"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G741"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "PPM 4"
+  ],
+  "nom": "invention G742"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Bande serrée 2x+0y+1",
+   "formule 1x+1y-2"
+  ],
+  "nom": "invention G743"
+ },
+ {
+  "type": "cycle",
+  "K": 18,
+  "dec": 0,
+  "nom": "invention G744"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "cycle 30",
+  "nom": "invention G745"
  }
 ]
