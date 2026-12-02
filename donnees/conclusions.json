@@ -1,7 +1,7 @@
 [
  {
   "pos": "n1",
-  "fait": "tranche",
+  "fait": "retire",
   "valeur": 1,
   "fois": 3,
   "dates": [
@@ -9,9 +9,9 @@
    "24-11-2026",
    "27-11-2026"
   ],
-  "gagne": 2,
-  "perd": 2,
-  "texte": "En n1, j'étais 1 tranche(s) trop haut les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 2 fois : j'en tiens compte."
+  "gagne": 10,
+  "perd": 16,
+  "texte": "En n1, j'étais trop haut les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 10 fois et perdre 16 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n1",
@@ -29,7 +29,7 @@
  },
  {
   "pos": "n1",
-  "fait": "retire",
+  "fait": "tranche",
   "valeur": 1,
   "fois": 3,
   "dates": [
@@ -37,9 +37,9 @@
    "24-11-2026",
    "27-11-2026"
   ],
-  "gagne": 10,
-  "perd": 16,
-  "texte": "En n1, j'étais trop haut les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 10 fois et perdre 16 fois : je le retire ici, seulement à cette place."
+  "gagne": 2,
+  "perd": 2,
+  "texte": "En n1, j'étais 1 tranche(s) trop haut les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 2 fois : j'en tiens compte."
  },
  {
   "pos": "n2",
@@ -71,6 +71,20 @@
  },
  {
   "pos": "n4",
+  "fait": "chiffre_ailleurs",
+  "valeur": 1,
+  "fois": 3,
+  "dates": [
+   "20-11-2026",
+   "24-11-2026",
+   "27-11-2026"
+  ],
+  "gagne": 2,
+  "perd": 0,
+  "texte": "En n4, mon chiffre est sorti à une autre place les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 0 fois : j'en tiens compte."
+ },
+ {
+  "pos": "n4",
   "fait": "ecart",
   "valeur": 1,
   "fois": 4,
@@ -83,20 +97,6 @@
   "gagne": 41,
   "perd": 39,
   "texte": "En n4, j'étais trop haut les 20-11-2026, 24-11-2026, 27-11-2026, 01-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 41 fois et perdre 39 fois : j'en tiens compte."
- },
- {
-  "pos": "n4",
-  "fait": "chiffre_ailleurs",
-  "valeur": 1,
-  "fois": 3,
-  "dates": [
-   "20-11-2026",
-   "24-11-2026",
-   "27-11-2026"
-  ],
-  "gagne": 2,
-  "perd": 0,
-  "texte": "En n4, mon chiffre est sorti à une autre place les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 0 fois : j'en tiens compte."
  },
  {
   "pos": "n5",

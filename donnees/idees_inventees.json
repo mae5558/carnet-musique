@@ -16569,5 +16569,97 @@
   "idee": "invention M739",
   "garde": "Atlas rebond sur le bord B",
   "nom": "invention G755"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G498",
+  "garde": "formule 3x-2y+2",
+  "nom": "invention M1091"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G749",
+   "glisse -2 lag 2"
+  ],
+  "nom": "invention M1092"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G535",
+  "garde": "Anniversaire du jour",
+  "nom": "invention M1093"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1094"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "Atlas quadrant A",
+  "nom": "invention M1095"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "Analyse spectrale singulière",
+  "nom": "invention M1096"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1097"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "Carte de Moon même distance 0.5",
+  "nom": "invention M1098"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "contraire de mémoire courte 4",
+  "nom": "invention M1099"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1100"
  }
 ]
