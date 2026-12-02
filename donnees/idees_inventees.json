@@ -16746,5 +16746,99 @@
   "K": 48,
   "dec": 5,
   "nom": "invention M1110"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1111"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1112"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "les 150 plus proches sur 2 tirages"
+  ],
+  "nom": "invention M1113"
+ },
+ {
+  "type": "cycle",
+  "K": 54,
+  "dec": 2,
+  "nom": "invention M1114"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 25,
+  "nom": "invention M1115"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "jumeaux 2 étoiles"
+  ],
+  "nom": "invention M1116"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1117"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 100,
+  "nom": "invention M1118"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M439",
+   "retard",
+   "Produit des chiffres"
+  ],
+  "nom": "invention M1119"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "il y a 7 tirages"
+  ],
+  "nom": "invention M1120"
  }
 ]
