@@ -16661,5 +16661,90 @@
    ]
   ],
   "nom": "invention M1100"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1101"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "Pas circulaire 12",
+   "il y a 11 tirages"
+  ],
+  "nom": "invention M1102"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M501",
+  "garde": "Lempel-Ziv",
+  "nom": "invention M1103"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1093",
+  "garde": "formule 3x+0y+3",
+  "nom": "invention M1104"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "Homologie persistante"
+  ],
+  "nom": "invention M1105"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1106"
+ },
+ {
+  "type": "cycle",
+  "K": 32,
+  "dec": 2,
+  "nom": "invention M1107"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1108"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "Suite de Narayana",
+  "nom": "invention M1109"
+ },
+ {
+  "type": "cycle",
+  "K": 48,
+  "dec": 5,
+  "nom": "invention M1110"
  }
 ]
