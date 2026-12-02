@@ -16840,5 +16840,91 @@
    "il y a 7 tirages"
   ],
   "nom": "invention M1120"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": 2,
+  "d": 0,
+  "q": 5,
+  "nom": "invention G756"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "même e2",
+   "il y a 3 tirages"
+  ],
+  "nom": "invention G757"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "Atlas plus proches 20 A",
+  "nom": "invention G758"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 12,
+  "nom": "invention G759"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Résonance mod 3 sur 2"
+  ],
+  "nom": "invention G760"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Atlas échange B",
+   "formule 3x-1y-1"
+  ],
+  "nom": "invention G761"
+ },
+ {
+  "type": "cycle",
+  "K": 48,
+  "dec": 2,
+  "nom": "invention G762"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G763"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M966",
+   "Atlas virage à gauche A",
+   "formule 1x+1y+3"
+  ],
+  "nom": "invention G764"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": -4,
+  "d": -2,
+  "q": 1,
+  "nom": "invention G765"
  }
 ]
