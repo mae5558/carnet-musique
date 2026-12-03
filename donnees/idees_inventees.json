@@ -17234,5 +17234,86 @@
    "Suite de Padovan"
   ],
   "nom": "invention M1140"
+ },
+ {
+  "type": "cycle",
+  "K": 9,
+  "dec": 4,
+  "nom": "invention G776"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M903",
+   "cycle 29",
+   "après le numéro de e2"
+  ],
+  "nom": "invention G777"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G778"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "Atlas même trajet d'histoire 20 B",
+  "nom": "invention G779"
+ },
+ {
+  "type": "filtre",
+  "idee": "plus e2",
+  "garde": "contraire de après le chiffre de n4",
+  "nom": "invention G780"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M739",
+  "garde": "Portrait somme haute",
+  "nom": "invention G781"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M841",
+   "formule 3x-2y+1",
+   "frequent 30"
+  ],
+  "nom": "invention G782"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "même étendue"
+  ],
+  "nom": "invention G783"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M739",
+   "Processus gaussien court",
+   "formule 2x+2y-3"
+  ],
+  "nom": "invention G784"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 100,
+  "nom": "invention G785"
  }
 ]
