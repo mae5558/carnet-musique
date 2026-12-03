@@ -16842,6 +16842,120 @@
   "nom": "invention M1120"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "invention G498",
+   "voisinage 2"
+  ],
+  "nom": "invention M1121"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    1
+   ],
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1122"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G345",
+  "garde": "Déformation temporelle",
+  "nom": "invention M1123"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "Carte de Moon retour au centre 3",
+  "nom": "invention M1124"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    2,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1125"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "formule 1x+1y+0",
+   "Portrait étoile recopiée"
+  ],
+  "nom": "invention M1126"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1127"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1128"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "formule 2x+2y-2"
+  ],
+  "nom": "invention M1129"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "contraire de même parité place par place"
+  ],
+  "nom": "invention M1130"
+ },
+ {
   "type": "formule",
   "a": 4,
   "b": 2,
