@@ -17668,5 +17668,107 @@
    "contraire de suite du chiffre"
   ],
   "nom": "invention G795"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "il y a 4 tirages"
+  ],
+  "nom": "invention M1171"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G736",
+  "garde": "Atlas virage répété B",
+  "nom": "invention M1172"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1173"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1174"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M439",
+   "Bande large 3x-1y-1",
+   "mêmes étoiles paires"
+  ],
+  "nom": "invention M1175"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "Cartographie croisée depuis n3"
+  ],
+  "nom": "invention M1176"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1177"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M368",
+   "après le numéro de n4"
+  ],
+  "nom": "invention M1178"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M971",
+  "garde": "Arbre de contextes 2",
+  "nom": "invention M1179"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": 1,
+  "d": 2,
+  "q": 5,
+  "nom": "invention M1180"
  }
 ]
