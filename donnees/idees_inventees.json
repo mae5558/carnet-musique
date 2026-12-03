@@ -17237,6 +17237,79 @@
  },
  {
   "type": "cycle",
+  "K": 39,
+  "dec": 1,
+  "nom": "invention M1141"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "Contexte long 5",
+   "Résonance mod 3 sur 2"
+  ],
+  "nom": "invention M1142"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 50,
+  "nom": "invention M1143"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M868",
+  "garde": "Atlas même trajet d'histoire 1 C",
+  "nom": "invention M1144"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "Escalier"
+  ],
+  "nom": "invention M1145"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1146"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 2,
+  "c": 2,
+  "d": 0,
+  "q": 5,
+  "nom": "invention M1147"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G390",
+  "garde": "moyenne 5",
+  "nom": "invention M1148"
+ },
+ {
+  "type": "cycle",
+  "K": 18,
+  "dec": 4,
+  "nom": "invention M1149"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 2,
+  "nom": "invention M1150"
+ },
+ {
+  "type": "cycle",
   "K": 9,
   "dec": 4,
   "nom": "invention G776"
