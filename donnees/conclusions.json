@@ -1,20 +1,6 @@
 [
  {
   "pos": "n1",
-  "fait": "tranche",
-  "valeur": 1,
-  "fois": 3,
-  "dates": [
-   "20-11-2026",
-   "24-11-2026",
-   "27-11-2026"
-  ],
-  "gagne": 2,
-  "perd": 2,
-  "texte": "En n1, j'étais 1 tranche(s) trop haut les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 2 fois : j'en tiens compte."
- },
- {
-  "pos": "n1",
   "fait": "retire",
   "valeur": 1,
   "fois": 3,
@@ -40,6 +26,20 @@
   "gagne": 6,
   "perd": 0,
   "texte": "En n1, mon chiffre est sorti à une autre place les 20-11-2026, 24-11-2026, 01-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 0 fois : j'en tiens compte."
+ },
+ {
+  "pos": "n1",
+  "fait": "tranche",
+  "valeur": 1,
+  "fois": 3,
+  "dates": [
+   "20-11-2026",
+   "24-11-2026",
+   "27-11-2026"
+  ],
+  "gagne": 2,
+  "perd": 2,
+  "texte": "En n1, j'étais 1 tranche(s) trop haut les 20-11-2026, 24-11-2026, 27-11-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 2 fois : j'en tiens compte."
  },
  {
   "pos": "n2",
