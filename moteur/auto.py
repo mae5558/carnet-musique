@@ -7,16 +7,59 @@ Le cerveau travaille tout seul (lancé par le Mac toutes les heures, sans rien d
  2. il pioche 120 idées ou réglages dans sa réserve sur toute sa mémoire et garde ceux qui font plus de points ;
  3. il refait sa décision pour le prochain tirage avec ce qu'il vient d'apprendre.
 Il ne fait rien si un calcul est déjà en cours."""
-import os, sys, time, traceback
+import os, shutil, subprocess, sys, time, traceback
 from . import config as C
 
 JOURNAL = C.DONNEES / "auto.log"
 MAX_PASSE = 300
+PLANTAGE = ("ERREUR", "impossible", "me refuse")     # mêmes signes que la barre rouge du site (tirages.py)
+DISQUE_MIN_MO = 500                                  # en dessous, il risque de planter (disque plein en novembre)
+NOTIFICATION = C.DONNEES / "notification.json"
+_prevenu = False
+
+
+def prevenir(titre, texte):
+    """Notification du Mac, même quand le site est fermé. Au plus une par passage,
+    et pas deux fois le même genre d'alerte en 6 h (sinon il sonnerait toutes les heures)."""
+    global _prevenu
+    if C.LIEU != "M" or _prevenu: return False
+    try:
+        d = C.charger(NOTIFICATION, {})
+        if d.get("titre") == titre and time.time() - d.get("t", 0) < 6 * 3600: return False
+    except Exception: pass
+    _prevenu = True
+    s = lambda x: str(x).replace("\\", "\\\\").replace('"', '\\"')[:230]
+    try:
+        r = subprocess.run(["osascript", "-e", f'display notification "{s(texte)}" with title "{s(titre)}" sound name "Basso"'],
+                           capture_output=True, timeout=30)
+        if r.returncode: return False
+    except Exception: return False
+    try: C.ecrire(NOTIFICATION, {"titre": titre, "texte": texte, "t": time.time()})
+    except Exception: pass
+    return True
 
 
 def note(msg):
-    with open(JOURNAL, "a") as f:
-        f.write(time.strftime("%d/%m %H:%M ") + str(msg) + "\n")
+    m = str(msg).split("\n")[0]
+    try:
+        with open(JOURNAL, "a") as f:
+            f.write(time.strftime("%d/%m %H:%M ") + str(msg) + "\n")
+    finally:
+        if any(s in m for s in PLANTAGE):
+            prevenir("Cerveau Tirages : problème", m + (" (disque plein)" if "Errno 28" in m else "") + ". Détails sur le site.")
+
+
+def preparer_disque():
+    """D'abord de la place : son historique jamais compressé avait rempli le disque (plantages des 17, 19 et 23/11).
+    Puis, si le disque reste presque plein, il prévient Moon par une notification du Mac."""
+    from . import synchro
+    try:
+        if synchro.compacter(): note("historique compressé (rien n'est perdu), de la place libérée sur le disque")
+    except Exception as ex: note(f"compression de l'historique impossible : {ex}")
+    libre = shutil.disk_usage(C.RACINE).free // (1024 * 1024)
+    if libre < DISQUE_MIN_MO:
+        prevenir("Cerveau Tirages : disque presque plein", f"Plus que {libre} Mo libres sur le Mac : je risque de planter. Il faut faire de la place.")
+        note(f"disque presque plein : {libre} Mo libres")
 
 
 def occupe():
@@ -35,6 +78,7 @@ def main():
     if occupe():
         note("un calcul tourne déjà, je passe"); return
     from . import synchro
+    if C.LIEU == "M": preparer_disque()
     try:
         if synchro.recevoir(): note("j'ai repris ce que l'autre machine a appris")
     except Exception as ex: note(f"synchro (recevoir) impossible : {ex}")

@@ -32,10 +32,12 @@ table{border-collapse:collapse;width:100%} td,th{padding:7px 8px;border-bottom:1
 details{margin-bottom:10px} summary{cursor:pointer;color:var(--accent);font-weight:600;padding:8px 0}
 .barre{height:8px;border-radius:4px;background:var(--panel2);overflow:hidden;margin-top:10px} .barre i{display:block;height:100%;background:var(--ok);transition:width .5s}
 .erreur{padding:10px 0;border-bottom:1px solid var(--line)} .erreur:last-child{border:0}
+.alerte{border-color:var(--ko);background:#2a1215;margin-top:14px} .alerte ul{margin:6px 0}
 </style>
 </head>
 <body>
 <h1 id="sub">Tirages</h1>
+<div class="panel alerte" id="alerte" style="display:none"></div>
 
 <h2 id="titre">Prochain tirage</h2>
 <div class="panel" id="principal"><span class="dim">Pas encore de résultat. Appuie sur « Mettre à jour ».</span></div>
@@ -75,6 +77,16 @@ const $=id=>document.getElementById(id);
 const POS=["n1","n2","n3","n4","n5","e1","e2"];
 const txt=t=>t.slice(0,5).join(" ")+" - "+t.slice(5).join(" ");
 async function api(u,o){const r=await fetch(u,o);return r.json()}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function alertes(){
+  const a=await api("/api/alertes");const P=a.plantages||[];const L=[];
+  if(P.length)L.push(`<div><b class="ko">Le cerveau a eu ${P.length>1?P.length+" problèmes":"un problème"}</b> depuis ton dernier « Vu » :</div><ul>${P.slice(-6).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${P.length>6?`<div class="small">… et ${P.length-6} plus ancien${P.length-6>1?"s":""}.</div>`:""}`);
+  if(a.disque_plein)L.push(`<div><b class="ko">Disque presque plein</b> : ${a.disque_libre_mo} Mo libres. En dessous de ${a.seuil_disque_mo} Mo, le cerveau risque de planter.</div>`);
+  if(a.silence_h)L.push(`<div><b class="or">Le cerveau n'a rien fait depuis ${a.silence_h} h</b> (Mac éteint ou en veille ?).</div>`);
+  const z=$("alerte");z.style.display=L.length?"block":"none";
+  z.innerHTML=L.join("")+(P.length?`<div style="margin-top:10px"><button class="sec" onclick="vu()">Vu</button></div>`:"");
+}
+async function vu(){await api("/api/alertes/vu",{method:"POST"});alertes()}
 async function maj(mode){const r=await api("/api/maj",{method:"POST",body:JSON.stringify({mode})});if(!r.lance)alert("Un calcul est déjà en cours.");etat()}
 async function entrainer(){await api("/api/entrainer",{method:"POST",body:JSON.stringify({n:100})});cerveau()}
 async function etat(){
@@ -146,7 +158,7 @@ async function tout(){
   if(t.length)$("sub").textContent=`Dernier tirage connu : ${txt(t[0].tirage)} (${t[0].date})`;
   resultat(r);bilan(b);series(S);cerveau();api("/api/carnet").then(c=>{$("carnet").innerHTML=(c.methode?`<li><b>Ma façon de raisonner</b><ul>${c.methode.map(x=>`<li>${x}</li>`).join("")}</ul></li>`:"")+(c.notes||[]).map(x=>`<li>${x}</li>`).join("")});api("/api/auto").then(a=>{const I=a.idees;$("auto").innerHTML=`<div>${a.essais} essais de réglages · ${a.points??"…"} points</div><div style="margin-top:6px">Idées : ${I.mesurees} mesurées, jugées sur mes 50 tirages les plus récents (dont ${I.inventees} inventées par moi), <b>${I.retenues.length} prouvées</b>.</div>${I.retenues.length?`<ul>${I.retenues.map(x=>`<li>${x.pos} : ${x.texte} (preuve : 1er chiffre sorti ${x.h} fois sur ${x.e})</li>`).join("")}</ul>`:`<div class="small">Aucune idée n'a encore passé la preuve : je ne les écoute pas, je garde nos tests.</div>`}<div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.progres||[]).join("\n")}</div><div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.lignes||[]).slice(-4).join("\n")}</div>`});
 }
-etat();tout();setInterval(etat,3000);setInterval(tout,20000);
+etat();tout();alertes();setInterval(etat,3000);setInterval(tout,20000);setInterval(alertes,20000);
 </script>
 </body>
 </html>

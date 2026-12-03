@@ -6,3 +6,5 @@ donnees/etat_cerveau.json
 donnees/*.tmp
 donnees/test_*
 .DS_Store
+donnees/alertes_vues.json
+donnees/notification.json

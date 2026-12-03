@@ -3,7 +3,7 @@
   python3 -m moteur.synchro envoyer  : mélange puis envoie
 Rien n'est jamais écrasé : les mémoires sont réunies (un tirage rejoué reste rejoué, une idée
 essayée reste essayée, on garde les réglages qui ont le plus d'essais)."""
-import json, subprocess, sys
+import json, os, subprocess, sys
 from . import config as C
 
 FICHIERS = ["donnees/experience.json", "donnees/reglages.json", "donnees/idees_inventees.json"]
@@ -14,6 +14,23 @@ def git(*a, ok=True):
     r = subprocess.run(["git", *a], cwd=C.RACINE, capture_output=True, text=True)
     if ok and r.returncode: raise RuntimeError(f"git {' '.join(a)} : {r.stderr.strip()[:300]}")
     return r
+
+
+SEUIL_COMPACTER_KO = 100 * 1024     # 100 Mo d'historique pas encore compressé
+
+
+def compacter(seuil_ko=SEUIL_COMPACTER_KO, racine=None):
+    """Chaque envoi ajoute à l'historique une copie de sa mémoire (environ 70 Mo par jour). Jamais compressé,
+    l'historique avait rempli le disque du Mac (1,6 Go le 03/12/2026 ; plantages des 17, 19 et 23/11).
+    Au-delà du seuil, il compresse tout l'historique (git gc) : aucun commit n'est perdu."""
+    racine = racine or C.RACINE
+    if not os.path.isdir(os.path.join(racine, ".git")): return False
+    r = subprocess.run(["git", "count-objects", "-v"], cwd=racine, capture_output=True, text=True)
+    vals = dict(l.split(": ", 1) for l in r.stdout.splitlines() if ": " in l)
+    if r.returncode or int(vals.get("size", 0)) < seuil_ko: return False
+    g = subprocess.run(["git", "gc", "--quiet"], cwd=racine, capture_output=True, text=True)
+    if g.returncode: raise RuntimeError(f"git gc : {g.stderr.strip()[:300]}")
+    return True
 
 
 def _distant(f):

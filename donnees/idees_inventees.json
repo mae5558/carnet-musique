@@ -17388,5 +17388,106 @@
   "W": 70,
   "demi": 100,
   "nom": "invention G785"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1151"
+ },
+ {
+  "type": "cycle",
+  "K": 26,
+  "dec": 1,
+  "nom": "invention M1152"
+ },
+ {
+  "type": "cycle",
+  "K": 18,
+  "dec": 2,
+  "nom": "invention M1153"
+ },
+ {
+  "type": "filtre",
+  "idee": "plus e2",
+  "garde": "frequent 30",
+  "nom": "invention M1154"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1155"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 50,
+  "nom": "invention M1156"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": 3,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M1157"
+ },
+ {
+  "type": "cycle",
+  "K": 33,
+  "dec": 3,
+  "nom": "invention M1158"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ],
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1159"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": 2,
+  "d": -1,
+  "q": 5,
+  "nom": "invention M1160"
  }
 ]
