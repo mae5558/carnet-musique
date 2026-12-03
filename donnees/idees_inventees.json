@@ -17491,6 +17491,104 @@
   "nom": "invention M1160"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1161"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1162"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G496",
+  "garde": "plus n2",
+  "nom": "invention M1163"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1164"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": 3,
+  "d": 1,
+  "q": 3,
+  "nom": "invention M1165"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1166"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M711",
+   "Empreinte des chiffres 100"
+  ],
+  "nom": "invention M1167"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "contraire de après le chiffre de n4",
+  "nom": "invention M1168"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "Atlas virage à droite C",
+   "Étoile miroir"
+  ],
+  "nom": "invention M1169"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 12,
+  "nom": "invention M1170"
+ },
+ {
   "type": "filtre",
   "idee": "invention M439",
   "garde": "Bande serrée 2x+1y+1",
