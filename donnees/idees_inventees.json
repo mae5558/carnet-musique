@@ -17135,5 +17135,104 @@
    ]
   ],
   "nom": "invention G775"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1131"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M841",
+   "Atlas miroir nord-sud B"
+  ],
+  "nom": "invention M1132"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 12,
+  "nom": "invention M1133"
+ },
+ {
+  "type": "cycle",
+  "K": 32,
+  "dec": 5,
+  "nom": "invention M1134"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 100,
+  "nom": "invention M1135"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "après le chiffre de n4"
+  ],
+  "nom": "invention M1136"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1137"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "plus e2",
+   "Atlas boussole 1 B",
+   "contraire de même somme par 10"
+  ],
+  "nom": "invention M1138"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1139"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Suite de Padovan"
+  ],
+  "nom": "invention M1140"
  }
 ]
