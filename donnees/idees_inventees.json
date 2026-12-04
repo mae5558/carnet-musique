@@ -17843,5 +17843,102 @@
   "K": 50,
   "dec": 5,
   "nom": "invention M1190"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 100,
+  "nom": "invention G796"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": 4,
+  "d": -2,
+  "q": 3,
+  "nom": "invention G797"
+ },
+ {
+  "type": "cycle",
+  "K": 56,
+  "dec": 2,
+  "nom": "invention G798"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G799"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    1
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G800"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "Bande serrée 3x-1y+1",
+   "Carte case chaude 2-1"
+  ],
+  "nom": "invention G801"
+ },
+ {
+  "type": "cycle",
+  "K": 11,
+  "dec": 5,
+  "nom": "invention G802"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": 0,
+  "d": 2,
+  "q": 0,
+  "nom": "invention G803"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": -4,
+  "d": 2,
+  "q": 5,
+  "nom": "invention G804"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 2,
+  "nom": "invention G805"
  }
 ]
