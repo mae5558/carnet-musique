@@ -65,7 +65,7 @@ details{margin-bottom:10px} summary{cursor:pointer;color:var(--accent);font-weig
 <div class="panel" id="lecons"></div>
 
 <div class="panel"><b>Ce que Moon et moi avons appris ensemble</b><ul id="carnet"></ul></div>
-<div class="panel"><b>Je travaille tout seul</b><div class="small">Toutes les heures, quand le Mac est allumé, je rejoue des tirages plus anciens et j'essaie d'autres réglages. Je ne me juge que sur mes 50 tirages les plus récents (les anciens sont trop anciens) : je choisis mes idées sur 25 d'entre eux et je ne les crois que si les 25 autres les confirment. Je garde un réglage seulement s'il me fait gagner des points sur ces 50 tirages (1 point : bon chiffre dans mon top 4 ; 2 : numéro exact dans mes 3 premiers ; 3 : numéro exact en 1er).</div><div id="auto" style="margin-top:10px"></div></div>
+<div class="panel"><b>Je travaille tout seul</b><div class="small">Toutes les heures, quand le Mac est allumé, je rejoue des tirages plus anciens et j'essaie d'autres réglages. Je ne me juge que sur mes 50 tirages les plus récents (les anciens sont trop anciens) : je choisis mes idées sur 25 d'entre eux et je ne les crois que si les 25 autres les confirment. Je garde un réglage seulement s'il me fait gagner des points sur ces 50 tirages (1 point : bon chiffre dans mon top 4 ; 2 : numéro exact dans mes 3 premiers ; 3 : numéro exact en 1er). À chaque nouveau tirage, je réessaie aussi mes anciens réglages. Puis chaque réglage gardé passe l'épreuve des vrais tirages : je ne le garde pour de bon que s'il fait au moins autant de points que l'ancien sur les 4 tirages sortis après lui.</div><div id="auto" style="margin-top:10px"></div><div id="epreuve" style="margin-top:12px"></div></div>
 
 <h2>Détails</h2>
 <details><summary>Ce que dit chaque test (top 4)</summary><div class="panel" id="tests"></div></details>
@@ -87,6 +87,19 @@ async function alertes(){
   z.innerHTML=L.join("")+(P.length?`<div style="margin-top:10px"><button class="sec" onclick="vu()">Vu</button></div>`:"");
 }
 async function vu(){await api("/api/alertes/vu",{method:"POST"});alertes()}
+async function epreuve(){
+  const E=await api("/api/epreuve");const n=E.n||4;
+  let h=`<b>À l'épreuve des vrais tirages</b>`;
+  if(E.reference)h+=`<div class="small">Réglage confirmé : celui du ${esc(E.reference.date)}.</div>`;
+  const c=E.candidat,s=c&&c.suivi;
+  if(c)h+=`<div class="small">À l'épreuve : le réglage du ${esc(c.date)}. ${s&&s.tirages?`Sur ${s.tirages} tirage${s.tirages>1?"s":""} sorti${s.tirages>1?"s":""} depuis : ${s.points} points, contre ${s.points_reference} pour le réglage confirmé. `:"Aucun tirage sorti depuis. "}Verdict après ${n} tirages.</div>`;
+  else if(E.reference)h+=`<div class="small">Aucun nouveau réglage à l'épreuve pour l'instant.</div>`;
+  else h+=`<div class="small">L'épreuve commencera à mon prochain passage.</div>`;
+  (E.verdicts||[]).slice().reverse().forEach(v=>{h+=`<div class="small">${esc(v.date)} : réglage du ${esc(v.reglage_du)} <span class="${v.verdict==="gardé"?"ok":"ko"}">${esc(v.verdict)}</span> (${v.points} points contre ${v.points_reference} pour celui du ${esc(v.reference_du)}, sur ${v.tirages} tirages).</div>`});
+  const pl=(n,m)=>`${n} ${m}${n>1?"s":""}`;
+  if(E.anciens)h+=`<div class="small">${E.anciens>1?`${E.anciens} anciens réglages gardés`:"1 ancien réglage gardé"} pour être réessayé${E.anciens>1?"s":""}${E.abandonnes?`, ${pl(E.abandonnes,"abandonné")} pour de bon`:""}.</div>`;
+  $("epreuve").innerHTML=h;
+}
 async function maj(mode){const r=await api("/api/maj",{method:"POST",body:JSON.stringify({mode})});if(!r.lance)alert("Un calcul est déjà en cours.");etat()}
 async function entrainer(){await api("/api/entrainer",{method:"POST",body:JSON.stringify({n:100})});cerveau()}
 async function etat(){
@@ -158,7 +171,7 @@ async function tout(){
   if(t.length)$("sub").textContent=`Dernier tirage connu : ${txt(t[0].tirage)} (${t[0].date})`;
   resultat(r);bilan(b);series(S);cerveau();api("/api/carnet").then(c=>{$("carnet").innerHTML=(c.methode?`<li><b>Ma façon de raisonner</b><ul>${c.methode.map(x=>`<li>${x}</li>`).join("")}</ul></li>`:"")+(c.notes||[]).map(x=>`<li>${x}</li>`).join("")});api("/api/auto").then(a=>{const I=a.idees;$("auto").innerHTML=`<div>${a.essais} essais de réglages · ${a.points??"…"} points</div><div style="margin-top:6px">Idées : ${I.mesurees} mesurées, jugées sur mes 50 tirages les plus récents (dont ${I.inventees} inventées par moi), <b>${I.retenues.length} prouvées</b>.</div>${I.retenues.length?`<ul>${I.retenues.map(x=>`<li>${x.pos} : ${x.texte} (preuve : 1er chiffre sorti ${x.h} fois sur ${x.e})</li>`).join("")}</ul>`:`<div class="small">Aucune idée n'a encore passé la preuve : je ne les écoute pas, je garde nos tests.</div>`}<div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.progres||[]).join("\n")}</div><div class="small" style="white-space:pre-wrap;margin-top:6px">${(a.lignes||[]).slice(-4).join("\n")}</div>`});
 }
-etat();tout();alertes();setInterval(etat,3000);setInterval(tout,20000);setInterval(alertes,20000);
+etat();tout();alertes();epreuve();setInterval(etat,3000);setInterval(tout,20000);setInterval(alertes,20000);setInterval(epreuve,20000);
 </script>
 </body>
 </html>

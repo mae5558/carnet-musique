@@ -18134,5 +18134,86 @@
   "idee": "Atlas échange B",
   "garde": "rare 120",
   "nom": "invention M1210"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1211"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 12,
+  "nom": "invention M1212"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G498",
+  "garde": "Carte retour au centre 3",
+  "nom": "invention M1213"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "après un grand saut"
+  ],
+  "nom": "invention M1214"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "contraire de même e1"
+  ],
+  "nom": "invention M1215"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "Atlas cap gardé A",
+  "nom": "invention M1216"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange B",
+  "garde": "Experts qui changent",
+  "nom": "invention M1217"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M903",
+  "garde": "suite du chiffre",
+  "nom": "invention M1218"
+ },
+ {
+  "type": "cycle",
+  "K": 9,
+  "dec": 1,
+  "nom": "invention M1219"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "Portrait étoile dans les numéros"
+  ],
+  "nom": "invention M1220"
  }
 ]

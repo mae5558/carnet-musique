@@ -119,7 +119,7 @@ def main():
     avant = C.charger(cerveau.REGLAGES, {}).get("points")
     C.ecrire(cerveau.ETAT, {"en_cours": True, "fait": 0, "total": 0, "debut": time.time()})
     try:
-        R = cerveau.ameliorer(120)
+        R = cerveau.ameliorer(120 if C.LIEU == "M" else 0)    # en ligne : pas d'essais (quota gratuit de GitHub)
     finally:
         C.ecrire(cerveau.ETAT, {"en_cours": False, "fin": time.time()})
     cerveau.repenser()

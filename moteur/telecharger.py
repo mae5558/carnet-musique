@@ -18,7 +18,7 @@ def _page(annee, force=False):
     h = r.stdout
     if r.returncode != 0 or "resultBall" not in h:
         raise RuntimeError(f"téléchargement {annee} impossible")
-    f.write_text(h)
+    C.ecrire_texte(f, h)
     time.sleep(1)
     return h
 
@@ -52,8 +52,11 @@ def mettre_a_jour(journal=print):
         if d not in vus:
             vus.add(d); propre.append((d, t))
     propre.sort(key=lambda x: datetime.datetime.strptime(x[0], "%d-%m-%Y"), reverse=True)
-    C.TOUS_TIRAGES.write_text("\n".join(f"{d} {' '.join(map(str, t[:5]))} | {' '.join(map(str, t[5:]))}" for d, t in propre) + "\n")
-    C.SEQUENCES.write_text("\n".join(f"{' '.join(map(str, t[:5]))} | {' '.join(map(str, t[5:]))}" for _, t in propre) + "\n")
+    if len(propre) < len(avant):      # téléchargement incomplet : on ne remplace jamais la liste par une liste plus courte
+        raise RuntimeError(f"seulement {len(propre)} tirages lus contre {len(avant)} déjà connus : liste gardée telle quelle")
+    # écriture sûre : si le disque est plein, l'ancienne liste reste entière (le 19/11 elle avait été vidée)
+    C.ecrire_texte(C.TOUS_TIRAGES, "\n".join(f"{d} {' '.join(map(str, t[:5]))} | {' '.join(map(str, t[5:]))}" for d, t in propre) + "\n")
+    C.ecrire_texte(C.SEQUENCES, "\n".join(f"{' '.join(map(str, t[:5]))} | {' '.join(map(str, t[5:]))}" for _, t in propre) + "\n")
     nouveaux = [d for d, _ in propre if d not in avant] if avant else []
     journal(f"{len(propre)} tirages, {len(nouveaux)} nouveau(x)")
     return propre, len(nouveaux)

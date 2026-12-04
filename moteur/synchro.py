@@ -64,6 +64,8 @@ def melanger():
         base["essais_lieux"] = {k: max(la.get(k, 0), lb.get(k, 0)) for k in set(la) | set(lb)}
         base["essais"] = sum(base["essais_lieux"].values())
         base["journal"] = (autre.get("journal", [])[-10:] + base.get("journal", []))[-40:]
+        # un réglage abandonné après l'épreuve des vrais tirages le reste, sur les deux machines
+        base["rejetes"] = (base.get("rejetes", []) + [s for s in autre.get("rejetes", []) if s not in base.get("rejetes", [])])[-300:]
         C.ecrire(C.RACINE / FICHIERS[1], base)
     # rangs des idées sur chaque tirage : on réunit
     a, b = ici("donnees/idees_rangs.json", {}), _distant("donnees/idees_rangs.json") or {}

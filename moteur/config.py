@@ -72,8 +72,20 @@ def charger(path, defaut):
 
 
 def ecrire(path, obj):
-    import json, threading
-    # un fichier provisoire par processus et par fil : plusieurs écritures en même temps ne se gênent plus
+    import json
+    ecrire_texte(path, json.dumps(obj, ensure_ascii=False, indent=1))
+
+
+def ecrire_texte(path, texte):
+    """Écrit d'abord un fichier provisoire, puis le met à la place de l'ancien : si l'écriture échoue
+    (disque plein), l'ancien fichier reste entier et le provisoire est effacé.
+    Un provisoire par processus et par fil : plusieurs écritures en même temps ne se gênent plus."""
+    import threading
     tmp = Path(f"{path}.{os.getpid()}.{threading.get_ident()}.tmp")
-    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1))
-    tmp.replace(path)
+    try:
+        tmp.write_text(texte)
+        tmp.replace(path)
+    except BaseException:
+        try: tmp.unlink()
+        except OSError: pass
+        raise
