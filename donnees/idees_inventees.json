@@ -18217,6 +18217,90 @@
   "nom": "invention M1220"
  },
  {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Atlas spirale A",
+  "nom": "invention M1221"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M868",
+   "Atlas fuite du centre C"
+  ],
+  "nom": "invention M1222"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "contraire de cycle 29",
+   "Carte case chaude 1-1"
+  ],
+  "nom": "invention M1223"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange C",
+  "garde": "Étoile miroir",
+  "nom": "invention M1224"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1225"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M903",
+   "mémoire courte 32",
+   "contraire de les 10 plus proches sur 2 tirages"
+  ],
+  "nom": "invention M1226"
+ },
+ {
+  "type": "cycle",
+  "K": 18,
+  "dec": 4,
+  "nom": "invention M1227"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": 3,
+  "d": 2,
+  "q": 5,
+  "nom": "invention M1228"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "jumeaux 2 étoiles",
+   "Almanach jour plus mois"
+  ],
+  "nom": "invention M1229"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 6,
+  "nom": "invention M1230"
+ },
+ {
   "type": "formule",
   "a": 1,
   "b": -2,
