@@ -17770,5 +17770,78 @@
   "d": 2,
   "q": 5,
   "nom": "invention M1180"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": -1,
+  "d": 0,
+  "q": 0,
+  "nom": "invention M1181"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "présent 4",
+  "nom": "invention M1182"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "Numéros chauds"
+  ],
+  "nom": "invention M1183"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M833",
+   "Information mutuelle 1000",
+   "Prédiction linéaire 3"
+  ],
+  "nom": "invention M1184"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M903",
+  "garde": "cycle 26",
+  "nom": "invention M1185"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M439",
+   "Anniversaire du jour"
+  ],
+  "nom": "invention M1186"
+ },
+ {
+  "type": "cycle",
+  "K": 58,
+  "dec": 0,
+  "nom": "invention M1187"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 3,
+  "nom": "invention M1188"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 1,
+  "c": -1,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M1189"
+ },
+ {
+  "type": "cycle",
+  "K": 50,
+  "dec": 5,
+  "nom": "invention M1190"
  }
 ]
