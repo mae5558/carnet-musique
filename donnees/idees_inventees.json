@@ -18215,5 +18215,93 @@
    "Portrait étoile dans les numéros"
   ],
   "nom": "invention M1220"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": -1,
+  "d": 2,
+  "q": 3,
+  "nom": "invention G806"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": -4,
+  "d": 0,
+  "q": 2,
+  "nom": "invention G807"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "Prédiction linéaire 3",
+   "contraire de jumeaux même place"
+  ],
+  "nom": "invention G808"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G553",
+   "Portrait somme haute"
+  ],
+  "nom": "invention G809"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G736",
+  "garde": "après n1 d'il y a 2 tirages",
+  "nom": "invention G810"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Bande serrée 1x+1y-1",
+   "Almanach semaine"
+  ],
+  "nom": "invention G811"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M501",
+   "plus n2",
+   "Carte rebond"
+  ],
+  "nom": "invention G812"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G813"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1154",
+   "après n4 d'il y a 2 tirages",
+   "contraire de même tranche n2 n4"
+  ],
+  "nom": "invention G814"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": -4,
+  "d": -2,
+  "q": 5,
+  "nom": "invention G815"
  }
 ]
