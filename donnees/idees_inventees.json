@@ -17845,6 +17845,102 @@
   "nom": "invention M1190"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "invention G553",
+   "Portrait recopié",
+   "Atlas girouette haut-bas 2 B"
+  ],
+  "nom": "invention M1191"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1192"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "après le chiffre de n3",
+  "nom": "invention M1193"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1194"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 5,
+  "nom": "invention M1195"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": 4,
+  "d": 2,
+  "q": 0,
+  "nom": "invention M1196"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "contraire de même parité place par place"
+  ],
+  "nom": "invention M1197"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "contraire de après le numéro de n5",
+  "nom": "invention M1198"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M868",
+   "après la tranche de n1",
+   "formule 3x-1y+1"
+  ],
+  "nom": "invention M1199"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "Atlas girouette gauche-droite 3 A",
+  "nom": "invention M1200"
+ },
+ {
   "type": "fenetre",
   "W": 45,
   "demi": 100,
