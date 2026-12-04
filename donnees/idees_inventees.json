@@ -18036,5 +18036,103 @@
   "W": 18,
   "demi": 2,
   "nom": "invention G805"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M833",
+  "garde": "Carte même trajet 1-0",
+  "nom": "invention M1201"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "formule 2x+2y-2",
+   "même n1"
+  ],
+  "nom": "invention M1202"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1203"
+ },
+ {
+  "type": "cycle",
+  "K": 7,
+  "dec": 4,
+  "nom": "invention M1204"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1205"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "contraire de après les chiffres de n2 et n4"
+  ],
+  "nom": "invention M1206"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1207"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "frequent 8",
+   "Atlas miroir nord-sud A"
+  ],
+  "nom": "invention M1208"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "Carte de Moon trajet moyen 5",
+  "nom": "invention M1209"
+ },
+ {
+  "type": "filtre",
+  "idee": "Atlas échange B",
+  "garde": "rare 120",
+  "nom": "invention M1210"
  }
 ]
