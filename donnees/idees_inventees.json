@@ -18566,5 +18566,92 @@
    "absent 8"
   ],
   "nom": "invention G835"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "contraire de après les chiffres de n1 et n3",
+   "Carte même trajet 1-0"
+  ],
+  "nom": "invention G836"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "contraire de après n5 deux fois",
+  "nom": "invention G837"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G838"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G839"
+ },
+ {
+  "type": "cycle",
+  "K": 50,
+  "dec": 4,
+  "nom": "invention G840"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1182",
+   "absent 12"
+  ],
+  "nom": "invention G841"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M81",
+   "contraire de cycle 16"
+  ],
+  "nom": "invention G842"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G496",
+  "garde": "formule 1x+1y+1",
+  "nom": "invention G843"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "glisse +1 lag 3"
+  ],
+  "nom": "invention G844"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G746",
+   "contraire de cycle 52",
+   "contraire de cycle 39"
+  ],
+  "nom": "invention G845"
  }
 ]
