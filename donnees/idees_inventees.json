@@ -18761,5 +18761,82 @@
    "contraire de cycle 39"
   ],
   "nom": "invention G845"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 50,
+  "nom": "invention M1241"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "Marche aléatoire avec retour",
+   "Bande serrée 1x+1y+0"
+  ],
+  "nom": "invention M1242"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 6,
+  "nom": "invention M1243"
+ },
+ {
+  "type": "cycle",
+  "K": 47,
+  "dec": 2,
+  "nom": "invention M1244"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": 3,
+  "d": 2,
+  "q": 3,
+  "nom": "invention M1245"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1246"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "présent 12"
+  ],
+  "nom": "invention M1247"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M868",
+   "Atlas virage répété C"
+  ],
+  "nom": "invention M1248"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M155",
+  "garde": "contraire de mêmes chiffres",
+  "nom": "invention M1249"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "Atlas boussole même distance 2 A"
+  ],
+  "nom": "invention M1250"
  }
 ]

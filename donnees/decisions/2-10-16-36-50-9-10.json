@@ -721,5 +721,130 @@
     "Niches non carrées"
    ]
   ]
+ },
+ {
+  "date": "05/12 17:11",
+  "sequences": [
+   [
+    7,
+    17,
+    23,
+    25,
+    26,
+    6,
+    12
+   ],
+   [
+    7,
+    17,
+    25,
+    27,
+    29,
+    1,
+    10
+   ],
+   [
+    7,
+    17,
+    25,
+    31,
+    36,
+    1,
+    7
+   ],
+   [
+    7,
+    15,
+    23,
+    27,
+    29,
+    1,
+    6
+   ],
+   [
+    7,
+    15,
+    28,
+    31,
+    36,
+    1,
+    6
+   ],
+   [
+    7,
+    17,
+    23,
+    27,
+    36,
+    1,
+    7
+   ]
+  ],
+  "reglages": {
+   "A": 7.68,
+   "conf": 162.04,
+   "clip": 0.9,
+   "rel": 5.66,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 9,
+   "seuil": 0.2,
+   "serie": 0.8,
+   "serie_n": 0.0,
+   "flou": 0.1,
+   "p2": 0.5,
+   "p4": 0.0,
+   "p5": 1.0,
+   "p6": 0.25,
+   "p7": 0.2
+  },
+  "pour": [
+   [
+    "EXPLORER",
+    "TEST TRUC"
+   ],
+   [
+    "Place habituelle",
+    "EXPLORER",
+    "Niches non carrées",
+    "Niches"
+   ],
+   [
+    "SURVIE"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "EXPLORER",
+    "TEST TRUC",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "TEST TRUC"
+   ],
+   [
+    "EXPLORER",
+    "TEST TRUC",
+    "SURVIE"
+   ],
+   [
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ]
+  ]
  }
 ]
