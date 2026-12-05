@@ -1866,5 +1866,58 @@
    "n": 6,
    "pred": 6
   }
- ]
+ ],
+ "bilan": {
+  "tirage": [
+   2,
+   10,
+   16,
+   36,
+   50,
+   9,
+   10
+  ],
+  "bons": [
+   "36 sort (5 d'affilée, 1 méthodes)",
+   "16 sort (5 d'affilée, 2 méthodes)",
+   "10 sort (5 d'affilée, 1 méthodes)"
+  ],
+  "rates": [
+   "e1 = 4 (5 d'affilée, 6 méthodes)",
+   "e1 = 7 (6 d'affilée, 4 méthodes)",
+   "e1 = 3 (6 d'affilée, 6 méthodes)",
+   "e1 = 2 (7 d'affilée, 17 méthodes)",
+   "e1 = 8 (6 d'affilée, 3 méthodes)",
+   "e1 = 1 (6 d'affilée, 7 méthodes)",
+   "e1 = 5 (5 d'affilée, 5 méthodes)",
+   "e1 = 6 (6 d'affilée, 6 méthodes)",
+   "e2 = 7 (5 d'affilée, 1 méthodes)",
+   "e2 = 4 (5 d'affilée, 1 méthodes)",
+   "e2 = 3 (5 d'affilée, 1 méthodes)",
+   "e2 = 6 (6 d'affilée, 1 méthodes)",
+   "23 sort (6 d'affilée, 5 méthodes)",
+   "39 sort (5 d'affilée, 1 méthodes)",
+   "42 sort (5 d'affilée, 2 méthodes)",
+   "31 sort (5 d'affilée, 3 méthodes)",
+   "34 sort (6 d'affilée, 5 méthodes)",
+   "21 sort (5 d'affilée, 2 méthodes)",
+   "41 sort (6 d'affilée, 4 méthodes)",
+   "22 sort (5 d'affilée, 2 méthodes)",
+   "33 sort (5 d'affilée, 3 méthodes)",
+   "49 sort (5 d'affilée, 1 méthodes)",
+   "40 sort (5 d'affilée, 2 méthodes)",
+   "43 sort (5 d'affilée, 3 méthodes)",
+   "25 sort (5 d'affilée, 3 méthodes)",
+   "37 sort (5 d'affilée, 1 méthodes)",
+   "48 sort (5 d'affilée, 1 méthodes)",
+   "8 sort (5 d'affilée, 2 méthodes)",
+   "29 sort (5 d'affilée, 1 méthodes)",
+   "9 sort (5 d'affilée, 1 méthodes)",
+   "30 sort (5 d'affilée, 1 méthodes)",
+   "32 sort (5 d'affilée, 1 méthodes)",
+   "44 sort (5 d'affilée, 1 méthodes)",
+   "46 sort (5 d'affilée, 1 méthodes)",
+   "45 sort (5 d'affilée, 2 méthodes)"
+  ]
+ }
 }

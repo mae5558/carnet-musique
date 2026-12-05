@@ -18476,5 +18476,95 @@
    "Carte de Moon case 1.0"
   ],
   "nom": "invention G825"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G826"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M903",
+   "Atlas girouette gauche-droite 3 B"
+  ],
+  "nom": "invention G827"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "Atlas plus proches 20 B",
+   "Risque instantané"
+  ],
+  "nom": "invention G828"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 12,
+  "nom": "invention G829"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "glisse +2 lag 3",
+  "nom": "invention G830"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 2,
+  "nom": "invention G831"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M868",
+  "garde": "après la tranche de n3",
+  "nom": "invention G832"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    1
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G833"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G749",
+   "Empreinte du mouvement 40",
+   "Bande serrée 2x-1y+0"
+  ],
+  "nom": "invention G834"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Van Eck du chiffre",
+   "absent 8"
+  ],
+  "nom": "invention G835"
  }
 ]

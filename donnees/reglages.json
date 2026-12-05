@@ -4135,8 +4135,8 @@
   }
  },
  "essais_lieux": {
-  "G": 2169,
-  "M": 4550
+  "M": 4550,
+  "G": 2169
  },
  "pistes_essayees": [
   "p2",
@@ -5291,5 +5291,34 @@
     "tirages": 0
    }
   }
- }
+ },
+ "candidats": [
+  {
+   "A": 5.38,
+   "conf": 29.53,
+   "clip": 0.54,
+   "rel": 0.56,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 4",
+    "tranche fréquente 40",
+    "tranche analogues",
+    "tranche après celle de n1"
+   ],
+   "k_idees": 8,
+   "seuil": 0.2,
+   "serie": 0.2,
+   "serie_n": 0.2,
+   "flou": 0.35,
+   "p2": 1.0,
+   "p4": 0.5,
+   "p5": 2.0,
+   "p6": 0.5,
+   "p7": 0.5
+  }
+ ]
 }
