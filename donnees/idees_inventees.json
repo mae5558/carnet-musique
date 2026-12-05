@@ -19003,6 +19003,98 @@
   "nom": "invention G855"
  },
  {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention M1261"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 1,
+  "c": -3,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M1262"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": 2,
+  "d": -1,
+  "q": 0,
+  "nom": "invention M1263"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1264"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 6,
+  "nom": "invention M1265"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": -2,
+  "d": -2,
+  "q": 4,
+  "nom": "invention M1266"
+ },
+ {
+  "type": "cycle",
+  "K": 60,
+  "dec": 3,
+  "nom": "invention M1267"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "contraire de après le numéro de e1",
+  "nom": "invention M1268"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "Arbre de contextes 1",
+   "Bande large 1x+1y-1"
+  ],
+  "nom": "invention M1269"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1270"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention M435",
