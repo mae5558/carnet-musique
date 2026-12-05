@@ -9,9 +9,9 @@
    "27-11-2026",
    "04-12-2026"
   ],
-  "gagne": 1,
-  "perd": 2,
-  "texte": "En n1, j'étais trop haut les 24-11-2026, 27-11-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 2 fois : je le retire ici, seulement à cette place."
+  "gagne": 3,
+  "perd": 11,
+  "texte": "En n1, j'étais trop haut les 24-11-2026, 27-11-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 11 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n2",
@@ -25,8 +25,8 @@
    "04-12-2026"
   ],
   "gagne": 29,
-  "perd": 42,
-  "texte": "En n2, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 29 fois et perdre 42 fois : je le retire ici, seulement à cette place."
+  "perd": 39,
+  "texte": "En n2, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 29 fois et perdre 39 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n3",
@@ -38,9 +38,9 @@
    "01-12-2026",
    "04-12-2026"
   ],
-  "gagne": 44,
-  "perd": 42,
-  "texte": "En n3, j'étais trop haut les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 44 fois et perdre 42 fois : j'en tiens compte."
+  "gagne": 42,
+  "perd": 39,
+  "texte": "En n3, j'étais trop haut les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 42 fois et perdre 39 fois : j'en tiens compte."
  },
  {
   "pos": "n4",
@@ -53,9 +53,9 @@
    "01-12-2026",
    "04-12-2026"
   ],
-  "gagne": 66,
-  "perd": 43,
-  "texte": "En n4, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 66 fois et perdre 43 fois : j'en tiens compte."
+  "gagne": 47,
+  "perd": 40,
+  "texte": "En n4, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 47 fois et perdre 40 fois : j'en tiens compte."
  },
  {
   "pos": "e1",

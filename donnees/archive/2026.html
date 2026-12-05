@@ -74,7 +74,7 @@
 		gtag('config','G-L4TC4TYLBM');
 	</script>
 	
-	<script>addLoadEvent(function(){ setTimeout(function(){ document.getElementById("autoAds").src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1256563260643852"; }, 5000); });</script>
+	<script>addLoadEvent(function(){ setTimeout(function(){ document.getElementById("autoAds").src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5611822484903645"; }, 5000); });</script>
 	<script async id="autoAds" crossorigin="anonymous"></script>
 	
 </head>
@@ -97,7 +97,7 @@
 				<li class="mobileXS"><a href="/fr/resultats" title="Résultats EuroMillions"><img src="/images/icons/results.svg" alt="Icon">Résultats</a></li>
 				<li class="mobileXS"><a href="/fr/verificateur-de-resultat" title="Vérificateur EuroMillions"><img src="/images/icons/checker.svg" alt="Icon">Vérificateur</a></li>
 				
-					<li class="tickets"><a href="/fr/jouer" title="Jouer EuroMillions"><img src="/images/icons/tickets-blue.svg" alt="Icon" class="spin">Jouer</a></li>
+					<li><a href="/fr/jouer/emc-play" title="Jeux de casino avec gains instantanés" rel="noopener" target="_blank"><img src="/images/icons/dice.svg" alt="Icon" class="spin">Casino</a></li>
 				
 			</ul>
 			
@@ -153,8 +153,10 @@
 					<span class="openSub mobile">+</span>
 					<ul>
 						<li><a href="/fr/resultats/04-12-2026" title="Dernier résultat de l'EuroMillions">Dernier résultat</a></li>
-						 
-							<li><a href="/fr/millionaire-maker" title="EuroMillions Millionaire Maker">UK Millionaire Maker</a></li>
+						
+							<li><a href="/fr/my-million" title="My Million de l'EuroMillions">My Million</a></li>
+							<li><a href="/fr/etoile-plus" title="Etoile+">Etoile+</a></li>
+							<li><a href="/fr/pluies-de-millionnaires" title="Pluies de millionnaires">Pluies de millionnaires</a></li>
 						
 						<li><a href="/fr/eurodreams/resultats" title="Résultats d'EuroDreams">EuroDreams</a></li>
 					</ul>
@@ -281,6 +283,109 @@
 	</div>
 	
 	
+
+	<form class="box bannerBox alt fx btwn acen wrapSM" style="background-image: url(/images/layout/jackpot-bg-wide-mega-millions.jpg);" id="widgetForm" name="widgetForm" action="/fr/jouer/mega-millions?AS=3&AR=61" rel="nofollow noopener" target="_blank" onsubmit="return submitWidget(this)">
+
+		<div>
+		
+			
+					<strong>USA Mega Millions</strong> - Le jackpot ce soir est estimé à:
+				
+	
+				<div class="jackpot" style="color: #FFF;">734 millions $</div>
+			
+				
+			
+		</div>
+	
+		<script>
+			var m = 5; 		//Main Balls
+			var b = 1;		//Bonus Balls
+			var mp = 70;	//Main ball pool
+			var bp = 25;	//Bonus ball pool
+
+			function submitWidget(form) {
+				if(window.ga) ga('send','event','WidgetBnr','submit','/fr/archive-resultats-2026');
+				return submitForm(form);
+			}
+		</script>
+		
+		<script src="/js/widget-jackpot.js"></script>
+		
+		<div class="centred">
+
+			<p>Sélectionnez cinq numéros (1-70) et un Mega Ball (1-25):</p>
+
+			
+				<div id="widget-line-1" class="widget-line">
+					<input class="quickpick-input input-number" id="jn_1_1" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_1_2" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_1_3" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_1_4" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_1_5" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-bonus" id="jn_1_6" name="BonusNumbers" type="tel">
+					<div class="inline">
+						<a href="javascript:void(0);" onclick="quickPick(1)" class="wand"></a>
+						<a href="javascript:void(0);" onclick="clearLine(1);" class="trash"></a>
+					</div>
+				</div>
+			
+				<div id="widget-line-2" class="widget-line">
+					<input class="quickpick-input input-number" id="jn_2_1" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_2_2" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_2_3" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_2_4" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-number" id="jn_2_5" name="MainNumbers" type="tel">
+					<input class="quickpick-input input-bonus" id="jn_2_6" name="BonusNumbers" type="tel">
+					<div class="inline">
+						<a href="javascript:void(0);" onclick="quickPick(2)" class="wand"></a>
+						<a href="javascript:void(0);" onclick="clearLine(2);" class="trash"></a>
+					</div>
+				</div>
+			
+		
+		</div>
+
+		<div class="centred">
+
+			<div class="tmrTop">
+				<span>Temps restant:</span>
+				<div id="timer"></div>
+			</div>
+
+			<script>
+				addLoadEvent(function(){
+					let drawDate = new Date("2026-12-05T03:00:00"), 
+					now = new Date("2026-12-04T20:47:24"), 
+					s = (drawDate-now)/1000;
+					timerDisplay("timer",s>0?s--:0);
+				});
+				function timerDisplay(eID,seconds) {
+					var el = document.getElementById(eID);
+					if (el) {
+						el.innerHTML = 
+						Math.floor(seconds / 86400) + "<span>j</span> " + 
+						Math.floor(seconds % 86400 / 3600) + "<span>h</span> " + 
+						Math.floor(seconds % 3600 / 60) + "<span>m</span> " + 
+						Math.floor(seconds % 60) + "<span>s</span>";
+						if (seconds > 0) setTimeout(function(){seconds--;timerDisplay(eID,seconds)},1000);
+					}
+				}
+			</script>
+		
+			
+		
+			<input id="BrandID" name="BrandID" value="8" type="hidden">
+			<input id="ticket" name="ticket" value="" type="hidden">
+			<input id="AS" name="AS" value="3" type="hidden">
+			<input id="AR" name="AR" value="61" type="hidden">
+			<input type="submit" value="Choisir Numéros" class="btn cta">
+
+		</div>
+
+	</form>
+	
+
 	
 	<div class="box">
 	
@@ -330,12 +435,12 @@
 							
 								<td class="centred blockBefore" data-title="My Million">
 									
-											<strong class="raffleBox small">UC 837 8764</span>
-										
+										-
+									
 								</td>
 							
 							<td class="centred" data-title="Jackpot">
-								<strong style="font-size: 1.3em;">130 000 000 &euro;</strong>
+								<strong style="font-size: 1.3em;"></strong>
 								
 								<span class="mobile"><br><span class="link" style="margin-top: 10px; color: #0042B0;">Répartition des gains</span></span>
 							</td>
@@ -4281,6 +4386,162 @@
 	
 	
 	
+
+	<style>
+        #jackpotPromo {background: #0035f4; background: linear-gradient(to right,  #0035f4 0%,#499bea 100%);}
+		#jackpotPromo-inner {background:url("/images/jackpot-promo/jackpot-promo-bg.png") no-repeat  top center; position: relative; width: 100%;  margin: auto; display: flex; text-decoration: none; justify-content:center;padding:40px 0; align-items:center; background-size: contain;}
+		#jackpotPromo-inner.jackpot-cap-alert {background:linear-gradient(90deg, #f60 0%, #d338ea 100%);}
+		#jackpotPromo {position: fixed; width: 100%; z-index: 9999; color: #FFF; transition:all ease .2s; left: 0;}
+		#jackpotPromo .date { font: bold 18px/20px inter; text-align: center; color: #FD0;}
+		#jackpotPromo .date.alert {background:#fc0; color:#000; border-radius:25px; text-transform:uppercase; padding:0 10px;text-shadow:#ff0 0 1px 0;}
+		#jackpotPromo .jackpot {letter-spacing: -2px; font: bold 54px/54px inter; text-align: center;}
+		#jackpotPromo .imgBox {margin-right:50px;}
+		#jackpotPromo .btn {margin-left:30px; font-weight:700;}
+		#jackpotPromo-close {
+			background: #000; position: absolute; top: -15px; right: 20px; height: 30px; width: 30px;
+			border-radius: 20px; text-align: center; color: #FFF; font: bold 20px/30px inter, sans-serif; cursor: pointer; z-index: 999;
+		}
+		#jackpotPromo.active {opacity:1; visibility:visible; transition:all ease .2s;}
+		#jackpotPromo .slide {opacity:0; visibility:hidden; transform:translateY(20px); transition:all ease .2s;}
+		#jackpotPromo .slide.active { opacity:1; visibility:visible; transform:translateY(0);}
+		#jackpotPromo .elem1, #jackpotPromo .elem2 {display:flex; align-items:center;}
+		#jackpotPromo-closeInner {background-color: #000; position: relative; float: right; width: 20px; height: 20px; font-size: 18px; border-radius: 20px; text-align: center;}
+		#jackpotPromo .timerBox {display:flex; flex-direction:column; align-items:center; justify-content:center;margin:0 0 0 30px;}
+		#jackpotPromo .timerBox .title {margin-bottom:5px;}
+		#jackpotPromo .timerBox ul {display:flex; font-family: inter, sans-serif; justify-content:center; width:100%; padding:0; margin:0;}
+		#jackpotPromo .timerBox ul li {display:flex; flex-direction:column; text-align:center; width:auto; position:relative; margin-right:5px; padding-right:5px; min-width:50px; background:none; padding:0; margin-bottom:0; margin-left:0}
+		#jackpotPromo .timerBox ul li:last-child {margin-right:0;padding-right:0;}
+		#jackpotPromo .timerBox ul li .counterType {font-size:24px;line-height:24px;font-weight:700; color:#fff;}
+		#jackpotPromo .timerBox ul li .counterVal {font-size:10px; line-height:10px; font-weight:400; text-transform:uppercase; color:#fff;}
+		#jackpotPromo .timerBox ul li:last-child .counterType {animation-duration:1s;animation-name:popAlt2;}
+		#jackpotPromo .timerBox ul li:after {content:":"; width:2px; height:auto; display:inline-block; font-size:24px; line-height:24px; position:absolute; right:0; top:50%; transform:translateY(-50%);}
+		#jackpotPromo .timerBox ul li:last-child:after {display:none;}
+
+		@media (max-width:1200px) {
+			#jackpotPromo .imgBox img {width:250px;}
+			#jackpotPromo .jackpot {font-size:58px;}
+		}
+
+		@media (max-width:1024px) {
+			#jackpotPromo .jackpot {font-size:48px; line-height:48px; margin-bottom:15px;}
+		}
+
+		@media (max-width:992px) {
+			#jackpotPromo-inner {flex-direction:column; background-size:cover;}
+			#jackpotPromo .imgBox {margin-bottom:20px;}
+			#jackpotPromo .elem1 {flex-direction:column; align-items:center;}
+			#jackpotPromo .timerBox {margin:0;}	
+		}
+		
+		@media (max-width:768) {
+			.elem1 {flex-direction:column;}
+		}
+		
+		@media (max-width:576px) {
+			#jackpotPromo .imgBox {margin:0 0 20px 0}
+			#jackpotPromo .imgBox img {width:150px;}
+			#jackpotPromo .jackpot {font-size:48px; line-height:48px; margin-bottom:15px;}
+			#jackpotPromo-inner {padding:5px 0 15px}
+			#jackpotPromo .elem2 {flex-direction:column;}
+			#jackpotPromo .timerBox {margin-bottom:20px;}
+			#jackpotPromo .date.alert  {font-size:16px;}
+            #jackpotPromo-inner {background:url("/images/jackpot-promo/jackpot-promo-bg-small.png") no-repeat  top center; background-size:cover}
+			#jackpotPromo .btn {margin:0;}
+		}
+		
+		@keyframes popAlt2 {
+			0% {transform: scale(1.1);}
+			50% {transform: scale(1.4); text-shadow:0 0 50px #ffde00; color:#ffde00}
+			100% {transform: scale(1.1);}
+		}
+	</style>
+	
+	<div id="jackpotPromo" style="bottom:-300px">
+		<div id="jackpotPromo-inner">
+			<div class="elem1">
+				<div class="imgBox slide">
+					<img src="/images/jackpot-promo/mega-millions-alert-logo.svg" alt="Logo">
+				</div>
+				<div class="jackpotBox slide">
+					<div class="date">vendredi 4 décembre 2026 </div>
+					<div class="jackpot">734 millions $ </div>
+				</div>
+			</div>
+			<div class="elem2">
+				<div class="timerBox slide">	
+					<div class="title" style="color: #FFF;">Temps restant</div>
+					<ul id="mainTimerSide" class="timer fx">
+						<li><span>0</span>d</li>
+						<li><span>0</span>h</li>
+						<li><span>0</span>m</li>
+						<li><span>0</span>s</li>
+					</ul>
+				</div>
+				<script>addLoadEvent(function(){drawTimerPromo("mainTimerSide", "2026-12-04T23:00:00",true)});</script>
+				<div class="ctaBox slide">
+					<a href="/fr/jouer/mega-millions?AS=1&AR=23" title="Choisir Numéros" id="jackpotPromo-button" class="btn cta" rel="nofollow noopener" target="_blank">Choisir Numéros</a>
+				</div>
+			</div>
+			<div id="jackpotPromo-close" onclick="promoSlide('down'); setCookie('JackpotPromo647')">&times;</div>
+		</div>
+	</div>
+	
+	<script>
+		var promo = document.getElementById("jackpotPromo");
+		var promoSlideEl = document.querySelectorAll(".slide")
+		var alert = document.querySelector(".date.alert")
+
+		console.log(alert)
+
+		addLoadEvent(function(){ 
+			
+				setTimeout(function(){ promoSlide("up"); }, 1500);
+				mainIterator(1700);
+			
+		});
+
+		function mainIterator(time, instant){
+			for (let i = 0; i < promoSlideEl.length; i++) {
+				if (!instant) time =+ time + 250
+				setTimeout(() => { promoSlideEl[i].classList.add("active") },time)
+			}
+		}
+
+		function drawTimerPromo(id, time, lang) {
+			let drawDate = new Date(time), 
+			now = Date.now(), 
+			s = (drawDate-now)/1000;
+			displayTimerPromo(id,s>0?s--:0,lang);
+		}
+
+		function displayTimerPromo(id, s, lang) {
+			var days, hours, mins, secs;
+				days = "Jours";
+				hours = "Heures";
+				mins = "Mins";
+				secs = "Secs";
+				var zero = "";
+			function addZero(el) {
+				if (el < 10) {
+					return "0" + el;
+				} else {
+					return el;
+				}
+			}	
+			el = document.getElementById(id);
+			if (s < 0) s = 0;
+			if (el) {
+				el.innerHTML = 
+				"<li><span class='counterType'>" + Math.floor(s / 86400) + "</span><span class='counterVal'>"  + days + "</span></li>" +
+				"<li><span class='counterType'>" + addZero(Math.floor(s % 86400 / 3600)) + "</span><span class='counterVal'>" +  hours + "</span></li>" +
+				"<li><span class='counterType'>" + addZero(Math.floor(s % 3600 / 60)) + "</span><span class='counterVal'>" + mins + "</span></li>" + 
+				"<li class='last'><span class='counterType'>" + addZero(Math.floor(s % 60)) + "</span><span class='counterVal'>" + secs + "</span></li>";
+				if (s > 0) setTimeout(function(){s--;displayTimerPromo(id,s,lang)},1000);
+			}
+		}
+	</script>
+	
+
 
 </body>
 </html>

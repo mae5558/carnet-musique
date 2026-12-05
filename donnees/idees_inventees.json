@@ -18389,6 +18389,114 @@
   "nom": "invention G815"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "contraire de les 150 plus proches sur 2 tirages",
+   "cycle 28"
+  ],
+  "nom": "invention M1231"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1232"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1233"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1234"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": 2,
+  "d": -1,
+  "q": 4,
+  "nom": "invention M1235"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 6,
+  "nom": "invention M1236"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1237"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M833",
+   "Métronome 4"
+  ],
+  "nom": "invention M1238"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M155",
+  "garde": "présent 2",
+  "nom": "invention M1239"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "contraire de après n1 d'il y a 2 tirages",
+  "nom": "invention M1240"
+ },
+ {
   "type": "filtre",
   "idee": "invention M1213",
   "garde": "formule 1x-1y+3",

@@ -1,31 +1,40 @@
 [
  {
-  "date": "05/12 01:58",
+  "date": "04/12 21:50",
   "sequences": [
    [
     4,
     17,
     28,
     37,
-    49,
-    5,
+    47,
+    2,
     10
    ],
    [
     4,
     7,
     28,
+    37,
     47,
-    49,
-    5,
+    2,
     10
    ],
    [
     4,
     17,
     28,
-    44,
-    50,
+    45,
+    49,
+    1,
+    6
+   ],
+   [
+    11,
+    17,
+    28,
+    45,
+    48,
     2,
     6
    ],
@@ -36,24 +45,15 @@
     37,
     47,
     1,
-    6
-   ],
-   [
-    4,
-    17,
-    28,
-    35,
-    49,
-    2,
     10
    ],
    [
-    4,
-    17,
-    28,
-    34,
-    46,
     2,
+    11,
+    28,
+    45,
+    49,
+    1,
     6
    ]
   ],
@@ -112,8 +112,8 @@
     "Tirage d'après"
    ],
    [
-    "Tirage d'après",
-    "Niches"
+    "Place habituelle",
+    "Tirage d'après"
    ],
    [
     "Place habituelle",
@@ -123,7 +123,7 @@
   ]
  },
  {
-  "date": "05/12 01:59",
+  "date": "04/12 21:51",
   "sequences": [
    [
     6,
@@ -148,18 +148,9 @@
     16,
     23,
     31,
-    38,
+    45,
     1,
-    7
-   ],
-   [
-    6,
-    16,
-    23,
-    44,
-    47,
-    1,
-    8
+    12
    ],
    [
     7,
@@ -168,14 +159,248 @@
     31,
     37,
     1,
+    9
+   ],
+   [
+    7,
+    15,
+    28,
+    31,
+    37,
+    1,
+    10
+   ],
+   [
+    6,
+    15,
+    28,
+    31,
+    45,
+    3,
+    10
+   ]
+  ],
+  "reglages": {
+   "A": 7.68,
+   "conf": 162.04,
+   "clip": 0.9,
+   "rel": 5.66,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 9,
+   "seuil": 0.2,
+   "serie": 0.4,
+   "serie_n": 0.0,
+   "flou": 0.1,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 1.0,
+   "p6": 0.25,
+   "p7": 0.2
+  },
+  "pour": [
+   [],
+   [
+    "Tirage d'après",
+    "LOTERIE unité"
+   ],
+   [],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "LOTERIE unité",
+    "Niches"
+   ],
+   [],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre"
+   ]
+  ]
+ },
+ {
+  "date": "04/12 22:21",
+  "sequences": [
+   [
+    6,
+    16,
+    20,
+    31,
+    45,
+    3,
     10
    ],
    [
     6,
     16,
+    20,
+    41,
+    45,
+    3,
+    10
+   ],
+   [
+    6,
+    16,
+    23,
+    45,
+    49,
+    1,
+    6
+   ],
+   [
+    7,
+    15,
     28,
+    45,
+    49,
+    3,
+    10
+   ],
+   [
+    7,
+    11,
+    29,
+    47,
+    49,
+    1,
+    9
+   ],
+   [
+    6,
+    16,
+    29,
+    47,
+    49,
+    1,
+    6
+   ]
+  ],
+  "reglages": {
+   "A": 7.68,
+   "conf": 162.04,
+   "clip": 0.9,
+   "rel": 5.66,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 9,
+   "seuil": 0.2,
+   "serie": 0.4,
+   "serie_n": 0.0,
+   "flou": 0.1,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 1.0,
+   "p6": 0.25,
+   "p7": 0.2
+  },
+  "pour": [
+   [],
+   [
+    "Tirage d'après",
+    "LOTERIE unité"
+   ],
+   [],
+   [
+    "LOTERIE unité",
+    "TEST TRUC",
+    "Niches"
+   ],
+   [
+    "LOTERIE unité"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre"
+   ]
+  ]
+ },
+ {
+  "date": "04/12 22:42",
+  "sequences": [
+   [
+    6,
+    16,
+    20,
+    25,
+    29,
+    3,
+    10
+   ],
+   [
+    6,
+    16,
+    23,
     31,
-    38,
+    39,
+    1,
+    6
+   ],
+   [
+    6,
+    16,
+    23,
+    45,
+    49,
+    1,
+    7
+   ],
+   [
+    6,
+    10,
+    23,
+    31,
+    49,
+    1,
+    12
+   ],
+   [
+    6,
+    20,
+    23,
+    31,
+    36,
+    1,
+    6
+   ],
+   [
+    6,
+    16,
+    23,
+    25,
+    29,
     1,
     7
    ]
@@ -211,28 +436,289 @@
    [],
    [
     "Tirage d'après",
-    "EXPLORER",
     "LOTERIE unité"
    ],
    [],
    [
     "Place habituelle",
     "Tirage d'après",
-    "Chiffre d'il y a 2 tirages",
     "EXPLORER",
-    "LOTERIE unité",
+    "TEST TRUC",
+    "Niches non carrées",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "TEST TRUC"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches non carrées",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre",
+    "Niches non carrées"
+   ]
+  ]
+ },
+ {
+  "date": "04/12 23:22",
+  "sequences": [
+   [
+    7,
+    17,
+    20,
+    25,
+    29,
+    1,
+    10
+   ],
+   [
+    7,
+    17,
+    23,
+    31,
+    36,
+    1,
+    6
+   ],
+   [
+    7,
+    15,
+    28,
+    31,
+    36,
+    1,
+    7
+   ],
+   [
+    7,
+    16,
+    23,
+    31,
+    46,
+    1,
+    8
+   ],
+   [
+    7,
+    20,
+    23,
+    32,
+    36,
+    1,
+    6
+   ],
+   [
+    6,
+    20,
+    23,
+    31,
+    36,
+    1,
+    7
+   ]
+  ],
+  "reglages": {
+   "A": 7.68,
+   "conf": 162.04,
+   "clip": 0.9,
+   "rel": 5.66,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 9,
+   "seuil": 0.2,
+   "serie": 0.4,
+   "serie_n": 0.0,
+   "flou": 0.1,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 1.0,
+   "p6": 0.25,
+   "p7": 0.2
+  },
+  "pour": [
+   [
+    "EXPLORER",
+    "TEST TRUC"
+   ],
+   [
+    "Place habituelle",
+    "EXPLORER",
+    "Niches non carrées",
     "Niches"
    ],
    [],
    [
     "Place habituelle",
     "Tirage d'après",
+    "EXPLORER",
+    "TEST TRUC",
+    "Niches non carrées",
+    "SURVIE",
     "Niches"
    ],
    [
     "Place habituelle",
     "Tirage d'après",
-    "Même chiffre"
+    "TEST TRUC"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "EXPLORER",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre",
+    "Niches non carrées"
+   ]
+  ]
+ },
+ {
+  "date": "05/12 14:18",
+  "sequences": [
+   [
+    7,
+    17,
+    23,
+    27,
+    29,
+    1,
+    10
+   ],
+   [
+    7,
+    17,
+    25,
+    31,
+    36,
+    1,
+    6
+   ],
+   [
+    7,
+    17,
+    23,
+    27,
+    29,
+    1,
+    9
+   ],
+   [
+    7,
+    15,
+    23,
+    31,
+    36,
+    1,
+    8
+   ],
+   [
+    7,
+    15,
+    25,
+    27,
+    29,
+    1,
+    10
+   ],
+   [
+    7,
+    17,
+    23,
+    32,
+    36,
+    1,
+    7
+   ]
+  ],
+  "reglages": {
+   "A": 7.68,
+   "conf": 162.04,
+   "clip": 0.9,
+   "rel": 5.66,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 9,
+   "seuil": 0.2,
+   "serie": 0.4,
+   "serie_n": 0.0,
+   "flou": 0.1,
+   "p2": 0.5,
+   "p4": 0.0,
+   "p5": 1.0,
+   "p6": 0.25,
+   "p7": 0.2
+  },
+  "pour": [
+   [
+    "EXPLORER",
+    "TEST TRUC"
+   ],
+   [
+    "Place habituelle",
+    "EXPLORER",
+    "Niches non carrées",
+    "Niches"
+   ],
+   [
+    "SURVIE"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "LOTERIE unité",
+    "TEST TRUC",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "TEST TRUC"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "EXPLORER",
+    "Niches non carrées",
+    "SURVIE",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Même chiffre",
+    "Niches non carrées"
    ]
   ]
  }
