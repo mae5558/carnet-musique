@@ -18840,6 +18840,82 @@
   "nom": "invention M1250"
  },
  {
+  "type": "filtre",
+  "idee": "invention G345",
+  "garde": "Produit des chiffres",
+  "nom": "invention M1251"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1252"
+ },
+ {
+  "type": "cycle",
+  "K": 3,
+  "dec": 2,
+  "nom": "invention M1253"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "contraire de après les chiffres de n1 et e2"
+  ],
+  "nom": "invention M1254"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "Progressions de numéros",
+   "présent 20"
+  ],
+  "nom": "invention M1255"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "contraire de cycle 13",
+  "nom": "invention M1256"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M971",
+  "garde": "contraire de jumeaux numéro et étoile",
+  "nom": "invention M1257"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 25,
+  "nom": "invention M1258"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": 2,
+  "d": 2,
+  "q": 4,
+  "nom": "invention M1259"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "Atlas même trajet d'histoire 60 A",
+   "cycle 6"
+  ],
+  "nom": "invention M1260"
+ },
+ {
   "type": "formule",
   "a": 3,
   "b": 3,

@@ -11883,40 +11883,6 @@
     25
    ],
    [
-    "invention G849",
-    [
-     [
-      1,
-      14
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      24,
-      236
-     ]
-    ],
-    14
-   ],
-   [
     "invention G749",
     [
      [
@@ -12184,6 +12150,40 @@
      [
       8,
       93
+     ]
+    ],
+    25
+   ],
+   [
+    "invention M419",
+    [
+     [
+      3,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      2,
+      25
+     ],
+     [
+      13,
+      75
+     ],
+     [
+      2,
+      35
+     ],
+     [
+      3,
+      40
      ]
     ],
     25
@@ -13113,6 +13113,40 @@
     14
    ],
    [
+    "invention M1256",
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      25,
+      241
+     ]
+    ],
+    9
+   ],
+   [
     "invention G736",
     [
      [
@@ -13383,40 +13417,6 @@
      ]
     ],
     25
-   ],
-   [
-    "invention M996",
-    [
-     [
-      0,
-      6
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      25,
-      244
-     ]
-    ],
-    6
    ]
   ],
   "n5": [
@@ -13589,6 +13589,40 @@
      ]
     ],
     10
+   ],
+   [
+    "invention M1259",
+    [
+     [
+      1,
+      25
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      225
+     ]
+    ],
+    25
    ],
    [
     "invention G746",
@@ -13790,40 +13824,6 @@
      [
       4,
       68
-     ]
-    ],
-    25
-   ],
-   [
-    "invention G2",
-    [
-     [
-      3,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      1,
-      25
-     ],
-     [
-      7,
-      25
-     ],
-     [
-      6,
-      63
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      6,
-      87
      ]
     ],
     25
@@ -14753,7 +14753,7 @@
   "En relisant mes notes : En e1, j'étais trop bas les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 110 fois et perdre 34 fois : j'en tiens compte.",
   "En relisant mes notes : En e2, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 27 fois et perdre 26 fois : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026 : j'en tiens compte.",
-  "Mon registre : 132 changements essayés et notés, 3 m'ont aidé, 129 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+  "Mon registre : 151 changements essayés et notés, 3 m'ont aidé, 148 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
   "Mes idées : 3214 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 5 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 3. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
