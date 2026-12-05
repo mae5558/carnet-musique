@@ -11883,6 +11883,74 @@
     25
    ],
    [
+    "invention G860",
+    [
+     [
+      1,
+      13
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      237
+     ]
+    ],
+    13
+   ],
+   [
+    "invention G849",
+    [
+     [
+      1,
+      14
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      236
+     ]
+    ],
+    14
+   ],
+   [
     "invention G749",
     [
      [
@@ -12116,74 +12184,6 @@
      [
       6,
       63
-     ]
-    ],
-    25
-   ],
-   [
-    "invention M595",
-    [
-     [
-      2,
-      25
-     ],
-     [
-      5,
-      25
-     ],
-     [
-      3,
-      25
-     ],
-     [
-      0,
-      25
-     ],
-     [
-      7,
-      57
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      8,
-      93
-     ]
-    ],
-    25
-   ],
-   [
-    "invention M419",
-    [
-     [
-      3,
-      25
-     ],
-     [
-      1,
-      25
-     ],
-     [
-      1,
-      25
-     ],
-     [
-      2,
-      25
-     ],
-     [
-      13,
-      75
-     ],
-     [
-      2,
-      35
-     ],
-     [
-      3,
-      40
      ]
     ],
     25
@@ -14737,7 +14737,7 @@
   "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 102 fois sur 305 (contre 84 sur 299 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 132 fois sur 305 (contre 80 sur 305 pour Idée : tranche du voisin).",
   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 224 fois sur 305 (contre 160 sur 305 pour Idée : tranche du voisin).",
-  "En n1, mon idée la mieux prouvée : « Atlas échange B », mais seulement les chiffres que « après les chiffres de n5 et e1 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 14.",
+  "En n1, mon idée la mieux prouvée : « invention M87 », mais seulement les chiffres que « contraire de après le numéro de n4 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 1 fois sur 12.",
   "En n2, mon idée la mieux prouvée : « Almanach semaine », mais seulement les chiffres que « en baisse 10/100 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 15.",
   "En n3, mon idée la mieux prouvée : (suite de Van Eck) depuis combien de tirages le dernier chiffre de cette place n'y était pas sorti : ce nombre est le prochain chiffre. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
   "En n4, mon idée la mieux prouvée : le dernier chiffre de (numéro de cette place + e2) du dernier tirage. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 25.",
@@ -14754,7 +14754,7 @@
   "En relisant mes notes : En e2, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 27 fois et perdre 26 fois : j'en tiens compte.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026 : j'en tiens compte.",
   "Mon registre : 151 changements essayés et notés, 3 m'ont aidé, 148 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 3214 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mes idées : 3234 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 5 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 3. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",

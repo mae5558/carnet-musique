@@ -19001,5 +19001,133 @@
   "W": 25,
   "demi": 100,
   "nom": "invention G855"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "contraire de après le numéro de n5"
+  ],
+  "nom": "invention G856"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G857"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G858"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G859"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "Carte de Moon case 5.0",
+  "nom": "invention G860"
+ },
+ {
+  "type": "cycle",
+  "K": 38,
+  "dec": 1,
+  "nom": "invention G861"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "formule 1x-2y+0",
+   "il y a 78 tirages"
+  ],
+  "nom": "invention G862"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": 1,
+  "d": 0,
+  "q": 6,
+  "nom": "invention G863"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G864"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G865"
  }
 ]
