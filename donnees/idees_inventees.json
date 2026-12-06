@@ -20013,5 +20013,109 @@
   "d": -1,
   "q": 0,
   "nom": "invention M1330"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1331"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "frequent 60"
+  ],
+  "nom": "invention M1332"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G870",
+   "Ornstein-Uhlenbeck"
+  ],
+  "nom": "invention M1333"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "Atlas même trajet d'histoire 60 B"
+  ],
+  "nom": "invention M1334"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "formule 1x+2y+1"
+  ],
+  "nom": "invention M1335"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "contraire de cycle 27",
+   "plus n5"
+  ],
+  "nom": "invention M1336"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "il y a 14 tirages",
+   "glisse -1 lag 1"
+  ],
+  "nom": "invention M1337"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "après les chiffres de n5 et e2"
+  ],
+  "nom": "invention M1338"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1339"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "contraire de après le chiffre de n2",
+   "le plus fréquent 3"
+  ],
+  "nom": "invention M1340"
  }
 ]
