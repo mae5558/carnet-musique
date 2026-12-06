@@ -19920,5 +19920,98 @@
   "idee": "invention G496",
   "garde": "continuation",
   "nom": "invention M1320"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M966",
+  "garde": "même parité place par place",
+  "nom": "invention M1321"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "contraire de les 25 plus proches sur 2 tirages"
+  ],
+  "nom": "invention M1322"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1323"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 0,
+  "c": 0,
+  "d": -2,
+  "q": 2,
+  "nom": "invention M1324"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M833",
+  "garde": "contraire de même somme",
+  "nom": "invention M1325"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": -1,
+  "d": 0,
+  "q": 2,
+  "nom": "invention M1326"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "Carte case chaude 5-0"
+  ],
+  "nom": "invention M1327"
+ },
+ {
+  "type": "cycle",
+  "K": 44,
+  "dec": 4,
+  "nom": "invention M1328"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1329"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": -4,
+  "d": -1,
+  "q": 0,
+  "nom": "invention M1330"
  }
 ]

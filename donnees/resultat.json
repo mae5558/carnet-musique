@@ -9,7 +9,7 @@
   10
  ],
  "apres_cle": "2-10-16-36-50-9-10",
- "date": "06/12/2026 07:41",
+ "date": "06/12/2026 08:42",
  "sequence": [
   7,
   17,
@@ -31,12 +31,21 @@
   ],
   [
    7,
+   15,
+   23,
+   27,
+   29,
+   1,
+   9
+  ],
+  [
+   7,
    17,
    25,
    45,
    49,
    1,
-   9
+   6
   ],
   [
    7,
@@ -45,25 +54,16 @@
    31,
    36,
    1,
-   12
+   6
   ],
   [
    7,
    15,
-   28,
-   45,
-   49,
-   1,
-   10
-  ],
-  [
-   7,
-   15,
-   23,
+   25,
    27,
-   29,
+   36,
    1,
-   9
+   7
   ]
  ],
  "positions": [
@@ -82,16 +82,16 @@
     4
    ],
    "autres": [
-    2,
     3,
-    12,
-    1
+    2,
+    13,
+    12
    ],
    "top4": [
     7,
-    2,
     3,
-    12
+    2,
+    13
    ],
    "tests_pour": 2,
    "tests_total": 10,
@@ -115,15 +115,15 @@
    ],
    "autres": [
     15,
-    16,
     7,
+    16,
     5
    ],
    "top4": [
     17,
     15,
-    16,
-    7
+    7,
+    16
    ],
    "tests_pour": 4,
    "tests_total": 9,
@@ -147,15 +147,15 @@
    ],
    "autres": [
     25,
-    20,
-    22,
-    15
-   ],
-   "top4": [
-    23,
-    25,
+    15,
     20,
     22
+   ],
+   "top4": [
+    25,
+    23,
+    15,
+    20
    ],
    "tests_pour": 1,
    "tests_total": 9,
@@ -178,16 +178,16 @@
     1
    ],
    "autres": [
-    31,
     37,
-    45,
-    27
+    31,
+    27,
+    47
    ],
    "top4": [
-    31,
     37,
-    45,
-    27
+    31,
+    27,
+    47
    ],
    "tests_pour": 7,
    "tests_total": 10,
@@ -213,13 +213,13 @@
     29,
     49,
     36,
-    46
+    30
    ],
    "top4": [
     29,
     49,
     36,
-    46
+    30
    ],
    "tests_pour": 1,
    "tests_total": 10,
@@ -673,14 +673,14 @@
   "erreurs": {
    "n1": {
     "exact": 5,
-    "dizaine": 1,
+    "dizaine": 2,
     "top4": 15,
-    "rate": 29
+    "rate": 28
    },
    "n2": {
-    "exact": 1,
+    "exact": 2,
     "dizaine": 4,
-    "top4": 16,
+    "top4": 15,
     "rate": 29
    },
    "n3": {
@@ -726,7 +726,7 @@
     "n": 50,
     "top1": 5,
     "top4": 20,
-    "exact": 1,
+    "exact": 2,
     "exact3": 6
    },
    "n3": {
@@ -734,14 +734,14 @@
     "top1": 6,
     "top4": 24,
     "exact": 5,
-    "exact3": 9
+    "exact3": 10
    },
    "n4": {
     "n": 50,
     "top1": 7,
     "top4": 21,
     "exact": 4,
-    "exact3": 8
+    "exact3": 7
    },
    "n5": {
     "n": 50,
@@ -767,9 +767,9 @@
   },
   "sequence": {
    "n": 50,
-   "numeros": 28,
-   "etoiles": 18,
-   "meilleur": 80
+   "numeros": 30,
+   "etoiles": 16,
+   "meilleur": 81
   },
   "lecons": [
    "En n1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 151 fois sur 305.",
@@ -793,12 +793,12 @@
    "En e2, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 159 fois sur 305.",
    "En e2, je me méfie de LOTERIE : seulement 38 fois sur 100.",
    "En e2, la niche la plus fiable est « 4 cases, 11 bons, 2 cibles » : 6 fois sur 11.",
-   "Mon erreur en n2 : j'ai eu le bon chiffre mais la mauvaise dizaine 4 fois (numéro exact 1 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "Mon erreur en n2 : j'ai eu le bon chiffre mais la mauvaise dizaine 4 fois (numéro exact 2 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
    "Mon erreur en n4 : j'ai eu le bon chiffre mais la mauvaise dizaine 5 fois (numéro exact 4 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
-   "En n1, je propose en moyenne 5 trop bas : j'en tiens compte.",
-   "En n1, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (1 fois).",
+   "En n1, je propose en moyenne 4 trop bas : j'en tiens compte.",
+   "En n1, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (2 fois).",
    "En n2, mon 1er chiffre est sorti à une autre place 17 fois sur 50 : le chiffre est bon, c'est la place qui est fausse.",
-   "En n2, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (1 fois).",
+   "En n2, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (2 fois).",
    "En n3, mon 1er chiffre est sorti à une autre place 19 fois sur 50 : le chiffre est bon, c'est la place qui est fausse.",
    "En n3, quand mon numéro sort ailleurs, c'est le plus souvent 2 place(s) plus tôt (2 fois).",
    "En n4, quand mon numéro sort ailleurs, c'est le plus souvent 3 place(s) plus tôt (2 fois).",
@@ -806,7 +806,7 @@
    "En n5, je suis tombé à 1 près 11 fois sur 50 : je regarde aussi les voisins de mon numéro.",
    "En e1, je propose en moyenne 3 trop bas : j'en tiens compte.",
    "En e2, je suis tombé à 1 près 9 fois sur 50 : je regarde aussi les voisins de mon numéro.",
-   "Ma position la plus difficile est n1 : raté 29 fois sur 50. J'y mets moins de poids quand je classe mes séquences.",
+   "Ma position la plus difficile est n2 : raté 29 fois sur 50. J'y mets moins de poids quand je classe mes séquences.",
    "Pour la dizaine en n1, je me fie d'abord à la place habituelle : bon numéro 203 fois sur 305 (contre 195 sur 305 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
    "Pour la dizaine en n2, je me fie d'abord aux numéros qui suivent d'habitude ce tirage : bon numéro 134 fois sur 305 (contre 106 sur 305 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
    "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 102 fois sur 305 (contre 84 sur 299 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
@@ -821,15 +821,15 @@
    "En e2, mon idée la mieux prouvée : « invention G303 », mais seulement les chiffres que « cycle 15 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 17.",
    "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 9 fois sur 41.",
    "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 7 fois sur 31.",
-   "En relisant mes notes : En n1, j'étais trop haut les 24-11-2026, 27-11-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 4 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : En n2, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 34 fois et perdre 45 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : En n3, j'étais trop haut les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 38 fois et perdre 34 fois : j'en tiens compte.",
-   "En relisant mes notes : En n4, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 55 fois et perdre 39 fois : j'en tiens compte.",
+   "En relisant mes notes : En n1, j'étais trop haut les 24-11-2026, 27-11-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 7 fois : je le retire ici, seulement à cette place.",
+   "En relisant mes notes : En n2, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 42 fois et perdre 43 fois : je le retire ici, seulement à cette place.",
+   "En relisant mes notes : En n3, j'étais trop haut les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 42 fois et perdre 36 fois : j'en tiens compte.",
+   "En relisant mes notes : En n4, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 39 fois et perdre 36 fois : j'en tiens compte.",
    "En relisant mes notes : En e1, j'étais trop bas les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 115 fois et perdre 34 fois : j'en tiens compte.",
    "En relisant mes notes : En e2, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 31 fois et perdre 25 fois : j'en tiens compte.",
    "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026 : j'en tiens compte.",
-   "Mon registre : 885 changements essayés et notés, 6 m'ont aidé, 879 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-   "Mes idées : 3314 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+   "Mon registre : 1002 changements essayés et notés, 7 m'ont aidé, 995 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+   "Mes idées : 3324 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
    "Sur les vrais tirages, j'ai trouvé 5 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 3. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
    "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
    "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",
