@@ -19816,5 +19816,109 @@
   "d": 2,
   "q": 0,
   "nom": "invention M1310"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    5,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1311"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "formule 2x-2y+3",
+   "Carte de Moon même distance 0.5"
+  ],
+  "nom": "invention M1312"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": 3,
+  "d": 0,
+  "q": 2,
+  "nom": "invention M1313"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1213",
+  "garde": "glisse +2 lag 4",
+  "nom": "invention M1314"
+ },
+ {
+  "type": "cycle",
+  "K": 37,
+  "dec": 1,
+  "nom": "invention M1315"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1082",
+  "garde": "Atlas girouette gauche-droite 1 A",
+  "nom": "invention M1316"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1317"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 2,
+  "c": 3,
+  "d": -1,
+  "q": 3,
+  "nom": "invention M1318"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1319"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G496",
+  "garde": "continuation",
+  "nom": "invention M1320"
  }
 ]

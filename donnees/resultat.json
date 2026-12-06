@@ -9,7 +9,7 @@
   10
  ],
  "apres_cle": "2-10-16-36-50-9-10",
- "date": "06/12/2026 06:42",
+ "date": "06/12/2026 07:41",
  "sequence": [
   7,
   17,
@@ -117,7 +117,7 @@
     15,
     16,
     7,
-    26
+    5
    ],
    "top4": [
     17,
@@ -149,7 +149,7 @@
     25,
     20,
     22,
-    32
+    15
    ],
    "top4": [
     23,
@@ -679,9 +679,9 @@
    },
    "n2": {
     "exact": 1,
-    "dizaine": 5,
+    "dizaine": 4,
     "top4": 16,
-    "rate": 28
+    "rate": 29
    },
    "n3": {
     "exact": 5,
@@ -748,7 +748,7 @@
     "top1": 6,
     "top4": 35,
     "exact": 9,
-    "exact3": 17
+    "exact3": 18
    },
    "e1": {
     "n": 50,
@@ -767,9 +767,9 @@
   },
   "sequence": {
    "n": 50,
-   "numeros": 27,
+   "numeros": 28,
    "etoiles": 18,
-   "meilleur": 82
+   "meilleur": 80
   },
   "lecons": [
    "En n1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 151 fois sur 305.",
@@ -793,7 +793,7 @@
    "En e2, j'écoute surtout ce qui suit d'habitude ce tirage : le bon chiffre était dans son top 4 159 fois sur 305.",
    "En e2, je me méfie de LOTERIE : seulement 38 fois sur 100.",
    "En e2, la niche la plus fiable est « 4 cases, 11 bons, 2 cibles » : 6 fois sur 11.",
-   "Mon erreur en n2 : j'ai eu le bon chiffre mais la mauvaise dizaine 5 fois (numéro exact 1 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
+   "Mon erreur en n2 : j'ai eu le bon chiffre mais la mauvaise dizaine 4 fois (numéro exact 1 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
    "Mon erreur en n4 : j'ai eu le bon chiffre mais la mauvaise dizaine 5 fois (numéro exact 4 fois). Je me corrige : ma 2e séquence change la dizaine à cette place.",
    "En n1, je propose en moyenne 5 trop bas : j'en tiens compte.",
    "En n1, quand mon numéro sort ailleurs, c'est le plus souvent 1 place(s) plus loin (1 fois).",
@@ -824,12 +824,12 @@
    "En relisant mes notes : En n1, j'étais trop haut les 24-11-2026, 27-11-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 4 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : En n2, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 34 fois et perdre 45 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : En n3, j'étais trop haut les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 38 fois et perdre 34 fois : j'en tiens compte.",
-   "En relisant mes notes : En n4, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 54 fois et perdre 40 fois : j'en tiens compte.",
+   "En relisant mes notes : En n4, j'étais trop haut les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 55 fois et perdre 39 fois : j'en tiens compte.",
    "En relisant mes notes : En e1, j'étais trop bas les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 115 fois et perdre 34 fois : j'en tiens compte.",
    "En relisant mes notes : En e2, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 31 fois et perdre 25 fois : j'en tiens compte.",
    "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 24-11-2026, 27-11-2026, 01-12-2026, 04-12-2026 : j'en tiens compte.",
-   "Mon registre : 776 changements essayés et notés, 5 m'ont aidé, 771 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-   "Mes idées : 3304 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+   "Mon registre : 885 changements essayés et notés, 6 m'ont aidé, 879 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+   "Mes idées : 3314 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
    "Sur les vrais tirages, j'ai trouvé 5 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 3. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
    "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
    "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",
