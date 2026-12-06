@@ -20624,5 +20624,115 @@
    "suite du voisin de droite"
   ],
   "nom": "invention M1390"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1391"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1392"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1248",
+   "Portrait étoiles collées"
+  ],
+  "nom": "invention M1393"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 100,
+  "nom": "invention M1394"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1395"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 2,
+  "nom": "invention M1396"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1222",
+   "Retracement de Fibonacci 38"
+  ],
+  "nom": "invention M1397"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "Atlas miroir est-ouest C",
+   "Bande large 2x+2y+1"
+  ],
+  "nom": "invention M1398"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1399"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 2,
+  "c": 2,
+  "d": 0,
+  "q": 1,
+  "nom": "invention M1400"
  }
 ]
