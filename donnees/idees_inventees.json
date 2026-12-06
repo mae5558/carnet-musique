@@ -20538,5 +20538,91 @@
   "W": 70,
   "demi": 12,
   "nom": "invention M1380"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M703",
+  "garde": "présent 3",
+  "nom": "invention M1381"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1334",
+   "Indicatrice d'Euler",
+   "il y a 78 tirages"
+  ],
+  "nom": "invention M1382"
+ },
+ {
+  "type": "cycle",
+  "K": 6,
+  "dec": 5,
+  "nom": "invention M1383"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": 2,
+  "d": 0,
+  "q": 4,
+  "nom": "invention M1384"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M435",
+  "garde": "Prédiction linéaire 6",
+  "nom": "invention M1385"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "jumeaux même place"
+  ],
+  "nom": "invention M1386"
+ },
+ {
+  "type": "cycle",
+  "K": 14,
+  "dec": 2,
+  "nom": "invention M1387"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 6,
+  "nom": "invention M1388"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "parité",
+    1
+   ],
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1389"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "Milieu des voisins",
+   "suite du voisin de droite"
+  ],
+  "nom": "invention M1390"
  }
 ]
