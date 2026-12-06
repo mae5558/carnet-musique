@@ -20823,5 +20823,102 @@
   "K": 45,
   "dec": 5,
   "nom": "invention M1410"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G896"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 100,
+  "nom": "invention G897"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Markov caché 3 états"
+  ],
+  "nom": "invention G898"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": -2,
+  "d": 0,
+  "q": 4,
+  "nom": "invention G899"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1222",
+   "Résonance mod 5 sur 2"
+  ],
+  "nom": "invention G900"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "après les chiffres de n5 et e1",
+   "Atlas même cap d'histoire B"
+  ],
+  "nom": "invention G901"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G902"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M435",
+  "garde": "écart avec le voisin 1",
+  "nom": "invention G903"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 2,
+  "nom": "invention G904"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M966",
+   "même somme par 10"
+  ],
+  "nom": "invention G905"
  }
 ]
