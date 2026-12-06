@@ -20200,6 +20200,77 @@
   "nom": "invention M1350"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "invention M1222",
+   "tendance 10"
+  ],
+  "nom": "invention G886"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M24",
+   "Différences finies 3 chiffres",
+   "Koopman 4 délais"
+  ],
+  "nom": "invention G887"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 6,
+  "nom": "invention G888"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1222",
+   "contraire de même somme"
+  ],
+  "nom": "invention G889"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G703",
+  "garde": "Suite de Padovan",
+  "nom": "invention G890"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 6,
+  "nom": "invention G891"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M971",
+  "garde": "glisse +2 lag 4",
+  "nom": "invention G892"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G849",
+   "contraire de après n3 deux fois"
+  ],
+  "nom": "invention G893"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 25,
+  "nom": "invention G894"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G849",
+   "Portrait chiffres hauts"
+  ],
+  "nom": "invention G895"
+ },
+ {
   "type": "apres",
   "conds": [
    [
