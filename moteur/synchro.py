@@ -55,7 +55,10 @@ def melanger():
     # réglages : on garde ceux qui ont le plus d'essais, et la liste de toutes les idées déjà essayées
     a, b = ici(FICHIERS[1], {}), _distant(FICHIERS[1]) or {}
     if b:
-        base, autre = (a, b) if a.get("essais", 0) >= b.get("essais", 0) else (b, a)
+        # les deux machines font des essais : on garde les réglages qui font le plus de points (à égalité, le plus d'essais)
+        cle = lambda r: (r.get("points") or 0, r.get("essais", 0))
+        base, autre = (a, b) if cle(a) >= cle(b) else (b, a)
+        base["registre"] = {**autre.get("registre", {}), **base.get("registre", {})}   # ce que l'autre a déjà essayé n'est pas refait
         base.setdefault("idees", {})
         for n, d in autre.get("idees", {}).items():
             if n not in base["idees"]: base["idees"][n] = {"essais": d.get("essais", 1), "adoptee": False}

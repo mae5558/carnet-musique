@@ -1,10 +1,7 @@
 name: Le cerveau travaille
 on:
   schedule:
-    - cron: "23 1 * * *"
-    - cron: "23 7 * * *"
-    - cron: "23 13 * * *"
-    - cron: "23 19 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,7 +11,7 @@ concurrency:
 jobs:
   cerveau:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 58
     env:
       TIRAGES_PROGRAMMES: programmes
       TIRAGES_LIEU: G

@@ -624,7 +624,6 @@ def lecons(m):
         if dg.get("decal"):
             k_, n_ = max(dg["decal"].items(), key=lambda x: x[1])
             out.append(f"En {p}, quand mon numéro sort ailleurs, c'est le plus souvent {abs(int(k_))} place(s) {'plus loin' if int(k_) > 0 else 'plus tôt'} ({n_} fois).")
-        out.append(f"En {p}, bonne tranche {dg['tranche']} fois sur {dg['n']}.")
     pire = max(C.POS, key=lambda p: m["erreurs"][p]["rate"]) if m.get("erreurs") else None
     if pire and m["erreurs"][pire]["rate"]:
         n = sum(m["erreurs"][pire].values())
@@ -1179,9 +1178,8 @@ def retenir(resultat, tirage):
         if verdict != "numéro exact":
             det = []
             if abs(pos["numero"] - v) == 1: det.append("à 1 près")
-            if min(pos["numero"] // 10, 4) == min(v // 10, 4): det.append("bonne tranche")
             if i < 5 and pos["numero"] in tirage[:5]: det.append(f"mon {pos['numero']} est sorti en {C.POS[tirage.index(pos['numero'])]}")
-            if v in pos.get("autres", []) or v in pos.get("memes", []): det.append(f"le {v} était dans mes autres choix")
+            if v in (pos.get("top4") or [pos["numero"]] + list(pos.get("autres", []))[:3]): det.append(f"le {v} était dans mon top 4")
             ou = [C.POS[j] for j, q in enumerate(resultat.get("positions", [])) if j != i and j < 5 and i < 5 and q["numero"] == v]
             if ou: det.append(f"j'avais mis le {v} en {ou[0]}")
             if det: verdict += " (" + ", ".join(det) + ")"

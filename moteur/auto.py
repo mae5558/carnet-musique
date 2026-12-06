@@ -118,8 +118,9 @@ def main():
     except Exception as ex: note(f"grande recherche rejouée impossible : {ex}")
     avant = C.charger(cerveau.REGLAGES, {}).get("points")
     C.ecrire(cerveau.ETAT, {"en_cours": True, "fait": 0, "total": 0, "debut": time.time()})
+    if C.LIEU == "G": cerveau.DUREE_ESSAIS_S = 25 * 60     # en ligne (dépôt public, minutes illimitées) : 25 min d'essais par passage, toutes les heures
     try:
-        R = cerveau.ameliorer(120 if C.LIEU == "M" else 0)    # en ligne : pas d'essais (quota gratuit de GitHub)
+        R = cerveau.ameliorer(120)
     finally:
         C.ecrire(cerveau.ETAT, {"en_cours": False, "fin": time.time()})
     cerveau.repenser()
