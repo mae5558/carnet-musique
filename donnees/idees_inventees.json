@@ -19316,5 +19316,94 @@
   "d": -2,
   "q": 6,
   "nom": "invention M1280"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "Atlas boussole même distance 3 C"
+  ],
+  "nom": "invention G866"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G774",
+  "garde": "Somme de paire avec n3",
+  "nom": "invention G867"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 3,
+  "nom": "invention G868"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Numéros compagnons",
+  "nom": "invention G869"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "Atlas pas doublé A"
+  ],
+  "nom": "invention G870"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G871"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G872"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M966",
+  "garde": "après n1 d'il y a 2 tirages",
+  "nom": "invention G873"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G749",
+   "Carte de Moon trajet habituel 0.5",
+   "Discrépance d'Erdős"
+  ],
+  "nom": "invention G874"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M841",
+   "cycle 26"
+  ],
+  "nom": "invention G875"
  }
 ]
