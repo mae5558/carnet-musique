@@ -19318,6 +19318,98 @@
   "nom": "invention M1280"
  },
  {
+  "type": "formule",
+  "a": 4,
+  "b": 0,
+  "c": 1,
+  "d": 1,
+  "q": 3,
+  "nom": "invention M1281"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "formule 3x-1y-3",
+   "Bande serrée 3x+1y-1"
+  ],
+  "nom": "invention M1282"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1283"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "Période 80"
+  ],
+  "nom": "invention M1284"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "glisse +2 lag 4",
+  "nom": "invention M1285"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "Portrait grande étoile",
+  "nom": "invention M1286"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1287"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M24",
+   "après les chiffres de e1 et e2"
+  ],
+  "nom": "invention M1288"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 2,
+  "nom": "invention M1289"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "Analogues de Lorenz 3"
+  ],
+  "nom": "invention M1290"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention G390",
