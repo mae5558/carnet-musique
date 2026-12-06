@@ -20198,5 +20198,98 @@
   "d": 2,
   "q": 5,
   "nom": "invention M1350"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1351"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1352"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "après les chiffres de n3 et e2"
+  ],
+  "nom": "invention M1353"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "formule 1x+1y-1",
+  "nom": "invention M1354"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1355"
+ },
+ {
+  "type": "cycle",
+  "K": 27,
+  "dec": 1,
+  "nom": "invention M1356"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M435",
+  "garde": "Carte même trajet 2-0",
+  "nom": "invention M1357"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "contraire de après les chiffres de n2 et n5",
+   "Empreinte complète 40"
+  ],
+  "nom": "invention M1358"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "retard rang 2",
+   "formule 3x-2y+0"
+  ],
+  "nom": "invention M1359"
+ },
+ {
+  "type": "cycle",
+  "K": 57,
+  "dec": 2,
+  "nom": "invention M1360"
  }
 ]
