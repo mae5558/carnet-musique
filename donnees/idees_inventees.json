@@ -20734,5 +20734,94 @@
   "d": 0,
   "q": 1,
   "nom": "invention M1400"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 2,
+  "c": 0,
+  "d": -2,
+  "q": 5,
+  "nom": "invention M1401"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M863",
+  "garde": "Atlas pas ralenti A",
+  "nom": "invention M1402"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1403"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1248",
+  "garde": "Marée 5",
+  "nom": "invention M1404"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1256",
+   "en hausse 5/20",
+   "Bande serrée 3x+2y+0"
+  ],
+  "nom": "invention M1405"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1406"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1093",
+  "garde": "cycle 17",
+  "nom": "invention M1407"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M966",
+   "Carte de Moon même trajet 1.0",
+   "Analyse spectrale singulière fine"
+  ],
+  "nom": "invention M1408"
+ },
+ {
+  "type": "cycle",
+  "K": 58,
+  "dec": 3,
+  "nom": "invention M1409"
+ },
+ {
+  "type": "cycle",
+  "K": 45,
+  "dec": 5,
+  "nom": "invention M1410"
  }
 ]
