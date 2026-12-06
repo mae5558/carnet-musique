@@ -20825,6 +20825,75 @@
   "nom": "invention M1410"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "formule 2x+1y+3"
+  ],
+  "nom": "invention M1411"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M876",
+  "garde": "contraire de après le numéro de n2",
+  "nom": "invention M1412"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 3,
+  "nom": "invention M1413"
+ },
+ {
+  "type": "cycle",
+  "K": 22,
+  "dec": 1,
+  "nom": "invention M1414"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Atlas virage à gauche B"
+  ],
+  "nom": "invention M1415"
+ },
+ {
+  "type": "cycle",
+  "K": 14,
+  "dec": 5,
+  "nom": "invention M1416"
+ },
+ {
+  "type": "cycle",
+  "K": 6,
+  "dec": 1,
+  "nom": "invention M1417"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1248",
+   "formule 3x-2y-3"
+  ],
+  "nom": "invention M1418"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "Portrait double tranche",
+   "rang plus place"
+  ],
+  "nom": "invention M1419"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "Spectre 128",
+  "nom": "invention M1420"
+ },
+ {
   "type": "apres",
   "conds": [
    [
