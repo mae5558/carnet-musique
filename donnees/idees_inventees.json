@@ -20117,5 +20117,86 @@
    "le plus fréquent 3"
   ],
   "nom": "invention M1340"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "formule 1x+1y-2",
+   "formule 2x+2y-1"
+  ],
+  "nom": "invention M1341"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 0,
+  "c": 2,
+  "d": 0,
+  "q": 3,
+  "nom": "invention M1342"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "Atlas girouette haut-bas 2 B",
+  "nom": "invention M1343"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G345",
+  "garde": "Atlas pas ralenti C",
+  "nom": "invention M1344"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1345"
+ },
+ {
+  "type": "filtre",
+  "idee": "somme du tirage",
+  "garde": "Atlas même trajet d'histoire 60 B",
+  "nom": "invention M1346"
+ },
+ {
+  "type": "cycle",
+  "K": 3,
+  "dec": 0,
+  "nom": "invention M1347"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M833",
+   "racine du numéro"
+  ],
+  "nom": "invention M1348"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 2,
+  "nom": "invention M1349"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 0,
+  "d": 2,
+  "q": 5,
+  "nom": "invention M1350"
  }
 ]
