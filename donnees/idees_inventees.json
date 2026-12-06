@@ -20449,5 +20449,94 @@
    "Portrait chiffres hauts"
   ],
   "nom": "invention G895"
+ },
+ {
+  "type": "cycle",
+  "K": 54,
+  "dec": 3,
+  "nom": "invention M1371"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "mémoire courte 4"
+  ],
+  "nom": "invention M1372"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1373"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": 3,
+  "d": -2,
+  "q": 3,
+  "nom": "invention M1374"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "formule 1x-2y+1"
+  ],
+  "nom": "invention M1375"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 12,
+  "nom": "invention M1376"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "contraire de cycle 5"
+  ],
+  "nom": "invention M1377"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1378"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    5,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1379"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 12,
+  "nom": "invention M1380"
  }
 ]
