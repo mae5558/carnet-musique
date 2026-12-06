@@ -19713,5 +19713,108 @@
   "d": 2,
   "q": 1,
   "nom": "invention M1300"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": -1,
+  "d": 0,
+  "q": 2,
+  "nom": "invention M1301"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "cycle 15"
+  ],
+  "nom": "invention M1302"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1303"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1304"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1305"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 12,
+  "nom": "invention M1306"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1307"
+ },
+ {
+  "type": "cycle",
+  "K": 3,
+  "dec": 1,
+  "nom": "invention M1308"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 50,
+  "nom": "invention M1309"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": 4,
+  "d": 2,
+  "q": 0,
+  "nom": "invention M1310"
  }
 ]
