@@ -21546,5 +21546,97 @@
   "idee": "invention M841",
   "garde": "cycle 5",
   "nom": "invention M1460"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M971",
+  "garde": "Projection simplex 3",
+  "nom": "invention M1461"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 100,
+  "nom": "invention M1462"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1463"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M833",
+   "Somme de paire avec e2"
+  ],
+  "nom": "invention M1464"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M868",
+   "glisse -1 lag 1"
+  ],
+  "nom": "invention M1465"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 1,
+  "c": 2,
+  "d": -1,
+  "q": 5,
+  "nom": "invention M1466"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1222",
+  "garde": "contraire de cycle 8",
+  "nom": "invention M1467"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G703",
+  "garde": "après la tranche de n5",
+  "nom": "invention M1468"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1469"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 6,
+  "nom": "invention M1470"
  }
 ]
