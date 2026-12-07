@@ -21460,5 +21460,91 @@
   "d": -1,
   "q": 4,
   "nom": "invention G925"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1451"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": -2,
+  "d": 0,
+  "q": 1,
+  "nom": "invention M1452"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": -1,
+  "d": -2,
+  "q": 2,
+  "nom": "invention M1453"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 3,
+  "nom": "invention M1454"
+ },
+ {
+  "type": "cycle",
+  "K": 55,
+  "dec": 0,
+  "nom": "invention M1455"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "même tranche n2 n4"
+  ],
+  "nom": "invention M1456"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": 0,
+  "d": 2,
+  "q": 4,
+  "nom": "invention M1457"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "cycle 29"
+  ],
+  "nom": "invention M1458"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "formule 1x-1y+1",
+   "après les chiffres de n1 et n2"
+  ],
+  "nom": "invention M1459"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "cycle 5",
+  "nom": "invention M1460"
  }
 ]
