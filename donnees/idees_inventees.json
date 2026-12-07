@@ -20991,100 +20991,6 @@
   "nom": "invention G905"
  },
  {
-  "type": "fusion",
-  "idees": [
-   "invention M833",
-   "Carte de Moon case 0.5",
-   "Atlas virage à droite B"
-  ],
-  "nom": "invention G906"
- },
- {
-  "type": "formule",
-  "a": 4,
-  "b": -2,
-  "c": 4,
-  "d": 1,
-  "q": 6,
-  "nom": "invention G907"
- },
- {
-  "type": "filtre",
-  "idee": "invention M966",
-  "garde": "Loi exacte",
-  "nom": "invention G908"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention M1182",
-   "contraire de après n3 d'il y a 2 tirages",
-   "formule 1x+2y-2"
-  ],
-  "nom": "invention G909"
- },
- {
-  "type": "apres",
-  "conds": [
-   [
-    6,
-    "numéro",
-    1
-   ],
-   [
-    0,
-    "chiffre",
-    0
-   ]
-  ],
-  "nom": "invention G910"
- },
- {
-  "type": "apres",
-  "conds": [
-   [
-    4,
-    "parité",
-    0
-   ]
-  ],
-  "nom": "invention G911"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "il y a 208 tirages",
-   "frequent 60"
-  ],
-  "nom": "invention G912"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention M59",
-   "contraire de les 10 plus proches sur 2 tirages"
-  ],
-  "nom": "invention G913"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention G345",
-   "Atlas même cap d'histoire C",
-   "Lissage de Holt"
-  ],
-  "nom": "invention G914"
- },
- {
-  "type": "formule",
-  "a": 1,
-  "b": 2,
-  "c": 2,
-  "d": 0,
-  "q": 0,
-  "nom": "invention G915"
- },
- {
   "type": "apres",
   "conds": [
    [
@@ -21210,5 +21116,196 @@
    "Carte même distance 5-0"
   ],
   "nom": "invention M1430"
+ },
+ {
+  "type": "cycle",
+  "K": 18,
+  "dec": 2,
+  "nom": "invention M1431"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1213",
+  "garde": "formule 1x+1y-2",
+  "nom": "invention M1432"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1433"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M868",
+   "Attention numéros 2"
+  ],
+  "nom": "invention M1434"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "glisse +1 lag 3"
+  ],
+  "nom": "invention M1435"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1222",
+  "garde": "formule 2x+2y-2",
+  "nom": "invention M1436"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1437"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M24",
+   "Carte de Moon case 0.1",
+   "glisse +1 lag 2"
+  ],
+  "nom": "invention M1438"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "chaud",
+  "nom": "invention M1439"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1440"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M833",
+   "Carte de Moon case 0.5",
+   "Atlas virage à droite B"
+  ],
+  "nom": "invention G906"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": 4,
+  "d": 1,
+  "q": 6,
+  "nom": "invention G907"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M966",
+  "garde": "Loi exacte",
+  "nom": "invention G908"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1182",
+   "contraire de après n3 d'il y a 2 tirages",
+   "formule 1x+2y-2"
+  ],
+  "nom": "invention G909"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G910"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G911"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "frequent 60"
+  ],
+  "nom": "invention G912"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "contraire de les 10 plus proches sur 2 tirages"
+  ],
+  "nom": "invention G913"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Atlas même cap d'histoire C",
+   "Lissage de Holt"
+  ],
+  "nom": "invention G914"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 2,
+  "c": 2,
+  "d": 0,
+  "q": 0,
+  "nom": "invention G915"
  }
 ]
