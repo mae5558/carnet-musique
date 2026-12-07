@@ -21834,5 +21834,102 @@
   "idee": "invention G390",
   "garde": "cycle 78",
   "nom": "invention M1490"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M863",
+  "garde": "Carte de Moon même trajet 0.5",
+  "nom": "invention M1491"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "contraire de après le chiffre de n5",
+   "contraire de après e1 deux fois"
+  ],
+  "nom": "invention M1492"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    1
+   ],
+   [
+    6,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1493"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1494"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M966",
+   "contraire de après le numéro de n3",
+   "Carte même distance 5-1"
+  ],
+  "nom": "invention M1495"
+ },
+ {
+  "type": "cycle",
+  "K": 25,
+  "dec": 3,
+  "nom": "invention M1496"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "après e2 deux fois",
+   "contraire de même nombre de suites"
+  ],
+  "nom": "invention M1497"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "Portrait tranche vide",
+   "Atlas rebond sur le bord A"
+  ],
+  "nom": "invention M1498"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1499"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 50,
+  "nom": "invention M1500"
  }
 ]
