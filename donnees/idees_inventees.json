@@ -21931,5 +21931,98 @@
   "W": 9,
   "demi": 50,
   "nom": "invention M1500"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1501"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "Ressort"
+  ],
+  "nom": "invention M1502"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 25,
+  "nom": "invention M1503"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": 3,
+  "d": 1,
+  "q": 4,
+  "nom": "invention M1504"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 2,
+  "nom": "invention M1505"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G849",
+   "Atlas boussole même distance 3 C",
+   "Bande large 3x+1y+0"
+  ],
+  "nom": "invention M1506"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "Arbre de contextes 2",
+  "nom": "invention M1507"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 25,
+  "nom": "invention M1508"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 6,
+  "nom": "invention M1509"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1510"
  }
 ]
