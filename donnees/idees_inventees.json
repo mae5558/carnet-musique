@@ -21309,6 +21309,84 @@
   "nom": "invention G915"
  },
  {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 50,
+  "nom": "invention M1441"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "Atlas quadrant C",
+   "après n1 d'il y a 2 tirages"
+  ],
+  "nom": "invention M1442"
+ },
+ {
+  "type": "cycle",
+  "K": 46,
+  "dec": 3,
+  "nom": "invention M1443"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1444"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "Atlas pays le plus visité A"
+  ],
+  "nom": "invention M1445"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 4,
+  "d": 1,
+  "q": 3,
+  "nom": "invention M1446"
+ },
+ {
+  "type": "cycle",
+  "K": 34,
+  "dec": 4,
+  "nom": "invention M1447"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M966",
+   "présent 3"
+  ],
+  "nom": "invention M1448"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 3,
+  "c": 2,
+  "d": -1,
+  "q": 0,
+  "nom": "invention M1449"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M833",
+  "garde": "formule 3x-2y+3",
+  "nom": "invention M1450"
+ },
+ {
   "type": "formule",
   "a": 3,
   "b": -1,
