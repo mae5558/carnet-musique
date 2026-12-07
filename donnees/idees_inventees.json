@@ -20989,5 +20989,132 @@
    "même somme par 10"
   ],
   "nom": "invention G905"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1421"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1422"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 50,
+  "nom": "invention M1423"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": 1,
+  "d": -2,
+  "q": 0,
+  "nom": "invention M1424"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1425"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1426"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1427"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -3,
+  "c": -1,
+  "d": 2,
+  "q": 4,
+  "nom": "invention M1428"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1327",
+   "Atlas boussole même distance 3 A",
+   "Carte de Moon distance habituelle 0.5"
+  ],
+  "nom": "invention M1429"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "formule 1x+2y-3",
+   "Carte même distance 5-0"
+  ],
+  "nom": "invention M1430"
  }
 ]
