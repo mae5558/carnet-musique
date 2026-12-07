@@ -21727,5 +21727,112 @@
    "cycle 78"
   ],
   "nom": "invention M1480"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1481"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "Anniversaire du début de mois"
+  ],
+  "nom": "invention M1482"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "contraire de suite de n3",
+  "nom": "invention M1483"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": -3,
+  "d": 2,
+  "q": 5,
+  "nom": "invention M1484"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M863",
+  "garde": "contraire de suite du chiffre",
+  "nom": "invention M1485"
+ },
+ {
+  "type": "cycle",
+  "K": 3,
+  "dec": 3,
+  "nom": "invention M1486"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "parité",
+    1
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1487"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1488"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "Information mutuelle 300"
+  ],
+  "nom": "invention M1489"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G390",
+  "garde": "cycle 78",
+  "nom": "invention M1490"
  }
 ]
