@@ -21638,5 +21638,94 @@
   "W": 150,
   "demi": 6,
   "nom": "invention M1470"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "contraire de cycle 104"
+  ],
+  "nom": "invention M1471"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "après n1 d'il y a 2 tirages",
+   "contraire de après les chiffres de n2 et e1"
+  ],
+  "nom": "invention M1472"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1473"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "Cartographie croisée depuis n1",
+   "formule 1x+1y-2"
+  ],
+  "nom": "invention M1474"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1475"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "PPM 2",
+   "contraire de après une montée"
+  ],
+  "nom": "invention M1476"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G849",
+  "garde": "formule 2x+2y+3",
+  "nom": "invention M1477"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M966",
+  "garde": "Analogues de Lorenz 3 délai 2",
+  "nom": "invention M1478"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1093",
+  "garde": "Bande serrée 1x-1y+1",
+  "nom": "invention M1479"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "il y a 26 tirages",
+   "cycle 78"
+  ],
+  "nom": "invention M1480"
  }
 ]
