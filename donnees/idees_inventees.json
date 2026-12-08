@@ -22546,5 +22546,103 @@
    "le plus fréquent 12"
   ],
   "nom": "invention M1550"
+ },
+ {
+  "type": "cycle",
+  "K": 60,
+  "dec": 1,
+  "nom": "invention M1551"
+ },
+ {
+  "type": "cycle",
+  "K": 57,
+  "dec": 0,
+  "nom": "invention M1552"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "contraire de après les chiffres de n2 et n4"
+  ],
+  "nom": "invention M1553"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    1
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1554"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 2,
+  "c": 4,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M1555"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": -2,
+  "d": 2,
+  "q": 5,
+  "nom": "invention M1556"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G860",
+  "garde": "Kneser-Ney 4",
+  "nom": "invention M1557"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "contraire de suite de 2 chiffres",
+   "cycle 8"
+  ],
+  "nom": "invention M1558"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "Atlas miroir est-ouest A"
+  ],
+  "nom": "invention M1559"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    2,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1560"
  }
 ]
