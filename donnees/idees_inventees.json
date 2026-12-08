@@ -22277,6 +22277,113 @@
   "nom": "invention G935"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1531"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "fois e1",
+  "nom": "invention M1532"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1533"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "formule 1x+0y-1",
+  "nom": "invention M1534"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "mémoire courte 32",
+   "Cartographie croisée depuis e1"
+  ],
+  "nom": "invention M1535"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Atlas virage à gauche C",
+   "somme du tirage"
+  ],
+  "nom": "invention M1536"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1537"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": 3,
+  "d": -1,
+  "q": 3,
+  "nom": "invention M1538"
+ },
+ {
+  "type": "cycle",
+  "K": 52,
+  "dec": 0,
+  "nom": "invention M1539"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1222",
+   "contraire de même unité la plus présente",
+   "Horloge de Fourier 120"
+  ],
+  "nom": "invention M1540"
+ },
+ {
   "type": "formule",
   "a": 4,
   "b": 1,
