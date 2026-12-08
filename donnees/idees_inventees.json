@@ -22459,5 +22459,92 @@
   "idee": "invention M1082",
   "garde": "cycle 156",
   "nom": "invention G945"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "Pont de l'écart avec e1",
+  "nom": "invention M1541"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "fois n1",
+  "nom": "invention M1542"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": 0,
+  "d": 2,
+  "q": 3,
+  "nom": "invention M1543"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1544"
+ },
+ {
+  "type": "cycle",
+  "K": 25,
+  "dec": 3,
+  "nom": "invention M1545"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M903",
+   "Tête d'induction du tirage",
+   "présent 12"
+  ],
+  "nom": "invention M1546"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "frequent 120",
+   "après e1 d'il y a 2 tirages"
+  ],
+  "nom": "invention M1547"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 50,
+  "nom": "invention M1548"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    1
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1549"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "contraire de après les chiffres de n1 et n4",
+   "le plus fréquent 12"
+  ],
+  "nom": "invention M1550"
  }
 ]
