@@ -22275,5 +22275,82 @@
   "d": 1,
   "q": 3,
   "nom": "invention G935"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 1,
+  "c": 4,
+  "d": -2,
+  "q": 0,
+  "nom": "invention G936"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "Pont depuis n4",
+   "présent 3"
+  ],
+  "nom": "invention G937"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1213",
+  "garde": "formule 2x+0y+1",
+  "nom": "invention G938"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "Portrait de la montée",
+  "nom": "invention G939"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": -2,
+  "d": -2,
+  "q": 6,
+  "nom": "invention G940"
+ },
+ {
+  "type": "cycle",
+  "K": 9,
+  "dec": 5,
+  "nom": "invention G941"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G942"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": 4,
+  "d": 2,
+  "q": 5,
+  "nom": "invention G943"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G703",
+  "garde": "Bande serrée 1x+1y-1",
+  "nom": "invention G944"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1082",
+  "garde": "cycle 156",
+  "nom": "invention G945"
  }
 ]
