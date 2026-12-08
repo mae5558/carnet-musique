@@ -22024,5 +22024,91 @@
    ]
   ],
   "nom": "invention M1510"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "formule 2x-1y+0",
+   "Depuis la dernière rupture"
+  ],
+  "nom": "invention M1511"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "Portrait étoile recopiée"
+  ],
+  "nom": "invention M1512"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "cycle 29",
+  "nom": "invention M1513"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": 1,
+  "d": 0,
+  "q": 5,
+  "nom": "invention M1514"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1256",
+   "Atlas plus proches 20 B",
+   "Cartographie croisée depuis e2"
+  ],
+  "nom": "invention M1515"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -2,
+  "c": 4,
+  "d": 0,
+  "q": 3,
+  "nom": "invention M1516"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "formule 3x-1y+3"
+  ],
+  "nom": "invention M1517"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1491",
+  "garde": "Projection simplex 4",
+  "nom": "invention M1518"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1519"
+ },
+ {
+  "type": "cycle",
+  "K": 49,
+  "dec": 4,
+  "nom": "invention M1520"
  }
 ]
