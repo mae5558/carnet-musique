@@ -52,18 +52,12 @@ def melanger():
     a, b = ici(FICHIERS[2], []), _distant(FICHIERS[2]) or []
     noms = {s["nom"] for s in a}
     C.ecrire(C.RACINE / FICHIERS[2], a + [s for s in b if s["nom"] not in noms])
-    # réglages : l'épreuve des vrais tirages et le réglage affiché sont tenus par le Mac (on garde leur version la plus
-    # récente, même si l'autre a plus de points) ; la recherche gardée est la meilleure des deux dans la fenêtre la plus récente
+    # réglages : on garde ceux qui ont le plus d'essais, et la liste de toutes les idées déjà essayées
     a, b = ici(FICHIERS[1], {}), _distant(FICHIERS[1]) or {}
     if b:
-        version = lambda r: (r.get("epreuve") or {}).get("version", 0)
-        base, autre = (a, b) if version(a) >= version(b) else (b, a)
-
-        def recherche(r):
-            x = r.get("recherche") or {}; f = str(x.get("fenetre", "")).split(":")[0]
-            return (int(f) if f.isdigit() else -1, x.get("fenetre", ""), x.get("points", -1)) if x.get("reglages") else (-2, "", -1)
-        ra, rb = recherche(base), recherche(autre)
-        if rb[0] > ra[0] or (rb[:2] == ra[:2] and rb[2] > ra[2]): base["recherche"] = autre["recherche"]
+        # les deux machines font des essais : on garde les réglages qui font le plus de points (à égalité, le plus d'essais)
+        cle = lambda r: (r.get("points") or 0, r.get("essais", 0))
+        base, autre = (a, b) if cle(a) >= cle(b) else (b, a)
         base["registre"] = {**autre.get("registre", {}), **base.get("registre", {})}   # ce que l'autre a déjà essayé n'est pas refait
         base.setdefault("idees", {})
         for n, d in autre.get("idees", {}).items():

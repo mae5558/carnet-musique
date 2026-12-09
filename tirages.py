@@ -68,7 +68,11 @@ class H(BaseHTTPRequestHandler):
             return self._json({"entrees": m.get("entrees", 0), "bulletin": m.get("bulletin", {}), "sequence": m.get("sequence", {}),
                                "erreurs": m.get("erreurs", {}), "lecons": m.get("lecons", []), "derniers": m.get("derniers", []), "etat": C.charger(cerveau.ETAT, {})})
         if p == "/api/epreuve":
-            return self._json(cerveau.resume_epreuve(C.charger(cerveau.REGLAGES, {})))
+            R = C.charger(cerveau.REGLAGES, {}); E = R.get("epreuve", {})
+            net = lambda d: {k: v for k, v in d.items() if k != "reglages"} if d else None
+            return self._json({"reference": net(E.get("reference")), "candidat": net(E.get("candidat")),
+                               "verdicts": E.get("verdicts", [])[-6:], "n": cerveau.EPREUVE_TIRAGES,
+                               "anciens": len(R.get("archive", [])), "abandonnes": len(R.get("rejetes", []))})
         if p == "/api/auto":
             f = C.DONNEES / "auto.log"
             R = C.charger(cerveau.REGLAGES, {})

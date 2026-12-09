@@ -753,57 +753,57 @@
   ]
  },
  {
-  "date": "09/12 14:04",
+  "date": "09/12 13:34",
   "sequences": [
    [
-    13,
-    14,
-    27,
-    36,
-    46,
+    2,
+    15,
+    25,
+    26,
+    32,
     5,
-    10
+    11
    ],
    [
-    13,
-    24,
-    27,
-    36,
-    46,
+    2,
     5,
-    10
+    25,
+    26,
+    32,
+    5,
+    11
    ],
    [
-    13,
-    14,
-    27,
+    2,
+    15,
+    25,
     36,
     46,
     2,
     10
    ],
    [
-    13,
-    14,
+    2,
     15,
-    16,
+    28,
     36,
+    38,
     4,
     10
    ],
    [
-    13,
+    2,
     15,
-    28,
-    36,
-    46,
-    7,
+    25,
+    26,
+    32,
+    1,
     10
    ],
    [
-    13,
-    16,
-    23,
+    2,
+    14,
+    27,
     36,
     46,
     2,
@@ -811,10 +811,10 @@
    ]
   ],
   "reglages": {
-   "A": 3.84,
-   "conf": 115.74,
-   "clip": 0.7,
-   "rel": 5.66,
+   "A": 3.77,
+   "conf": 81.02,
+   "clip": 1.44,
+   "rel": 8.0,
    "suite": 0.5,
    "ecarte": [],
    "idees": [],
@@ -823,39 +823,38 @@
     "tranche du voisin",
     "tranche cycle 52",
     "tranche des proches",
-    "tranche après étoile",
     "tranche fréquente 100"
    ],
    "k_idees": 9,
    "seuil": 0.2,
-   "serie": 0.4,
-   "serie_n": 0.0,
+   "serie": 0.8,
+   "serie_n": 0.2,
    "flou": 0.1,
-   "p2": 0.0,
+   "p2": 1.0,
    "p4": 0.0,
-   "p5": 2.0,
+   "p5": 1.0,
    "p6": 0.25,
-   "p7": 0.0
+   "p7": 0.2
   },
   "pour": [
    [
     "Place habituelle",
     "Tirage d'après",
+    "Chiffre d'il y a 2 tirages",
     "LOTERIE unité",
+    "TEST TRUC",
     "Niches non carrées",
-    "Niches"
-   ],
-   [
-    "EXPLORER",
     "SURVIE",
     "Niches"
    ],
    [
     "Place habituelle",
     "Tirage d'après",
-    "EXPLORER",
-    "Niches non carrées",
-    "SURVIE",
+    "EXPLORER"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
     "Niches"
    ],
    [
@@ -868,9 +867,9 @@
     "Niches"
    ],
    [
-    "Même chiffre",
     "EXPLORER",
-    "SURVIE"
+    "LOTERIE unité",
+    "TEST TRUC"
    ],
    [
     "Même chiffre",
@@ -881,8 +880,7 @@
    [
     "Place habituelle",
     "Tirage d'après",
-    "Chiffre d'il y a 2 tirages",
-    "Niches non carrées",
+    "SURVIE",
     "Niches"
    ]
   ]

@@ -123,7 +123,6 @@ def main():
         R = cerveau.ameliorer(120)
     finally:
         C.ecrire(cerveau.ETAT, {"en_cours": False, "fin": time.time()})
-    for texte in cerveau.ANNONCES: note(texte)          # épreuve des vrais tirages : réglage affiché changé, abandonné, nouveau à l'épreuve
     cerveau.repenser()
     m = cerveau.modele()
     note(f"{m['entrees']} tirages en mémoire, {R['essais']} essais en tout, points : {avant} → {R['points']}")

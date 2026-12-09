@@ -66,7 +66,7 @@ details{margin-bottom:10px} summary{cursor:pointer;color:var(--accent);font-weig
 <div class="panel" id="lecons"></div>
 
 <div class="panel"><b>Ce que Moon et moi avons appris ensemble</b><ul id="carnet"></ul></div>
-<div class="panel"><b>Je travaille tout seul</b><div class="small">Toutes les heures, quand le Mac est allumé, je rejoue des tirages plus anciens et j'essaie d'autres réglages. Je ne me juge que sur mes 50 tirages les plus récents (les anciens sont trop anciens) : je choisis mes idées sur 25 d'entre eux et je ne les crois que si les 25 autres les confirment. Chaque essai de réglage se règle sur les 25 plus anciens et se note sur les 25 plus récents, qu'il n'a jamais vus (1 point : bon chiffre dans mon top 4 ; 2 : numéro exact dans mes 3 premiers ; 3 : numéro exact en 1er). À chaque nouveau tirage, je réessaie aussi mes anciens réglages. Un réglage mieux noté que celui affiché passe l'épreuve des vrais tirages, avec d'autres en même temps (6 au plus) : le site montre toujours celui qui a fait le plus de points sur les vrais tirages sortis après lui, et celui qui ne l'a pas battu en 4 tirages est abandonné pour de bon.</div><div id="auto" style="margin-top:10px"></div><div id="epreuve" style="margin-top:12px"></div></div>
+<div class="panel"><b>Je travaille tout seul</b><div class="small">Toutes les heures, quand le Mac est allumé, je rejoue des tirages plus anciens et j'essaie d'autres réglages. Je ne me juge que sur mes 50 tirages les plus récents (les anciens sont trop anciens) : je choisis mes idées sur 25 d'entre eux et je ne les crois que si les 25 autres les confirment. Je garde un réglage seulement s'il me fait gagner des points sur ces 50 tirages (1 point : bon chiffre dans mon top 4 ; 2 : numéro exact dans mes 3 premiers ; 3 : numéro exact en 1er). À chaque nouveau tirage, je réessaie aussi mes anciens réglages. Puis chaque réglage gardé passe l'épreuve des vrais tirages : je ne le garde pour de bon que s'il fait au moins autant de points que l'ancien sur les 4 tirages sortis après lui.</div><div id="auto" style="margin-top:10px"></div><div id="epreuve" style="margin-top:12px"></div></div>
 
 <h2>Détails</h2>
 <details><summary>Ce que dit chaque test (top 4)</summary><div class="panel" id="tests"></div></details>
@@ -89,19 +89,14 @@ async function alertes(){
 }
 async function vu(){await api("/api/alertes/vu",{method:"POST"});alertes()}
 async function epreuve(){
-  const E=await api("/api/epreuve");const n=E.n||4;const L=E.participants||[];
-  const tir=k=>`${k} vrai${k>1?"s":""} tirage${k>1?"s":""} sorti${k>1?"s":""} après lui`;
+  const E=await api("/api/epreuve");const n=E.n||4;
   let h=`<b>À l'épreuve des vrais tirages</b>`;
-  const a=L.find(x=>x.affiche);
-  if(a)h+=`<div class="small"><b>Affiché sur le site</b> : le réglage du ${esc(a.date)} — ${a.tirages?`${a.points} points sur ${tir(a.tirages)}`:"aucun vrai tirage sorti après lui pour l'instant"}.</div>`;
+  if(E.reference)h+=`<div class="small">Réglage confirmé : celui du ${esc(E.reference.date)}.</div>`;
+  const c=E.candidat,s=c&&c.suivi;
+  if(c)h+=`<div class="small">À l'épreuve : le réglage du ${esc(c.date)}. ${s&&s.tirages?`Sur ${s.tirages} tirage${s.tirages>1?"s":""} sorti${s.tirages>1?"s":""} depuis : ${s.points} points, contre ${s.points_reference} pour le réglage confirmé. `:"Aucun tirage sorti depuis. "}Verdict après ${n} tirages.</div>`;
+  else if(E.reference)h+=`<div class="small">Aucun nouveau réglage à l'épreuve pour l'instant.</div>`;
   else h+=`<div class="small">L'épreuve commencera à mon prochain passage.</div>`;
-  L.filter(x=>!x.affiche).forEach(x=>{const c=x.contre||{};
-    h+=`<div class="small">À l'épreuve : le réglage du ${esc(x.date)}${x.origine?` (${esc(x.origine)})`:""} — ${c.tirages?`${c.points} points contre ${c.points_affiche} pour celui affiché, sur les mêmes ${tir(c.tirages)}`:"il attend le prochain tirage"}. Abandonné s'il ne l'a pas battu en ${n} tirages.</div>`});
-  if(a&&L.length<2)h+=`<div class="small">Aucun autre réglage à l'épreuve pour l'instant.</div>`;
-  (E.verdicts||[]).slice().reverse().forEach(v=>{
-    if(v.verdict==="affiché")h+=`<div class="small">${esc(v.date)} : le réglage du ${esc(v.reglage_du)} <span class="ok">est affiché</span> à la place de celui du ${esc(v.affiche_du)}${v.tirages?` (${v.points} points contre ${v.points_affiche}, sur les mêmes ${tir(v.tirages)})`:""}.</div>`;
-    else if(v.verdict==="abandonné"&&v.affiche_du)h+=`<div class="small">${esc(v.date)} : le réglage du ${esc(v.reglage_du)} <span class="ko">abandonné pour de bon</span> (${v.points} points contre ${v.points_affiche} pour celui affiché, sur les mêmes ${tir(v.tirages)}).</div>`;
-    else h+=`<div class="small">${esc(v.date)} : réglage du ${esc(v.reglage_du)} <span class="${v.verdict==="gardé"?"ok":"ko"}">${esc(v.verdict)}</span> (${v.points} points contre ${v.points_reference} pour celui du ${esc(v.reference_du)}, sur ${v.tirages} tirages).</div>`});
+  (E.verdicts||[]).slice().reverse().forEach(v=>{h+=`<div class="small">${esc(v.date)} : réglage du ${esc(v.reglage_du)} <span class="${v.verdict==="gardé"?"ok":"ko"}">${esc(v.verdict)}</span> (${v.points} points contre ${v.points_reference} pour celui du ${esc(v.reference_du)}, sur ${v.tirages} tirages).</div>`});
   const pl=(n,m)=>`${n} ${m}${n>1?"s":""}`;
   if(E.anciens)h+=`<div class="small">${E.anciens>1?`${E.anciens} anciens réglages gardés`:"1 ancien réglage gardé"} pour être réessayé${E.anciens>1?"s":""}${E.abandonnes?`, ${pl(E.abandonnes,"abandonné")} pour de bon`:""}.</div>`;
   $("epreuve").innerHTML=h;

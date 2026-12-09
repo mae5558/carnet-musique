@@ -22812,6 +22812,83 @@
   "nom": "invention G955"
  },
  {
+  "type": "filtre",
+  "idee": "invention G860",
+  "garde": "Carte de Moon retour au centre 3",
+  "nom": "invention G956"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    1
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G957"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G605",
+  "garde": "Atlas vent dominant B",
+  "nom": "invention G958"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G860",
+  "garde": "Carte même trajet 2-0",
+  "nom": "invention G959"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G496",
+  "garde": "contraire de jumeaux même place",
+  "nom": "invention G960"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 5,
+  "nom": "invention G961"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G390",
+  "garde": "formule 3x-1y+1",
+  "nom": "invention G962"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "Atlas plus proches 1 B",
+   "Attention numéros 2"
+  ],
+  "nom": "invention G963"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "glisse -2 lag 4"
+  ],
+  "nom": "invention G964"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Atlas boussole même distance 4 B"
+  ],
+  "nom": "invention G965"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention M629",
