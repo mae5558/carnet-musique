@@ -116,7 +116,8 @@ def main():
         from . import loterie
         loterie.rejouer(3 if C.LIEU == "G" else 1, note)
     except Exception as ex: note(f"grande recherche rejouée impossible : {ex}")
-    avant = C.charger(cerveau.REGLAGES, {}).get("points")
+    R0 = C.charger(cerveau.REGLAGES, {})
+    avant = R0.get("points") if R0.get("mesure") == cerveau.MESURE else None     # un ancien compte ne se compare pas au nouveau
     C.ecrire(cerveau.ETAT, {"en_cours": True, "fait": 0, "total": 0, "debut": time.time()})
     if C.LIEU == "G": cerveau.DUREE_ESSAIS_S = 25 * 60     # en ligne (dépôt public, minutes illimitées) : 25 min d'essais par passage, toutes les heures
     try:
@@ -126,7 +127,8 @@ def main():
     for texte in cerveau.ANNONCES: note(texte)          # épreuve des vrais tirages : réglage affiché changé, abandonné, nouveau à l'épreuve
     cerveau.repenser()
     m = cerveau.modele()
-    note(f"{m['entrees']} tirages en mémoire, {R['essais']} essais en tout, points : {avant} → {R['points']}")
+    note(f"{m['entrees']} tirages en mémoire, {R['essais']} essais en tout, numéros à leur place (1re séquence, 50 derniers tirages) : "
+         + (f"{avant} → {R['points']}" if avant is not None else f"{R['points']} (nouveau compte)"))
     if C.LIEU == "M":            # en ligne, c'est l'étape suivante du travail automatique qui envoie
         try:
             if synchro.envoyer(): note("mémoire envoyée sur GitHub")

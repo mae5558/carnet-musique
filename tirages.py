@@ -73,7 +73,7 @@ class H(BaseHTTPRequestHandler):
             f = C.DONNEES / "auto.log"
             R = C.charger(cerveau.REGLAGES, {})
             return self._json({"lignes": f.read_text().splitlines()[-12:] if f.exists() else [],
-                               "essais": R.get("essais", 0), "points": R.get("points"), "progres": R.get("journal", [])[-6:],
+                               "essais": R.get("essais", 0), "points": R.get("points"), "mesure": R.get("mesure"), "progres": R.get("journal", [])[-6:],
                                "idees": _idees(R)})
         if p == "/api/alertes": return self._json(alertes())
         if p == "/api/carnet": return self._json(C.charger(C.DONNEES / "carnet.json", {"notes": []}))

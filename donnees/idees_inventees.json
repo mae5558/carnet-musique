@@ -23324,5 +23324,95 @@
    "Atlas boussole même distance 4 B"
   ],
   "nom": "invention G965"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "contraire de après les chiffres de n4 et e2",
+  "nom": "invention M1621"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "S-map fort",
+  "nom": "invention M1622"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1623"
+ },
+ {
+  "type": "cycle",
+  "K": 2,
+  "dec": 5,
+  "nom": "invention M1624"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1256",
+   "Bande large 1x-1y+0"
+  ],
+  "nom": "invention M1625"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G703",
+   "Carte retour au centre 5",
+   "Atlas boussole même distance 2 B"
+  ],
+  "nom": "invention M1626"
+ },
+ {
+  "type": "cycle",
+  "K": 20,
+  "dec": 1,
+  "nom": "invention M1627"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": 3,
+  "d": 0,
+  "q": 4,
+  "nom": "invention M1628"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "écart inverse"
+  ],
+  "nom": "invention M1629"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1630"
  }
 ]
