@@ -22646,6 +22646,79 @@
   "nom": "invention M1560"
  },
  {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 50,
+  "nom": "invention M1561"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "addition"
+  ],
+  "nom": "invention M1562"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "Atlas miroir est-ouest C",
+  "nom": "invention M1563"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 6,
+  "nom": "invention M1564"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 100,
+  "nom": "invention M1565"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1385",
+  "garde": "contraire de suite du numéro",
+  "nom": "invention M1566"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": 0,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M1567"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M903",
+   "Prédiction linéaire 12"
+  ],
+  "nom": "invention M1568"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "Pendule",
+   "contraire de suite du numéro"
+  ],
+  "nom": "invention M1569"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "contraire de jumeaux 1 numéro(s)",
+   "Contexte long 8"
+  ],
+  "nom": "invention M1570"
+ },
+ {
   "type": "apres",
   "conds": [
    [
