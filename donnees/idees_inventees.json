@@ -22812,83 +22812,6 @@
   "nom": "invention G955"
  },
  {
-  "type": "filtre",
-  "idee": "invention G860",
-  "garde": "Carte de Moon retour au centre 3",
-  "nom": "invention G956"
- },
- {
-  "type": "apres",
-  "conds": [
-   [
-    2,
-    "numéro",
-    1
-   ],
-   [
-    4,
-    "tranche",
-    0
-   ]
-  ],
-  "nom": "invention G957"
- },
- {
-  "type": "filtre",
-  "idee": "invention G605",
-  "garde": "Atlas vent dominant B",
-  "nom": "invention G958"
- },
- {
-  "type": "filtre",
-  "idee": "invention G860",
-  "garde": "Carte même trajet 2-0",
-  "nom": "invention G959"
- },
- {
-  "type": "filtre",
-  "idee": "invention G496",
-  "garde": "contraire de jumeaux même place",
-  "nom": "invention G960"
- },
- {
-  "type": "cycle",
-  "K": 41,
-  "dec": 5,
-  "nom": "invention G961"
- },
- {
-  "type": "filtre",
-  "idee": "invention G390",
-  "garde": "formule 3x-1y+1",
-  "nom": "invention G962"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention M1385",
-   "Atlas plus proches 1 B",
-   "Attention numéros 2"
-  ],
-  "nom": "invention G963"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention G345",
-   "glisse -2 lag 4"
-  ],
-  "nom": "invention G964"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention M863",
-   "Atlas boussole même distance 4 B"
-  ],
-  "nom": "invention G965"
- },
- {
   "type": "fusion",
   "idees": [
    "invention M629",
@@ -23065,5 +22988,341 @@
    "cycle 156"
   ],
   "nom": "invention M1590"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "rare 60",
+   "contraire de après e2 d'il y a 2 tirages"
+  ],
+  "nom": "invention M1591"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 0,
+  "c": -2,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M1592"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1593"
+ },
+ {
+  "type": "cycle",
+  "K": 14,
+  "dec": 3,
+  "nom": "invention M1594"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 50,
+  "nom": "invention M1595"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 3,
+  "nom": "invention M1596"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": 4,
+  "d": -2,
+  "q": 4,
+  "nom": "invention M1597"
+ },
+ {
+  "type": "cycle",
+  "K": 43,
+  "dec": 4,
+  "nom": "invention M1598"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1327",
+  "garde": "S-map fort",
+  "nom": "invention M1599"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1600"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1601"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "même unité la plus présente",
+   "moyenne 8"
+  ],
+  "nom": "invention M1602"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "Atlas girouette haut-bas 2 A",
+  "nom": "invention M1603"
+ },
+ {
+  "type": "cycle",
+  "K": 4,
+  "dec": 1,
+  "nom": "invention M1604"
+ },
+ {
+  "type": "cycle",
+  "K": 2,
+  "dec": 5,
+  "nom": "invention M1605"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "formule 1x+2y+0"
+  ],
+  "nom": "invention M1606"
+ },
+ {
+  "type": "cycle",
+  "K": 7,
+  "dec": 5,
+  "nom": "invention M1607"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G496",
+   "Bande large 2x-1y+1"
+  ],
+  "nom": "invention M1608"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G908",
+   "suite du chiffre"
+  ],
+  "nom": "invention M1609"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1610"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1327",
+  "garde": "après le numéro de n1",
+  "nom": "invention M1611"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "Portrait étoiles et départ"
+  ],
+  "nom": "invention M1612"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": 2,
+  "d": 2,
+  "q": 4,
+  "nom": "invention M1613"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1614"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "Carte trajet habituel 2-0",
+   "Tête d'induction"
+  ],
+  "nom": "invention M1615"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "Somme constante",
+   "glisse +2 lag 4"
+  ],
+  "nom": "invention M1616"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1617"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 12,
+  "nom": "invention M1618"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 6,
+  "nom": "invention M1619"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G908",
+  "garde": "Atlas centre de gravité B",
+  "nom": "invention M1620"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G860",
+  "garde": "Carte de Moon retour au centre 3",
+  "nom": "invention G956"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    1
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G957"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G605",
+  "garde": "Atlas vent dominant B",
+  "nom": "invention G958"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G860",
+  "garde": "Carte même trajet 2-0",
+  "nom": "invention G959"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G496",
+  "garde": "contraire de jumeaux même place",
+  "nom": "invention G960"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 5,
+  "nom": "invention G961"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G390",
+  "garde": "formule 3x-1y+1",
+  "nom": "invention G962"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "Atlas plus proches 1 B",
+   "Attention numéros 2"
+  ],
+  "nom": "invention G963"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "glisse -2 lag 4"
+  ],
+  "nom": "invention G964"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M863",
+   "Atlas boussole même distance 4 B"
+  ],
+  "nom": "invention G965"
  }
 ]

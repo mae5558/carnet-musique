@@ -774,9 +774,11 @@ def _compte(R):
     R["essais"] = sum(L.values())
 
 
-EPREUVE_TIRAGES = 4      # un réglage n'est gardé pour de bon que s'il tient sur les 4 vrais tirages sortis après lui
+EPREUVE_TIRAGES = 4      # un réglage à l'épreuve qui n'a pas battu le réglage affiché en 4 vrais tirages est abandonné pour de bon
+EPREUVE_MAX = 6          # réglages à l'épreuve des vrais tirages en même temps (celui affiché compris)
 ARCHIVE_MAX = 60         # ses anciens réglages, réessayés à chaque nouveau tirage
 DUREE_ESSAIS_S = 50 * 60  # au plus 50 min d'essais par passage : les passages ne s'empilent pas sur le Mac
+ANNONCES = []            # ce qui a changé à l'épreuve pendant ce passage (auto.py l'écrit dans son journal)
 
 
 def _sig(q):
@@ -852,60 +854,140 @@ def _muter(base, rng):
     return q, quoi
 
 
-def _points_apres(q, cle):
-    """Points d'un réglage sur ses tirages rejoués sortis APRÈS le tirage « cle » (rendus : points, nombre de tirages)."""
+def _avec(q):
+    """Ce que fait le cerveau avec le réglage q, sans rien écrire ; son réglage du moment est remis ensuite."""
     global P
     ancien = P; P = _propre(q)
     try:
-        m = apprendre(ecrire=False, sequences_aussi=False)
+        return apprendre(ecrire=False, sequences_aussi=False)
     finally:
         P = ancien
-    c = m.get("pts_cles") or []
-    if cle not in c: return None, 0
-    j = c.index(cle)
-    return sum(m["pts"][j + 1:]), len(c) - 1 - j
 
 
-def epreuve(R, m):
-    """Un réglage n'est gardé pour de bon que s'il tient sur les vrais tirages sortis APRÈS lui.
-    Quand son réglage a changé, il le met à l'épreuve à partir du dernier tirage connu. Après 4 nouveaux tirages,
-    il le compare au réglage confirmé sur ces 4 tirages seulement (aucun des deux ne les avait vus pour se régler) :
-    s'il fait moins de points, il l'abandonne pour toujours et revient au réglage confirmé.
-    Rend True quand il est revenu au réglage confirmé."""
-    global P
+def _rangs():
+    """Place de chaque tirage connu : 0 = le plus récent."""
+    return {C.cle(t): i for i, t in enumerate(C.tirages_seuls())}
+
+
+def _apres(m, cle, rang):
+    """Ses points sur chacun des vrais tirages sortis APRÈS le tirage « cle » : ceux qu'un réglage entré à l'épreuve
+    à ce moment-là n'avait jamais vus."""
+    r0 = rang.get(cle)
+    if r0 is None: return {}
+    return {k: p for k, p in zip(m.get("pts_cles") or [], m.get("pts") or []) if rang.get(k, r0) < r0}
+
+
+def _tirages_apres(n):
+    return f"{n} vrai{'s' if n > 1 else ''} tirage{'s' if n > 1 else ''} sorti{'s' if n > 1 else ''} après lui"
+
+
+def _nouveau(q, date, cle, origine):
+    return {"reglages": _propre(q), "date": date, "cle": cle, "origine": origine, "points": {}}
+
+
+def _reprendre_epreuve(R, c):
+    """L'épreuve à plusieurs. L'ancienne (un réglage confirmé + un seul à l'épreuve) est reprise sans rien perdre :
+    le confirmé reste affiché tant qu'un autre ne l'a pas battu, celui qui était à l'épreuve garde son entrée,
+    et les dernières retouches entrent à leur tour (elles n'ont encore vu aucun tirage de plus)."""
     E = R.setdefault("epreuve", {}); E.setdefault("verdicts", [])
-    c = m.get("pts_cles") or []
-    if not c: return False
     maintenant = time.strftime("%d/%m %H:%M")
-    if not E.get("reference"):
-        E["reference"] = {"reglages": _propre(P), "date": maintenant, "cle": c[-1]}
-    ref, cand = E["reference"], E.get("candidat")
-    if not cand:
-        if _sig(_propre(P)) != _sig(_propre(ref["reglages"])):
-            E["candidat"] = {"reglages": _propre(P), "date": maintenant, "cle": c[-1], "suivi": {"tirages": 0}}
-        return False
-    if cand["cle"] not in c:            # sorti de ses 50 tirages (Mac éteint très longtemps) : il ne peut plus être jugé
-        E["candidat"] = None; return False
-    n = len(c) - 1 - c.index(cand["cle"])
-    if n == 0 or (cand.get("suivi") or {}).get("tirages") == n: return False
-    pc, _ = _points_apres(cand["reglages"], cand["cle"])
-    pr, _ = _points_apres(ref["reglages"], cand["cle"])
-    cand["suivi"] = {"tirages": n, "points": pc, "points_reference": pr}
-    if n < EPREUVE_TIRAGES: return False
-    v = {"date": maintenant, "reglage_du": cand["date"], "reference_du": ref["date"], "tirages": n, "points": pc, "points_reference": pr}
-    if pc >= pr:
-        v["verdict"] = "gardé"; revenu = False
-        E["reference"] = {"reglages": cand["reglages"], "date": cand["date"], "cle": cand["cle"]}
-        texte = f"réglage du {cand['date']} gardé pour de bon : {pc} points contre {pr} pour l'ancien sur les {n} vrais tirages sortis après lui"
-    else:
-        v["verdict"] = "abandonné"; revenu = True
-        R["rejetes"] = (R.get("rejetes", []) + [_sig(_propre(cand["reglages"]))])[-300:]
-        P = _propre(ref["reglages"]); R["meilleur"] = dict(P)
-        texte = (f"réglage du {cand['date']} abandonné : {pc} points contre {pr} pour celui du {ref['date']} "
-                 f"sur les {n} vrais tirages sortis après lui ; je reviens à celui du {ref['date']}")
-    E["verdicts"] = (E["verdicts"] + [v])[-30:]; E["candidat"] = None
+    if "participants" not in E:
+        L = E["participants"] = []
+
+        def entrer(q, date, cle, origine):
+            if q and cle and all(_sig(x["reglages"]) != _sig(_propre(q)) for x in L): L.append(_nouveau(q, date, cle, origine))
+        ref, cand = E.pop("reference", None) or {}, E.pop("candidat", None) or {}
+        entrer(ref.get("reglages"), ref.get("date", "?"), ref.get("cle"), "réglage confirmé de l'ancienne épreuve")
+        entrer(cand.get("reglages"), cand.get("date", "?"), cand.get("cle"), "il était à l'épreuve")
+        entrer(R.get("meilleur"), maintenant, c[-1] if c else None, "mes dernières retouches")
+        E["affiche"] = _sig(L[0]["reglages"]) if L else None
+        E["version"] = E.get("version", 0) + 1
+    L = E["participants"]
+    if not any(_sig(x["reglages"]) == E.get("affiche") for x in L):     # le réglage affiché est toujours à l'épreuve lui aussi
+        if not L and c: L.append(_nouveau(R.get("meilleur") or P, maintenant, c[-1], "réglage affiché"))
+        E["affiche"] = _sig(L[0]["reglages"]) if L else None
+        E["version"] = E.get("version", 0) + 1
+    return E
+
+
+def _duel(x, y):
+    """Points de x et de y sur les mêmes vrais tirages : ceux sortis après leurs deux entrées."""
+    communs = [k for k in x.get("points", {}) if k in y.get("points", {})]
+    return sum(x["points"][k] for k in communs), sum(y["points"][k] for k in communs), len(communs)
+
+
+def _verdict(R, E, x, a, px, pa, n, verdict, texte):
+    maintenant = time.strftime("%d/%m %H:%M")
+    E["verdicts"] = (E.get("verdicts", []) + [{"date": maintenant, "reglage_du": x["date"], "affiche_du": a["date"], "tirages": n,
+                                               "points": px, "points_affiche": pa, "verdict": verdict}])[-30:]
     R["journal"] = (R.get("journal", []) + [f"{maintenant} {texte}"])[-40:]
-    return revenu
+    ANNONCES.append(texte)
+
+
+def epreuve(R, m, evals=None):
+    """Plusieurs réglages à l'épreuve des vrais tirages en même temps (EPREUVE_MAX au plus, celui affiché compris).
+    À chaque nouveau tirage, chacun est noté sur les vrais tirages sortis APRÈS son entrée (qu'il n'avait jamais vus),
+    tous avec la même mémoire. Le site montre toujours celui qui a fait le plus de points : deux réglages se comparent
+    sur les mêmes vrais tirages, et le réglage affiché est celui qui a fait plus de points que le plus d'autres
+    (à égalité, celui affiché reste). Celui qui n'a pas battu le réglage affiché en EPREUVE_TIRAGES vrais tirages est
+    abandonné pour de bon : sa place se libère. Seulement sur le Mac.
+    evals : {signature: calcul déjà fait dans ce passage}. Rend tous les calculs faits, pour ne pas les refaire."""
+    global P
+    evals = dict(evals or {})
+    c = m.get("pts_cles") or []
+    if not c: return evals
+    E = _reprendre_epreuve(R, c)
+    fen = _fenetre(m)
+    if E.get("fenetre") == fen: return evals            # pas de nouveau tirage depuis son dernier passage
+    rang = _rangs(); L = E["participants"]
+    for x in L:
+        s = _sig(x["reglages"])
+        if s not in evals: evals[s] = _avec(x["reglages"])
+        x["points"] = _apres(evals[s], x["cle"], rang)
+    a = next(x for x in L if _sig(x["reglages"]) == E["affiche"])
+    gagne = {id(x): 0 for x in L}; marge = {id(x): 0 for x in L}
+    for i, x in enumerate(L):
+        for y in L[i + 1:]:
+            px, py, n = _duel(x, y)
+            if not n: continue
+            if px > py: gagne[id(x)] += 1
+            elif py > px: gagne[id(y)] += 1
+            marge[id(x)] += px - py; marge[id(y)] += py - px
+    b = max(L, key=lambda x: (gagne[id(x)], x is a, marge[id(x)]))
+    if b is not a:
+        pb, pa, n = _duel(b, a)
+        texte = (f"le réglage du {b['date']} est affiché à la place de celui du {a['date']} : "
+                 + (f"{pb} points contre {pa} sur les mêmes {_tirages_apres(n)}" if n else
+                    f"il a fait plus de points que {gagne[id(b)]} autre{'s' if gagne[id(b)] > 1 else ''} réglage{'s' if gagne[id(b)] > 1 else ''} sur les mêmes vrais tirages"))
+        _verdict(R, E, b, a, pb, pa, n, "affiché", texte); a = b
+    E["affiche"] = _sig(a["reglages"])
+    for x in list(L):
+        if x is a: continue
+        px, pa, n = _duel(x, a)
+        if n >= EPREUVE_TIRAGES and px <= pa:
+            L.remove(x); R["rejetes"] = (R.get("rejetes", []) + [_sig(x["reglages"])])[-300:]
+            _verdict(R, E, x, a, px, pa, n, "abandonné",
+                     f"réglage du {x['date']} abandonné pour de bon : {px} points contre {pa} pour celui affiché sur les mêmes {_tirages_apres(n)}")
+    R["meilleur"] = _propre(a["reglages"]); P = _propre(a["reglages"])
+    E["fenetre"] = fen; E["version"] = E.get("version", 0) + 1
+    return evals
+
+
+def resume_epreuve(R):
+    """Pour la page : les réglages à l'épreuve des vrais tirages, sans leurs réglages bruts."""
+    E = R.get("epreuve") or {}; L = E.get("participants") or []
+    a = next((x for x in L if _sig(_propre(x["reglages"])) == E.get("affiche")), None)
+    out = []
+    for x in L:
+        pts = x.get("points") or {}
+        d = {"date": x.get("date", "?"), "origine": x.get("origine", ""), "affiche": x is a, "tirages": len(pts), "points": sum(pts.values())}
+        if a is not None and x is not a:
+            px, pa, n = _duel(x, a); d["contre"] = {"tirages": n, "points": px, "points_affiche": pa}
+        out.append(d)
+    rech = R.get("recherche") or {}
+    return {"participants": out, "verdicts": E.get("verdicts", [])[-6:], "n": EPREUVE_TIRAGES, "max": EPREUVE_MAX,
+            "anciens": len(R.get("archive", [])), "abandonnes": len(R.get("rejetes", [])),
+            "recherche": {"points": rech.get("points"), "note": rech.get("note")} if rech else None}
 
 
 def ameliorer(essais=20, inventions=10):
@@ -913,9 +995,13 @@ def ameliorer(essais=20, inventions=10):
       1. il invente quelques idées nouvelles et mesure TOUTES les idées sur toute sa mémoire ;
       2. pour chaque position, il choisit les meilleures sur une moitié des tirages et ne les croit
          que d'après l'autre moitié (voir plan_idees) ;
-      3. il réessaie ses anciens réglages puis en essaie d'autres, et ne garde que ceux qui font plus de points
-         sans en perdre ni sur ses vieux tirages ni sur ses tirages récents ;
-      4. un réglage gardé passe ensuite l'épreuve des vrais tirages sortis après lui (voir epreuve).
+      3. il essaie d'autres réglages (ses anciens d'abord) : chaque essai se règle sur les 25 plus anciens de ses
+         50 tirages (il n'est gardé pour la suite que s'il y gagne des points) et se note sur les 25 plus récents,
+         qu'il n'a jamais vus ; le réglage affiché ne change jamais pendant les essais ;
+      4. sur le Mac, le réglage d'essai qui a une meilleure note que celui affiché passe l'épreuve des vrais tirages,
+         avec d'autres en même temps, et le site montre toujours celui qui a fait le plus de points sur les vrais
+         tirages sortis après lui (voir epreuve). Sur GitHub, il cherche seulement : il ne touche ni au réglage
+         affiché ni à l'épreuve.
     Son registre ne vaut que pour ses 50 tirages du moment : à chaque nouveau tirage, tout peut être réessayé.
     Quand tous les petits changements ont déjà été essayés, il en fait 2 ou 3 à la fois au lieu de rien faire.
     Nos tests (niches, EXPLORER, LOTERIE, TEST TRUC, SURVIE…) ne sont jamais écartés : chacun garde
@@ -923,82 +1009,103 @@ def ameliorer(essais=20, inventions=10):
     import random
     from . import idees
     global P
+    ANNONCES.clear()
     R = C.charger(REGLAGES, {"meilleur": dict(DEPART), "essais": 0, "journal": []})
+    R.setdefault("journal", [])
     rng = random.Random()
-    if not any(n not in C.charger(RANGS, {}) for n in idees.IDEES):      # réserve finie : il invente
+    mesurees = C.charger(RANGS, {})          # lu une seule fois (46 Mo) : relu pour chaque idée, il perdait près de 2 h par passage
+    if not any(n not in mesurees for n in idees.IDEES):      # réserve finie : il invente
         adoptees = [nom for p in C.POS for nom, t, n in (C.charger(MODELE, {}) or {}).get("plan_final", {}).get(p, [])[:6]]
         for _ in range(inventions): idees.inventer(rng, adoptees)
     maj_rangs(); _PLAN.clear()
-    P = _propre(R["meilleur"]); P.setdefault("k_idees", 6)
     maintenant = lambda: time.strftime("%d/%m %H:%M")
-    mb = apprendre(ecrire=False, sequences_aussi=False); base = _points(mb)
+    mac = C.LIEU == "M"
+    aff = _propre(R.get("meilleur") or DEPART); P = dict(aff)          # le réglage affiché
+    evals = {_sig(aff): _avec(aff)}
     if "archive" not in R: _archive_depart(R)
-    _archiver(R, P, maintenant(), "actuel")
-    if C.LIEU == "M" and epreuve(R, mb):       # il est revenu au réglage confirmé : nouveaux points de départ
-        mb = apprendre(ecrire=False, sequences_aussi=False); base = _points(mb)
-    R["points"] = base[0]; R["meilleur"] = dict(P)
-    fen = _fenetre(mb)
-    reg = {k: v for k, v in R.get("registre", {}).items() if k.startswith(fen + "|")}   # les essais des anciennes fenêtres ne comptent plus
-    R["registre"] = reg
-    reg.setdefault(f"{fen}|{_sig(P)}", {"quoi": "mon réglage actuel", "points": base[0], "avant": base[0], "garde": True})
+    _archiver(R, aff, maintenant(), "actuel")
+    if mac:                     # l'épreuve des vrais tirages : elle peut changer le réglage affiché
+        evals = epreuve(R, evals[_sig(aff)], evals)
+        aff = _propre(R["meilleur"]); P = dict(aff)
+        if _sig(aff) not in evals: evals[_sig(aff)] = _avec(aff)
+    ma = evals[_sig(aff)]; note_aff = _points(ma)
+    if mac: R["points"] = note_aff[0]
+    fen = _fenetre(ma)
     rejetes = set(R.get("rejetes", []))
-    if C.LIEU == "M": C.ecrire(REGLAGES, R)     # en ligne il ne s'entraîne pas : il ne touche pas aux réglages du Mac
-    # les pistes du carnet : chacune est d'abord essayée franchement (2 forces) sur toute la mémoire,
-    # et gardée seulement si elle fait gagner des points sans en perdre ni sur les vieux tirages ni sur les récents
+    # ses essais partent de son dernier réglage d'essai (au début : du réglage affiché)
+    rech = R.get("recherche") or {}
+    cur = _propre(rech.get("reglages") or aff)
+    if _sig(cur) in rejetes: cur = dict(aff)
+    if _sig(cur) not in evals: evals[_sig(cur)] = _avec(cur)
+    base = _points(evals[_sig(cur)])
+    R["recherche"] = {"reglages": cur, "fenetre": fen, "points": base[1], "note": base[2],
+                      "date": rech.get("date") if rech.get("reglages") and _sig(_propre(rech["reglages"])) == _sig(cur) else maintenant()}
+    reg = {k: v for k, v in R.get("registre", {}).items() if k.startswith(fen + "|") and "note" in v}   # les essais des anciennes fenêtres
+    # ne comptent plus, ni ceux jugés à l'ancienne façon (sans note sur les 25 récents) : ils sont refaits
+    R["registre"] = reg
+    reg.setdefault(f"{fen}|{_sig(cur)}", {"quoi": "point de départ de mes essais", "points": base[1], "note": base[2], "avant": base[1], "garde": True})
+    C.ecrire(REGLAGES, R)
+
+    def essayer(q, quoi):
+        """Un essai : réglé sur ses 25 plus anciens tirages (gardé pour la suite seulement s'il y gagne des points),
+        noté sur ses 25 plus récents, qu'il n'a jamais vus."""
+        nonlocal cur, base
+        pts = _points(_avec(q)); _compte(R)
+        garde = pts[1] > base[1]
+        reg[f"{fen}|{_sig(q)}"] = {"quoi": quoi, "points": pts[1], "note": pts[2], "avant": base[1], "garde": garde}
+        if len(reg) > 3000: [reg.pop(k) for k in list(reg)[:500]]
+        if garde:
+            R["journal"] = (R["journal"] + [f"{maintenant()} {quoi} : {base[1]} → {pts[1]} points sur mes 25 tirages de réglage "
+                                            f"(note sur les 25 récents jamais vus : {pts[2]}), je continue avec lui"])[-40:]
+            cur, base = _propre(q), pts
+            R["recherche"] = {"reglages": cur, "fenetre": fen, "points": pts[1], "note": pts[2], "date": maintenant()}
+            _archiver(R, q, maintenant(), quoi)
+        C.ecrire(REGLAGES, R)
+        return garde
+    # les pistes du carnet : chacune est d'abord essayée franchement (2 forces)
     faites = R.setdefault("pistes_essayees_50", [])
     for k_ in ("p2", "p4", "p5", "p6", "p7"):
         if k_ in faites: continue
         for val in ((0.2, 0.5) if k_ == "p7" else (0.5, 1.5)):
-            q = dict(P); q["tranches"] = list(P.get("tranches", [])); q[k_] = val
-            ancien = P; P = q
-            pts = _points(apprendre(ecrire=False, sequences_aussi=False)); _compte(R)
-            garde = pts[0] > base[0] and pts[1] >= base[1] and pts[2] >= base[2]
-            R["journal"] = (R["journal"] + [f"{maintenant()} piste {k_[1]} du carnet (force {val}) : {base[0]} → {pts[0]} points"
-                                            f" (anciens {base[1]} → {pts[1]}, récents {base[2]} → {pts[2]}), {'je la garde' if garde else 'je ne la suis pas'}"])[-40:]
-            if garde: base = pts; R["points"] = pts[0]; R["meilleur"] = q; _archiver(R, q, maintenant(), f"piste {k_[1]}")
-            else: P = ancien
+            q = dict(cur); q["tranches"] = list(cur.get("tranches", [])); q[k_] = val
+            essayer(q, f"piste {k_[1]} du carnet (force {val})")
         faites.append(k_); C.ecrire(REGLAGES, R)
     candidats = R.pop("candidats", [])        # réglages d'anciennes décisions qui avaient mieux réussi sur un vrai tirage
     fin = time.time() + DUREE_ESSAIS_S
     for _ in range(essais):
         if time.time() > fin: break
         if candidats:
-            q = dict(P); q["tranches"] = list(P.get("tranches", []))
+            q = dict(cur); q["tranches"] = list(cur.get("tranches", []))
             q.update({k_: v for k_, v in candidats.pop().items() if k_ in DEPART and k_ not in ("ecarte", "idees")})
             if _sig(q) in rejetes: continue
-            ancien = P; P = q
-            pts = _points(apprendre(ecrire=False, sequences_aussi=False)); _compte(R)
-            if pts[0] >= base[0]:
-                R["journal"] = (R["journal"] + [f"{maintenant()} réglages d'une ancienne décision qui avait mieux réussi : {base[0]} → {pts[0]} points, je garde"])[-40:]
-                base = pts; R["points"] = pts[0]; R["meilleur"] = q; _archiver(R, q, maintenant(), "ancienne décision")
-            else: P = ancien
-            C.ecrire(REGLAGES, R); continue
+            essayer(q, "réglages d'une ancienne décision qui avait mieux réussi")
+            continue
         q = None
         for a in reversed(R.get("archive", [])):      # d'abord ses anciens réglages, une fois par nouveau tirage
             s_ = _sig(_propre(a["reglages"]))
             if s_ in rejetes or f"{fen}|{s_}" in reg: continue
             q, quoi = _propre(a["reglages"]), f"mon ancien réglage du {a['date']}"; break
         if q is None:
-            q, quoi = _muter(P, rng)
+            q, quoi = _muter(cur, rng)
             for _saut in range(2):                     # tous les petits changements déjà essayés : 2 ou 3 à la fois
                 if f"{fen}|{_sig(q)}" not in reg and _sig(q) not in rejetes: break
                 q, en_plus = _muter(q, rng); quoi += " + " + en_plus
         s = _sig(q)
         if f"{fen}|{s}" in reg or s in rejetes: continue
-        ancien = P; P = q
-        pts = _points(apprendre(ecrire=False, sequences_aussi=False))
-        _compte(R)
-        garde = pts[0] > base[0] and pts[1] >= base[1] and pts[2] >= base[2]
-        reg[f"{fen}|{s}"] = {"quoi": quoi, "points": pts[0], "avant": base[0], "garde": garde}
-        if len(reg) > 3000: [reg.pop(k) for k in list(reg)[:500]]
-        if garde:
-            R["journal"] = (R["journal"] + [f"{maintenant()} {quoi} : {base[0]} → {pts[0]} points, je garde"])[-40:]
-            base = pts; R["points"] = pts[0]; R["meilleur"] = q; _archiver(R, q, maintenant(), quoi)
-        else:
-            P = ancien
-        C.ecrire(REGLAGES, R)
-    if candidats and C.LIEU == "M":           # pas eu le temps de tous les essayer : ce sera au prochain passage
-        R["candidats"] = candidats; C.ecrire(REGLAGES, R)
+        essayer(q, quoi)
+    if mac:    # sa note sur les 25 tirages récents bat celle du réglage affiché : il passe l'épreuve des vrais tirages
+        E = R["epreuve"]; L = E["participants"]; s = _sig(cur)
+        if s not in {_sig(x["reglages"]) for x in L} and s not in rejetes and base[2] > note_aff[2] and len(L) < EPREUVE_MAX:
+            L.append(_nouveau(cur, maintenant(), (ma.get("pts_cles") or ["?"])[-1],
+                              f"note {base[2]} sur mes 25 tirages récents jamais vus, contre {note_aff[2]} pour le réglage affiché"))
+            E["version"] = E.get("version", 0) + 1
+            texte = (f"mon réglage d'essai passe l'épreuve des vrais tirages : note {base[2]} sur mes 25 tirages récents "
+                     f"jamais vus, contre {note_aff[2]} pour celui affiché")
+            R["journal"] = (R["journal"] + [f"{maintenant()} {texte}"])[-40:]; ANNONCES.append(texte)
+    if candidats and mac:           # pas eu le temps de tous les essayer : ce sera au prochain passage
+        R["candidats"] = candidats
+    P = dict(aff)                   # la séquence se calcule toujours avec le réglage affiché
+    C.ecrire(REGLAGES, R)
     apprendre()
     return R
 
