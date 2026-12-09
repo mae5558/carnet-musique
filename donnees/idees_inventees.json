@@ -22810,5 +22810,183 @@
   "d": 2,
   "q": 2,
   "nom": "invention G955"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "Bayes naïf 1000"
+  ],
+  "nom": "invention M1571"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1572"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1573"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": 3,
+  "d": 2,
+  "q": 5,
+  "nom": "invention M1574"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1575"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M863",
+  "garde": "formule 2x-2y+3",
+  "nom": "invention M1576"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1485",
+  "garde": "N-ième premier",
+  "nom": "invention M1577"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 3,
+  "c": 1,
+  "d": 0,
+  "q": 2,
+  "nom": "invention M1578"
+ },
+ {
+  "type": "cycle",
+  "K": 26,
+  "dec": 4,
+  "nom": "invention M1579"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1182",
+   "Réservoir nouvelle génération 2"
+  ],
+  "nom": "invention M1580"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 3,
+  "nom": "invention M1581"
+ },
+ {
+  "type": "cycle",
+  "K": 6,
+  "dec": 2,
+  "nom": "invention M1582"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "Almanach racine",
+   "Atlas girouette double 1 B"
+  ],
+  "nom": "invention M1583"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "Carte retour au centre 2"
+  ],
+  "nom": "invention M1584"
+ },
+ {
+  "type": "cycle",
+  "K": 59,
+  "dec": 4,
+  "nom": "invention M1585"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1586"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Portrait étoile recopiée"
+  ],
+  "nom": "invention M1587"
+ },
+ {
+  "type": "cycle",
+  "K": 14,
+  "dec": 5,
+  "nom": "invention M1588"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 2,
+  "c": 0,
+  "d": 2,
+  "q": 0,
+  "nom": "invention M1589"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1491",
+   "cycle 30",
+   "cycle 156"
+  ],
+  "nom": "invention M1590"
  }
 ]

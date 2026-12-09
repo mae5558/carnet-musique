@@ -97,7 +97,7 @@
 				<li class="mobileXS"><a href="/fr/resultats" title="Résultats EuroMillions"><img src="/images/icons/results.svg" alt="Icon">Résultats</a></li>
 				<li class="mobileXS"><a href="/fr/verificateur-de-resultat" title="Vérificateur EuroMillions"><img src="/images/icons/checker.svg" alt="Icon">Vérificateur</a></li>
 				
-					<li><a href="/fr/jouer/emc-play" title="Jeux de casino avec gains instantanés" rel="noopener" target="_blank"><img src="/images/icons/dice.svg" alt="Icon" class="spin">Casino</a></li>
+					<li class="tickets"><a href="/fr/jouer" title="Jouer EuroMillions"><img src="/images/icons/tickets-blue.svg" alt="Icon" class="spin">Jouer</a></li>
 				
 			</ul>
 			
@@ -284,37 +284,38 @@
 	
 	
 
-	<form class="box bannerBox alt fx btwn acen wrapSM" style="background-image: url(/images/layout/jackpot-bg-wide-mega-millions.jpg);" id="widgetForm" name="widgetForm" action="/fr/jouer/mega-millions?AS=3&AR=61" rel="nofollow noopener" target="_blank" onsubmit="return submitWidget(this)">
+	<form class="box bannerBox j4 fx btwn acen wrapSM" id="widgetForm" name="widgetForm" action="/fr/jouer/euromillions?AS=3&AR=59" rel="nofollow noopener" target="_blank" onsubmit="submitWidget(this); return this.result;">
 
 		<div>
-		
-			
-					<strong>USA Mega Millions</strong> - Le jackpot ce soir est estimé à:
-				
 	
-				<div class="jackpot" style="color: #FFF;">781 millions $</div>
-			
+			L'estimation du prochain jackpot pour le vendredi est de:
 				
-			
+		
+				<div class="jackpot">157 millions €</div>
+		
+				
+		
 		</div>
 	
 		<script>
 			var m = 5; 		//Main Balls
-			var b = 1;		//Bonus Balls
-			var mp = 70;	//Main ball pool
-			var bp = 25;	//Bonus ball pool
+			var b = 2;		//Bonus Balls
+			var mp = 50;	//Main ball pool
+			var bp = 12;	//Bonus ball pool
 
 			function submitWidget(form) {
 				if(window.ga) ga('send','event','WidgetBnr','submit','/fr/archive-resultats-2026');
-				return submitForm(form);
+				form.result = submitForm(form);
 			}
 		</script>
+
 		
-		<script src="/js/widget-jackpot.js"></script>
+			<script src="/js/widget-jackpot.js"></script>
+		
 		
 		<div class="centred">
 
-			<p>Sélectionnez cinq numéros (1-70) et un Mega Ball (1-25):</p>
+			<p>Sélectionnez cinq numéros (1-50) et deux étoiles (1-12):</p>
 
 			
 				<div id="widget-line-1" class="widget-line">
@@ -323,7 +324,8 @@
 					<input class="quickpick-input input-number" id="jn_1_3" name="MainNumbers" type="tel">
 					<input class="quickpick-input input-number" id="jn_1_4" name="MainNumbers" type="tel">
 					<input class="quickpick-input input-number" id="jn_1_5" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-bonus" id="jn_1_6" name="BonusNumbers" type="tel">
+					<input class="quickpick-input input-joker" id="jn_1_6" name="BonusNumbers" type="tel">
+					<input class="quickpick-input input-joker" id="jn_1_7" name="BonusNumbers" type="tel">
 					<div class="inline">
 						<a href="javascript:void(0);" onclick="quickPick(1)" class="wand"></a>
 						<a href="javascript:void(0);" onclick="clearLine(1);" class="trash"></a>
@@ -336,7 +338,8 @@
 					<input class="quickpick-input input-number" id="jn_2_3" name="MainNumbers" type="tel">
 					<input class="quickpick-input input-number" id="jn_2_4" name="MainNumbers" type="tel">
 					<input class="quickpick-input input-number" id="jn_2_5" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-bonus" id="jn_2_6" name="BonusNumbers" type="tel">
+					<input class="quickpick-input input-joker" id="jn_2_6" name="BonusNumbers" type="tel">
+					<input class="quickpick-input input-joker" id="jn_2_7" name="BonusNumbers" type="tel">
 					<div class="inline">
 						<a href="javascript:void(0);" onclick="quickPick(2)" class="wand"></a>
 						<a href="javascript:void(0);" onclick="clearLine(2);" class="trash"></a>
@@ -355,8 +358,8 @@
 
 			<script>
 				addLoadEvent(function(){
-					let drawDate = new Date("2026-12-09T03:00:00"), 
-					now = new Date("2026-12-08T20:48:12"), 
+					let drawDate = new Date("2026-12-11T19:30:00"), 
+					now = new Date("2026-12-09T02:53:38"), 
 					s = (drawDate-now)/1000;
 					timerDisplay("timer",s>0?s--:0);
 				});
@@ -375,11 +378,11 @@
 		
 			
 		
-			<input id="BrandID" name="BrandID" value="8" type="hidden">
+			<input id="BrandID" name="BrandID" value="1" type="hidden">
 			<input id="ticket" name="ticket" value="" type="hidden">
 			<input id="AS" name="AS" value="3" type="hidden">
-			<input id="AR" name="AR" value="61" type="hidden">
-			<input type="submit" value="Choisir Numéros" class="btn cta">
+			<input id="AR" name="AR" value="59" type="hidden">
+			<input type="submit" value="Acheter des billets" class="btn cta">
 
 		</div>
 
@@ -435,12 +438,12 @@
 							
 								<td class="centred blockBefore" data-title="My Million">
 									
-										-
-									
+											<strong class="raffleBox small">IP 692 3858</span>
+										
 								</td>
 							
 							<td class="centred" data-title="Jackpot">
-								<strong style="font-size: 1.3em;"></strong>
+								<strong style="font-size: 1.3em;">141 752 898 &euro;</strong>
 								
 								<span class="mobile"><br><span class="link" style="margin-top: 10px; color: #0042B0;">Répartition des gains</span></span>
 							</td>
@@ -4544,7 +4547,7 @@
 					</div>
 					<div class="jackpotBox slide">
 						<div class="date">vendredi 11 décembre 2026 </div>
-						<div class="jackpot">À confirmer </div>
+						<div class="jackpot">157 millions € </div>
 					</div>
 				</div>
 				<div class="elem2 slider slider-2">
