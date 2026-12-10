@@ -23615,5 +23615,111 @@
    "Bande serrée 2x-1y+1"
   ],
   "nom": "invention M1650"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "les 150 plus proches sur 2 tirages",
+   "absent 20"
+  ],
+  "nom": "invention G966"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G967"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G968"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "contraire de jumeaux 2 numéros"
+  ],
+  "nom": "invention G969"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G970"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 100,
+  "nom": "invention G971"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "numéro",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G972"
+ },
+ {
+  "type": "cycle",
+  "K": 42,
+  "dec": 3,
+  "nom": "invention G973"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "somme étoiles plus numéro",
+   "Bande serrée 1x+1y-1"
+  ],
+  "nom": "invention G974"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "il y a 7 tirages",
+   "jumeaux étoile"
+  ],
+  "nom": "invention G975"
  }
 ]
