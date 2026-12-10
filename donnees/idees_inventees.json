@@ -23619,6 +23619,97 @@
  {
   "type": "fusion",
   "idees": [
+   "invention M87",
+   "mêmes tranches",
+   "formule 3x+2y-1"
+  ],
+  "nom": "invention M1651"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": 2,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M1652"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": 4,
+  "d": 0,
+  "q": 4,
+  "nom": "invention M1653"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "Atlas plus proches 20 B",
+  "nom": "invention M1654"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1655"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G849",
+   "Atlas parallélogramme A",
+   "Bande serrée 1x+1y+0"
+  ],
+  "nom": "invention M1656"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G345",
+  "garde": "contraire de cycle 25",
+  "nom": "invention M1657"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    1
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1658"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M868",
+   "Atlas contre-vent C"
+  ],
+  "nom": "invention M1659"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "jumeaux 3 numéro(s)"
+  ],
+  "nom": "invention M1660"
+ },
+ {
+  "type": "fusion",
+  "idees": [
    "invention M1385",
    "les 150 plus proches sur 2 tirages",
    "absent 20"

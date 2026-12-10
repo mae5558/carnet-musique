@@ -433,9 +433,9 @@ def numeros(m, H, i, PU, e):
 
 
 def sequences(H, PN, nb=6):
-    """Regarde l'ensemble : numéros rangés, au plus 1 recopié du dernier tirage. (Plus de préférence pour les numéros
-    « qui se suivent souvent » depuis le 09/12 : elle faisait perdre des numéros à leur place, 26 au lieu de 35 sur 50 tirages.)"""
-    der = H[0]
+    """Regarde l'ensemble : numéros rangés, et il garde ses 1ers choix. (Plus de préférence pour les numéros « qui se suivent
+    souvent » depuis le 09/12 : 26 → 35 numéros à leur place sur 50 tirages. Plus de limite « au plus 1 repris du tirage
+    d'avant » depuis le 10/12 : elle jetait ses 1ers choix, comme le 36 du 08/12 ; 35 → 37 sur 50 tirages, 160 sur 306.)"""
     cand = [sorted(PN[i], key=lambda x: -PN[i][x])[:9] for i in range(5)]
     beam = [(math.log(PN[0][x]), (x,)) for x in cand[0]]
     for i in range(1, 5):
@@ -444,7 +444,6 @@ def sequences(H, PN, nb=6):
             for x in cand[i]:
                 if x > s[-1]: nv.append((sc + math.log(PN[i][x]), s + (x,)))
         beam = sorted(nv, reverse=True)[:400]
-    beam = [(sc, s) for sc, s in beam if len(set(s) & set(der[:5])) <= 1]
     choisies = []
     for sc, s in beam:
         if all(len(set(s) ^ set(o)) >= 4 for o in choisies): choisies.append(s)
@@ -453,8 +452,7 @@ def sequences(H, PN, nb=6):
     et = sorted(((PN[5][a] * PN[6][b] * (pairs[(a, b)] + 1) ** 0.3, a, b) for a in PN[5] for b in PN[6] if a < b), reverse=True)
     out = []
     for k, s in enumerate(choisies):
-        rec = len(set(s) & set(der[:5]))
-        ok = [(a, b) for _, a, b in et if rec + len({a, b} & set(der[5:])) <= 1] or [(et[0][1], et[0][2])]
+        ok = [(a, b) for _, a, b in et]
         a, b = ok[min(k, 2) % len(ok)] if k < 3 else ok[k % min(3, len(ok))]
         out.append(list(s) + [a, b])
     return out
@@ -778,7 +776,7 @@ EPREUVE_TIRAGES = 4      # un réglage à l'épreuve qui n'a pas battu le régla
 EPREUVE_MAX = 6          # réglages à l'épreuve des vrais tirages en même temps (celui affiché compris)
 ARCHIVE_MAX = 60         # ses anciens réglages, réessayés à chaque nouveau tirage
 DUREE_ESSAIS_S = 50 * 60  # au plus 50 min d'essais par passage : les passages ne s'empilent pas sur le Mac
-MESURE = "numeros_place_seq1"   # ce qui est compté depuis le 09/12 : les numéros de la 1re séquence sortis à leur place
+MESURE = "numeros_place_seq1_v2"   # ce qui est compté : les numéros de la 1re séquence sortis à leur place (v2 : séquence sans limite « repris du tirage d'avant », 10/12)
 ANNONCES = []            # ce qui a changé à l'épreuve pendant ce passage (auto.py l'écrit dans son journal)
 
 

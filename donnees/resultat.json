@@ -9,21 +9,30 @@
   8
  ],
  "apres_cle": "11-22-24-26-36-5-8",
- "date": "10/12/2026 04:45",
+ "date": "10/12/2026 16:56",
  "sequence": [
-  13,
+  11,
   14,
   23,
   36,
   46,
-  5,
+  7,
   10
  ],
  "autres": [
   [
-   13,
+   11,
    14,
    33,
+   36,
+   46,
+   7,
+   10
+  ],
+  [
+   11,
+   14,
+   23,
    36,
    46,
    5,
@@ -31,49 +40,40 @@
   ],
   [
    13,
-   14,
+   15,
    23,
    36,
    46,
-   2,
-   10
+   5,
+   8
   ],
   [
-   13,
+   11,
    15,
    29,
    36,
    46,
-   4,
-   10
-  ],
-  [
    2,
-   15,
-   23,
-   36,
-   46,
-   7,
    10
   ],
   [
-   13,
+   11,
    16,
    28,
    36,
    46,
-   2,
+   5,
    10
   ]
  ],
  "positions": [
   {
    "pos": "n1",
-   "numero": 13,
+   "numero": 11,
    "memes": [
-    3,
-    23,
-    33
+    1,
+    21,
+    31
    ],
    "chiffres": [
     1,
@@ -82,7 +82,7 @@
     5
    ],
    "autres": [
-    11,
+    13,
     2,
     4,
     16
@@ -93,10 +93,10 @@
     2,
     4
    ],
-   "tests_pour": 5,
+   "tests_pour": 7,
    "tests_total": 10,
-   "force": 0.188,
-   "pourquoi": "Chiffre 3 : 5 avis pour, 5 contre. L'historique de cette place le met 3e : dans ce cas, il est sorti 43 fois sur 306. Ce qui suit d'habitude ce tirage le met 2e : dans ce cas, il est sorti 38 fois sur 306. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 8 fois sur 50, et le bon était dans mes 4 premiers 22 fois. Numéro 13 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine. LOTERIE le donne aussi (6 d'affilée, 2 méthodes). Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit. Piste 6 : la dizaine des méthodes LOTERIE est d'accord.",
+   "force": 0.214,
+   "pourquoi": "Chiffre 1 : 7 avis pour, 3 contre. SURVIE le met 1er : dans ce cas, il est sorti 2 fois sur 7. EXPLORER le met 1er : dans ce cas, il est sorti 41 fois sur 306. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 8 fois sur 50, et le bon était dans mes 4 premiers 22 fois. Numéro 11 : c'est le meilleur mélange des indices, mais aucun ne le met seul en tête : la dizaine reste incertaine. LOTERIE le donne aussi (6 d'affilée, 5 méthodes). Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit. Piste 6 : la dizaine des méthodes LOTERIE est d'accord.",
    "bulletin": "Sur les 50 derniers tirages rejoués, le bon chiffre était dans mon top 4 22 fois."
   },
   {
@@ -229,7 +229,7 @@
   },
   {
    "pos": "e1",
-   "numero": 5,
+   "numero": 7,
    "memes": [],
    "chiffres": [
     5,
@@ -238,9 +238,9 @@
     2
    ],
    "autres": [
+    5,
     4,
     2,
-    7,
     6
    ],
    "top4": [
@@ -249,10 +249,10 @@
     2,
     7
    ],
-   "tests_pour": 4,
+   "tests_pour": 1,
    "tests_total": 8,
-   "force": 0.225,
-   "pourquoi": "Chiffre 5 : 4 avis pour, 4 contre. Les niches non carrées le mettent 2e : dans ce cas, il est sorti 2 fois sur 7. La répétition du dernier tirage le met 1er : dans ce cas, il est sorti 45 fois sur 306. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 10 fois sur 50, et le bon était dans mes 4 premiers 26 fois. LOTERIE le donne exactement ici (5 d'affilée, 2 méthodes).",
+   "force": 0.052,
+   "pourquoi": "Chiffre 7 : 1 avis pour, 7 contre. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 10 fois sur 50, et le bon était dans mes 4 premiers 26 fois. LOTERIE le donne exactement ici (5 d'affilée, 6 méthodes).",
    "bulletin": "Sur les 50 derniers tirages rejoués, le bon chiffre était dans mon top 4 26 fois."
   },
   {
@@ -285,7 +285,7 @@
   }
  ],
  "relecture": [
-  "e1 : 2 → 5 (j'étais trop bas)"
+  "e1 : 5 → 7 (j'étais trop bas)"
  ],
  "tests": {
   "Place habituelle": {
@@ -752,8 +752,8 @@
   "sequence": {
    "n": 50,
    "numeros": 33,
-   "etoiles": 17,
-   "meilleur": 69
+   "etoiles": 21,
+   "meilleur": 75
   },
   "lecons": [
    "En n1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 152 fois sur 306.",
@@ -813,7 +813,7 @@
    "En relisant mes notes : En e1, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026, 08-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 96 fois et perdre 35 fois : j'en tiens compte.",
    "En relisant mes notes : En e2, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 21 fois et perdre 28 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 27-11-2026, 01-12-2026, 04-12-2026 : j'en tiens compte.",
-   "Mon registre : 229 changements essayés et notés, 6 m'ont aidé, 223 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+   "Mon registre : 76 changements essayés et notés, 3 m'ont aidé, 73 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
    "Mes idées : 3734 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
    "Sur les vrais tirages, j'ai trouvé 6 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 4. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
    "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
