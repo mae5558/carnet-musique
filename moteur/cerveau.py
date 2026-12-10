@@ -11,8 +11,8 @@ Avec cette mémoire il apprend, tirage après tirage, du plus ancien au plus ré
   - ses propres résultats (son bulletin), calculés à chaque fois AVANT d'apprendre le tirage.
 
 Pour le prochain tirage il croise tous les tests selon ce qu'il a appris, passe du chiffre
-au numéro entier (place habituelle du numéro, numéros LOTERIE), puis regarde l'ensemble
-(numéros qui se suivent souvent) pour former les séquences. Il explique chaque choix et,
+au numéro entier (place habituelle du numéro, numéros LOTERIE), puis forme les séquences
+en gardant ses 1ers choix, rangés (numéros et étoiles). Il explique chaque choix et,
 quand le tirage sort, il note ses erreurs et qui avait raison."""
 import collections, math, sys, time
 from . import config as C
@@ -435,7 +435,10 @@ def numeros(m, H, i, PU, e):
 def sequences(H, PN, nb=6):
     """Regarde l'ensemble : numéros rangés, et il garde ses 1ers choix. (Plus de préférence pour les numéros « qui se suivent
     souvent » depuis le 09/12 : 26 → 35 numéros à leur place sur 50 tirages. Plus de limite « au plus 1 repris du tirage
-    d'avant » depuis le 10/12 : elle jetait ses 1ers choix, comme le 36 du 08/12 ; 35 → 37 sur 50 tirages, 160 sur 306.)"""
+    d'avant » depuis le 10/12 : elle jetait ses 1ers choix, comme le 36 du 08/12 ; 35 → 37 sur 50 tirages, 160 sur 306.
+    Plus de bonus « paire d'étoiles sortie souvent ensemble » depuis le 10/12 au soir : compté sur tout le passé depuis 2004,
+    il défavorisait les étoiles 10, 11 et 12 (qui n'existent que depuis 2011 et 2016) et jetait le 1er choix pour e2 dans
+    10 tirages sur 50 ; les 2 étoiles sont maintenant les 1ers choix du cerveau pour e1 et e2 : 37 → 40 sur 50 tirages.)"""
     cand = [sorted(PN[i], key=lambda x: -PN[i][x])[:9] for i in range(5)]
     beam = [(math.log(PN[0][x]), (x,)) for x in cand[0]]
     for i in range(1, 5):
@@ -448,8 +451,7 @@ def sequences(H, PN, nb=6):
     for sc, s in beam:
         if all(len(set(s) ^ set(o)) >= 4 for o in choisies): choisies.append(s)
         if len(choisies) == nb: break
-    pairs = collections.Counter(tuple(d[5:]) for d in H)
-    et = sorted(((PN[5][a] * PN[6][b] * (pairs[(a, b)] + 1) ** 0.3, a, b) for a in PN[5] for b in PN[6] if a < b), reverse=True)
+    et = sorted(((PN[5][a] * PN[6][b], a, b) for a in PN[5] for b in PN[6] if a < b), reverse=True)
     out = []
     for k, s in enumerate(choisies):
         ok = [(a, b) for _, a, b in et]
@@ -776,7 +778,7 @@ EPREUVE_TIRAGES = 4      # un réglage à l'épreuve qui n'a pas battu le régla
 EPREUVE_MAX = 6          # réglages à l'épreuve des vrais tirages en même temps (celui affiché compris)
 ARCHIVE_MAX = 60         # ses anciens réglages, réessayés à chaque nouveau tirage
 DUREE_ESSAIS_S = 50 * 60  # au plus 50 min d'essais par passage : les passages ne s'empilent pas sur le Mac
-MESURE = "numeros_place_seq1_v2"   # ce qui est compté : les numéros de la 1re séquence sortis à leur place (v2 : séquence sans limite « repris du tirage d'avant », 10/12)
+MESURE = "numeros_place_seq1_v3"   # ce qui est compté : les numéros de la 1re séquence sortis à leur place (v2 : séquence sans limite « repris du tirage d'avant », 10/12 ; v3 : étoiles sans bonus des paires, 10/12 soir)
 ANNONCES = []            # ce qui a changé à l'épreuve pendant ce passage (auto.py l'écrit dans son journal)
 
 

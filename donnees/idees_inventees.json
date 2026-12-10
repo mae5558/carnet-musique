@@ -24202,5 +24202,109 @@
    "Atlas boussole 4 A"
   ],
   "nom": "invention G985"
+ },
+ {
+  "type": "cycle",
+  "K": 14,
+  "dec": 1,
+  "nom": "invention M1691"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "rang du tirage",
+  "nom": "invention M1692"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1622",
+   "Atlas demi-tour A",
+   "contraire de après le numéro de n4"
+  ],
+  "nom": "invention M1693"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1694"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 2,
+  "c": -3,
+  "d": -2,
+  "q": 2,
+  "nom": "invention M1695"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Bande serrée 2x-1y+1",
+   "glisse +1 lag 2"
+  ],
+  "nom": "invention M1696"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1697"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1698"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "Atlas plus proches 5 B",
+  "nom": "invention M1699"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 25,
+  "nom": "invention M1700"
  }
 ]
