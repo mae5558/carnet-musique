@@ -9,11 +9,11 @@
   8
  ],
  "apres_cle": "11-22-24-26-36-5-8",
- "date": "09/12/2026 21:43",
+ "date": "10/12/2026 02:28",
  "sequence": [
   13,
   14,
-  27,
+  23,
   36,
   46,
   5,
@@ -22,8 +22,8 @@
  "autres": [
   [
    13,
-   24,
-   27,
+   14,
+   33,
    36,
    46,
    5,
@@ -32,7 +32,7 @@
   [
    13,
    14,
-   27,
+   23,
    36,
    46,
    2,
@@ -40,17 +40,17 @@
   ],
   [
    13,
-   14,
    15,
-   16,
+   29,
    36,
+   46,
    4,
    10
   ],
   [
-   13,
+   2,
    15,
-   28,
+   23,
    36,
    46,
    7,
@@ -59,7 +59,7 @@
   [
    13,
    16,
-   23,
+   28,
    36,
    46,
    2,
@@ -133,11 +133,11 @@
   },
   {
    "pos": "n3",
-   "numero": 27,
+   "numero": 23,
    "memes": [
-    37,
-    17,
-    7
+    13,
+    33,
+    43
    ],
    "chiffres": [
     9,
@@ -147,9 +147,9 @@
    ],
    "autres": [
     14,
-    23,
     15,
-    29
+    29,
+    28
    ],
    "top4": [
     14,
@@ -157,10 +157,10 @@
     15,
     29
    ],
-   "tests_pour": 6,
+   "tests_pour": 0,
    "tests_total": 9,
-   "force": 0.144,
-   "pourquoi": "Chiffre 7 : 6 avis pour, 3 contre. Les niches non carrées le mettent 4e : dans ce cas, il est sorti 2 fois sur 7. L'historique de cette place le met 4e : dans ce cas, il est sorti 39 fois sur 306. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 6 fois sur 50, et le bon était dans mes 4 premiers 21 fois. Numéro 27 : choisi par la place habituelle (bonne dizaine 103 fois sur 306 en n3). LOTERIE le donne aussi (5 d'affilée, 2 méthodes). Piste 6 : la dizaine des méthodes LOTERIE est d'accord.",
+   "force": 0.064,
+   "pourquoi": "Chiffre 3 : 0 avis pour, 9 contre. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 6 fois sur 50, et le bon était dans mes 4 premiers 21 fois. Numéro 23 : choisi par la place habituelle (bonne dizaine 103 fois sur 306 en n3). LOTERIE le donne aussi (6 d'affilée, 3 méthodes). Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit. Piste 6 : la dizaine des méthodes LOTERIE est d'accord.",
    "bulletin": "Sur les 50 derniers tirages rejoués, le bon chiffre était dans mon top 4 21 fois."
   },
   {
@@ -751,9 +751,9 @@
   },
   "sequence": {
    "n": 50,
-   "numeros": 25,
-   "etoiles": 15,
-   "meilleur": 78
+   "numeros": 33,
+   "etoiles": 17,
+   "meilleur": 69
   },
   "lecons": [
    "En n1, j'écoute surtout l'historique de cette place : le bon chiffre était dans son top 4 152 fois sur 306.",
@@ -813,8 +813,8 @@
    "En relisant mes notes : En e1, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026, 08-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 96 fois et perdre 35 fois : j'en tiens compte.",
    "En relisant mes notes : En e2, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 21 fois et perdre 28 fois : je le retire ici, seulement à cette place.",
    "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 27-11-2026, 01-12-2026, 04-12-2026 : j'en tiens compte.",
-   "Mon registre : 339 changements essayés et notés, 10 m'ont aidé, 329 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-   "Mes idées : 3704 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+   "Mon registre : 109 changements essayés et notés, 3 m'ont aidé, 106 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+   "Mes idées : 3724 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
    "Sur les vrais tirages, j'ai trouvé 6 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 4. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
    "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
    "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",

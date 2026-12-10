@@ -23414,5 +23414,206 @@
    ]
   ],
   "nom": "invention M1630"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1182",
+   "formule 1x+2y+3"
+  ],
+  "nom": "invention M1631"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1632"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M368",
+  "garde": "glisse -1 lag 4",
+  "nom": "invention M1633"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -2,
+  "c": -2,
+  "d": -1,
+  "q": 5,
+  "nom": "invention M1634"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "Atlas centre de gravité B"
+  ],
+  "nom": "invention M1635"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 12,
+  "nom": "invention M1636"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1248",
+  "garde": "après les chiffres de n2 et n4",
+  "nom": "invention M1637"
+ },
+ {
+  "type": "cycle",
+  "K": 42,
+  "dec": 4,
+  "nom": "invention M1638"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "Atlas girouette haut-bas 3 A",
+  "nom": "invention M1639"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1640"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "Bande serrée 1x+0y+1"
+  ],
+  "nom": "invention M1641"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1559",
+   "après une montée"
+  ],
+  "nom": "invention M1642"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "Atlas girouette haut-bas 1 A",
+  "nom": "invention M1643"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    1
+   ],
+   [
+    6,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1644"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1645"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 6,
+  "nom": "invention M1646"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 3,
+  "nom": "invention M1647"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1648"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "Marée 4"
+  ],
+  "nom": "invention M1649"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Atlas boussole même distance 4 B",
+   "Bande serrée 2x-1y+1"
+  ],
+  "nom": "invention M1650"
  }
 ]
