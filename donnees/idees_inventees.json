@@ -23906,5 +23906,116 @@
   "W": 150,
   "demi": 100,
   "nom": "invention M1670"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "Bande serrée 1x+0y+1",
+   "absent 1"
+  ],
+  "nom": "invention M1671"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G390",
+   "contraire de cycle 18",
+   "formule 1x+2y-1"
+  ],
+  "nom": "invention M1672"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1256",
+   "Portrait de la montée"
+  ],
+  "nom": "invention M1673"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1674"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": -1,
+  "d": -2,
+  "q": 1,
+  "nom": "invention M1675"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1676"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1677"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "Pont de l'écart avec n2"
+  ],
+  "nom": "invention M1678"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "formule 1x-2y+2",
+   "Empreinte de la place 20"
+  ],
+  "nom": "invention M1679"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1680"
  }
 ]
