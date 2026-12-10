@@ -24017,5 +24017,86 @@
    ]
   ],
   "nom": "invention M1680"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1491",
+   "Carte de Moon même trajet 2.0",
+   "plus n3"
+  ],
+  "nom": "invention G976"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1491",
+  "garde": "après les chiffres de n2 et n4",
+  "nom": "invention G977"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Numéros compagnons"
+  ],
+  "nom": "invention G978"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1559",
+   "formule 2x-1y+3"
+  ],
+  "nom": "invention G979"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1327",
+  "garde": "diagonale droite",
+  "nom": "invention G980"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Pas circulaire 5"
+  ],
+  "nom": "invention G981"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G982"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1213",
+  "garde": "Carte même trajet 1-1",
+  "nom": "invention G983"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1491",
+  "garde": "Portrait grande arrivée",
+  "nom": "invention G984"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M868",
+   "Atlas boussole 4 A"
+  ],
+  "nom": "invention G985"
  }
 ]
