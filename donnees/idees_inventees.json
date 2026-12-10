@@ -23812,5 +23812,99 @@
    "jumeaux étoile"
   ],
   "nom": "invention G975"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "Bande large 2x+1y-1",
+   "Regarde-et-dis"
+  ],
+  "nom": "invention M1661"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1662"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1622",
+  "garde": "Carte de Moon trajet habituel 1.0",
+  "nom": "invention M1663"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1664"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "Portrait grande étoile",
+   "formule 1x-1y+2"
+  ],
+  "nom": "invention M1665"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "Résonance mod 2 sur 2",
+  "nom": "invention M1666"
+ },
+ {
+  "type": "cycle",
+  "K": 29,
+  "dec": 4,
+  "nom": "invention M1667"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": -2,
+  "d": -2,
+  "q": 1,
+  "nom": "invention M1668"
+ },
+ {
+  "type": "cycle",
+  "K": 52,
+  "dec": 0,
+  "nom": "invention M1669"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 100,
+  "nom": "invention M1670"
  }
 ]

@@ -11967,6 +11967,40 @@
     25
    ],
    [
+    "invention M1668",
+    [
+     [
+      4,
+      25
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      21,
+      225
+     ]
+    ],
+    25
+   ],
+   [
     "invention G860",
     [
      [
@@ -12203,40 +12237,6 @@
      ]
     ],
     25
-   ],
-   [
-    "invention M1268",
-    [
-     [
-      0,
-      16
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      25,
-      234
-     ]
-    ],
-    16
    ]
   ],
   "n2": [
@@ -14359,6 +14359,40 @@
     17
    ],
    [
+    "invention M1666",
+    [
+     [
+      4,
+      17
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      21,
+      233
+     ]
+    ],
+    17
+   ],
+   [
     "invention M868",
     [
      [
@@ -14663,40 +14697,6 @@
      ]
     ],
     17
-   ],
-   [
-    "invention G303",
-    [
-     [
-      4,
-      17
-     ],
-     [
-      0,
-      3
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      21,
-      230
-     ]
-    ],
-    17
    ]
   ]
  },
@@ -14781,7 +14781,7 @@
   "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 103 fois sur 306 (contre 85 sur 300 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 132 fois sur 306 (contre 81 sur 306 pour Idée : tranche du voisin).",
   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 224 fois sur 306 (contre 160 sur 306 pour Idée : tranche du voisin).",
-  "En n1, mon idée la mieux prouvée : « invention M435 », mais seulement les chiffres que « Prédiction linéaire 6 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 14.",
+  "En n1, mon idée la mieux prouvée : le dernier chiffre de 2 × dernier numéro +1 × avant-dernier -2 × n2 -2. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 25.",
   "En n2, mon idée la mieux prouvée : « Almanach semaine », mais seulement les chiffres que « en baisse 10/100 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 15.",
   "En n3, mon idée la mieux prouvée : « invention M863 », mais seulement les chiffres que « contraire de suite du chiffre » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 12.",
   "En n4, mon idée la mieux prouvée : « plus e2 », mais seulement les chiffres que « Numéros oubliés du tirage » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 10.",
@@ -14796,8 +14796,8 @@
   "En relisant mes notes : En e1, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026, 08-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 96 fois et perdre 35 fois : j'en tiens compte.",
   "En relisant mes notes : En e2, j'étais trop bas les 27-11-2026, 01-12-2026, 04-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 21 fois et perdre 28 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop haute les 27-11-2026, 01-12-2026, 04-12-2026 : j'en tiens compte.",
-  "Mon registre : 76 changements essayés et notés, 3 m'ont aidé, 73 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 3734 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mon registre : 143 changements essayés et notés, 5 m'ont aidé, 138 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+  "Mes idées : 3754 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 6 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 4. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",
