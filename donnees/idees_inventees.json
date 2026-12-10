@@ -24019,6 +24019,110 @@
   "nom": "invention M1680"
  },
  {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 50,
+  "nom": "invention M1681"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1682"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1683"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": 4,
+  "d": 1,
+  "q": 1,
+  "nom": "invention M1684"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "formule 3x+1y-1",
+  "nom": "invention M1685"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "contraire de après les chiffres de n1 et n2",
+   "après les chiffres de n1 et n2"
+  ],
+  "nom": "invention M1686"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1687"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "même jour",
+   "cycle 6"
+  ],
+  "nom": "invention M1688"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1689"
+ },
+ {
+  "type": "cycle",
+  "K": 30,
+  "dec": 5,
+  "nom": "invention M1690"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention M1491",
