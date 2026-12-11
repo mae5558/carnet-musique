@@ -24952,5 +24952,93 @@
    "miroir 13"
   ],
   "nom": "invention M1760"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1668",
+   "Ressort"
+  ],
+  "nom": "invention M1761"
+ },
+ {
+  "type": "cycle",
+  "K": 58,
+  "dec": 0,
+  "nom": "invention M1762"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G994",
+  "garde": "contraire de après le numéro de n1",
+  "nom": "invention M1763"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1764"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": -3,
+  "d": 2,
+  "q": 0,
+  "nom": "invention M1765"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "après les chiffres de n1 et e2",
+   "après la tranche de n3"
+  ],
+  "nom": "invention M1766"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G994",
+   "même somme par 10"
+  ],
+  "nom": "invention M1767"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "SINDy"
+  ],
+  "nom": "invention M1768"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G908",
+   "Atlas girouette double 3 A",
+   "contraire de après le numéro de e1"
+  ],
+  "nom": "invention M1769"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Écart le plus fidèle",
+   "Atlas boussole 3 A"
+  ],
+  "nom": "invention M1770"
  }
 ]
