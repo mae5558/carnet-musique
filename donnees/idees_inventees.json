@@ -24306,5 +24306,98 @@
   "W": 12,
   "demi": 25,
   "nom": "invention M1700"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 3,
+  "nom": "invention M1701"
+ },
+ {
+  "type": "cycle",
+  "K": 26,
+  "dec": 4,
+  "nom": "invention M1702"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "contraire de mémoire courte 8",
+   "absent 8"
+  ],
+  "nom": "invention M1703"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1704"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1491",
+   "il y a 16 tirages",
+   "formule 3x+2y+2"
+  ],
+  "nom": "invention M1705"
+ },
+ {
+  "type": "cycle",
+  "K": 2,
+  "dec": 1,
+  "nom": "invention M1706"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1707"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Atlas girouette double 1 A",
+   "Métronome 4"
+  ],
+  "nom": "invention M1708"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "somme du tirage",
+   "cycle 4"
+  ],
+  "nom": "invention M1709"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "Atlas longue marche B"
+  ],
+  "nom": "invention M1710"
  }
 ]
