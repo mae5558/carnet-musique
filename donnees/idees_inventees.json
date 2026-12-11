@@ -24399,5 +24399,102 @@
    "Atlas longue marche B"
   ],
   "nom": "invention M1710"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "retard toutes places"
+  ],
+  "nom": "invention G986"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G987"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 6,
+  "nom": "invention G988"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G989"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1182",
+   "Carte retour au centre 2",
+   "voisin de gauche"
+  ],
+  "nom": "invention G990"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "Bande serrée 2x+1y+1"
+  ],
+  "nom": "invention G991"
+ },
+ {
+  "type": "cycle",
+  "K": 48,
+  "dec": 0,
+  "nom": "invention G992"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G993"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1213",
+  "garde": "Loi exacte",
+  "nom": "invention G994"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 25,
+  "nom": "invention G995"
  }
 ]
