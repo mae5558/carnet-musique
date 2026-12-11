@@ -24880,5 +24880,77 @@
    ]
   ],
   "nom": "invention M1750"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "diagonale gauche"
+  ],
+  "nom": "invention M1751"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1559",
+   "continuation",
+   "moins n5"
+  ],
+  "nom": "invention M1752"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "Atlas boussole 2 A",
+  "nom": "invention M1753"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M971",
+  "garde": "Atlas girouette haut-bas 2 B",
+  "nom": "invention M1754"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1491",
+  "garde": "absent 2",
+  "nom": "invention M1755"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1559",
+   "Analogues de Lorenz 3"
+  ],
+  "nom": "invention M1756"
+ },
+ {
+  "type": "cycle",
+  "K": 17,
+  "dec": 2,
+  "nom": "invention M1757"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1622",
+   "mêmes doublons d'unités"
+  ],
+  "nom": "invention M1758"
+ },
+ {
+  "type": "cycle",
+  "K": 24,
+  "dec": 3,
+  "nom": "invention M1759"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M868",
+   "formule 1x+0y+3",
+   "miroir 13"
+  ],
+  "nom": "invention M1760"
  }
 ]
