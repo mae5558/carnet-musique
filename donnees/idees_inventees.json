@@ -24600,5 +24600,100 @@
   "W": 150,
   "demi": 25,
   "nom": "invention G995"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G908",
+  "garde": "Tiers",
+  "nom": "invention M1721"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M841",
+   "il y a 26 tirages",
+   "il y a 10 tirages"
+  ],
+  "nom": "invention M1722"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1723"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1724"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 3,
+  "c": -3,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M1725"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1485",
+   "cycle 23"
+  ],
+  "nom": "invention M1726"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "formule 1x+2y+1"
+  ],
+  "nom": "invention M1727"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": 0,
+  "d": 1,
+  "q": 6,
+  "nom": "invention M1728"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "formule 1x-1y+1"
+  ],
+  "nom": "invention M1729"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1730"
  }
 ]
