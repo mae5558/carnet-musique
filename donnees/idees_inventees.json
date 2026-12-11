@@ -24695,5 +24695,96 @@
    ]
   ],
   "nom": "invention M1730"
+ },
+ {
+  "type": "cycle",
+  "K": 27,
+  "dec": 0,
+  "nom": "invention M1731"
+ },
+ {
+  "type": "filtre",
+  "idee": "somme du tirage",
+  "garde": "cycle 23",
+  "nom": "invention M1732"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 12,
+  "nom": "invention M1733"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "Portrait somme haute",
+   "Carte de Moon trajet habituel 1.0"
+  ],
+  "nom": "invention M1734"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "suite de n1"
+  ],
+  "nom": "invention M1735"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M868",
+   "formule 3x+2y-3",
+   "Van Eck du chiffre"
+  ],
+  "nom": "invention M1736"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M703",
+  "garde": "Pas circulaire 5",
+  "nom": "invention M1737"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1738"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "il y a 15 tirages",
+   "contraire de cycle 29"
+  ],
+  "nom": "invention M1739"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1740"
  }
 ]
