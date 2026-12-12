@@ -25764,5 +25764,88 @@
   "d": 2,
   "q": 1,
   "nom": "invention G1015"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": 3,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M1831"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 3,
+  "nom": "invention M1832"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "contraire de cycle 26",
+   "Carte trajet moyen 3"
+  ],
+  "nom": "invention M1833"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 3,
+  "c": 3,
+  "d": -2,
+  "q": 2,
+  "nom": "invention M1834"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "tendance 6",
+   "contraire de après les chiffres de n2 et n3"
+  ],
+  "nom": "invention M1835"
+ },
+ {
+  "type": "cycle",
+  "K": 8,
+  "dec": 4,
+  "nom": "invention M1836"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "les 10 plus proches",
+   "le plus fréquent 3"
+  ],
+  "nom": "invention M1837"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "il y a 156 tirages",
+   "Atlas boussole 1 B"
+  ],
+  "nom": "invention M1838"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": -4,
+  "d": -1,
+  "q": 4,
+  "nom": "invention M1839"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1824",
+   "jumeaux numéro et étoile"
+  ],
+  "nom": "invention M1840"
  }
 ]
