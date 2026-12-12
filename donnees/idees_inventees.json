@@ -25240,5 +25240,100 @@
    "Atlas rebond sur le bord C"
   ],
   "nom": "invention M1790"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 12,
+  "nom": "invention G996"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 6,
+  "nom": "invention G997"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "Trace longue de la place",
+  "nom": "invention G998"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G999"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "Numéros voisins fidèles"
+  ],
+  "nom": "invention G1000"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M435",
+  "garde": "Bande serrée 1x+0y+1",
+  "nom": "invention G1001"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "contraire de après le chiffre de n4"
+  ],
+  "nom": "invention G1002"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "retard toutes places",
+   "Atlas virage répété A"
+  ],
+  "nom": "invention G1003"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "après le même sens",
+   "formule 2x+0y+0"
+  ],
+  "nom": "invention G1004"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G1005"
  }
 ]
