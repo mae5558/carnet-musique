@@ -25040,5 +25040,117 @@
    "Atlas boussole 3 A"
   ],
   "nom": "invention M1770"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M24",
+  "garde": "Markov caché 2 états",
+  "nom": "invention M1771"
+ },
+ {
+  "type": "cycle",
+  "K": 24,
+  "dec": 3,
+  "nom": "invention M1772"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1773"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G994",
+   "Étoile miroir",
+   "Bande serrée 1x+2y-1"
+  ],
+  "nom": "invention M1774"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M841",
+   "Carte de Moon même trajet 1.0",
+   "même e1"
+  ],
+  "nom": "invention M1775"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": -2,
+  "d": 2,
+  "q": 5,
+  "nom": "invention M1776"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1777"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 5,
+  "nom": "invention M1778"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "Atlas girouette double 2 B",
+   "NVAR adaptatif"
+  ],
+  "nom": "invention M1779"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1780"
  }
 ]

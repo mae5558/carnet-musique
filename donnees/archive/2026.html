@@ -97,7 +97,7 @@
 				<li class="mobileXS"><a href="/fr/resultats" title="Résultats EuroMillions"><img src="/images/icons/results.svg" alt="Icon">Résultats</a></li>
 				<li class="mobileXS"><a href="/fr/verificateur-de-resultat" title="Vérificateur EuroMillions"><img src="/images/icons/checker.svg" alt="Icon">Vérificateur</a></li>
 				
-					<li class="tickets"><a href="/fr/jouer" title="Jouer EuroMillions"><img src="/images/icons/tickets-blue.svg" alt="Icon" class="spin">Jouer</a></li>
+					<li><a href="/fr/jouer/emc-play" title="Jeux de casino avec gains instantanés" rel="noopener" target="_blank"><img src="/images/icons/dice.svg" alt="Icon" class="spin">Casino</a></li>
 				
 			</ul>
 			
@@ -152,7 +152,7 @@
 					<a href="/fr/resultats" title="Résultats de l'EuroMillions">Résultats</a>
 					<span class="openSub mobile">+</span>
 					<ul>
-						<li><a href="/fr/resultats/08-12-2026" title="Dernier résultat de l'EuroMillions">Dernier résultat</a></li>
+						<li><a href="/fr/resultats/11-12-2026" title="Dernier résultat de l'EuroMillions">Dernier résultat</a></li>
 						
 							<li><a href="/fr/my-million" title="My Million de l'EuroMillions">My Million</a></li>
 							<li><a href="/fr/etoile-plus" title="Etoile+">Etoile+</a></li>
@@ -285,110 +285,41 @@
 	
 	
 
-	<form class="box bannerBox j4 fx btwn acen wrapSM" id="widgetForm" name="widgetForm" action="/fr/jouer/euromillions?AS=3&AR=59" rel="nofollow noopener" target="_blank" onsubmit="submitWidget(this); return this.result;">
-
-		<div>
-	
-			Le jackpot ce soir est estimé à:
-				
-		
-				<div class="jackpot">157 millions €</div>
-		
-				
-		
+<div class="box megawin">
+	<div class="bg"><img src="/images/layout/megawin-bg.jpg" alt="MegaWin Background" /></div>
+	<div class="inner">
+		<div class="fx col gap20">
+			<img src="/images/layout/megawin-logo.svg" class="megaWinLogo" alt="MegaWin Logo" />
+			<div class="h2"><span>Bonus de 300 %</span> jusqu'à <span>3 000 €</span> plus <span>100 tours gratuits</span></div>
 		</div>
+		<a href="/fr/jouer/megawineu-casino" rel="nofollow noopener" target="_blank" title="Jouer maintenant" class="megawinBtn">JOUER MAINTENANT</a>
+	</div>
 	
-		<script>
-			var m = 5; 		//Main Balls
-			var b = 2;		//Bonus Balls
-			var mp = 50;	//Main ball pool
-			var bp = 12;	//Bonus ball pool
+</div>
 
-			function submitWidget(form) {
-				if(window.ga) ga('send','event','WidgetBnr','submit','/fr/archive-resultats-2026');
-				form.result = submitForm(form);
-			}
-		</script>
-
-		
-			<script src="/js/widget-jackpot.js"></script>
-		
-		
-		<div class="centred">
-
-			<p>Sélectionnez cinq numéros (1-50) et deux étoiles (1-12):</p>
-
-			
-				<div id="widget-line-1" class="widget-line">
-					<input class="quickpick-input input-number" id="jn_1_1" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-number" id="jn_1_2" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-number" id="jn_1_3" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-number" id="jn_1_4" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-number" id="jn_1_5" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-joker" id="jn_1_6" name="BonusNumbers" type="tel">
-					<input class="quickpick-input input-joker" id="jn_1_7" name="BonusNumbers" type="tel">
-					<div class="inline">
-						<a href="javascript:void(0);" onclick="quickPick(1)" class="wand"></a>
-						<a href="javascript:void(0);" onclick="clearLine(1);" class="trash"></a>
-					</div>
-				</div>
-			
-				<div id="widget-line-2" class="widget-line">
-					<input class="quickpick-input input-number" id="jn_2_1" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-number" id="jn_2_2" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-number" id="jn_2_3" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-number" id="jn_2_4" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-number" id="jn_2_5" name="MainNumbers" type="tel">
-					<input class="quickpick-input input-joker" id="jn_2_6" name="BonusNumbers" type="tel">
-					<input class="quickpick-input input-joker" id="jn_2_7" name="BonusNumbers" type="tel">
-					<div class="inline">
-						<a href="javascript:void(0);" onclick="quickPick(2)" class="wand"></a>
-						<a href="javascript:void(0);" onclick="clearLine(2);" class="trash"></a>
-					</div>
-				</div>
-			
-		
-		</div>
-
-		<div class="centred">
-
-			<div class="tmrTop">
-				<span>Temps restant:</span>
-				<div id="timer"></div>
-			</div>
-
-			<script>
-				addLoadEvent(function(){
-					let drawDate = new Date("2026-12-11T19:30:00"), 
-					now = new Date("2026-12-11T18:54:15"), 
-					s = (drawDate-now)/1000;
-					timerDisplay("timer",s>0?s--:0);
-				});
-				function timerDisplay(eID,seconds) {
-					var el = document.getElementById(eID);
-					if (el) {
-						el.innerHTML = 
-						Math.floor(seconds / 86400) + "<span>j</span> " + 
-						Math.floor(seconds % 86400 / 3600) + "<span>h</span> " + 
-						Math.floor(seconds % 3600 / 60) + "<span>m</span> " + 
-						Math.floor(seconds % 60) + "<span>s</span>";
-						if (seconds > 0) setTimeout(function(){seconds--;timerDisplay(eID,seconds)},1000);
-					}
-				}
-			</script>
-		
-			
-		
-			<input id="BrandID" name="BrandID" value="1" type="hidden">
-			<input id="ticket" name="ticket" value="" type="hidden">
-			<input id="AS" name="AS" value="3" type="hidden">
-			<input id="AR" name="AR" value="59" type="hidden">
-			<input type="submit" value="Acheter des billets" class="btn cta">
-
-		</div>
-
-	</form>
-	
+	<style>
+		.megawin {max-width:100%; overflow:hidden; padding:0; height:250px;position:relative; border:solid 6px transparent; background:linear-gradient(#242424, #242424) padding-box, linear-gradient( 115deg, #bb8d56, #4c3a26, #bb8d56) border-box; position:relative;}
+		.megawin .h2 {color:#fff; line-height:13px; font-weight:400; font-size:22px; position:absolute; top:74px; left:-100vw; animation:megaWinMoveIn .6s linear forwards; animation-delay:.8s;}
+		.megawin .h2 span {font-weight:700; color:rgb(246,186,109); font-size:32px;}
+		.megawin .inner {padding:30px; height:100%;}
+		.megawin .bg {position:absolute;}
+		.megawin .bg img {max-width:1600px; animation:megaWinMove 1.4s linear forwards; align-self:center;}
+		.megaWinLogo {height:55px; width:95px; position:absolute; left:-100vw; animation:megaWinMoveIn .9s linear forwards;}
+		.gap20 {gap:20px; margin-bottom:30px;}
+		.megawinBtn {font-size:22px; padding:15px 30px; font-weight:700; background:rgb(188,140,78); color:#fff; border:solid 1px rgb(209,181,146); border-radius:5px; text-decoration:none;display:block; position:absolute; bottom:-30vh; box-shadow:0 6px 12px 4px #000; animation:megaWinMoveUp .7s linear forwards; animation-delay:1.4s;}
+		.megawinBtn:hover {color:#fff; box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25), inset 0 5px 5px #633e10, inset 0 -5px 5px #633e10;}
+		@keyframes megaWinMoveUp {from {bottom:-30vh} to {bottom:2.4vh;}}
+		@keyframes megaWinMoveIn {from {left:-60vw} to {left:0;}}
+		@keyframes megaWinMove {from {max-width:1600px;} to {max-width:1180px;}}
+		@media (max-width: 880px) {
+			.megawin .bg img {max-width:1500px; height:100%; animation:leftRight 30s ease infinite;}
+			.megawin {height:320px;}
+			.megawin .h2 {font-size:21px; line-height:30px; left:-200vw; width:85%;}
+			.megawin .h2 span {font-size:28px;}
+			.megawinBtn {font-size:19px; padding:13px 28px; }
+			@keyframes leftRight {0% {left:0;} 50% {left:-40%;} 100% {left:0;}}
+		}
+	</style>
 
 	
 	<div class="box">
@@ -409,6 +340,46 @@
 					<tr class="dateRow">
 						<td colspan="4" class="noBefore" style="text-align: left;">Décembre 2026</td>
 					</tr>
+					
+						<tr class="resultRow" onclick="getURL(this)" title="Plus d'informations au sujet du tirage de l'EuroMillions qui a eu lieu le 11 décembre 2026">
+							<td class="date noBefore">
+								<a href="/fr/resultats/11-12-2026" title="Plus d'informations au sujet du tirage de l'EuroMillions qui a eu lieu le 11 décembre 2026">
+									<strong style="font-size: 1.2em;">Vendredi</strong>
+									11 décembre 2026
+								</a>
+							</td>
+							<td class="centred noBefore">
+								<ul class="balls">
+									
+										<li class="resultBall ball small">22</li>
+									
+										<li class="resultBall ball small">25</li>
+									
+										<li class="resultBall ball small">32</li>
+									
+										<li class="resultBall ball small">37</li>
+									
+										<li class="resultBall ball small">39</li>
+									
+										<li class="resultBall lucky-star small">3</li>
+									
+										<li class="resultBall lucky-star small">4</li>
+									
+								</ul>
+							</td>
+							
+								<td class="centred blockBefore" data-title="My Million">
+									
+											<strong class="raffleBox small">PK 313 7998</span>
+										
+								</td>
+							
+							<td class="centred" data-title="Jackpot">
+								<strong style="font-size: 1.3em;">157 606 502 &euro;</strong>
+								<br><span style="color: #D00; font-size: 0.9em;">Jackpot gagné !</span>
+								<span class="mobile"><br><span class="link" style="margin-top: 10px; color: #0042B0;">Répartition des gains</span></span>
+							</td>
+						</tr>
 					
 						<tr class="resultRow" onclick="getURL(this)" title="Plus d'informations au sujet du tirage de l'EuroMillions qui a eu lieu le 8 décembre 2026">
 							<td class="date noBefore">
@@ -4432,98 +4403,65 @@
 	
 
 	<style>
-        #jackpotPromo {background: blue; background: linear-gradient(90deg, rgba(25,41,118,1) 0%, rgba(211,56,234,1) 100%); position: fixed; width: 100%; z-index: 9999; color: #FFF; transition:all ease .2s; left: 0;}
-		#jackpotPromo-inner {position: relative; width: 1200px;  margin: auto; display: flex; text-decoration: none; padding:40px 0; align-items:center; background-size: contain; height:100px; justify-content:space-between;box-sizing: content-box;}
-		#jackpotPromo .date {font: bold 18px/20px inter; text-align: center; color: #FD0;}
-		#jackpotPromo .jackpot {letter-spacing: -3px; font: bold 84px/84px inter; text-align: center;}
-		#jackpotPromo .imgBox {margin-right:50px; transform: rotate(-4deg);z-index:5;}
-		#jackpotPromo .imgBox img {width:280px}
-		#jackpotPromo .button-yellow {margin-left:30px;}
-		#jackpotPromo-close {background: #000; position: absolute; top: -15px; right: 20px; height: 30px; width: 30px;border-radius: 20px; text-align: center; color: #FFF; font: bold 20px/30px inter, sans-serif; cursor: pointer; z-index: 999;}
+        #jackpotPromo {background: #0035f4; background: linear-gradient(to right,  #0035f4 0%,#499bea 100%);}
+		#jackpotPromo-inner {background:url("/images/jackpot-promo/jackpot-promo-bg.png") no-repeat  top center; position: relative; width: 100%;  margin: auto; display: flex; text-decoration: none; justify-content:center;padding:40px 0; align-items:center; background-size: contain;}
+		#jackpotPromo-inner.jackpot-cap-alert {background:linear-gradient(90deg, #f60 0%, #d338ea 100%);}
+		#jackpotPromo {position: fixed; width: 100%; z-index: 9999; color: #FFF; transition:all ease .2s; left: 0;}
+		#jackpotPromo .date { font: bold 18px/20px inter; text-align: center; color: #FD0;}
+		#jackpotPromo .date.alert {background:#fc0; color:#000; border-radius:25px; text-transform:uppercase; padding:0 10px;text-shadow:#ff0 0 1px 0;}
+		#jackpotPromo .jackpot {letter-spacing: -2px; font: bold 54px/54px inter; text-align: center;}
+		#jackpotPromo .imgBox {margin-right:50px;}
+		#jackpotPromo .btn {margin-left:30px; font-weight:700;}
+		#jackpotPromo-close {
+			background: #000; position: absolute; top: -15px; right: 20px; height: 30px; width: 30px;
+			border-radius: 20px; text-align: center; color: #FFF; font: bold 20px/30px inter, sans-serif; cursor: pointer; z-index: 999;
+		}
+		#jackpotPromo.active {opacity:1; visibility:visible; transition:all ease .2s;}
+		#jackpotPromo .slide {opacity:0; visibility:hidden; transform:translateY(20px); transition:all ease .2s;}
 		#jackpotPromo .slide.active { opacity:1; visibility:visible; transform:translateY(0);}
 		#jackpotPromo .elem1, #jackpotPromo .elem2 {display:flex; align-items:center;}
 		#jackpotPromo-closeInner {background-color: #000; position: relative; float: right; width: 20px; height: 20px; font-size: 18px; border-radius: 20px; text-align: center;}
-		#jackpotPromo .timerBox {display:flex; flex-direction:column; align-items:center; justify-content:center;margin:0 0 0 0;}
+		#jackpotPromo .timerBox {display:flex; flex-direction:column; align-items:center; justify-content:center;margin:0 0 0 30px;}
 		#jackpotPromo .timerBox .title {margin-bottom:5px;}
-
-		#jackpotPromo .slider {opacity:0; visibility:hidden;  transition:all ease .2s; position:absolute; left:50%; transform:translate(-50%,20px); display:flex; width:100%; justify-content:center}
-		#jackpotPromo .slider.active {opacity:1; visibility:visible; transform:translate(-50%,0); left:50%}
-		#jackpotPromo .timerBox ul {display:flex; font-family: inter, sans-serif; justify-content:center; width:100%; padding:0;}
-		#jackpotPromo .timerBox ul li {display:flex; flex-direction:column; text-align:center; width:auto; position:relative; margin-right:5px; padding-right:5px; min-width:50px;}
+		#jackpotPromo .timerBox ul {display:flex; font-family: inter, sans-serif; justify-content:center; width:100%; padding:0; margin:0;}
+		#jackpotPromo .timerBox ul li {display:flex; flex-direction:column; text-align:center; width:auto; position:relative; margin-right:5px; padding-right:5px; min-width:50px; background:none; padding:0; margin-bottom:0; margin-left:0}
 		#jackpotPromo .timerBox ul li:last-child {margin-right:0;padding-right:0;}
 		#jackpotPromo .timerBox ul li .counterType {font-size:24px;line-height:24px;font-weight:700; color:#fff;}
 		#jackpotPromo .timerBox ul li .counterVal {font-size:10px; line-height:10px; font-weight:400; text-transform:uppercase; color:#fff;}
 		#jackpotPromo .timerBox ul li:last-child .counterType {animation-duration:1s;animation-name:popAlt2;}
 		#jackpotPromo .timerBox ul li:after {content:":"; width:2px; height:auto; display:inline-block; font-size:24px; line-height:24px; position:absolute; right:0; top:50%; transform:translateY(-50%);}
 		#jackpotPromo .timerBox ul li:last-child:after {display:none;}
-		#jackpotPromo .imgBox-2 {position: static;}
-		#jackpotPromo .imgBox-2 img {width:300px; position:absolute; left:230px; bottom:0;}
-		#jackpotPromo .imgBox-3 {display:none;}
-		.jackpot-timer {position:relative;width: 610px;display: flex;flex-direction: column;justify-content: center; align-items:center}
 
-		@media (max-width:1300px) {
+		@media (max-width:1200px) {
 			#jackpotPromo .imgBox img {width:250px;}
-			#jackpotPromo-inner {padding:40px 4%; width:92%}
-			#jackpotPromo .slider {right:50px;}
-			#jackpotPromo .imgBox {margin:0 0 0 50px}
 			#jackpotPromo .jackpot {font-size:58px;}
-			.jackpot-timer {width:400px}
 		}
 
 		@media (max-width:1024px) {
 			#jackpotPromo .jackpot {font-size:48px; line-height:48px; margin-bottom:15px;}
-			#jackpotPromo .elem2 {display:flex; flex-direction:column; align-items:center;}
-			#jackpotPromo .timerBox {margin-bottom:30px}
-
 		}
 
 		@media (max-width:992px) {
+			#jackpotPromo-inner {flex-direction:column; background-size:cover;}
+			#jackpotPromo .imgBox {margin-bottom:20px;}
 			#jackpotPromo .elem1 {flex-direction:column; align-items:center;}
-			#jackpotPromo .imgBox {margin:0;}
-			#jackpotPromo .imgBox img {width:200px}
-			#jackpotPromo .imgBox-2 img { left:0; opacity:.2}
-			#jackpotPromo .jackpot-timer  {position:absolute;left:50%;transform:translateX(-50%)}
+			#jackpotPromo .timerBox {margin:0;}	
 		}
 		
-		@media (max-width:768px) {
-			#jackpotPromo .imgBox-2 img {width:360px; opacity:.3;}
-			#jackpotPromo .jackpot {margin-bottom:0;}
-			#jackpotPromo .jackpot-timer {left:0; transform:translateX(0); width:100%; align-items: flex-start}
-		}
-
-		@media (max-width:720px) {
-			#jackpotPromo .jackpot {font-size:40px;line-height:40px}
-			#jackpotPromo .date {font-size:16px;}
-			#jackpotPromo-inner {flex-direction:column}
-			#jackpotPromo .jackpot-timer {position: relative; min-height:65px}
-			#jackpotPromo-inner {height:180px}
-			#jackpotPromo .button-yellow {margin-left:0;}
-		}
-
-		@media (max-width:640px) {
-			#jackpotPromo .imgBox-2 {position:absolute;left:-0; width:100%; bottom:-10px;}
-			#jackpotPromo .jackpot {font-size:60px; line-height:60px}
-			#jackpotPromo .jackpot-timer {position:relative;left:auto;transform: translateX(0); width:60%}
-			
+		@media (max-width:768) {
+			.elem1 {flex-direction:column;}
 		}
 		
 		@media (max-width:576px) {
-			#jackpotPromo .jackpot {font-size:48px; line-height:48px}
-		}
-
-		@media (max-width:505px) {
-			#jackpotPromo .imgBox-2 {left:-80px;}
-			#jackpotPromo-inner {flex-direction:column; padding:15px 4%}
-			#jackpotPromo .jackpot-timer {width:100%}
-			#jackpotPromo .button-yellow {margin:0; display:inline-block; padding:5px 45px 5px 25px}
-			#jackpotPromo .slider {top:0;}
-
-		}
-			
-		@media (max-width:380px) {
-			#jackpotPromo .slider {left:50%; transform:translate(-50%, -20px); right:auto; width:100%}
-			#jackpotPromo .slider.active {left:50%; transform:translate(-50%, 0); right:auto; width:100%}
-			#jackpotPromo .timerBox {margin:0 0 15px 0}
+			#jackpotPromo .imgBox {margin:0 0 20px 0}
+			#jackpotPromo .imgBox img {width:150px;}
+			#jackpotPromo .jackpot {font-size:48px; line-height:48px; margin-bottom:15px;}
+			#jackpotPromo-inner {padding:5px 0 15px}
+			#jackpotPromo .elem2 {flex-direction:column;}
+			#jackpotPromo .timerBox {margin-bottom:20px;}
+			#jackpotPromo .date.alert  {font-size:16px;}
+            #jackpotPromo-inner {background:url("/images/jackpot-promo/jackpot-promo-bg-small.png") no-repeat  top center; background-size:cover}
+			#jackpotPromo .btn {margin:0;}
 		}
 		
 		@keyframes popAlt2 {
@@ -4533,41 +4471,33 @@
 		}
 	</style>
 	
-	<div id="jackpotPromo" style="bottom:-200px">
+	<div id="jackpotPromo" style="bottom:-300px">
 		<div id="jackpotPromo-inner">
-			<div class="imgBox slide">
-				<img src="/images/jackpot-promo/euromillions-alert-logo.svg" alt="Logo">
-			</div>
-			<div class="imgBox-2">
-				<img src="/images/jackpot-promo/jackpot-bg-euromillions.png" alt="People">
-			</div>
-			<div class="jackpot-timer">
-				<div class="elem1 slider slider-1 active">
-					<div class="imgBox imgBox-3 slide">
-						<img src="/images/jackpot-promo/euromillions-alert-logo.svg" alt="Logo">
-					</div>
-					<div class="jackpotBox slide">
-						<div class="date">vendredi 11 décembre 2026 </div>
-						<div class="jackpot">157 millions € </div>
-					</div>
+			<div class="elem1">
+				<div class="imgBox slide">
+					<img src="/images/jackpot-promo/mega-millions-alert-logo.svg" alt="Logo">
 				</div>
-				<div class="elem2 slider slider-2">
-					<div class="timerBox slide">	
-						<div class="h3" style="color: #FFF;">Temps restant</div>
-						<ul id="mainTimerSide" class="timer fx">
-							<li><span>0</span>d</li>
-							<li><span>0</span>h</li>
-							<li><span>0</span>m</li>
-							<li><span>0</span>s</li>
-						</ul>
-					</div>
-					<script>addLoadEvent(function(){drawTimerPromo("mainTimerSide", "2026-12-11T21:00:00",true)});</script>
+				<div class="jackpotBox slide">
+					<div class="date">vendredi 11 décembre 2026 </div>
+					<div class="jackpot">50 millions $ </div>
 				</div>
 			</div>
-			<div class="ctaBox slide">
-				<a href="/fr/jouer/euromillions?AS=1&AR=1" title="Acheter des billets" id="jackpotPromo-button" class="btn cta" rel="nofollow noopener" target="_blank">Acheter des billets</a>
+			<div class="elem2">
+				<div class="timerBox slide">	
+					<div class="title" style="color: #FFF;">Temps restant</div>
+					<ul id="mainTimerSide" class="timer fx">
+						<li><span>0</span>d</li>
+						<li><span>0</span>h</li>
+						<li><span>0</span>m</li>
+						<li><span>0</span>s</li>
+					</ul>
+				</div>
+				<script>addLoadEvent(function(){drawTimerPromo("mainTimerSide", "2026-12-11T23:00:00",true)});</script>
+				<div class="ctaBox slide">
+					<a href="/fr/jouer/mega-millions?AS=1&AR=23" title="Choisir Numéros" id="jackpotPromo-button" class="btn cta" rel="nofollow noopener" target="_blank">Choisir Numéros</a>
+				</div>
 			</div>
-			<div id="jackpotPromo-close" onclick="promoSlide('down'); setCookie('JackpotPromo1')">&times;</div>
+			<div id="jackpotPromo-close" onclick="promoSlide('down'); setCookie('JackpotPromo647')">&times;</div>
 		</div>
 	</div>
 	
@@ -4575,26 +4505,21 @@
 		var promo = document.getElementById("jackpotPromo");
 		var promoSlideEl = document.querySelectorAll(".slide")
 		var alert = document.querySelector(".date.alert")
-		var slider1 = document.querySelector(".slider-1")
-		var slider2 = document.querySelector(".slider-2")
+
+		console.log(alert)
 
 		addLoadEvent(function(){ 
 			
 				setTimeout(function(){ promoSlide("up"); }, 1500);
+				mainIterator(1700);
 			
-			slider(5000)
 		});
 
-		function slider(time){
-			setInterval(function(){
-				if (slider1.classList.contains("active")) {
-					slider1.classList.remove("active")
-					slider2.classList.add("active")
-				} else {
-					slider2.classList.remove("active")
-					slider1.classList.add("active")
-				}
-			}, time)
+		function mainIterator(time, instant){
+			for (let i = 0; i < promoSlideEl.length; i++) {
+				if (!instant) time =+ time + 250
+				setTimeout(() => { promoSlideEl[i].classList.add("active") },time)
+			}
 		}
 
 		function drawTimerPromo(id, time, lang) {
@@ -4622,15 +4547,15 @@
 			if (s < 0) s = 0;
 			if (el) {
 				el.innerHTML = 
-				`<li><span class='counterType'>${Math.floor(s / 86400)}</span><span class='counterVal'>${days}</span></li>
-				<li><span class='counterType'>${addZero(Math.floor(s % 86400 / 3600))}</span><span class='counterVal'>${hours}</span></li>
-				<li><span class='counterType'>${addZero(Math.floor(s % 3600 / 60))}</span><span class='counterVal'>${mins}</span></li> 
-				<li class='last'><span class='counterType'>${addZero(Math.floor(s % 60))}</span><span class='counterVal'>${secs}</span></li>`;
+				"<li><span class='counterType'>" + Math.floor(s / 86400) + "</span><span class='counterVal'>"  + days + "</span></li>" +
+				"<li><span class='counterType'>" + addZero(Math.floor(s % 86400 / 3600)) + "</span><span class='counterVal'>" +  hours + "</span></li>" +
+				"<li><span class='counterType'>" + addZero(Math.floor(s % 3600 / 60)) + "</span><span class='counterVal'>" + mins + "</span></li>" + 
+				"<li class='last'><span class='counterType'>" + addZero(Math.floor(s % 60)) + "</span><span class='counterVal'>" + secs + "</span></li>";
 				if (s > 0) setTimeout(function(){s--;displayTimerPromo(id,s,lang)},1000);
 			}
 		}
 	</script>
-
+	
 
 
 </body>
