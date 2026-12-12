@@ -25490,5 +25490,83 @@
    "Carte de Moon trajet moyen 2"
   ],
   "nom": "invention M1810"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "contraire de cycle 22",
+  "nom": "invention M1811"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 6,
+  "nom": "invention M1812"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1813"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M155",
+  "garde": "Cube",
+  "nom": "invention M1814"
+ },
+ {
+  "type": "cycle",
+  "K": 39,
+  "dec": 5,
+  "nom": "invention M1815"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 3,
+  "c": -4,
+  "d": -2,
+  "q": 0,
+  "nom": "invention M1816"
+ },
+ {
+  "type": "cycle",
+  "K": 26,
+  "dec": 5,
+  "nom": "invention M1817"
+ },
+ {
+  "type": "filtre",
+  "idee": "racine du tirage",
+  "garde": "glisse +1 lag 2",
+  "nom": "invention M1818"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1771",
+  "garde": "Carte de Moon trajet moyen 3",
+  "nom": "invention M1819"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1820"
  }
 ]
