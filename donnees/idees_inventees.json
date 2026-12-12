@@ -25242,6 +25242,80 @@
   "nom": "invention M1790"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "contraire de après les chiffres de n1 et n4"
+  ],
+  "nom": "invention M1791"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 3,
+  "c": -3,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M1792"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 2,
+  "nom": "invention M1793"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "formule 3x+1y+2"
+  ],
+  "nom": "invention M1794"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G983",
+  "garde": "après le chiffre de n5",
+  "nom": "invention M1795"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "même nombre de premiers",
+   "Atlas girouette double 1 B"
+  ],
+  "nom": "invention M1796"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 25,
+  "nom": "invention M1797"
+ },
+ {
+  "type": "cycle",
+  "K": 34,
+  "dec": 1,
+  "nom": "invention M1798"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "formule 2x+0y-3"
+  ],
+  "nom": "invention M1799"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "contraire de après le chiffre de n5"
+  ],
+  "nom": "invention M1800"
+ },
+ {
   "type": "fenetre",
   "W": 150,
   "demi": 12,
@@ -25335,5 +25409,86 @@
    ]
   ],
   "nom": "invention G1005"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "cycle 6"
+  ],
+  "nom": "invention M1801"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -3,
+  "c": 2,
+  "d": 1,
+  "q": 2,
+  "nom": "invention M1802"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 4,
+  "nom": "invention M1803"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1786",
+  "garde": "contraire de cycle 19",
+  "nom": "invention M1804"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "Atlas parallélogramme A",
+  "nom": "invention M1805"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "même tranche n2 n4",
+   "après la tranche de n5"
+  ],
+  "nom": "invention M1806"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1807"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "jumeaux étoile"
+  ],
+  "nom": "invention M1808"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "même jour",
+   "Atlas girouette gauche-droite 2 C"
+  ],
+  "nom": "invention M1809"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1732",
+   "Extrapolation de Newton 4",
+   "Carte de Moon trajet moyen 2"
+  ],
+  "nom": "invention M1810"
  }
 ]
