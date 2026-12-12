@@ -25570,6 +25570,116 @@
   "nom": "invention M1820"
  },
  {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 6,
+  "nom": "invention M1821"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1822"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "cycle 5",
+  "nom": "invention M1823"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "Atlas longue marche B"
+  ],
+  "nom": "invention M1824"
+ },
+ {
+  "type": "cycle",
+  "K": 36,
+  "dec": 2,
+  "nom": "invention M1825"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": -4,
+  "d": -2,
+  "q": 4,
+  "nom": "invention M1826"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 12,
+  "nom": "invention M1827"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1828"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1829"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1830"
+ },
+ {
   "type": "filtre",
   "idee": "invention M1771",
   "garde": "Étoile guide",
