@@ -25948,5 +25948,77 @@
    "Carte spirale"
   ],
   "nom": "invention M1850"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": -1,
+  "d": -1,
+  "q": 0,
+  "nom": "invention M1851"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 6,
+  "nom": "invention M1852"
+ },
+ {
+  "type": "cycle",
+  "K": 42,
+  "dec": 4,
+  "nom": "invention M1853"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "Filtre de Kalman rapide",
+   "formule 1x+1y-1"
+  ],
+  "nom": "invention M1854"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "Bande serrée 2x+0y+1",
+   "Atlas virage à gauche A"
+  ],
+  "nom": "invention M1855"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "écart inverse",
+  "nom": "invention M1856"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G736",
+  "garde": "Empreinte des écarts 15",
+  "nom": "invention M1857"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "Bande large 2x-1y+0",
+   "Atlas pays le plus visité A"
+  ],
+  "nom": "invention M1858"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1771",
+  "garde": "Empreinte du mouvement 40",
+  "nom": "invention M1859"
+ },
+ {
+  "type": "cycle",
+  "K": 13,
+  "dec": 4,
+  "nom": "invention M1860"
  }
 ]
