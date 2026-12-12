@@ -25152,5 +25152,93 @@
    ]
   ],
   "nom": "invention M1780"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M24",
+  "garde": "même somme des unités",
+  "nom": "invention M1781"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "contraire de même nombre de multiples de 5",
+  "nom": "invention M1782"
+ },
+ {
+  "type": "cycle",
+  "K": 31,
+  "dec": 4,
+  "nom": "invention M1783"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "pas encore dû",
+   "Atlas boussole même distance 2 A"
+  ],
+  "nom": "invention M1784"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Projection simplex 3"
+  ],
+  "nom": "invention M1785"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1259",
+  "garde": "Marche aléatoire avec retour",
+  "nom": "invention M1786"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1787"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 100,
+  "nom": "invention M1788"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1789"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "médiane 3",
+   "Atlas rebond sur le bord C"
+  ],
+  "nom": "invention M1790"
  }
 ]
