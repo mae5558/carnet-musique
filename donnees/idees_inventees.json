@@ -25568,5 +25568,91 @@
    ]
   ],
   "nom": "invention M1820"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1771",
+  "garde": "Étoile guide",
+  "nom": "invention G1006"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M874",
+   "Empreinte des chiffres 100"
+  ],
+  "nom": "invention G1007"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "Tiers",
+  "nom": "invention G1008"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1732",
+   "après le numéro de n2",
+   "contraire de après n4 deux fois"
+  ],
+  "nom": "invention G1009"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G1010"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1771",
+   "Carte trajet moyen 5"
+  ],
+  "nom": "invention G1011"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "Mot sturmien des parités",
+   "Balance 3"
+  ],
+  "nom": "invention G1012"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "glisse +1 lag 1",
+   "Pont depuis n2"
+  ],
+  "nom": "invention G1013"
+ },
+ {
+  "type": "cycle",
+  "K": 51,
+  "dec": 4,
+  "nom": "invention G1014"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": -2,
+  "d": 2,
+  "q": 1,
+  "nom": "invention G1015"
  }
 ]
