@@ -26128,5 +26128,103 @@
    "voisinage 2"
   ],
   "nom": "invention M1870"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 100,
+  "nom": "invention M1871"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    1
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1872"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1873"
+ },
+ {
+  "type": "cycle",
+  "K": 25,
+  "dec": 1,
+  "nom": "invention M1874"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "Bande serrée 1x+1y-1"
+  ],
+  "nom": "invention M1875"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": 0,
+  "d": -1,
+  "q": 4,
+  "nom": "invention M1876"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": -3,
+  "d": 1,
+  "q": 5,
+  "nom": "invention M1877"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "Atlas virage à droite B"
+  ],
+  "nom": "invention M1878"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G994",
+  "garde": "après le numéro de n3",
+  "nom": "invention M1879"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G983",
+   "en hausse 20/80",
+   "après la tranche de e1"
+  ],
+  "nom": "invention M1880"
  }
 ]
