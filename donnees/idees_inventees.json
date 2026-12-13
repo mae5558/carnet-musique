@@ -27432,5 +27432,103 @@
   "K": 22,
   "dec": 3,
   "nom": "invention M2000"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    1
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2001"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 6,
+  "nom": "invention M2002"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "Atlas girouette gauche-droite 2 C",
+   "zigzag"
+  ],
+  "nom": "invention M2003"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "Atlas longue marche C",
+   "dû"
+  ],
+  "nom": "invention M2004"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "Atlas même trajet d'histoire 5 B"
+  ],
+  "nom": "invention M2005"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 100,
+  "nom": "invention M2006"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "Somme des diviseurs",
+   "en hausse 10/40"
+  ],
+  "nom": "invention M2007"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "fois e1"
+  ],
+  "nom": "invention M2008"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M876",
+  "garde": "Bande large 2x+1y+1",
+  "nom": "invention M2009"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ],
+   [
+    0,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M2010"
  }
 ]
