@@ -27352,5 +27352,85 @@
    ]
   ],
   "nom": "invention M1990"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1991"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1666",
+  "garde": "après les chiffres de n1 et n3",
+  "nom": "invention M1992"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G983",
+   "après les chiffres de n4 et n5",
+   "Contexte long 8"
+  ],
+  "nom": "invention M1993"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1824",
+   "présent 20"
+  ],
+  "nom": "invention M1994"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 12,
+  "nom": "invention M1995"
+ },
+ {
+  "type": "cycle",
+  "K": 25,
+  "dec": 1,
+  "nom": "invention M1996"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1824",
+  "garde": "Carte retour au centre 5",
+  "nom": "invention M1997"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "après le numéro de n2"
+  ],
+  "nom": "invention M1998"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "contraire de suite du voisin de gauche",
+   "contraire de suite du voisin de droite"
+  ],
+  "nom": "invention M1999"
+ },
+ {
+  "type": "cycle",
+  "K": 22,
+  "dec": 3,
+  "nom": "invention M2000"
  }
 ]
