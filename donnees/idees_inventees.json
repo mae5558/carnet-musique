@@ -26958,5 +26958,96 @@
    "Carte retour au centre 3"
   ],
   "nom": "invention M1950"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 3,
+  "nom": "invention M1951"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1732",
+   "Atlas contre-vent A",
+   "Atlas girouette double 3 A"
+  ],
+  "nom": "invention M1952"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "Atlas boussole 4 C",
+   "Carte même trajet 2-0"
+  ],
+  "nom": "invention M1953"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "formule 1x+1y+0"
+  ],
+  "nom": "invention M1954"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Loi exacte"
+  ],
+  "nom": "invention M1955"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "Atlas même trajet d'histoire 1 C",
+   "Carte de Moon trajet moyen 2"
+  ],
+  "nom": "invention M1956"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 0,
+  "c": 1,
+  "d": 2,
+  "q": 2,
+  "nom": "invention M1957"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1898",
+  "garde": "après la tranche de n5",
+  "nom": "invention M1958"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1959"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1771",
+  "garde": "Atlas boussole même distance 1 C",
+  "nom": "invention M1960"
  }
 ]
