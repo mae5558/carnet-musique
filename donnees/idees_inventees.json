@@ -26020,5 +26020,113 @@
   "K": 13,
   "dec": 4,
   "nom": "invention M1860"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1861"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "Nombre de diviseurs"
+  ],
+  "nom": "invention M1862"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 6,
+  "nom": "invention M1863"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Atlas boussole même distance 3 A",
+   "Carte même distance 1-1"
+  ],
+  "nom": "invention M1864"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 2,
+  "c": 4,
+  "d": 0,
+  "q": 0,
+  "nom": "invention M1865"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1866"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1771",
+   "formule 1x+1y-2",
+   "contraire de après les chiffres de n2 et e2"
+  ],
+  "nom": "invention M1867"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1868"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G860",
+  "garde": "Ressort",
+  "nom": "invention M1869"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "voisinage 2"
+  ],
+  "nom": "invention M1870"
  }
 ]
