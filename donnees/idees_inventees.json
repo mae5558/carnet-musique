@@ -26226,5 +26226,86 @@
    "après la tranche de e1"
   ],
   "nom": "invention M1880"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "plus n3",
+   "Bande serrée 3x+0y+1"
+  ],
+  "nom": "invention M1881"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "moins n3",
+   "Motifs ordinaux 4"
+  ],
+  "nom": "invention M1882"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1559",
+   "Carte de Moon triangle"
+  ],
+  "nom": "invention M1883"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Holt-Winters mardi-vendredi",
+  "nom": "invention M1884"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    1
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1885"
+ },
+ {
+  "type": "cycle",
+  "K": 40,
+  "dec": 0,
+  "nom": "invention M1886"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G605",
+  "garde": "suite du chiffre",
+  "nom": "invention M1887"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1771",
+  "garde": "Atlas boussole 1 A",
+  "nom": "invention M1888"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1213",
+  "garde": "après les chiffres de n5 et e2",
+  "nom": "invention M1889"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "après le numéro de n4",
+   "Atlas miroir du centre C"
+  ],
+  "nom": "invention M1890"
  }
 ]
