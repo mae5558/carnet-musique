@@ -26657,5 +26657,114 @@
    ]
   ],
   "nom": "invention M1920"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "les 60 plus proches"
+  ],
+  "nom": "invention M1921"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1898",
+   "contraire de cycle 2",
+   "formule 1x+2y+0"
+  ],
+  "nom": "invention M1922"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "Pont de l'écart avec n1"
+  ],
+  "nom": "invention M1923"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Marée 2",
+   "formule 3x+1y-2"
+  ],
+  "nom": "invention M1924"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1925"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1021",
+   "Carte retour au centre 3",
+   "contraire de même étendue"
+  ],
+  "nom": "invention M1926"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ],
+   [
+    3,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1927"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Portrait étoile dans les numéros",
+   "cycle 24"
+  ],
+  "nom": "invention M1928"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M1929"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G908",
+   "il y a 11 tirages",
+   "Contexte long 5"
+  ],
+  "nom": "invention M1930"
  }
 ]
