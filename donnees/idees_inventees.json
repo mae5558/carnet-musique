@@ -26556,5 +26556,106 @@
   "d": -1,
   "q": 4,
   "nom": "invention G1025"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G994",
+   "Atlas cap gardé C",
+   "Markov caché 3 états"
+  ],
+  "nom": "invention M1911"
+ },
+ {
+  "type": "cycle",
+  "K": 53,
+  "dec": 4,
+  "nom": "invention M1912"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": -3,
+  "d": -2,
+  "q": 0,
+  "nom": "invention M1913"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": -1,
+  "d": 0,
+  "q": 0,
+  "nom": "invention M1914"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "Carte case chaude 1-0"
+  ],
+  "nom": "invention M1915"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1916"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "Bande large 1x-1y+1"
+  ],
+  "nom": "invention M1917"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M1918"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": -4,
+  "d": -2,
+  "q": 2,
+  "nom": "invention M1919"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M1920"
  }
 ]
