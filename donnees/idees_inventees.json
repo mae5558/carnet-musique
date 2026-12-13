@@ -26766,5 +26766,99 @@
    "Contexte long 5"
   ],
   "nom": "invention M1930"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "formule 1x-2y-3",
+  "nom": "invention M1931"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M1932"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "Motifs ordinaux 4",
+  "nom": "invention M1933"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "contraire de après les chiffres de e1 et e2"
+  ],
+  "nom": "invention M1934"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 3,
+  "nom": "invention M1935"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "contraire de même forme"
+  ],
+  "nom": "invention M1936"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "après les chiffres de n2 et e2"
+  ],
+  "nom": "invention M1937"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1938"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G605",
+  "garde": "contraire de après les chiffres de n5 et e1",
+  "nom": "invention M1939"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": -2,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M1940"
  }
 ]
