@@ -26385,5 +26385,84 @@
   "idee": "invention M1732",
   "garde": "contraire de cycle 18",
   "nom": "invention M1900"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "jamais suivi"
+  ],
+  "nom": "invention G1016"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "formule 3x+0y+0",
+  "nom": "invention G1017"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 2,
+  "nom": "invention G1018"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "contraire de cycle 25",
+  "nom": "invention G1019"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "formule 3x+1y+3"
+  ],
+  "nom": "invention G1020"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "même somme par 10",
+  "nom": "invention G1021"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "racine du numéro"
+  ],
+  "nom": "invention G1022"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 100,
+  "nom": "invention G1023"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G1024"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": -4,
+  "d": -1,
+  "q": 4,
+  "nom": "invention G1025"
  }
 ]
