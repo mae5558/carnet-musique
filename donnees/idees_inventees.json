@@ -26387,6 +26387,98 @@
   "nom": "invention M1900"
  },
  {
+  "type": "formule",
+  "a": 2,
+  "b": 2,
+  "c": 0,
+  "d": 1,
+  "q": 1,
+  "nom": "invention M1901"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1902"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "formule 1x+2y+2"
+  ],
+  "nom": "invention M1903"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1771",
+  "garde": "Atlas cap gardé A",
+  "nom": "invention M1904"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1905"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "glisse -1 lag 1",
+   "Carte distance habituelle 8"
+  ],
+  "nom": "invention M1906"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "Atlas boussole même distance 3 C",
+   "Atlas plus proches 1 C"
+  ],
+  "nom": "invention M1907"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1898",
+  "garde": "Atlas centre de gravité B",
+  "nom": "invention M1908"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "glisse -1 lag 1",
+   "Moyenne circulaire 12"
+  ],
+  "nom": "invention M1909"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "Atlas girouette gauche-droite 1 C",
+   "Carte même distance 1-0"
+  ],
+  "nom": "invention M1910"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention G605",
