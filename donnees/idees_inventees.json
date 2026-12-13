@@ -26860,5 +26860,103 @@
   "d": -1,
   "q": 2,
   "nom": "invention M1940"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 50,
+  "nom": "invention M1941"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "contraire de jumeaux étoile",
+   "Écart de tri"
+  ],
+  "nom": "invention M1942"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": 3,
+  "d": -1,
+  "q": 3,
+  "nom": "invention M1943"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G605",
+  "garde": "formule 1x+0y+1",
+  "nom": "invention M1944"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M1945"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 100,
+  "nom": "invention M1946"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1947"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1948"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G345",
+  "garde": "en hausse 5/20",
+  "nom": "invention M1949"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "Carte retour au centre 3"
+  ],
+  "nom": "invention M1950"
  }
 ]
