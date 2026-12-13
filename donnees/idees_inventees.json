@@ -27049,5 +27049,105 @@
   "idee": "invention M1771",
   "garde": "Atlas boussole même distance 1 C",
   "nom": "invention M1960"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "Atlas miroir est-ouest B",
+  "nom": "invention M1961"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 100,
+  "nom": "invention M1962"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M1963"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G908",
+   "Carte même trajet 2-0",
+   "voisinage 1"
+  ],
+  "nom": "invention M1964"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M1965"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "Retracement de Fibonacci 38"
+  ],
+  "nom": "invention M1966"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "Restes chinois 40"
+  ],
+  "nom": "invention M1967"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1771",
+  "garde": "cycle 12",
+  "nom": "invention M1968"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M1969"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 1,
+  "c": 1,
+  "d": -2,
+  "q": 1,
+  "nom": "invention M1970"
  }
 ]
