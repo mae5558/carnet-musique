@@ -26307,5 +26307,83 @@
    "Atlas miroir du centre C"
   ],
   "nom": "invention M1890"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 2,
+  "c": -2,
+  "d": 0,
+  "q": 0,
+  "nom": "invention M1891"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "Pont de l'écart avec n3"
+  ],
+  "nom": "invention M1892"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G908",
+   "Atlas virage répété C"
+  ],
+  "nom": "invention M1893"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "Carte triangle"
+  ],
+  "nom": "invention M1894"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G994",
+   "formule 1x+1y+3",
+   "glisse +1 lag 3"
+  ],
+  "nom": "invention M1895"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1666",
+   "les 10 plus proches",
+   "après les chiffres de n2 et n3"
+  ],
+  "nom": "invention M1896"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "racine du tirage",
+   "Résonance mod 2 sur 3",
+   "Suite de Tétranacci"
+  ],
+  "nom": "invention M1897"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M833",
+  "garde": "Pont depuis e1",
+  "nom": "invention M1898"
+ },
+ {
+  "type": "cycle",
+  "K": 9,
+  "dec": 1,
+  "nom": "invention M1899"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1732",
+  "garde": "contraire de cycle 18",
+  "nom": "invention M1900"
  }
 ]
