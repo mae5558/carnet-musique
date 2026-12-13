@@ -9,29 +9,20 @@
   4
  ],
  "apres_cle": "22-25-32-37-39-3-4",
- "date": "13/12/2026 20:10",
+ "date": "13/12/2026 21:11",
  "sequence": [
-  7,
+  1,
   9,
   23,
   32,
   45,
-  3,
+  1,
   8
  ],
  "autres": [
   [
-   7,
-   19,
-   23,
-   32,
-   45,
-   3,
-   8
-  ],
-  [
    1,
-   9,
+   19,
    23,
    32,
    45,
@@ -64,16 +55,25 @@
    45,
    1,
    8
+  ],
+  [
+   1,
+   17,
+   23,
+   32,
+   35,
+   3,
+   8
   ]
  ],
  "positions": [
   {
    "pos": "n1",
-   "numero": 7,
+   "numero": 1,
    "memes": [
-    17,
-    27,
-    37
+    11,
+    21,
+    31
    ],
    "chiffres": [
     1,
@@ -82,7 +82,7 @@
     3
    ],
    "autres": [
-    1,
+    7,
     11,
     17,
     12
@@ -93,10 +93,10 @@
     11,
     17
    ],
-   "tests_pour": 4,
+   "tests_pour": 9,
    "tests_total": 10,
-   "force": 0.21,
-   "pourquoi": "Chiffre 7 : 4 avis pour, 6 contre. LOTERIE le met 2e : dans ce cas, il est sorti 41 fois sur 307. EXPLORER le met 3e : dans ce cas, il est sorti 39 fois sur 307. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 8 fois sur 50, et le bon était dans mes 4 premiers 22 fois. Numéro 7 : choisi par la place habituelle (bonne dizaine 203 fois sur 307 en n1). LOTERIE le donne aussi (5 d'affilée). Piste 6 : la dizaine des méthodes LOTERIE est d'accord.",
+   "force": 0.221,
+   "pourquoi": "Chiffre 1 : 9 avis pour, 1 contre. Les niches non carrées le mettent 1er : dans ce cas, il est sorti 2 fois sur 8. SURVIE le met 1er : dans ce cas, il est sorti 2 fois sur 8. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 8 fois sur 50, et le bon était dans mes 4 premiers 22 fois. Numéro 1 : choisi par la place habituelle (bonne dizaine 203 fois sur 307 en n1). LOTERIE le donne aussi (6 d'affilée). Piste 5 : sa méthode LOTERIE tient 7 fois d'affilée ou plus, ou sa série grandit. Piste 6 : la dizaine des méthodes LOTERIE est d'accord.",
    "bulletin": "Sur les 50 derniers tirages rejoués, le bon chiffre était dans mon top 4 22 fois."
   },
   {
@@ -229,8 +229,10 @@
   },
   {
    "pos": "e1",
-   "numero": 3,
-   "memes": [],
+   "numero": 1,
+   "memes": [
+    11
+   ],
    "chiffres": [
     1,
     3,
@@ -238,7 +240,7 @@
     5
    ],
    "autres": [
-    1,
+    3,
     5,
     4,
     7
@@ -249,10 +251,10 @@
     5,
     4
    ],
-   "tests_pour": 4,
+   "tests_pour": 5,
    "tests_total": 8,
-   "force": 0.222,
-   "pourquoi": "Chiffre 3 : 4 avis pour, 4 contre. La répétition du dernier tirage le met 1er : dans ce cas, il est sorti 45 fois sur 307. Ce qui suit d'habitude ce tirage le met 3e : dans ce cas, il est sorti 41 fois sur 307. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 10 fois sur 50, et le bon était dans mes 4 premiers 26 fois. LOTERIE le donne exactement ici (5 d'affilée, 2 méthodes).",
+   "force": 0.245,
+   "pourquoi": "Chiffre 1 : 5 avis pour, 3 contre. L'historique de cette place le met 2e : dans ce cas, il est sorti 57 fois sur 307. Ce qui suit d'habitude ce tirage le met 1er : dans ce cas, il est sorti 55 fois sur 307. Aucun avis n'est vraiment fort ici : c'est seulement le chiffre le mieux soutenu. Ma confiance à cette place : mon 1er chiffre est sorti 10 fois sur 50, et le bon était dans mes 4 premiers 26 fois. Numéro 1 : choisi par la place habituelle (bonne dizaine 99 fois sur 103 en e1). LOTERIE le donne exactement ici (5 d'affilée, 3 méthodes).",
    "bulletin": "Sur les 50 derniers tirages rejoués, le bon chiffre était dans mon top 4 26 fois."
   },
   {
@@ -284,10 +286,7 @@
    "bulletin": "Sur les 50 derniers tirages rejoués, le bon chiffre était dans mon top 4 23 fois."
   }
  ],
- "relecture": [
-  "n1 : 1 → 7 (j'étais trop bas)",
-  "e1 : 1 → 3 (j'étais trop bas)"
- ],
+ "relecture": [],
  "tests": {
   "Place habituelle": {
    "n1": [
@@ -813,11 +812,11 @@
    "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 9 fois sur 39.",
    "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 9 fois sur 34.",
    "En relisant mes notes : En n1, j'étais 1 tranche(s) trop bas les 01-12-2026, 08-12-2026, 11-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 2 fois et perdre 3 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : En n1, j'étais trop bas les 01-12-2026, 08-12-2026, 11-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 144 fois et perdre 52 fois : j'en tiens compte.",
+   "En relisant mes notes : En n1, j'étais trop bas les 01-12-2026, 08-12-2026, 11-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 144 fois et perdre 52 fois : je le garde dans mes notes.",
    "En relisant mes notes : En n5, le bon chiffre était mon 2e chiffre les 04-12-2026, 08-12-2026, 11-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 6 fois : je le retire ici, seulement à cette place.",
-   "En relisant mes notes : En e1, j'étais trop bas les 01-12-2026, 04-12-2026, 08-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 96 fois et perdre 36 fois : j'en tiens compte.",
-   "Mon registre : 1970 changements essayés et notés, 6 m'ont aidé, 1964 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-   "Mes idées : 4104 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+   "En relisant mes notes : En e1, j'étais trop bas les 01-12-2026, 04-12-2026, 08-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 96 fois et perdre 36 fois : je le garde dans mes notes.",
+   "Mon registre : 2060 changements essayés et notés, 6 m'ont aidé, 2054 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+   "Mes idées : 4114 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
    "Sur les vrais tirages, j'ai trouvé 6 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 4. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
    "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
    "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",

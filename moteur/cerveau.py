@@ -715,8 +715,10 @@ def penser(e, D):
     sig, PU, AP, PN, aff = predire(m, e, D, m.get("plan_final"))
     seqs = sequences(D, PN, 6)
     principal = seqs[0] if seqs else [max(PN[i], key=lambda x: PN[i][x]) for i in range(7)]
-    corrige, faits = appliquer_conclusions(principal, PU, PN, aff)        # il relit ses notes avant de décider
-    if faits and corrige not in seqs: seqs = [corrige] + seqs[:5]; principal = corrige
+    # Plus de correction de la séquence en relisant ses notes depuis le 13/12 : rejouée sur ses 50 derniers tirages (chaque fois
+    # avec les seules notes d'avant), elle changeait la séquence 45 fois sur 50 et lui faisait perdre des numéros à leur place :
+    # 40 → 35 sur 50 tirages, 150 → 135 sur 296. La séquence affichée est maintenant celle qu'il compte (ses 1ers choix rangés).
+    faits = []
     # correction apprise de ses erreurs : là où il se trompe souvent de dizaine, la 2e séquence la change
     er = m.get("erreurs", {})
     faibles = sorted((p for p in C.POS[:5] if er.get(p, {}).get("dizaine", 0) >= max(2, er.get(p, {}).get("exact", 0))),
@@ -1211,51 +1213,15 @@ def relire():
             if len(fois) < 3 or (k == "rang_chiffre" and v == 1) or (k == "rang_numero" and v == 1) or k == "exact": continue
             quoi = f"{_nom(v)} mettait le bon chiffre en 1er" if k == "avis" else _dire(k, v)
             g, pe = bilan_regle(i, k, v); garde = g >= pe
-            suite = (f"Dans mes notes, suivre ça à cette place m'aurait fait gagner {g} fois et perdre {pe} fois : " + ("j'en tiens compte." if garde else "je le retire ici, seulement à cette place.")) if g + pe else "c'est la première fois : j'en tiens compte, à vérifier."
+            suite = (f"Dans mes notes, suivre ça à cette place m'aurait fait gagner {g} fois et perdre {pe} fois : " + ("je le garde dans mes notes." if garde else "je le retire ici, seulement à cette place.")) if g + pe else "c'est la première fois : je le garde dans mes notes, à vérifier."
             out.append({"pos": p, "fait": k if garde else "retire", "valeur": v, "fois": len(fois), "dates": fois, "gagne": g, "perd": pe,
                         "texte": f"En {p}, {quoi} les {', '.join(fois)}. {suite}"})
     der = [(n["date"], n.get("tout", {})) for n in N][-4:]
     for k, v in {(k, v) for _, f in der for k, v in f.items() if k in ("somme", "pairs") and v}:
         fois = [d for d, f in der if f.get(k) == v]
-        if len(fois) >= 3: out.append({"pos": None, "fait": k, "valeur": v, "fois": len(fois), "dates": fois, "texte": f"Sur le tirage entier, {_dire(k, v)} les {', '.join(fois)} : j'en tiens compte."})
+        if len(fois) >= 3: out.append({"pos": None, "fait": k, "valeur": v, "fois": len(fois), "dates": fois, "texte": f"Sur le tirage entier, {_dire(k, v)} les {', '.join(fois)} : je le garde dans mes notes."})
     C.ecrire(C.DONNEES / "conclusions.json", out)
     return out
-
-
-def appliquer_conclusions(seq, PU, PN, aff):
-    """Corrige sa séquence d'après TOUT ce qu'il a conclu en relisant ses notes. Une correction par place,
-    la plus précise d'abord, et seulement si les numéros restent rangés."""
-    seq = list(seq); faits = []; K = C.charger(C.DONNEES / "conclusions.json", [])
-    ordre = ["rang_numero", "avis", "rang_chiffre", "a1", "tranche", "ecart", "decale"]
-    def pose(i, n, pourquoi):
-        nonlocal seq
-        if n is None or n == seq[i] or n not in C.DOMAINES[i]: return False
-        a = seq[:i] + [n] + seq[i + 1:]
-        if i < 5 and (a[:5] != sorted(a[:5]) or len(set(a[:5])) < 5): return False
-        if i >= 5 and a[5] >= a[6]: return False
-        faits.append(f"{C.POS[i]} : {seq[i]} → {n} ({pourquoi})"); seq = a; return True
-    meilleur = lambda i, cond: max((x for x in C.DOMAINES[i] if cond(x)), key=lambda x: PN[i][x], default=None)
-    for i, p in enumerate(C.POS):
-        on = sorted(PN[i], key=lambda x: -PN[i][x]); ou = sorted(PU[i], key=lambda u: -PU[i][u])
-        for k in sorted((k for k in K if k["pos"] == p and k["fait"] in ordre), key=lambda k: ordre.index(k["fait"])):
-            f, v = k["fait"], k["valeur"]; t = _dire(f, v) if f != "avis" else f"{_nom(v)} avait raison"
-            if f == "rang_numero" and v <= len(on): fait = pose(i, on[v - 1], t)
-            elif f == "avis": d = (aff.get(v, {}).get(p) or [None])[0]; fait = d is not None and pose(i, meilleur(i, lambda x: x % 10 == d), t)
-            elif f == "rang_chiffre" and v <= 4: fait = pose(i, meilleur(i, lambda x: x % 10 == ou[v - 1]), t)
-            elif f == "a1": fait = pose(i, seq[i] - v, t)
-            elif f == "tranche": fait = pose(i, meilleur(i, lambda x: min(x // 10, 4) == min(seq[i] // 10, 4) - v), t)
-            elif f == "ecart": fait = pose(i, meilleur(i, lambda x: (x < seq[i]) if v > 0 else (x > seq[i])), t)
-            elif f == "decale" and i < 5 and 0 <= i + v < 5:
-                a = seq[:5]; a[i + v] = seq[i]; a = sorted(set(a)); fait = len(a) == 5
-                if fait: faits.append(f"{p} : le {seq[i]} change de place ({t})"); seq = a + seq[5:]
-            else: fait = False
-            if fait: break
-    for k in K:                                   # sur le tirage entier : somme trop haute ou trop basse
-        if k["fait"] == "somme":
-            i = 4 if k["valeur"] > 0 else 0
-            if any(x.startswith(C.POS[i] + " :") for x in faits): continue      # cette place est déjà corrigée
-            pose(i, meilleur(i, lambda x: (x < seq[i]) if k["valeur"] > 0 else (x > seq[i])), _dire("somme", k["valeur"]))
-    return seq, faits
 
 
 # ------------------------------------------------------------------ quand le tirage sort
