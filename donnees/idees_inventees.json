@@ -28241,6 +28241,104 @@
   "nom": "invention M2080"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2081"
+ },
+ {
+  "type": "cycle",
+  "K": 56,
+  "dec": 5,
+  "nom": "invention M2082"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "Atlas pas ralenti C"
+  ],
+  "nom": "invention M2083"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 0,
+  "c": 3,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M2084"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1898",
+   "tendance 10",
+   "dizaine devient unité"
+  ],
+  "nom": "invention M2085"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M874",
+  "garde": "les 25 plus proches sur 2 tirages",
+  "nom": "invention M2086"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2087"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "moyenne 8"
+  ],
+  "nom": "invention M2088"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "Bande large 1x+0y+0",
+   "Moyenne circulaire 5"
+  ],
+  "nom": "invention M2089"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2090"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention M1900",
