@@ -28239,5 +28239,109 @@
   "d": -1,
   "q": 5,
   "nom": "invention M2080"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1900",
+   "formule 2x-2y-1"
+  ],
+  "nom": "invention G1036"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    1
+   ],
+   [
+    3,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G1037"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "Progressions de numéros"
+  ],
+  "nom": "invention G1038"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "Pont de l'écart avec e2",
+   "fois n2"
+  ],
+  "nom": "invention G1039"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G1040"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "Berlekamp-Massey sûr"
+  ],
+  "nom": "invention G1041"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "moins e2"
+  ],
+  "nom": "invention G1042"
+ },
+ {
+  "type": "cycle",
+  "K": 21,
+  "dec": 0,
+  "nom": "invention G1043"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G1044"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "contraire de même nombre de premiers",
+   "Pont de l'écart avec n5"
+  ],
+  "nom": "invention G1045"
  }
 ]
