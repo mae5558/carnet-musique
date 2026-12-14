@@ -27781,5 +27781,70 @@
    "Atlas pas doublé A"
   ],
   "nom": "invention G1035"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -1,
+  "c": -2,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M2031"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1557",
+  "garde": "moyenne récente",
+  "nom": "invention M2032"
+ },
+ {
+  "type": "cycle",
+  "K": 5,
+  "dec": 0,
+  "nom": "invention M2033"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "contraire de suite de n3",
+  "nom": "invention M2034"
+ },
+ {
+  "type": "cycle",
+  "K": 25,
+  "dec": 2,
+  "nom": "invention M2035"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "Atlas plus proches 5 A",
+  "nom": "invention M2036"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "écart avec le voisin 2"
+  ],
+  "nom": "invention M2037"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 6,
+  "nom": "invention M2038"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "Almanach semaine",
+  "nom": "invention M2039"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "Atlas même trajet d'histoire 5 A",
+  "nom": "invention M2040"
  }
 ]
