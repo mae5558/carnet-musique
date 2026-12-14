@@ -27,7 +27,7 @@
   "p7": 0.0
  },
  "points": 39,
- "essais": 16014,
+ "essais": 16062,
  "journal": [
   "04/12 20:30 piste 5 du carnet = 1.0 : 478 → 480 points, je garde",
   "04/12 20:31 poids maximum d'un avis : 480 → 481 points, je garde",
@@ -61622,10 +61622,18 @@
    "avant": 26,
    "garde": false,
    "mesure": "numeros_place_seq1_v3"
+  },
+  "307:22-25-32-37-39-3-4|A=21.52|clip=1.44|conf=81.02|flou=0|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
+   "quoi": "poids maximum d'un avis + piste 7 du carnet = 0.0",
+   "points": 24,
+   "note": 12,
+   "avant": 26,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
   }
  },
  "essais_lieux": {
-  "M": 12039,
+  "M": 12087,
   "G": 3975
  },
  "pistes_essayees": [

@@ -28715,5 +28715,98 @@
   "idee": "invention G130",
   "garde": "Atlas demi-tour A",
   "nom": "invention M2120"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 3,
+  "c": 1,
+  "d": -1,
+  "q": 4,
+  "nom": "invention M2121"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2100",
+  "garde": "Almanach plus place",
+  "nom": "invention M2122"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 1,
+  "nom": "invention M2123"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M2124"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G605",
+  "garde": "Berlekamp-Massey",
+  "nom": "invention M2125"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 6,
+  "nom": "invention M2126"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2127"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2128"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "formule 3x+0y-3",
+   "formule 1x+1y-1"
+  ],
+  "nom": "invention M2129"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M392",
+   "moyenne 12"
+  ],
+  "nom": "invention M2130"
  }
 ]
