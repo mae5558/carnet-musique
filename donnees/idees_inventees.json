@@ -28623,5 +28623,97 @@
    ]
   ],
   "nom": "invention M2110"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": 3,
+  "d": 1,
+  "q": 1,
+  "nom": "invention M2111"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G983",
+   "contraire de après le même sens"
+  ],
+  "nom": "invention M2112"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2113"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2114"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "cycle 24"
+  ],
+  "nom": "invention M2115"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "Atlas plus proches 5 B",
+   "formule 2x-1y-2"
+  ],
+  "nom": "invention M2116"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1557",
+  "garde": "contraire de cycle 13",
+  "nom": "invention M2117"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "même plus grand écart"
+  ],
+  "nom": "invention M2118"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M2119"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Atlas demi-tour A",
+  "nom": "invention M2120"
  }
 ]
