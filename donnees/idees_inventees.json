@@ -28531,5 +28531,97 @@
   "idee": "invention G535",
   "garde": "S-map doux",
   "nom": "invention M2100"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "formule 2x-2y-1"
+  ],
+  "nom": "invention M2101"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2102"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 12,
+  "nom": "invention M2103"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "Kaprekar",
+  "nom": "invention M2104"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2091",
+   "différence"
+  ],
+  "nom": "invention M2105"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "moins e1",
+   "formule 1x-1y+3"
+  ],
+  "nom": "invention M2106"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Markov caché 3 états",
+  "nom": "invention M2107"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    1
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2108"
+ },
+ {
+  "type": "cycle",
+  "K": 18,
+  "dec": 5,
+  "nom": "invention M2109"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2110"
  }
 ]
