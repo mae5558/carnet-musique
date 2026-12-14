@@ -28808,5 +28808,88 @@
    "moyenne 12"
   ],
   "nom": "invention M2130"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1732",
+  "garde": "il y a 12 tirages",
+  "nom": "invention M2131"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "Carte distance habituelle 8",
+   "Carte trajet habituel 5-1"
+  ],
+  "nom": "invention M2132"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 12,
+  "nom": "invention M2133"
+ },
+ {
+  "type": "cycle",
+  "K": 22,
+  "dec": 1,
+  "nom": "invention M2134"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1021",
+   "après e1 d'il y a 2 tirages"
+  ],
+  "nom": "invention M2135"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "contraire de après le numéro de n1",
+   "cycle 16"
+  ],
+  "nom": "invention M2136"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2137"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G736",
+  "garde": "formule 3x+2y-1",
+  "nom": "invention M2138"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2139"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 50,
+  "nom": "invention M2140"
  }
 ]
