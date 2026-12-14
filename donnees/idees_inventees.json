@@ -28052,5 +28052,91 @@
    ]
   ],
   "nom": "invention M2060"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G908",
+   "en hausse 20/80",
+   "Anniversaire du début de mois"
+  ],
+  "nom": "invention M2061"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G994",
+  "garde": "il y a 17 tirages",
+  "nom": "invention M2062"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2063"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 2,
+  "c": -2,
+  "d": 1,
+  "q": 5,
+  "nom": "invention M2064"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Différences finies 3 chiffres",
+  "nom": "invention M2065"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "chiffres inversés"
+  ],
+  "nom": "invention M2066"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 2,
+  "nom": "invention M2067"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 4,
+  "d": 2,
+  "q": 3,
+  "nom": "invention M2068"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G605",
+  "garde": "fois e2",
+  "nom": "invention M2069"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    1
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2070"
  }
 ]
