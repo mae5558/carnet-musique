@@ -27618,5 +27618,84 @@
    "contraire de cycle 11"
   ],
   "nom": "invention M2020"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M525",
+   "formule 1x-1y-1"
+  ],
+  "nom": "invention G1026"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "Carte triangle"
+  ],
+  "nom": "invention G1027"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M703",
+   "miroir 50",
+   "mêmes chiffres"
+  ],
+  "nom": "invention G1028"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M435",
+  "garde": "médiane 5",
+  "nom": "invention G1029"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "Atlas centre de gravité A",
+   "Carte case chaude 2-1"
+  ],
+  "nom": "invention G1030"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": -3,
+  "d": 1,
+  "q": 6,
+  "nom": "invention G1031"
+ },
+ {
+  "type": "cycle",
+  "K": 27,
+  "dec": 1,
+  "nom": "invention G1032"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention G1033"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": 3,
+  "d": 0,
+  "q": 0,
+  "nom": "invention G1034"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "contraire de cycle 104",
+   "Atlas pas doublé A"
+  ],
+  "nom": "invention G1035"
  }
 ]
