@@ -27930,5 +27930,127 @@
   "d": 0,
   "q": 5,
   "nom": "invention M2050"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2051"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2052"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1385",
+  "garde": "même jour",
+  "nom": "invention M2053"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    1
+   ],
+   [
+    6,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2054"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "Écart le plus fidèle"
+  ],
+  "nom": "invention M2055"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1824",
+   "Tiers"
+  ],
+  "nom": "invention M2056"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": 0,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M2057"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2058"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "Atlas boussole même distance 2 A",
+  "nom": "invention M2059"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2060"
  }
 ]
