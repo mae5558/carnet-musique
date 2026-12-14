@@ -27530,5 +27530,93 @@
    ]
   ],
   "nom": "invention M2010"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M2011"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "formule 3x+0y-3",
+   "Arbre de contextes 1"
+  ],
+  "nom": "invention M2012"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "glisse -2 lag 4",
+   "Bande large 1x+1y+1"
+  ],
+  "nom": "invention M2013"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 2,
+  "c": -3,
+  "d": 2,
+  "q": 0,
+  "nom": "invention M2014"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2015"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "Loi exacte",
+  "nom": "invention M2016"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G994",
+   "contraire de les 150 plus proches sur 2 tirages",
+   "formule 3x+1y-3"
+  ],
+  "nom": "invention M2017"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": 1,
+  "d": 2,
+  "q": 5,
+  "nom": "invention M2018"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1557",
+  "garde": "Carte de Moon trajet moyen 3",
+  "nom": "invention M2019"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "Carte distance habituelle 5",
+   "contraire de cycle 11"
+  ],
+  "nom": "invention M2020"
  }
 ]
