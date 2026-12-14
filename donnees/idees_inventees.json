@@ -27620,6 +27620,90 @@
   "nom": "invention M2020"
  },
  {
+  "type": "filtre",
+  "idee": "invention M1213",
+  "garde": "formule 3x+0y+3",
+  "nom": "invention M2021"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "formule 1x-1y+0",
+   "Carte de Moon trajet habituel 5.0"
+  ],
+  "nom": "invention M2022"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G130",
+   "glisse +1 lag 2",
+   "Résonance mod 2 sur 2"
+  ],
+  "nom": "invention M2023"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2024"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "Atlas plus proches 1 A",
+  "nom": "invention M2025"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "Atlas virage à gauche A",
+   "même écart d'étoiles"
+  ],
+  "nom": "invention M2026"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "Spectre 32",
+  "nom": "invention M2027"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2028"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1771",
+  "garde": "Bande large 3x+2y-1",
+  "nom": "invention M2029"
+ },
+ {
+  "type": "cycle",
+  "K": 3,
+  "dec": 4,
+  "nom": "invention M2030"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention M525",
