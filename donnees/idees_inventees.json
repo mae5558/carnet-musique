@@ -28979,6 +28979,115 @@
   "nom": "invention M2150"
  },
  {
+  "type": "filtre",
+  "idee": "invention M1093",
+  "garde": "Atlas boussole même distance 2 B",
+  "nom": "invention M2151"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1824",
+   "tendance 4",
+   "contraire de après la tranche de n3"
+  ],
+  "nom": "invention M2152"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "Empreinte des écarts 15"
+  ],
+  "nom": "invention M2153"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "cycle 21",
+   "écart max-min"
+  ],
+  "nom": "invention M2154"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1859",
+  "garde": "formule 3x+0y-2",
+  "nom": "invention M2155"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    1
+   ],
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M2156"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1041",
+   "après la tranche de e2",
+   "colonne récente"
+  ],
+  "nom": "invention M2157"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    1
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2158"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "après n3 deux fois",
+   "formule 2x-1y+3"
+  ],
+  "nom": "invention M2159"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2160"
+ },
+ {
   "type": "fenetre",
   "W": 9,
   "demi": 100,
