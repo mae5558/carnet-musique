@@ -29347,5 +29347,97 @@
    ]
   ],
   "nom": "invention M2180"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 2,
+  "nom": "invention M2181"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2182"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2091",
+   "après les chiffres de n4 et e1",
+   "en baisse 5/20"
+  ],
+  "nom": "invention M2183"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "Analogues de Lorenz 3",
+   "Carte même distance 2-0"
+  ],
+  "nom": "invention M2184"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": 0,
+  "d": 1,
+  "q": 2,
+  "nom": "invention M2185"
+ },
+ {
+  "type": "cycle",
+  "K": 44,
+  "dec": 0,
+  "nom": "invention M2186"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2187"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": 2,
+  "d": -1,
+  "q": 3,
+  "nom": "invention M2188"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "cycle 30",
+  "nom": "invention M2189"
+ },
+ {
+  "type": "cycle",
+  "K": 40,
+  "dec": 1,
+  "nom": "invention M2190"
  }
 ]
