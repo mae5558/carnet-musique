@@ -28977,5 +28977,81 @@
    ]
   ],
   "nom": "invention M2150"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 100,
+  "nom": "invention G1046"
+ },
+ {
+  "type": "cycle",
+  "K": 12,
+  "dec": 0,
+  "nom": "invention G1047"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    0
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G1048"
+ },
+ {
+  "type": "cycle",
+  "K": 55,
+  "dec": 5,
+  "nom": "invention G1049"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "cycle 10",
+  "nom": "invention G1050"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 2,
+  "nom": "invention G1051"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "contraire de cycle 21"
+  ],
+  "nom": "invention G1052"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1732",
+   "Almanach semaine"
+  ],
+  "nom": "invention G1053"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "Atlas plus proches 5 C"
+  ],
+  "nom": "invention G1054"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "Bande large 3x+2y+1",
+  "nom": "invention G1055"
  }
 ]
