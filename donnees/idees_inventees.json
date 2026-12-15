@@ -28891,5 +28891,91 @@
   "W": 45,
   "demi": 50,
   "nom": "invention M2140"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2141"
+ },
+ {
+  "type": "cycle",
+  "K": 7,
+  "dec": 5,
+  "nom": "invention M2142"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1771",
+   "Chapman-Kolmogorov"
+  ],
+  "nom": "invention M2143"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 100,
+  "nom": "invention M2144"
+ },
+ {
+  "type": "cycle",
+  "K": 18,
+  "dec": 0,
+  "nom": "invention M2145"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G994",
+   "formule 2x-2y+2"
+  ],
+  "nom": "invention M2146"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M421",
+  "garde": "Bande large 2x+0y+0",
+  "nom": "invention M2147"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "cycle 18"
+  ],
+  "nom": "invention M2148"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M703",
+  "garde": "Somme constante",
+  "nom": "invention M2149"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2150"
  }
 ]
