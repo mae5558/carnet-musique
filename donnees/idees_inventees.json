@@ -29162,5 +29162,81 @@
   "idee": "invention M629",
   "garde": "Bande large 3x+2y+1",
   "nom": "invention G1055"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G535",
+  "garde": "plus e1",
+  "nom": "invention M2161"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2162"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M971",
+   "Même forme de courbe 6"
+  ],
+  "nom": "invention M2163"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "formule 1x+2y+3",
+  "nom": "invention M2164"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "Restes chinois enchaînés",
+   "il y a 52 tirages"
+  ],
+  "nom": "invention M2165"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "même forme",
+   "addition"
+  ],
+  "nom": "invention M2166"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1900",
+  "garde": "frequent 15",
+  "nom": "invention M2167"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 3,
+  "c": 3,
+  "d": 1,
+  "q": 6,
+  "nom": "invention M2168"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "il y a 8 tirages",
+  "nom": "invention M2169"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "formule 3x+1y+2",
+  "nom": "invention M2170"
  }
 ]
