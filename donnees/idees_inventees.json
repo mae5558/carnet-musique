@@ -30632,6 +30632,89 @@
  {
   "type": "fusion",
   "idees": [
+   "invention M435",
+   "Balance 5",
+   "Portrait somme haute"
+  ],
+  "nom": "invention M2311"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "formule 3x+0y+3",
+  "nom": "invention M2312"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2204",
+  "garde": "Résonance mod 5 sur 4",
+  "nom": "invention M2313"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1900",
+  "garde": "Atlas parallélogramme C",
+  "nom": "invention M2314"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    1
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2315"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 25,
+  "nom": "invention M2316"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1053",
+   "Filtre de Kalman rapide",
+   "il y a 52 tirages"
+  ],
+  "nom": "invention M2317"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1900",
+   "Portrait tranche vide"
+  ],
+  "nom": "invention M2318"
+ },
+ {
+  "type": "cycle",
+  "K": 37,
+  "dec": 1,
+  "nom": "invention M2319"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 100,
+  "nom": "invention M2320"
+ },
+ {
+  "type": "fusion",
+  "idees": [
    "invention G1021",
    "formule 2x-2y+0",
    "cycle 4"
