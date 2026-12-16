@@ -29968,6 +29968,96 @@
   "nom": "invention M2250"
  },
  {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "contraire de suite du voisin de droite"
+  ],
+  "nom": "invention M2251"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G983",
+   "présent 2"
+  ],
+  "nom": "invention M2252"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M720",
+   "Atlas boussole 1 C",
+   "contraire de après les chiffres de e1 et e2"
+  ],
+  "nom": "invention M2253"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "le plus fréquent 8"
+  ],
+  "nom": "invention M2254"
+ },
+ {
+  "type": "cycle",
+  "K": 33,
+  "dec": 5,
+  "nom": "invention M2255"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 25,
+  "nom": "invention M2256"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 0,
+  "c": -2,
+  "d": -2,
+  "q": 3,
+  "nom": "invention M2257"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G994",
+  "garde": "glisse -2 lag 2",
+  "nom": "invention M2258"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    0,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2259"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "cycle 23",
+   "Carte rebond"
+  ],
+  "nom": "invention M2260"
+ },
+ {
   "type": "cycle",
   "K": 23,
   "dec": 2,
