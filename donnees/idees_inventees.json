@@ -29705,5 +29705,96 @@
   "idee": "invention M1786",
   "garde": "contraire de après les chiffres de n4 et e1",
   "nom": "invention M2220"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 100,
+  "nom": "invention M2221"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2222"
+ },
+ {
+  "type": "cycle",
+  "K": 24,
+  "dec": 1,
+  "nom": "invention M2223"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "le plus fréquent 8"
+  ],
+  "nom": "invention M2224"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -1,
+  "c": -2,
+  "d": -2,
+  "q": 0,
+  "nom": "invention M2225"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "Portrait grande arrivée",
+   "contraire de après la tranche de n3"
+  ],
+  "nom": "invention M2226"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M2227"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "Pont de l'écart avec n5",
+   "Bande large 1x-1y-1"
+  ],
+  "nom": "invention M2228"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "Étoile guide",
+   "après n1 d'il y a 2 tirages"
+  ],
+  "nom": "invention M2229"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "formule 2x-2y-3"
+  ],
+  "nom": "invention M2230"
  }
 ]
