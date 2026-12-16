@@ -30940,5 +30940,77 @@
   "idee": "invention M1997",
   "garde": "formule 3x+0y-1",
   "nom": "invention M2340"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1997",
+  "garde": "Miroir 9",
+  "nom": "invention M2341"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1786",
+  "garde": "Trace longue de la place",
+  "nom": "invention M2342"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 2,
+  "nom": "invention M2343"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1997",
+   "cycle 29"
+  ],
+  "nom": "invention M2344"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "il y a 78 tirages",
+   "après les chiffres de n3 et e2"
+  ],
+  "nom": "invention M2345"
+ },
+ {
+  "type": "cycle",
+  "K": 39,
+  "dec": 4,
+  "nom": "invention M2346"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2347"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1732",
+  "garde": "Information mutuelle 1000",
+  "nom": "invention M2348"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "contraire de après n5 d'il y a 2 tirages",
+  "nom": "invention M2349"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "contraire de après n2 deux fois"
+  ],
+  "nom": "invention M2350"
  }
 ]
