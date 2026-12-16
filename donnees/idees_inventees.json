@@ -30791,5 +30791,74 @@
   "idee": "invention G345",
   "garde": "glisse +2 lag 1",
   "nom": "invention G1075"
+ },
+ {
+  "type": "cycle",
+  "K": 17,
+  "dec": 2,
+  "nom": "invention M2321"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "il y a 6 tirages",
+   "contraire de après le numéro de e2"
+  ],
+  "nom": "invention M2322"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "formule 3x-1y-3",
+  "nom": "invention M2323"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "contraire de après le chiffre de e1",
+   "contraire de après la tranche de e1"
+  ],
+  "nom": "invention M2324"
+ },
+ {
+  "type": "cycle",
+  "K": 40,
+  "dec": 2,
+  "nom": "invention M2325"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": -4,
+  "d": -2,
+  "q": 4,
+  "nom": "invention M2326"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 6,
+  "nom": "invention M2327"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 3,
+  "nom": "invention M2328"
+ },
+ {
+  "type": "cycle",
+  "K": 4,
+  "dec": 0,
+  "nom": "invention M2329"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 12,
+  "nom": "invention M2330"
  }
 ]
