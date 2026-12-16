@@ -29796,5 +29796,73 @@
    "formule 2x-2y-3"
   ],
   "nom": "invention M2230"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M392",
+  "garde": "Atlas quadrant A",
+  "nom": "invention M2231"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "il y a 18 tirages"
+  ],
+  "nom": "invention M2232"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": 1,
+  "d": 0,
+  "q": 2,
+  "nom": "invention M2233"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1824",
+  "garde": "Marée 5",
+  "nom": "invention M2234"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "Attention numéros 1",
+   "Atlas girouette haut-bas 2 C"
+  ],
+  "nom": "invention M2235"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 6,
+  "nom": "invention M2236"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 2,
+  "nom": "invention M2237"
+ },
+ {
+  "type": "cycle",
+  "K": 49,
+  "dec": 5,
+  "nom": "invention M2238"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G860",
+  "garde": "Carte milieu",
+  "nom": "invention M2239"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1859",
+  "garde": "formule 2x+2y+1",
+  "nom": "invention M2240"
  }
 ]
