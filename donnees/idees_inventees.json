@@ -30550,5 +30550,83 @@
   "K": 31,
   "dec": 2,
   "nom": "invention M2300"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "PPM 2",
+  "nom": "invention M2301"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1557",
+  "garde": "Carte trajet moyen 3",
+  "nom": "invention M2302"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 50,
+  "nom": "invention M2303"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    2,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M2304"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": -4,
+  "d": 1,
+  "q": 1,
+  "nom": "invention M2305"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2100",
+   "formule 3x-2y+1"
+  ],
+  "nom": "invention M2306"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2278",
+  "garde": "contraire de après les chiffres de n1 et n4",
+  "nom": "invention M2307"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 3,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M2308"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 25,
+  "nom": "invention M2309"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "contraire de jumeaux recopiés",
+  "nom": "invention M2310"
  }
 ]
