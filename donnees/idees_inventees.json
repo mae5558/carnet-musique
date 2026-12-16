@@ -30445,5 +30445,110 @@
   "W": 9,
   "demi": 50,
   "nom": "invention M2290"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2279",
+  "garde": "contraire de après les chiffres de n1 et e1",
+  "nom": "invention M2291"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2292"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    1
+   ],
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2293"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2091",
+  "garde": "contraire de après un grand saut",
+  "nom": "invention M2294"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M525",
+  "garde": "écart avec le voisin 4",
+  "nom": "invention M2295"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 12,
+  "nom": "invention M2296"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    1
+   ],
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2297"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2298"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "contraire de après les chiffres de n4 et e1",
+  "nom": "invention M2299"
+ },
+ {
+  "type": "cycle",
+  "K": 31,
+  "dec": 2,
+  "nom": "invention M2300"
  }
 ]
