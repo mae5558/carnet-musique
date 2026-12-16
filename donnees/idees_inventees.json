@@ -30273,5 +30273,86 @@
   "idee": "invention G1021",
   "garde": "contraire de jumeaux 3 numéro(s)",
   "nom": "invention M2270"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 100,
+  "nom": "invention M2271"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M155",
+   "Bande serrée 1x+0y-1",
+   "Bande large 1x+1y+0"
+  ],
+  "nom": "invention M2272"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M435",
+  "garde": "Atlas même trajet d'histoire 60 B",
+  "nom": "invention M2273"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G535",
+  "garde": "après n4 d'il y a 2 tirages",
+  "nom": "invention M2274"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 3,
+  "c": -4,
+  "d": -2,
+  "q": 2,
+  "nom": "invention M2275"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "Anniversaire du mois"
+  ],
+  "nom": "invention M2276"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 0,
+  "c": 3,
+  "d": -1,
+  "q": 5,
+  "nom": "invention M2277"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G1021",
+  "garde": "Motifs ordinaux 5",
+  "nom": "invention M2278"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "Berlekamp-Massey",
+  "nom": "invention M2279"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2280"
  }
 ]
