@@ -30628,5 +30628,85 @@
   "idee": "invention M720",
   "garde": "contraire de jumeaux recopiés",
   "nom": "invention M2310"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1021",
+   "formule 2x-2y+0",
+   "cycle 4"
+  ],
+  "nom": "invention G1066"
+ },
+ {
+  "type": "cycle",
+  "K": 60,
+  "dec": 2,
+  "nom": "invention G1067"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G1068"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2100",
+   "Bande large 2x+0y+0"
+  ],
+  "nom": "invention G1069"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1093",
+  "garde": "glisse -2 lag 3",
+  "nom": "invention G1070"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "Somme des diviseurs",
+   "après le même sens"
+  ],
+  "nom": "invention G1071"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1786",
+  "garde": "Progressions de van der Waerden 4",
+  "nom": "invention G1072"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G345",
+   "contraire de après n4 deux fois"
+  ],
+  "nom": "invention G1073"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "rang du tirage",
+  "nom": "invention G1074"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G345",
+  "garde": "glisse +2 lag 1",
+  "nom": "invention G1075"
  }
 ]
