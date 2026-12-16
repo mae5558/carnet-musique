@@ -30860,5 +30860,85 @@
   "W": 25,
   "demi": 12,
   "nom": "invention M2330"
+ },
+ {
+  "type": "cycle",
+  "K": 59,
+  "dec": 2,
+  "nom": "invention M2331"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G345",
+  "garde": "contraire de même écart d'étoiles",
+  "nom": "invention M2332"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2204",
+   "après n2 deux fois",
+   "plus n1"
+  ],
+  "nom": "invention M2333"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 25,
+  "nom": "invention M2334"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2335"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1385",
+  "garde": "rare 8",
+  "nom": "invention M2336"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1900",
+  "garde": "après les chiffres de n1 et n2",
+  "nom": "invention M2337"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1824",
+   "Atlas quadrant A"
+  ],
+  "nom": "invention M2338"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 6,
+  "nom": "invention M2339"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1997",
+  "garde": "formule 3x+0y-1",
+  "nom": "invention M2340"
  }
 ]

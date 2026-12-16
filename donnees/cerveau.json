@@ -11901,6 +11901,40 @@
     12
    ],
    [
+    "invention M2336",
+    [
+     [
+      2,
+      9
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      23,
+      241
+     ]
+    ],
+    9
+   ],
+   [
     "invention M1557",
     [
      [
@@ -12205,40 +12239,6 @@
      ]
     ],
     15
-   ],
-   [
-    "miroir 13",
-    [
-     [
-      3,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      22,
-      225
-     ]
-    ],
-    25
    ]
   ],
   "n2": [
@@ -14395,6 +14395,40 @@
     5
    ],
    [
+    "invention M2338",
+    [
+     [
+      1,
+      6
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      244
+     ]
+    ],
+    6
+   ],
+   [
     "invention M1824",
     [
      [
@@ -14665,40 +14699,6 @@
      ]
     ],
     7
-   ],
-   [
-    "invention M1222",
-    [
-     [
-      1,
-      7
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      24,
-      243
-     ]
-    ],
-    7
    ]
   ]
  },
@@ -14783,7 +14783,7 @@
   "Pour la dizaine en n3, je me fie d'abord à la place habituelle : bon numéro 105 fois sur 308 (contre 86 sur 302 pour les méthodes de recherche de la dizaine (6 d'affilée ou plus)).",
   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 133 fois sur 308 (contre 83 sur 308 pour Idée : tranche du voisin).",
   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 225 fois sur 308 (contre 161 sur 308 pour Idée : tranche du voisin).",
-  "En n1, mon idée la mieux prouvée : « invention M435 », mais seulement les chiffres que « Prédiction linéaire 6 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 14.",
+  "En n1, mon idée la mieux prouvée : « invention M1385 », mais seulement les chiffres que « rare 8 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 9.",
   "En n2, mon idée la mieux prouvée : le dernier chiffre de 1 × dernier numéro +2 × avant-dernier +2 × n1 +0. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 5 fois sur 25.",
   "En n3, mon idée la mieux prouvée : « invention M833 », mais seulement les chiffres que « Pont depuis e1 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 14.",
   "En n4, mon idée la mieux prouvée : « plus e2 », mais seulement les chiffres que « Numéros oubliés du tirage » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 9.",
@@ -14792,20 +14792,20 @@
   "En e2, mon idée la mieux prouvée : « invention G303 », mais seulement les chiffres que « cycle 15 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 4 fois sur 17.",
   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 9 fois sur 38.",
   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 10 fois sur 36.",
+  "En relisant mes notes : En n1, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 135 fois et perdre 55 fois : je le garde dans mes notes.",
   "En relisant mes notes : En n1, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 3 fois : je le garde dans mes notes.",
   "En relisant mes notes : En n1, Le tirage d'il y a 2 tirages mettait le bon chiffre en 1er les 04-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 1 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : En n1, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 135 fois et perdre 55 fois : je le garde dans mes notes.",
-  "En relisant mes notes : En n2, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 6 fois : je le garde dans mes notes.",
   "En relisant mes notes : En n2, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 53 fois et perdre 50 fois : je le garde dans mes notes.",
+  "En relisant mes notes : En n2, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 6 fois : je le garde dans mes notes.",
   "En relisant mes notes : En n3, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 27 fois et perdre 45 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n4, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 21 fois et perdre 31 fois : je le retire ici, seulement à cette place.",
-  "En relisant mes notes : En n5, le bon chiffre était mon 2e chiffre les 04-12-2026, 08-12-2026, 11-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 7 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En n5, j'étais trop bas les 04-12-2026, 08-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 14 fois et perdre 16 fois : je le retire ici, seulement à cette place.",
+  "En relisant mes notes : En n5, le bon chiffre était mon 2e chiffre les 04-12-2026, 08-12-2026, 11-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 7 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : En e1, j'étais trop bas les 04-12-2026, 08-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 97 fois et perdre 36 fois : je le garde dans mes notes.",
   "En relisant mes notes : En e2, j'étais trop haut les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 24 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 08-12-2026, 11-12-2026, 15-12-2026 : je le garde dans mes notes.",
-  "Mon registre : 1502 changements essayés et notés, 1 m'ont aidé, 1501 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 4514 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mon registre : 1600 changements essayés et notés, 1 m'ont aidé, 1599 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+  "Mes idées : 4524 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 6 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 2 et retiré 4. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",
