@@ -29609,5 +29609,101 @@
   "W": 45,
   "demi": 6,
   "nom": "invention M2210"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "Atlas même trajet d'histoire 20 A",
+   "présent 6"
+  ],
+  "nom": "invention M2211"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1771",
+   "contraire de après le chiffre de e1"
+  ],
+  "nom": "invention M2212"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "Information mutuelle 1000",
+   "Atlas longue marche C"
+  ],
+  "nom": "invention M2213"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2214"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 6,
+  "nom": "invention M2215"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "après n1 d'il y a 2 tirages",
+   "Carte distance habituelle 5"
+  ],
+  "nom": "invention M2216"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M435",
+   "retard toutes places"
+  ],
+  "nom": "invention M2217"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 3,
+  "c": 1,
+  "d": 1,
+  "q": 6,
+  "nom": "invention M2218"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2219"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1786",
+  "garde": "contraire de après les chiffres de n4 et e1",
+  "nom": "invention M2220"
  }
 ]
