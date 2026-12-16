@@ -30161,5 +30161,117 @@
   "W": 18,
   "demi": 50,
   "nom": "invention G1065"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2261"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2262"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1557",
+   "écart max-min"
+  ],
+  "nom": "invention M2263"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 12,
+  "nom": "invention M2264"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G994",
+   "Filtre de Kalman moyen"
+  ],
+  "nom": "invention M2265"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "moyenne 3",
+   "les 25 plus proches"
+  ],
+  "nom": "invention M2266"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "après les chiffres de n2 et e1",
+   "contraire de même somme"
+  ],
+  "nom": "invention M2267"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M2268"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "Restes chinois 10"
+  ],
+  "nom": "invention M2269"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G1021",
+  "garde": "contraire de jumeaux 3 numéro(s)",
+  "nom": "invention M2270"
  }
 ]
