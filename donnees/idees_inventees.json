@@ -29966,5 +29966,110 @@
   "d": 1,
   "q": 3,
   "nom": "invention M2250"
+ },
+ {
+  "type": "cycle",
+  "K": 23,
+  "dec": 2,
+  "nom": "invention G1056"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 2,
+  "nom": "invention G1057"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G1058"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G605",
+   "Métronome 5"
+  ],
+  "nom": "invention G1059"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M629",
+   "après la tranche de n3",
+   "jumeaux 1 numéro(s)"
+  ],
+  "nom": "invention G1060"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G1061"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G1062"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -3,
+  "c": 2,
+  "d": -2,
+  "q": 0,
+  "nom": "invention G1063"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "contraire de même parité place par place"
+  ],
+  "nom": "invention G1064"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 50,
+  "nom": "invention G1065"
  }
 ]
