@@ -30354,5 +30354,96 @@
    ]
   ],
   "nom": "invention M2280"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "N-ième premier"
+  ],
+  "nom": "invention M2281"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G994",
+  "garde": "mêmes tranches",
+  "nom": "invention M2282"
+ },
+ {
+  "type": "cycle",
+  "K": 60,
+  "dec": 3,
+  "nom": "invention M2283"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1385",
+  "garde": "il y a 9 tirages",
+  "nom": "invention M2284"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "Progressions de van der Waerden 4",
+   "Restes chinois 40"
+  ],
+  "nom": "invention M2285"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1041",
+   "contraire de même tranche n1 n5",
+   "mêmes tranches"
+  ],
+  "nom": "invention M2286"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2287"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2288"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": -2,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M2289"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 50,
+  "nom": "invention M2290"
  }
 ]
