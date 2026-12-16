@@ -31012,5 +31012,80 @@
    "contraire de après n2 deux fois"
   ],
   "nom": "invention M2350"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 12,
+  "nom": "invention M2351"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1385",
+  "garde": "Atlas quadrant B",
+  "nom": "invention M2352"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": 4,
+  "d": -1,
+  "q": 1,
+  "nom": "invention M2353"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "contraire de après n5 d'il y a 2 tirages",
+   "même nombre de multiples de 3"
+  ],
+  "nom": "invention M2354"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "il y a 10 tirages",
+   "après le chiffre de n3"
+  ],
+  "nom": "invention M2355"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 12,
+  "nom": "invention M2356"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 50,
+  "nom": "invention M2357"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": 2,
+  "d": 2,
+  "q": 2,
+  "nom": "invention M2358"
+ },
+ {
+  "type": "cycle",
+  "K": 11,
+  "dec": 3,
+  "nom": "invention M2359"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "contraire de les 25 plus proches sur 2 tirages",
+   "Arbre de contextes 2"
+  ],
+  "nom": "invention M2360"
  }
 ]
