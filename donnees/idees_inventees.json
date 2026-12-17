@@ -31087,5 +31087,83 @@
    "Arbre de contextes 2"
   ],
   "nom": "invention M2360"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2336",
+   "en baisse 10/100"
+  ],
+  "nom": "invention G1076"
+ },
+ {
+  "type": "cycle",
+  "K": 40,
+  "dec": 0,
+  "nom": "invention G1077"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 3,
+  "nom": "invention G1078"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 0,
+  "nom": "invention G1079"
+ },
+ {
+  "type": "cycle",
+  "K": 13,
+  "dec": 4,
+  "nom": "invention G1080"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G1081"
+ },
+ {
+  "type": "cycle",
+  "K": 20,
+  "dec": 2,
+  "nom": "invention G1082"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "formule 1x+0y+3",
+   "Progressions de van der Waerden 3"
+  ],
+  "nom": "invention G1083"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 2,
+  "nom": "invention G1084"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2279",
+   "contraire de jumeaux 1 numéro(s)",
+   "formule 1x+1y+0"
+  ],
+  "nom": "invention G1085"
  }
 ]
