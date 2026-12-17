@@ -31091,6 +31091,116 @@
  {
   "type": "fusion",
   "idees": [
+   "invention M1859",
+   "Atlas pas ralenti B"
+  ],
+  "nom": "invention M2361"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2362"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "Carte retour au centre 2",
+   "Bande serrée 2x+1y+1"
+  ],
+  "nom": "invention M2363"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 100,
+  "nom": "invention M2364"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2220",
+   "Filtre de Kalman lent",
+   "formule 2x-2y-3"
+  ],
+  "nom": "invention M2365"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2366"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2367"
+ },
+ {
+  "type": "cycle",
+  "K": 9,
+  "dec": 3,
+  "nom": "invention M2368"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1732",
+  "garde": "après les chiffres de n3 et n4",
+  "nom": "invention M2369"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "il y a 11 tirages"
+  ],
+  "nom": "invention M2370"
+ },
+ {
+  "type": "fusion",
+  "idees": [
    "invention M2336",
    "en baisse 10/100"
   ],
