@@ -31091,116 +31091,6 @@
  {
   "type": "fusion",
   "idees": [
-   "invention M1859",
-   "Atlas pas ralenti B"
-  ],
-  "nom": "invention M2361"
- },
- {
-  "type": "apres",
-  "conds": [
-   [
-    5,
-    "chiffre",
-    1
-   ],
-   [
-    5,
-    "parité",
-    0
-   ]
-  ],
-  "nom": "invention M2362"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention G497",
-   "Carte retour au centre 2",
-   "Bande serrée 2x+1y+1"
-  ],
-  "nom": "invention M2363"
- },
- {
-  "type": "fenetre",
-  "W": 12,
-  "demi": 100,
-  "nom": "invention M2364"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention M2220",
-   "Filtre de Kalman lent",
-   "formule 2x-2y-3"
-  ],
-  "nom": "invention M2365"
- },
- {
-  "type": "apres",
-  "conds": [
-   [
-    3,
-    "chiffre",
-    0
-   ],
-   [
-    4,
-    "tranche",
-    0
-   ],
-   [
-    2,
-    "numéro",
-    1
-   ]
-  ],
-  "nom": "invention M2366"
- },
- {
-  "type": "apres",
-  "conds": [
-   [
-    2,
-    "parité",
-    0
-   ],
-   [
-    3,
-    "chiffre",
-    0
-   ],
-   [
-    1,
-    "numéro",
-    1
-   ]
-  ],
-  "nom": "invention M2367"
- },
- {
-  "type": "cycle",
-  "K": 9,
-  "dec": 3,
-  "nom": "invention M2368"
- },
- {
-  "type": "filtre",
-  "idee": "invention M1732",
-  "garde": "après les chiffres de n3 et n4",
-  "nom": "invention M2369"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention M421",
-   "il y a 11 tirages"
-  ],
-  "nom": "invention M2370"
- },
- {
-  "type": "fusion",
-  "idees": [
    "invention M2336",
    "en baisse 10/100"
   ],
@@ -31351,5 +31241,195 @@
    "Cartographie croisée depuis n3"
   ],
   "nom": "invention G1095"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "contraire de après n2 deux fois",
+   "Résonance mod 3 sur 2"
+  ],
+  "nom": "invention G1096"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G1097"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2204",
+   "Carte case chaude 5-0"
+  ],
+  "nom": "invention G1098"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention G1099"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 4,
+  "nom": "invention G1100"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2220",
+   "Somme de paire avec n2",
+   "même jour"
+  ],
+  "nom": "invention G1101"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1732",
+   "Loi exacte"
+  ],
+  "nom": "invention G1102"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention G1103"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M421",
+  "garde": "contraire de après e2 d'il y a 2 tirages",
+  "nom": "invention G1104"
+ },
+ {
+  "type": "cycle",
+  "K": 39,
+  "dec": 5,
+  "nom": "invention G1105"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "Atlas pas ralenti B"
+  ],
+  "nom": "invention M2361"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2362"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "Carte retour au centre 2",
+   "Bande serrée 2x+1y+1"
+  ],
+  "nom": "invention M2363"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 100,
+  "nom": "invention M2364"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2220",
+   "Filtre de Kalman lent",
+   "formule 2x-2y-3"
+  ],
+  "nom": "invention M2365"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2366"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2367"
+ },
+ {
+  "type": "cycle",
+  "K": 9,
+  "dec": 3,
+  "nom": "invention M2368"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1732",
+  "garde": "après les chiffres de n3 et n4",
+  "nom": "invention M2369"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "il y a 11 tirages"
+  ],
+  "nom": "invention M2370"
  }
 ]

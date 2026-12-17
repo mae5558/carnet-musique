@@ -17960,13 +17960,13 @@
    },
    {
     "pos": "e2",
-    "propose": 11,
+    "propose": 8,
     "sorti": 7,
     "faits": {
      "exact": 0,
      "ecart": 1,
-     "a1": 0,
-     "tranche": 1,
+     "a1": 1,
+     "tranche": 0,
      "rang_chiffre": 3,
      "rang_numero": 4,
      "decale": 0,
