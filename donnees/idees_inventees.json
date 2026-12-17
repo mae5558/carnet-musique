@@ -31527,5 +31527,91 @@
    "Carte retour au centre 8"
   ],
   "nom": "invention M2380"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1041",
+   "Carte de Moon triangle",
+   "formule 1x-1y-2"
+  ],
+  "nom": "invention M2381"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M876",
+  "garde": "après le numéro de n3",
+  "nom": "invention M2382"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G1021",
+  "garde": "Bande large 2x-1y-1",
+  "nom": "invention M2383"
+ },
+ {
+  "type": "cycle",
+  "K": 59,
+  "dec": 1,
+  "nom": "invention M2384"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1859",
+  "garde": "formule 1x-2y-3",
+  "nom": "invention M2385"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 0,
+  "c": -3,
+  "d": -2,
+  "q": 2,
+  "nom": "invention M2386"
+ },
+ {
+  "type": "cycle",
+  "K": 58,
+  "dec": 0,
+  "nom": "invention M2387"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "tranche",
+    1
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2388"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2389"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1771",
+  "garde": "Carte milieu",
+  "nom": "invention M2390"
  }
 ]
