@@ -31798,5 +31798,123 @@
    "contraire de même jour"
   ],
   "nom": "invention G1115"
+ },
+ {
+  "type": "cycle",
+  "K": 7,
+  "dec": 5,
+  "nom": "invention M2401"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "contraire de mémoire courte 32",
+   "contraire de après n2 deux fois"
+  ],
+  "nom": "invention M2402"
+ },
+ {
+  "type": "cycle",
+  "K": 29,
+  "dec": 3,
+  "nom": "invention M2403"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2091",
+  "garde": "les 150 plus proches sur 2 tirages",
+  "nom": "invention M2404"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    1
+   ],
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2405"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2406"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1385",
+  "garde": "Attention chiffres 2",
+  "nom": "invention M2407"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M2408"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2409"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2410"
  }
 ]
