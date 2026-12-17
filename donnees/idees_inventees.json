@@ -31165,5 +31165,81 @@
    "formule 1x+1y+0"
   ],
   "nom": "invention G1085"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 3,
+  "c": 1,
+  "d": 0,
+  "q": 2,
+  "nom": "invention G1086"
+ },
+ {
+  "type": "cycle",
+  "K": 7,
+  "dec": 2,
+  "nom": "invention G1087"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G1088"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1732",
+   "contraire de après la tranche de e2"
+  ],
+  "nom": "invention G1089"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "Bande large 3x+1y-1",
+  "nom": "invention G1090"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1557",
+  "garde": "Familles de tirages 4",
+  "nom": "invention G1091"
+ },
+ {
+  "type": "cycle",
+  "K": 22,
+  "dec": 0,
+  "nom": "invention G1092"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 2,
+  "c": -4,
+  "d": 2,
+  "q": 2,
+  "nom": "invention G1093"
+ },
+ {
+  "type": "cycle",
+  "K": 8,
+  "dec": 0,
+  "nom": "invention G1094"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2100",
+   "présent 2",
+   "Cartographie croisée depuis n3"
+  ],
+  "nom": "invention G1095"
  }
 ]
