@@ -32003,5 +32003,83 @@
    ]
   ],
   "nom": "invention M2420"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -2,
+  "c": -2,
+  "d": 1,
+  "q": 4,
+  "nom": "invention G1116"
+ },
+ {
+  "type": "cycle",
+  "K": 10,
+  "dec": 2,
+  "nom": "invention G1117"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G535",
+   "Carte de Moon trajet habituel 5.0"
+  ],
+  "nom": "invention G1118"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1900",
+  "garde": "Spectre 64",
+  "nom": "invention G1119"
+ },
+ {
+  "type": "cycle",
+  "K": 13,
+  "dec": 5,
+  "nom": "invention G1120"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G1121"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 3,
+  "nom": "invention G1122"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "Atlas échange C",
+   "diagonale gauche"
+  ],
+  "nom": "invention G1123"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2279",
+   "Atlas girouette haut-bas 1 B"
+  ],
+  "nom": "invention G1124"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2279",
+   "cycle 5",
+   "Atlas girouette haut-bas 1 A"
+  ],
+  "nom": "invention G1125"
  }
 ]
