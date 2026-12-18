@@ -32313,5 +32313,90 @@
    ]
   ],
   "nom": "invention M2450"
+ },
+ {
+  "type": "cycle",
+  "K": 50,
+  "dec": 3,
+  "nom": "invention M2451"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    1
+   ],
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2452"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1093",
+  "garde": "jumeaux numéro et étoile",
+  "nom": "invention M2453"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": 0,
+  "d": -2,
+  "q": 4,
+  "nom": "invention M2454"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G497",
+  "garde": "formule 2x+1y-1",
+  "nom": "invention M2455"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "Bande serrée 3x+1y-1",
+  "nom": "invention M2456"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": 2,
+  "d": 2,
+  "q": 4,
+  "nom": "invention M2457"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1557",
+   "voisin de gauche",
+   "Portrait double tranche"
+  ],
+  "nom": "invention M2458"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2369",
+   "après les chiffres de n5 et e1",
+   "plus n1"
+  ],
+  "nom": "invention M2459"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "il y a 208 tirages",
+   "contraire de même somme des unités",
+   "formule 1x-2y-2"
+  ],
+  "nom": "invention M2460"
  }
 ]
