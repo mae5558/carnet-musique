@@ -33464,5 +33464,84 @@
   "W": 45,
   "demi": 100,
   "nom": "invention G1145"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2481",
+   "Résonance mod 2 sur 3"
+  ],
+  "nom": "invention M2561"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": -4,
+  "d": -1,
+  "q": 4,
+  "nom": "invention M2562"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "après n1 d'il y a 2 tirages",
+   "Bande large 1x+0y+0"
+  ],
+  "nom": "invention M2563"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 25,
+  "nom": "invention M2564"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1557",
+   "chiffres des étoiles"
+  ],
+  "nom": "invention M2565"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 50,
+  "nom": "invention M2566"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2336",
+   "Pont depuis n5",
+   "Atlas boussole même distance 1 B"
+  ],
+  "nom": "invention M2567"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -1,
+  "c": 3,
+  "d": 1,
+  "q": 2,
+  "nom": "invention M2568"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2480",
+  "garde": "SINDy",
+  "nom": "invention M2569"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": -1,
+  "d": -2,
+  "q": 6,
+  "nom": "invention M2570"
  }
 ]
