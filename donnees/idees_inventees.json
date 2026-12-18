@@ -33268,5 +33268,85 @@
    "Carte même distance 5-0"
   ],
   "nom": "invention M2550"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2100",
+   "contraire de cycle 9"
+  ],
+  "nom": "invention G1136"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 12,
+  "nom": "invention G1137"
+ },
+ {
+  "type": "cycle",
+  "K": 20,
+  "dec": 3,
+  "nom": "invention G1138"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2100",
+  "garde": "Collatz",
+  "nom": "invention G1139"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1859",
+  "garde": "moyenne 8",
+  "nom": "invention G1140"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G1141"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention G1142"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2481",
+   "Carte de Moon même trajet 1.0",
+   "Atlas girouette haut-bas 1 A"
+  ],
+  "nom": "invention G1143"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 12,
+  "nom": "invention G1144"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 100,
+  "nom": "invention G1145"
  }
 ]
