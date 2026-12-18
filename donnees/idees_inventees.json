@@ -32081,5 +32081,78 @@
    "Atlas girouette haut-bas 1 A"
   ],
   "nom": "invention G1125"
+ },
+ {
+  "type": "cycle",
+  "K": 30,
+  "dec": 2,
+  "nom": "invention M2421"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "Experts qui changent",
+   "Numéros chauds"
+  ],
+  "nom": "invention M2422"
+ },
+ {
+  "type": "cycle",
+  "K": 7,
+  "dec": 2,
+  "nom": "invention M2423"
+ },
+ {
+  "type": "cycle",
+  "K": 20,
+  "dec": 3,
+  "nom": "invention M2424"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "Carte de Moon retour au centre 3",
+  "nom": "invention M2425"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2426"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2100",
+  "garde": "Cartographie croisée depuis n2",
+  "nom": "invention M2427"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 6,
+  "nom": "invention M2428"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 6,
+  "nom": "invention M2429"
+ },
+ {
+  "type": "cycle",
+  "K": 34,
+  "dec": 0,
+  "nom": "invention M2430"
  }
 ]
