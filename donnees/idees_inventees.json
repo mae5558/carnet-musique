@@ -33885,5 +33885,82 @@
    ]
   ],
   "nom": "invention G1155"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2576",
+   "Atlas plus proches 5 C"
+  ],
+  "nom": "invention M2601"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1997",
+   "Atlas même trajet d'histoire 1 A",
+   "formule 3x-2y+3"
+  ],
+  "nom": "invention M2602"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "Empreinte des chiffres 40",
+   "glisse +2 lag 4"
+  ],
+  "nom": "invention M2603"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "Atlas virage à droite A",
+   "Bande large 1x+2y+1"
+  ],
+  "nom": "invention M2604"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "contraire de après le numéro de n1",
+   "Bande large 2x+1y+0"
+  ],
+  "nom": "invention M2605"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 25,
+  "nom": "invention M2606"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "Atlas boussole même distance 2 B",
+  "nom": "invention M2607"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 25,
+  "nom": "invention M2608"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2369",
+  "garde": "Cartographie croisée depuis e2",
+  "nom": "invention M2609"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "retard toutes places",
+   "Attention chiffres 2"
+  ],
+  "nom": "invention M2610"
  }
 ]
