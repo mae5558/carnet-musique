@@ -33270,6 +33270,122 @@
   "nom": "invention M2550"
  },
  {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2551"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "formule 1x+2y-3"
+  ],
+  "nom": "invention M2552"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 50,
+  "nom": "invention M2553"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2554"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2555"
+ },
+ {
+  "type": "cycle",
+  "K": 51,
+  "dec": 0,
+  "nom": "invention M2556"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2382",
+  "garde": "Atlas girouette double 3 C",
+  "nom": "invention M2557"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "addition"
+  ],
+  "nom": "invention M2558"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "tranche",
+    1
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2559"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "formule 3x+1y+3"
+  ],
+  "nom": "invention M2560"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention M2100",
