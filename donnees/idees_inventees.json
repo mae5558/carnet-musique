@@ -33708,5 +33708,113 @@
   "idee": "invention M59",
   "garde": "formule 1x+2y-1",
   "nom": "invention M2590"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2480",
+   "formule 3x+1y-1",
+   "suite du voisin de gauche"
+  ],
+  "nom": "invention G1146"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G1147"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G1148"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2220",
+   "Atlas même trajet d'histoire 5 A"
+  ],
+  "nom": "invention G1149"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G1150"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 12,
+  "nom": "invention G1151"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G1152"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1900",
+   "Empreinte des chiffres 15",
+   "Atlas girouette haut-bas 3 B"
+  ],
+  "nom": "invention G1153"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M876",
+  "garde": "Carte même trajet 5-1",
+  "nom": "invention G1154"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G1155"
  }
 ]
