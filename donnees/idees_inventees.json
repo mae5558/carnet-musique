@@ -32154,5 +32154,84 @@
   "K": 34,
   "dec": 0,
   "nom": "invention M2430"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2431"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2432"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 12,
+  "nom": "invention M2433"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 3,
+  "nom": "invention M2434"
+ },
+ {
+  "type": "cycle",
+  "K": 59,
+  "dec": 2,
+  "nom": "invention M2435"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "contraire de après les chiffres de n1 et n2"
+  ],
+  "nom": "invention M2436"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2091",
+  "garde": "médiane 5",
+  "nom": "invention M2437"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2100",
+  "garde": "Bande serrée 3x-1y-1",
+  "nom": "invention M2438"
+ },
+ {
+  "type": "fenetre",
+  "W": 12,
+  "demi": 12,
+  "nom": "invention M2439"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "Atlas même trajet d'histoire 60 A"
+  ],
+  "nom": "invention M2440"
  }
 ]
