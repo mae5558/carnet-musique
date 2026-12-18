@@ -33003,5 +33003,99 @@
    "contraire de après n1 d'il y a 2 tirages"
   ],
   "nom": "invention M2520"
+ },
+ {
+  "type": "cycle",
+  "K": 5,
+  "dec": 1,
+  "nom": "invention M2521"
+ },
+ {
+  "type": "cycle",
+  "K": 41,
+  "dec": 1,
+  "nom": "invention M2522"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -3,
+  "c": -3,
+  "d": -1,
+  "q": 6,
+  "nom": "invention M2523"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "Carte de Moon même distance 2.0"
+  ],
+  "nom": "invention M2524"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": -3,
+  "c": 4,
+  "d": 1,
+  "q": 0,
+  "nom": "invention M2525"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "formule 3x-2y-3",
+   "cycle 26"
+  ],
+  "nom": "invention M2526"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2527"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": -3,
+  "d": 1,
+  "q": 3,
+  "nom": "invention M2528"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "miroir",
+  "nom": "invention M2529"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2530"
  }
 ]
