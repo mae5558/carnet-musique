@@ -32837,5 +32837,85 @@
    ]
   ],
   "nom": "invention M2500"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2204",
+   "Projection simplex 2"
+  ],
+  "nom": "invention M2501"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "après un grand saut",
+  "nom": "invention M2502"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2480",
+  "garde": "Atlas même trajet d'histoire 20 B",
+  "nom": "invention M2503"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "contraire de même nombre de premiers"
+  ],
+  "nom": "invention M2504"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1771",
+   "contraire de cycle 24",
+   "cycle 11"
+  ],
+  "nom": "invention M2505"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M720",
+  "garde": "Empreinte des écarts 15",
+  "nom": "invention M2506"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 3,
+  "nom": "invention M2507"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2443",
+  "garde": "contraire de après e1 deux fois",
+  "nom": "invention M2508"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2491",
+   "contraire de après les chiffres de n5 et e2",
+   "Bayes naïf 1000"
+  ],
+  "nom": "invention M2509"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2510"
  }
 ]
