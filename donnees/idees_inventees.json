@@ -33710,6 +33710,75 @@
   "nom": "invention M2590"
  },
  {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 2,
+  "nom": "invention M2591"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2480",
+  "garde": "Extrapolation de Newton 3",
+  "nom": "invention M2592"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G1021",
+  "garde": "Extrapolation de Newton 3",
+  "nom": "invention M2593"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 25,
+  "nom": "invention M2594"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": -2,
+  "c": -1,
+  "d": 1,
+  "q": 2,
+  "nom": "invention M2595"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 50,
+  "nom": "invention M2596"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1213",
+  "garde": "Somme de paire avec n3",
+  "nom": "invention M2597"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 3,
+  "c": -3,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M2598"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1385",
+  "garde": "Atlas parallélogramme B",
+  "nom": "invention M2599"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "formule 3x+1y+1",
+   "Période 160"
+  ],
+  "nom": "invention M2600"
+ },
+ {
   "type": "fusion",
   "idees": [
    "invention M2480",
