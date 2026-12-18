@@ -32498,6 +32498,78 @@
  {
   "type": "fusion",
   "idees": [
+   "invention M1557",
+   "formule 2x+0y+3"
+  ],
+  "nom": "invention M2471"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1732",
+   "formule 1x-1y-1"
+  ],
+  "nom": "invention M2472"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G497",
+   "Carte même distance 2-0",
+   "cycle 19"
+  ],
+  "nom": "invention M2473"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 50,
+  "nom": "invention M2474"
+ },
+ {
+  "type": "fenetre",
+  "W": 45,
+  "demi": 2,
+  "nom": "invention M2475"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1786",
+  "garde": "Atlas boussole même distance 3 A",
+  "nom": "invention M2476"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1093",
+   "les 60 plus proches sur 2 tirages",
+   "Bande large 3x+2y+0"
+  ],
+  "nom": "invention M2477"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M87",
+   "cycle 26"
+  ],
+  "nom": "invention M2478"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1997",
+  "garde": "Indicatrice d'Euler",
+  "nom": "invention M2479"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M87",
+  "garde": "les 10 plus proches",
+  "nom": "invention M2480"
+ },
+ {
+  "type": "fusion",
+  "idees": [
    "invention M876",
    "Atlas même trajet d'histoire 20 B",
    "formule 3x-1y+0"
@@ -32573,75 +32645,91 @@
   "nom": "invention G1135"
  },
  {
-  "type": "fusion",
-  "idees": [
-   "invention M1557",
-   "formule 2x+0y+3"
-  ],
-  "nom": "invention M2471"
+  "type": "filtre",
+  "idee": "invention G860",
+  "garde": "contraire de cycle 3",
+  "nom": "invention M2481"
  },
  {
-  "type": "fusion",
-  "idees": [
-   "invention M1732",
-   "formule 1x-1y-1"
-  ],
-  "nom": "invention M2472"
+  "type": "filtre",
+  "idee": "invention M1732",
+  "garde": "formule 2x-2y-1",
+  "nom": "invention M2482"
  },
  {
-  "type": "fusion",
-  "idees": [
-   "invention G497",
-   "Carte même distance 2-0",
-   "cycle 19"
-  ],
-  "nom": "invention M2473"
+  "type": "cycle",
+  "K": 56,
+  "dec": 2,
+  "nom": "invention M2483"
  },
  {
   "type": "fenetre",
-  "W": 6,
-  "demi": 50,
-  "nom": "invention M2474"
- },
- {
-  "type": "fenetre",
-  "W": 45,
+  "W": 150,
   "demi": 2,
-  "nom": "invention M2475"
+  "nom": "invention M2484"
  },
  {
-  "type": "filtre",
-  "idee": "invention M1786",
-  "garde": "Atlas boussole même distance 3 A",
-  "nom": "invention M2476"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention M1093",
-   "les 60 plus proches sur 2 tirages",
-   "Bande large 3x+2y+0"
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    3,
+    "numéro",
+    1
+   ]
   ],
-  "nom": "invention M2477"
+  "nom": "invention M2485"
  },
  {
-  "type": "fusion",
-  "idees": [
-   "invention M87",
-   "cycle 26"
+  "type": "formule",
+  "a": 4,
+  "b": -1,
+  "c": 2,
+  "d": -1,
+  "q": 1,
+  "nom": "invention M2486"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2279",
+  "garde": "Bande large 1x+1y-1",
+  "nom": "invention M2487"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 2,
+  "nom": "invention M2488"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 25,
+  "nom": "invention M2489"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    1
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
   ],
-  "nom": "invention M2478"
- },
- {
-  "type": "filtre",
-  "idee": "invention M1997",
-  "garde": "Indicatrice d'Euler",
-  "nom": "invention M2479"
- },
- {
-  "type": "filtre",
-  "idee": "invention M87",
-  "garde": "les 10 plus proches",
-  "nom": "invention M2480"
+  "nom": "invention M2490"
  }
 ]
