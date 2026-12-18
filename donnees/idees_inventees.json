@@ -33097,5 +33097,85 @@
    ]
   ],
   "nom": "invention M2530"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 50,
+  "nom": "invention M2531"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "pas encore dû",
+   "contraire de cycle 11"
+  ],
+  "nom": "invention M2532"
+ },
+ {
+  "type": "cycle",
+  "K": 32,
+  "dec": 4,
+  "nom": "invention M2533"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2443",
+   "en hausse 10/40"
+  ],
+  "nom": "invention M2534"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1082",
+  "garde": "Atlas boussole 1 C",
+  "nom": "invention M2535"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1557",
+   "Sablier"
+  ],
+  "nom": "invention M2536"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "formule 2x+1y+2",
+   "contraire de cycle 18"
+  ],
+  "nom": "invention M2537"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 25,
+  "nom": "invention M2538"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2539"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1824",
+  "garde": "Risque instantané par chiffre",
+  "nom": "invention M2540"
  }
 ]
