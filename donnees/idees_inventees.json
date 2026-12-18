@@ -32731,5 +32731,111 @@
    ]
   ],
   "nom": "invention M2490"
+ },
+ {
+  "type": "filtre",
+  "idee": "il y a 208 tirages",
+  "garde": "contraire de après le numéro de e1",
+  "nom": "invention M2491"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2338",
+  "garde": "même unité la plus présente",
+  "nom": "invention M2492"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 3,
+  "c": 4,
+  "d": 0,
+  "q": 6,
+  "nom": "invention M2493"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "chiffre",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2494"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2338",
+  "garde": "contraire de après les chiffres de n1 et n3",
+  "nom": "invention M2495"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M2496"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M2497"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2091",
+   "SINDy",
+   "contraire de après les chiffres de n1 et e1"
+  ],
+  "nom": "invention M2498"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2499"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2500"
  }
 ]
