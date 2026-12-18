@@ -32233,5 +32233,85 @@
    "Atlas même trajet d'histoire 60 A"
   ],
   "nom": "invention M2440"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2338",
+   "contraire de suite du chiffre",
+   "Carte trajet habituel 2-1"
+  ],
+  "nom": "invention M2441"
+ },
+ {
+  "type": "cycle",
+  "K": 9,
+  "dec": 0,
+  "nom": "invention M2442"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G535",
+  "garde": "contraire de suite de e1",
+  "nom": "invention M2443"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "moins n3"
+  ],
+  "nom": "invention M2444"
+ },
+ {
+  "type": "cycle",
+  "K": 39,
+  "dec": 3,
+  "nom": "invention M2445"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2446"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2204",
+  "garde": "mémoire courte 16",
+  "nom": "invention M2447"
+ },
+ {
+  "type": "cycle",
+  "K": 33,
+  "dec": 4,
+  "nom": "invention M2448"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 6,
+  "nom": "invention M2449"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M2450"
  }
 ]
