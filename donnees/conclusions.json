@@ -1,34 +1,6 @@
 [
  {
   "pos": "n1",
-  "fait": "retire",
-  "valeur": "Chiffre d'il y a 2 tirages",
-  "fois": 3,
-  "dates": [
-   "04-12-2026",
-   "11-12-2026",
-   "15-12-2026"
-  ],
-  "gagne": 0,
-  "perd": 1,
-  "texte": "En n1, Le tirage d'il y a 2 tirages mettait le bon chiffre en 1er les 04-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 1 fois : je le retire ici, seulement à cette place."
- },
- {
-  "pos": "n1",
-  "fait": "ecart",
-  "valeur": -1,
-  "fois": 3,
-  "dates": [
-   "08-12-2026",
-   "11-12-2026",
-   "15-12-2026"
-  ],
-  "gagne": 135,
-  "perd": 55,
-  "texte": "En n1, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 135 fois et perdre 55 fois : je le garde dans mes notes."
- },
- {
-  "pos": "n1",
   "fait": "tranche",
   "valeur": -1,
   "fois": 3,
@@ -42,18 +14,19 @@
   "texte": "En n1, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 3 fois : je le garde dans mes notes."
  },
  {
-  "pos": "n2",
+  "pos": "n1",
   "fait": "ecart",
   "valeur": -1,
-  "fois": 3,
+  "fois": 4,
   "dates": [
    "08-12-2026",
    "11-12-2026",
-   "15-12-2026"
+   "15-12-2026",
+   "18-12-2026"
   ],
-  "gagne": 53,
-  "perd": 50,
-  "texte": "En n2, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 53 fois et perdre 50 fois : je le garde dans mes notes."
+  "gagne": 138,
+  "perd": 54,
+  "texte": "En n1, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 138 fois et perdre 54 fois : je le garde dans mes notes."
  },
  {
   "pos": "n2",
@@ -70,99 +43,76 @@
   "texte": "En n2, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 6 fois : je le garde dans mes notes."
  },
  {
-  "pos": "n3",
-  "fait": "retire",
+  "pos": "n2",
+  "fait": "ecart",
   "valeur": -1,
-  "fois": 3,
+  "fois": 4,
   "dates": [
    "08-12-2026",
    "11-12-2026",
-   "15-12-2026"
+   "15-12-2026",
+   "18-12-2026"
   ],
-  "gagne": 27,
+  "gagne": 54,
+  "perd": 50,
+  "texte": "En n2, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 54 fois et perdre 50 fois : je le garde dans mes notes."
+ },
+ {
+  "pos": "n3",
+  "fait": "retire",
+  "valeur": -1,
+  "fois": 4,
+  "dates": [
+   "08-12-2026",
+   "11-12-2026",
+   "15-12-2026",
+   "18-12-2026"
+  ],
+  "gagne": 28,
   "perd": 45,
-  "texte": "En n3, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 27 fois et perdre 45 fois : je le retire ici, seulement à cette place."
+  "texte": "En n3, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 45 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n4",
   "fait": "retire",
   "valeur": -1,
-  "fois": 3,
+  "fois": 4,
   "dates": [
    "08-12-2026",
    "11-12-2026",
-   "15-12-2026"
+   "15-12-2026",
+   "18-12-2026"
   ],
-  "gagne": 21,
+  "gagne": 22,
   "perd": 31,
-  "texte": "En n4, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 21 fois et perdre 31 fois : je le retire ici, seulement à cette place."
- },
- {
-  "pos": "n5",
-  "fait": "retire",
-  "valeur": 2,
-  "fois": 3,
-  "dates": [
-   "04-12-2026",
-   "08-12-2026",
-   "11-12-2026"
-  ],
-  "gagne": 1,
-  "perd": 7,
-  "texte": "En n5, le bon chiffre était mon 2e chiffre les 04-12-2026, 08-12-2026, 11-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 7 fois : je le retire ici, seulement à cette place."
- },
- {
-  "pos": "n5",
-  "fait": "retire",
-  "valeur": -1,
-  "fois": 3,
-  "dates": [
-   "04-12-2026",
-   "08-12-2026",
-   "15-12-2026"
-  ],
-  "gagne": 14,
-  "perd": 16,
-  "texte": "En n5, j'étais trop bas les 04-12-2026, 08-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 14 fois et perdre 16 fois : je le retire ici, seulement à cette place."
- },
- {
-  "pos": "e1",
-  "fait": "ecart",
-  "valeur": -1,
-  "fois": 3,
-  "dates": [
-   "04-12-2026",
-   "08-12-2026",
-   "15-12-2026"
-  ],
-  "gagne": 97,
-  "perd": 36,
-  "texte": "En e1, j'étais trop bas les 04-12-2026, 08-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 97 fois et perdre 36 fois : je le garde dans mes notes."
+  "texte": "En n4, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 22 fois et perdre 31 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "e2",
   "fait": "retire",
   "valeur": 1,
-  "fois": 3,
+  "fois": 4,
   "dates": [
    "08-12-2026",
    "11-12-2026",
-   "15-12-2026"
+   "15-12-2026",
+   "18-12-2026"
   ],
-  "gagne": 24,
+  "gagne": 25,
   "perd": 38,
-  "texte": "En e2, j'étais trop haut les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 24 fois et perdre 38 fois : je le retire ici, seulement à cette place."
+  "texte": "En e2, j'étais trop haut les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 25 fois et perdre 38 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": null,
   "fait": "somme",
   "valeur": -1,
-  "fois": 3,
+  "fois": 4,
   "dates": [
    "08-12-2026",
    "11-12-2026",
-   "15-12-2026"
+   "15-12-2026",
+   "18-12-2026"
   ],
-  "texte": "Sur le tirage entier, ma somme était trop basse les 08-12-2026, 11-12-2026, 15-12-2026 : je le garde dans mes notes."
+  "texte": "Sur le tirage entier, ma somme était trop basse les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026 : je le garde dans mes notes."
  }
 ]

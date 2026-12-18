@@ -1,5 +1,14 @@
 {
  "tirage": [
+  34,
+  36,
+  42,
+  44,
+  48,
+  2,
+  6
+ ],
+ "apres": [
   11,
   19,
   25,
@@ -8,298 +17,266 @@
   2,
   6
  ],
- "apres": [
-  22,
-  25,
-  32,
-  37,
-  39,
-  3,
-  4
- ],
  "positions": [
   {
    "pos": "n1",
    "propose": 1,
-   "sorti": 11,
-   "verdict": "bon chiffre, mauvais numéro (le 11 était dans mon top 4)",
+   "sorti": 34,
+   "verdict": "le bon chiffre était dans mon top 4",
    "avaient_raison": [
+    "TEST TRUC",
+    "la série LOTERIE (elle avait le numéro entier ; sur ses 206 anciennes séries, ses numéros sans place sont sortis 829 fois sur 8387 : c'est tout ça qui décide combien je l'écoute)"
+   ],
+   "m_ont_trompe": [
     "Place habituelle",
     "Tirage d'après",
-    "Chiffre d'il y a 2 tirages",
-    "EXPLORER",
+    "Même chiffre",
     "Niches non carrées",
     "SURVIE",
-    "Niches",
-    "la série LOTERIE (elle avait le numéro entier ; sur ses 205 anciennes séries, ses numéros sans place sont sortis 827 fois sur 8347 : c'est tout ça qui décide combien je l'écoute)"
-   ],
-   "m_ont_trompe": []
+    "Niches"
+   ]
   },
   {
    "pos": "n2",
-   "propose": 9,
-   "sorti": 19,
+   "propose": 16,
+   "sorti": 36,
    "verdict": "bon chiffre, mauvais numéro",
    "avaient_raison": [
-    "Place habituelle",
-    "EXPLORER",
-    "LOTERIE unité",
-    "la série LOTERIE (elle avait le numéro entier ; sur ses 205 anciennes séries, ses numéros sans place sont sortis 827 fois sur 8347 : c'est tout ça qui décide combien je l'écoute)"
+    "Tirage d'après",
+    "la série LOTERIE (elle avait le numéro entier ; sur ses 206 anciennes séries, ses numéros sans place sont sortis 829 fois sur 8387 : c'est tout ça qui décide combien je l'écoute)"
    ],
    "m_ont_trompe": []
   },
   {
    "pos": "n3",
-   "propose": 23,
-   "sorti": 25,
+   "propose": 29,
+   "sorti": 42,
    "verdict": "raté",
    "avaient_raison": [
-    "Place habituelle",
-    "Niches",
-    "la série LOTERIE (elle avait le numéro entier ; sur ses 205 anciennes séries, ses numéros sans place sont sortis 827 fois sur 8347 : c'est tout ça qui décide combien je l'écoute)"
+    "Tirage d'après",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "TEST TRUC",
+    "Niches non carrées",
+    "SURVIE"
    ],
-   "m_ont_trompe": []
+   "m_ont_trompe": [
+    "Place habituelle"
+   ]
   },
   {
    "pos": "n4",
    "propose": 32,
-   "sorti": 43,
+   "sorti": 44,
    "verdict": "raté",
-   "avaient_raison": [
-    "la série LOTERIE (elle avait le numéro entier ; sur ses 205 anciennes séries, ses numéros sans place sont sortis 827 fois sur 8347 : c'est tout ça qui décide combien je l'écoute)"
-   ],
+   "avaient_raison": [],
    "m_ont_trompe": [
+    "EXPLORER",
     "TEST TRUC"
    ]
   },
   {
    "pos": "n5",
-   "propose": 45,
-   "sorti": 50,
-   "verdict": "le bon chiffre était dans mon top 4",
-   "avaient_raison": [
-    "Place habituelle",
-    "Tirage d'après",
-    "Niches"
-   ],
+   "propose": 49,
+   "sorti": 48,
+   "verdict": "le bon chiffre était dans mon top 4 (à 1 près)",
+   "avaient_raison": [],
    "m_ont_trompe": [
+    "Chiffre d'il y a 2 tirages",
     "TEST TRUC"
    ]
   },
   {
    "pos": "e1",
-   "propose": 1,
+   "propose": 2,
    "sorti": 2,
-   "verdict": "raté (à 1 près)",
+   "verdict": "numéro exact",
    "avaient_raison": [
     "Place habituelle",
     "Tirage d'après",
-    "la série LOTERIE (elle avait le numéro entier ; sur ses 205 anciennes séries, ses numéros à place fixe sont sortis 414 fois sur 4703 : c'est tout ça qui décide combien je l'écoute)"
-   ],
-   "m_ont_trompe": [
-    "Tirage d'après",
+    "Même chiffre",
+    "EXPLORER",
+    "LOTERIE unité",
+    "Niches non carrées",
     "SURVIE",
-    "Niches"
-   ]
+    "la série LOTERIE (elle avait le numéro entier ; sur ses 206 anciennes séries, ses numéros à place fixe sont sortis 416 fois sur 4718 : c'est tout ça qui décide combien je l'écoute)"
+   ],
+   "m_ont_trompe": []
   },
   {
    "pos": "e2",
-   "propose": 8,
+   "propose": 7,
    "sorti": 6,
-   "verdict": "raté",
+   "verdict": "le bon chiffre était dans mon top 4 (à 1 près)",
    "avaient_raison": [
-    "la série LOTERIE (elle avait le numéro entier ; sur ses 205 anciennes séries, ses numéros à place fixe sont sortis 414 fois sur 4703 : c'est tout ça qui décide combien je l'écoute)"
+    "Même chiffre",
+    "Niches non carrées",
+    "la série LOTERIE (elle avait le numéro entier ; sur ses 206 anciennes séries, ses numéros à place fixe sont sortis 416 fois sur 4718 : c'est tout ça qui décide combien je l'écoute)"
    ],
-   "m_ont_trompe": [
-    "Chiffre d'il y a 2 tirages"
-   ]
+   "m_ont_trompe": []
   }
  ],
  "sequences": [
   {
    "sequence": [
     1,
-    9,
-    23,
+    16,
+    29,
     32,
-    45,
-    1,
-    8
+    49,
+    2,
+    7
    ],
    "numeros": 0,
-   "etoiles": 0
+   "etoiles": 1
   },
   {
    "sequence": [
     1,
-    19,
-    23,
+    26,
+    29,
     32,
-    45,
-    1,
-    8
-   ],
-   "numeros": 1,
-   "etoiles": 0
-  },
-  {
-   "sequence": [
-    1,
-    13,
-    23,
-    32,
-    38,
-    3,
-    8
+    49,
+    2,
+    7
    ],
    "numeros": 0,
-   "etoiles": 0
+   "etoiles": 1
   },
   {
    "sequence": [
     1,
-    9,
-    32,
-    37,
-    38,
-    1,
+    16,
+    30,
+    31,
+    49,
+    2,
     9
    ],
    "numeros": 0,
-   "etoiles": 0
+   "etoiles": 1
   },
   {
    "sequence": [
     1,
-    13,
-    32,
-    37,
-    45,
-    1,
-    8
-   ],
-   "numeros": 0,
-   "etoiles": 0
-  },
-  {
-   "sequence": [
-    1,
-    17,
+    16,
+    19,
     23,
-    32,
-    35,
-    3,
-    8
+    49,
+    1,
+    7
    ],
    "numeros": 0,
    "etoiles": 0
+  },
+  {
+   "sequence": [
+    1,
+    16,
+    23,
+    28,
+    30,
+    2,
+    7
+   ],
+   "numeros": 0,
+   "etoiles": 1
+  },
+  {
+   "sequence": [
+    1,
+    16,
+    19,
+    28,
+    29,
+    2,
+    9
+   ],
+   "numeros": 0,
+   "etoiles": 1
   }
  ],
  "decisions": [
   {
-   "date": "11/12 22:30",
+   "date": "15/12 21:28",
    "sequence": [
-    3,
-    9,
-    27,
-    32,
-    39,
-    3,
-    8
-   ],
-   "bons": 0,
-   "bonne_place": [],
-   "note": 2
-  },
-  {
-   "date": "11/12 22:51",
-   "sequence": [
-    3,
-    9,
-    27,
-    32,
-    38,
-    3,
-    8
-   ],
-   "bons": 0,
-   "bonne_place": [],
-   "note": 2
-  },
-  {
-   "date": "12/12 00:31",
-   "sequence": [
-    7,
-    9,
-    32,
-    37,
-    38,
-    3,
-    8
-   ],
-   "bons": 0,
-   "bonne_place": [],
-   "note": 2
-  },
-  {
-   "date": "12/12 00:41",
-   "sequence": [
-    7,
-    9,
-    23,
-    32,
-    45,
-    3,
-    8
-   ],
-   "bons": 0,
-   "bonne_place": [],
-   "note": 2
-  },
-  {
-   "date": "13/12 21:11",
-   "sequence": [
-    1,
-    9,
-    23,
-    32,
-    45,
-    1,
-    8
-   ],
-   "bons": 0,
-   "bonne_place": [],
-   "note": 2
-  },
-  {
-   "date": "11/12 22:28",
-   "sequence": [
-    7,
-    13,
-    27,
-    37,
+    2,
+    17,
+    29,
+    31,
     49,
-    4,
-    8
+    1,
+    10
    ],
    "bons": 0,
    "bonne_place": [],
-   "note": 0
+   "note": 4
+  },
+  {
+   "date": "15/12 21:29",
+   "sequence": [
+    4,
+    16,
+    29,
+    31,
+    49,
+    2,
+    9
+   ],
+   "bons": 1,
+   "bonne_place": [
+    "e1"
+   ],
+   "note": 2
+  },
+  {
+   "date": "15/12 22:13",
+   "sequence": [
+    4,
+    16,
+    29,
+    31,
+    49,
+    2,
+    7
+   ],
+   "bons": 1,
+   "bonne_place": [
+    "e1"
+   ],
+   "note": 2
+  },
+  {
+   "date": "15/12 22:27",
+   "sequence": [
+    1,
+    16,
+    29,
+    32,
+    49,
+    2,
+    7
+   ],
+   "bons": 1,
+   "bonne_place": [
+    "e1"
+   ],
+   "note": 2
   }
  ],
- "bons_choix": [],
+ "bons_choix": [
+  "n5 = 48 trouvé le 14/11 13:04",
+  "e1 = 2 trouvé le 15/12 21:29 ; avis pour : Place habituelle, Tirage d'après, Même chiffre, EXPLORER, LOTERIE unité"
+ ],
+ "lecon": "Ma décision du 15/12 21:28 était meilleure que la dernière : je réessaie ses réglages.",
  "conclusions": [
-  "En n1, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 145 fois et perdre 52 fois : je le garde dans mes notes.",
-  "En n1, Le tirage d'il y a 2 tirages mettait le bon chiffre en 1er les 04-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 0 fois et perdre 1 fois : je le retire ici, seulement à cette place.",
   "En n1, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 3 fois : je le garde dans mes notes.",
-  "En n2, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 53 fois et perdre 50 fois : je le garde dans mes notes.",
+  "En n1, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 136 fois et perdre 55 fois : je le garde dans mes notes.",
   "En n2, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 6 fois : je le garde dans mes notes.",
-  "En n3, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 27 fois et perdre 45 fois : je le retire ici, seulement à cette place.",
-  "En n4, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 21 fois et perdre 31 fois : je le retire ici, seulement à cette place.",
-  "En n5, j'étais trop bas les 04-12-2026, 08-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 14 fois et perdre 16 fois : je le retire ici, seulement à cette place.",
-  "En n5, le bon chiffre était mon 2e chiffre les 04-12-2026, 08-12-2026, 11-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 7 fois : je le retire ici, seulement à cette place.",
-  "En e1, j'étais trop bas les 04-12-2026, 08-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 97 fois et perdre 36 fois : je le garde dans mes notes.",
-  "En e2, j'étais trop haut les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 24 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
-  "Sur le tirage entier, ma somme était trop basse les 08-12-2026, 11-12-2026, 15-12-2026 : je le garde dans mes notes."
+  "En n2, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 54 fois et perdre 50 fois : je le garde dans mes notes.",
+  "En n3, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 45 fois : je le retire ici, seulement à cette place.",
+  "En n4, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 22 fois et perdre 31 fois : je le retire ici, seulement à cette place.",
+  "En e2, j'étais trop haut les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 25 fois et perdre 38 fois : je le retire ici, seulement à cette place.",
+  "Sur le tirage entier, ma somme était trop basse les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026 : je le garde dans mes notes."
  ]
 }

@@ -34067,6 +34067,72 @@
   "nom": "invention M2620"
  },
  {
+  "type": "filtre",
+  "idee": "invention M1900",
+  "garde": "Somme de paire avec n1",
+  "nom": "invention M2621"
+ },
+ {
+  "type": "cycle",
+  "K": 57,
+  "dec": 0,
+  "nom": "invention M2622"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2491",
+   "Exposant de Hurst 512"
+  ],
+  "nom": "invention M2623"
+ },
+ {
+  "type": "cycle",
+  "K": 54,
+  "dec": 1,
+  "nom": "invention M2624"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M421",
+   "Carte de Moon même trajet 0.5"
+  ],
+  "nom": "invention M2625"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2100",
+   "Atlas girouette gauche-droite 1 C"
+  ],
+  "nom": "invention M2626"
+ },
+ {
+  "type": "cycle",
+  "K": 8,
+  "dec": 0,
+  "nom": "invention M2627"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1997",
+  "garde": "moyenne du tirage",
+  "nom": "invention M2628"
+ },
+ {
+  "type": "cycle",
+  "K": 39,
+  "dec": 3,
+  "nom": "invention M2629"
+ },
+ {
+  "type": "cycle",
+  "K": 26,
+  "dec": 2,
+  "nom": "invention M2630"
+ },
+ {
   "type": "formule",
   "a": 1,
   "b": 1,
