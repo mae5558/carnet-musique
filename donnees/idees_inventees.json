@@ -33177,5 +33177,96 @@
   "idee": "invention M1824",
   "garde": "Risque instantané par chiffre",
   "nom": "invention M2540"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": 3,
+  "d": 2,
+  "q": 6,
+  "nom": "invention M2541"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G535",
+  "garde": "il y a 8 tirages",
+  "nom": "invention M2542"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2506",
+   "après la tranche de n3",
+   "après le numéro de n5"
+  ],
+  "nom": "invention M2543"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2544"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1732",
+   "contraire de après le numéro de n5",
+   "Pas circulaire 30"
+  ],
+  "nom": "invention M2545"
+ },
+ {
+  "type": "cycle",
+  "K": 21,
+  "dec": 4,
+  "nom": "invention M2546"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2547"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1213",
+   "glisse -1 lag 4",
+   "Bande large 1x+1y+0"
+  ],
+  "nom": "invention M2548"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2091",
+   "Portrait grande étoile"
+  ],
+  "nom": "invention M2549"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "Carte même distance 5-0"
+  ],
+  "nom": "invention M2550"
  }
 ]
