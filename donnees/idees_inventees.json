@@ -33962,5 +33962,108 @@
    "Attention chiffres 2"
   ],
   "nom": "invention M2610"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 100,
+  "nom": "invention M2611"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    4,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2612"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "numéro",
+    0
+   ],
+   [
+    1,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2613"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2593",
+   "cycle 9"
+  ],
+  "nom": "invention M2614"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1090",
+   "formule 2x+1y+0",
+   "Atlas boussole 3 A"
+  ],
+  "nom": "invention M2615"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2481",
+  "garde": "Carte de Moon même trajet 0.5",
+  "nom": "invention M2616"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2279",
+  "garde": "les 150 plus proches sur 2 tirages",
+  "nom": "invention M2617"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "chiffre",
+    0
+   ],
+   [
+    5,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2618"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2506",
+   "Atlas même trajet d'histoire 20 B",
+   "contraire de même parité"
+  ],
+  "nom": "invention M2619"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2100",
+  "garde": "zigzag",
+  "nom": "invention M2620"
  }
 ]
