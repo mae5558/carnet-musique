@@ -33543,5 +33543,91 @@
   "d": -2,
   "q": 6,
   "nom": "invention M2570"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1900",
+  "garde": "Atlas miroir du centre C",
+  "nom": "invention M2571"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "numéro",
+    1
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2572"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "Kneser-Ney 4",
+   "formule 2x+1y-1"
+  ],
+  "nom": "invention M2573"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "même parité place par place",
+   "cycle 10"
+  ],
+  "nom": "invention M2574"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1082",
+  "garde": "Atlas girouette gauche-droite 3 A",
+  "nom": "invention M2575"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "Berlekamp-Massey sûr"
+  ],
+  "nom": "invention M2576"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 25,
+  "nom": "invention M2577"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2578"
+ },
+ {
+  "type": "cycle",
+  "K": 48,
+  "dec": 2,
+  "nom": "invention M2579"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2279",
+   "Atlas boussole 1 A",
+   "Kneser-Ney 3"
+  ],
+  "nom": "invention M2580"
  }
 ]
