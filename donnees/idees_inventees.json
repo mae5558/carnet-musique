@@ -33629,5 +33629,84 @@
    "Kneser-Ney 3"
   ],
   "nom": "invention M2580"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2278",
+   "Markov caché 3 états"
+  ],
+  "nom": "invention M2581"
+ },
+ {
+  "type": "cycle",
+  "K": 9,
+  "dec": 3,
+  "nom": "invention M2582"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1557",
+  "garde": "après n4 d'il y a 2 tirages",
+  "nom": "invention M2583"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    3,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2584"
+ },
+ {
+  "type": "fenetre",
+  "W": 9,
+  "demi": 50,
+  "nom": "invention M2585"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2279",
+  "garde": "contraire de même unité la plus présente",
+  "nom": "invention M2586"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2587"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1732",
+  "garde": "Bande large 2x-1y+1",
+  "nom": "invention M2588"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M59",
+   "cycle 8"
+  ],
+  "nom": "invention M2589"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "formule 1x+2y-1",
+  "nom": "invention M2590"
  }
 ]
