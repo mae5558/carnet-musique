@@ -32917,5 +32917,91 @@
    ]
   ],
   "nom": "invention M2510"
+ },
+ {
+  "type": "cycle",
+  "K": 34,
+  "dec": 0,
+  "nom": "invention M2511"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    6,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2512"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "même n1",
+   "formule 3x+1y-1"
+  ],
+  "nom": "invention M2513"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2279",
+  "garde": "formule 1x+2y+1",
+  "nom": "invention M2514"
+ },
+ {
+  "type": "cycle",
+  "K": 54,
+  "dec": 1,
+  "nom": "invention M2515"
+ },
+ {
+  "type": "formule",
+  "a": 2,
+  "b": 3,
+  "c": -1,
+  "d": 2,
+  "q": 6,
+  "nom": "invention M2516"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2278",
+   "contraire de après e1 deux fois",
+   "Carte de Moon même distance 5.0"
+  ],
+  "nom": "invention M2517"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1082",
+   "il y a 39 tirages"
+  ],
+  "nom": "invention M2518"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 1,
+  "c": -2,
+  "d": -2,
+  "q": 2,
+  "nom": "invention M2519"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2491",
+   "contraire de après n1 d'il y a 2 tirages"
+  ],
+  "nom": "invention M2520"
  }
 ]
