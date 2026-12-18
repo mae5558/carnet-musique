@@ -34065,5 +34065,126 @@
   "idee": "invention M2100",
   "garde": "zigzag",
   "nom": "invention M2620"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 1,
+  "c": 2,
+  "d": 0,
+  "q": 5,
+  "nom": "invention G1156"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 3,
+  "c": -2,
+  "d": -1,
+  "q": 1,
+  "nom": "invention G1157"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2481",
+  "garde": "suite du voisin de droite",
+  "nom": "invention G1158"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G1159"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    4,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention G1160"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1082",
+  "garde": "Atlas boussole même distance 1 A",
+  "nom": "invention G1161"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    2,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G1162"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1900",
+  "garde": "Portrait serré",
+  "nom": "invention G1163"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention G1164"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    6,
+    "tranche",
+    0
+   ],
+   [
+    0,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention G1165"
  }
 ]
