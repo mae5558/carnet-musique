@@ -34254,6 +34254,178 @@
   "nom": "invention G1165"
  },
  {
+  "type": "filtre",
+  "idee": "invention M1786",
+  "garde": "Empreinte des chiffres 100",
+  "nom": "invention M2631"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "contraire de même unité la plus présente",
+  "nom": "invention M2632"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G1090",
+  "garde": "Écart de tri",
+  "nom": "invention M2633"
+ },
+ {
+  "type": "cycle",
+  "K": 34,
+  "dec": 3,
+  "nom": "invention M2634"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "écart max-min",
+  "nom": "invention M2635"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2636"
+ },
+ {
+  "type": "fenetre",
+  "W": 150,
+  "demi": 50,
+  "nom": "invention M2637"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2638"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    0
+   ],
+   [
+    0,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention M2639"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": 2,
+  "d": 0,
+  "q": 4,
+  "nom": "invention M2640"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1900",
+   "Atlas girouette haut-bas 2 B",
+   "contraire de mémoire courte 16"
+  ],
+  "nom": "invention M2641"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G860",
+   "S-map doux"
+  ],
+  "nom": "invention M2642"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "moyenne récente",
+   "Portrait de la montée"
+  ],
+  "nom": "invention M2643"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1248",
+  "garde": "suite du chiffre",
+  "nom": "invention M2644"
+ },
+ {
+  "type": "cycle",
+  "K": 5,
+  "dec": 0,
+  "nom": "invention M2645"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "chiffre",
+    0
+   ],
+   [
+    4,
+    "tranche",
+    1
+   ]
+  ],
+  "nom": "invention M2646"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": -3,
+  "d": 0,
+  "q": 3,
+  "nom": "invention M2647"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2593",
+   "formule 2x+1y-1",
+   "Bande large 2x-1y+1"
+  ],
+  "nom": "invention M2648"
+ },
+ {
+  "type": "cycle",
+  "K": 20,
+  "dec": 1,
+  "nom": "invention M2649"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2091",
+  "garde": "formule 3x+2y+0",
+  "nom": "invention M2650"
+ },
+ {
   "type": "formule",
   "a": 3,
   "b": -2,
