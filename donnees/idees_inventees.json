@@ -34671,6 +34671,90 @@
   "nom": "invention M2670"
  },
  {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "voisin de droite",
+  "nom": "invention M2671"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2593",
+   "contraire de mémoire courte 4",
+   "glisse -1 lag 2"
+  ],
+  "nom": "invention M2672"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2005",
+   "absent 12"
+  ],
+  "nom": "invention M2673"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2491",
+  "garde": "pas encore dû",
+  "nom": "invention M2674"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1050",
+   "moins e2",
+   "répété 2 fois"
+  ],
+  "nom": "invention M2675"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 4,
+  "nom": "invention M2676"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M868",
+  "garde": "contraire de même jour",
+  "nom": "invention M2677"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2678"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": 2,
+  "d": 2,
+  "q": 6,
+  "nom": "invention M2679"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": -3,
+  "d": 2,
+  "q": 0,
+  "nom": "invention M2680"
+ },
+ {
   "type": "fusion",
   "idees": [
    "moins n3",
@@ -34771,87 +34855,127 @@
   "nom": "invention G1185"
  },
  {
-  "type": "filtre",
-  "idee": "invention M841",
-  "garde": "voisin de droite",
-  "nom": "invention M2671"
- },
- {
   "type": "fusion",
   "idees": [
-   "invention M2593",
-   "contraire de mémoire courte 4",
-   "glisse -1 lag 2"
+   "invention G983",
+   "jumeaux numéro et étoile",
+   "formule 2x+1y+2"
   ],
-  "nom": "invention M2672"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention M2005",
-   "absent 12"
-  ],
-  "nom": "invention M2673"
- },
- {
-  "type": "filtre",
-  "idee": "invention M2491",
-  "garde": "pas encore dû",
-  "nom": "invention M2674"
- },
- {
-  "type": "fusion",
-  "idees": [
-   "invention G1050",
-   "moins e2",
-   "répété 2 fois"
-  ],
-  "nom": "invention M2675"
- },
- {
-  "type": "cycle",
-  "K": 16,
-  "dec": 4,
-  "nom": "invention M2676"
- },
- {
-  "type": "filtre",
-  "idee": "invention M868",
-  "garde": "contraire de même jour",
-  "nom": "invention M2677"
+  "nom": "invention M2681"
  },
  {
   "type": "apres",
   "conds": [
    [
-    1,
+    6,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2682"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "numéro",
+    0
+   ],
+   [
+    0,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M2683"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1997",
+  "garde": "absent 20",
+  "nom": "invention M2684"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1900",
+   "Bande large 2x+0y-1",
+   "cycle 10"
+  ],
+  "nom": "invention M2685"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G736",
+  "garde": "Atlas miroir nord-sud C",
+  "nom": "invention M2686"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    5,
+    "parité",
+    1
+   ],
+   [
+    2,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2687"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2369",
+   "contraire de après le numéro de e2",
+   "contraire de cycle 24"
+  ],
+  "nom": "invention M2688"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    6,
     "parité",
     0
    ],
    [
     5,
-    "chiffre",
-    0
+    "tranche",
+    1
    ]
   ],
-  "nom": "invention M2678"
+  "nom": "invention M2689"
  },
  {
-  "type": "formule",
-  "a": 3,
-  "b": 1,
-  "c": 2,
-  "d": 2,
-  "q": 6,
-  "nom": "invention M2679"
- },
- {
-  "type": "formule",
-  "a": 3,
-  "b": -3,
-  "c": -3,
-  "d": 2,
-  "q": 0,
-  "nom": "invention M2680"
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    1
+   ],
+   [
+    1,
+    "numéro",
+    1
+   ],
+   [
+    2,
+    "chiffre",
+    1
+   ]
+  ],
+  "nom": "invention M2690"
  }
 ]
