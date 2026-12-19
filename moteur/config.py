@@ -85,7 +85,8 @@ def ecrire_texte(path, texte):
     try:
         tmp.write_text(texte)
         tmp.replace(path)
-    except BaseException:
+    except BaseException as ex:
         try: tmp.unlink()
         except OSError: pass
+        if isinstance(ex, OSError) and not ex.filename: ex.filename = str(path)    # le journal dira quel fichier n'a pas pu être écrit
         raise

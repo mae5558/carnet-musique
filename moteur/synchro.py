@@ -3,7 +3,7 @@
   python3 -m moteur.synchro envoyer  : mélange puis envoie
 Rien n'est jamais écrasé : les mémoires sont réunies (un tirage rejoué reste rejoué, une idée
 essayée reste essayée, on garde les réglages qui ont le plus d'essais)."""
-import json, os, subprocess, sys
+import json, os, shutil, subprocess, sys, time
 from . import config as C
 
 FICHIERS = ["donnees/experience.json", "donnees/reglages.json", "donnees/idees_inventees.json"]
@@ -16,7 +16,11 @@ def git(*a, ok=True):
     return r
 
 
-SEUIL_COMPACTER_KO = 100 * 1024     # 100 Mo d'historique pas encore compressé
+SEUIL_COMPACTER_KO = 30 * 1024      # 30 Mo d'historique pas encore compressé (100 Mo avant le 19/12/2026 : chaque envoi
+#                                      en ajoute environ 23 Mo, et le disque a été plein à 01 h 21 et à 16 h 13 ce jour-là)
+
+
+MARGE_GC_KO = 50 * 1024             # place gardée libre en plus du nouveau paquet que git gc écrit
 
 
 def compacter(seuil_ko=SEUIL_COMPACTER_KO, racine=None):
@@ -28,8 +32,20 @@ def compacter(seuil_ko=SEUIL_COMPACTER_KO, racine=None):
     r = subprocess.run(["git", "count-objects", "-v"], cwd=racine, capture_output=True, text=True)
     vals = dict(l.split(": ", 1) for l in r.stdout.splitlines() if ": " in l)
     if r.returncode or int(vals.get("size", 0)) < seuil_ko: return False
+    # git gc écrit le nouveau paquet en entier AVANT d'effacer l'ancien : sans cette place, c'est la compression
+    # elle-même qui remplirait le disque (et laisserait un paquet à moitié écrit) ; alors il ne compresse pas
+    besoin_ko = int(vals.get("size", 0)) + int(vals.get("size-pack", 0)) + MARGE_GC_KO
+    if shutil.disk_usage(racine).free // 1024 < besoin_ko: return False
+    t0 = time.time()
     g = subprocess.run(["git", "gc", "--quiet"], cwd=racine, capture_output=True, text=True)
-    if g.returncode: raise RuntimeError(f"git gc : {g.stderr.strip()[:300]}")
+    if g.returncode:     # git gc raté : il efface le paquet à moitié écrit par CE gc (git ne le ferait qu'au bout de 2 semaines)
+        pack = os.path.join(racine, ".git", "objects", "pack")
+        for n in os.listdir(pack) if os.path.isdir(pack) else []:
+            p = os.path.join(pack, n)
+            try:
+                if n.startswith("tmp_") and os.path.getmtime(p) >= t0 - 1: os.remove(p)
+            except OSError: pass
+        raise RuntimeError(f"git gc : {g.stderr.strip()[:300]}")
     return True
 
 
@@ -43,18 +59,23 @@ def melanger():
     """Réunit la mémoire d'ici et celle du dépôt."""
     if git("fetch", "origin", "main", ok=False).returncode: return False
     ici = lambda f, d: C.charger(C.RACINE / f, d)
+    # Chaque fichier n'est réécrit que s'il change (avant le 19/12/2026, les 94 Mo étaient réécrits à chaque passage,
+    # même sans rien de nouveau : autant de place prise sur le disque pendant l'écriture, pour rien).
     # mémoire des tirages rejoués : on réunit, et pour un même tirage on garde la fiche la plus complète
     a, b = ici(FICHIERS[0], {}), _distant(FICHIERS[0]) or {}
+    change = False
     for k, e in b.items():
-        if k not in a or len(json.dumps(e)) > len(json.dumps(a[k])): a[k] = e
-    C.ecrire(C.RACINE / FICHIERS[0], a)
+        if k not in a or len(json.dumps(e)) > len(json.dumps(a[k])): a[k] = e; change = True
+    if change: C.ecrire(C.RACINE / FICHIERS[0], a)
     # idées inventées : on réunit par nom
     a, b = ici(FICHIERS[2], []), _distant(FICHIERS[2]) or []
     noms = {s["nom"] for s in a}
-    C.ecrire(C.RACINE / FICHIERS[2], a + [s for s in b if s["nom"] not in noms])
+    nouvelles = [s for s in b if s["nom"] not in noms]
+    if nouvelles: C.ecrire(C.RACINE / FICHIERS[2], a + nouvelles)
     # réglages : l'épreuve des vrais tirages et le réglage affiché sont tenus par le Mac (on garde leur version la plus
     # récente, même si l'autre a plus de points) ; la recherche gardée est la meilleure des deux dans la fenêtre la plus récente
     a, b = ici(FICHIERS[1], {}), _distant(FICHIERS[1]) or {}
+    avant = json.dumps(a, sort_keys=True)
     if b:
         version = lambda r: (r.get("epreuve") or {}).get("version", 0)
         base, autre = (a, b) if version(a) >= version(b) else (b, a)
@@ -75,11 +96,15 @@ def melanger():
         base["journal"] = (autre.get("journal", [])[-10:] + base.get("journal", []))[-40:]
         # un réglage abandonné après l'épreuve des vrais tirages le reste, sur les deux machines
         base["rejetes"] = (base.get("rejetes", []) + [s for s in autre.get("rejetes", []) if s not in base.get("rejetes", [])])[-300:]
-        C.ecrire(C.RACINE / FICHIERS[1], base)
+        if json.dumps(base, sort_keys=True) != avant: C.ecrire(C.RACINE / FICHIERS[1], base)
     # rangs des idées sur chaque tirage : on réunit
     a, b = ici("donnees/idees_rangs.json", {}), _distant("donnees/idees_rangs.json") or {}
-    for n, d in b.items(): a.setdefault(n, {}).update({k: v for k, v in d.items() if k not in a.get(n, {})})
-    if b: C.ecrire(C.RACINE / "donnees/idees_rangs.json", a)
+    change = False
+    for n, d in b.items():
+        if n not in a: a[n] = {}; change = True
+        nv = {k: v for k, v in d.items() if k not in a[n]}
+        if nv: a[n].update(nv); change = True
+    if change: C.ecrire(C.RACINE / "donnees/idees_rangs.json", a)
     # notes des vrais tirages : on réunit (une note par tirage, la plus complète), dans l'ordre des dates
     a, b = ici("donnees/notes.json", []), _distant("donnees/notes.json") or []
     if b:
@@ -88,7 +113,8 @@ def melanger():
             k = json.dumps(n.get("tirage"))
             if k not in vus or len(json.dumps(n)) > len(json.dumps(vus[k])): vus[k] = n
         jour = lambda n: tuple(reversed(str(n.get("date", "")).split("-")))
-        C.ecrire(C.RACINE / "donnees/notes.json", sorted(vus.values(), key=jour))
+        tri = sorted(vus.values(), key=jour)
+        if tri != a: C.ecrire(C.RACINE / "donnees/notes.json", tri)
     restaurer_distants()
     git("reset", "--mixed", "origin/main", ok=False)
     return True

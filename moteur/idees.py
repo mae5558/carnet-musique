@@ -2070,8 +2070,10 @@ def _construire(spec):
 
 
 def _charger_inventions():
+    """Ses inventions gardées ; None si le fichier existe mais ne se lit pas (il ne faut surtout pas repartir de zéro)."""
     try: specs = json.load(open(_F_INV))
-    except Exception: specs = []
+    except FileNotFoundError: specs = []
+    except Exception: return None
     for s in specs:
         try:
             txt, f = _construire(s); IDEES[s["nom"]] = (txt, f)
@@ -2082,6 +2084,8 @@ def _charger_inventions():
 def inventer(rng, adoptees=()):
     """Fabrique une idée nouvelle, l'enregistre et rend son nom."""
     specs = _charger_inventions()
+    if specs is None:    # fichier illisible : repartir de zéro redonnerait les noms « invention M1 »… à d'autres recettes
+        raise RuntimeError("idees_inventees.json illisible : je n'invente rien")
     noms = [n for n in IDEES if not n.startswith("invention")]
     bons = [n for n in adoptees if n in IDEES] or noms
     t = rng.choice(["fusion", "fusion", "fusion", "formule", "apres", "apres", "fenetre", "cycle", "filtre", "filtre"])
@@ -2094,7 +2098,8 @@ def inventer(rng, adoptees=()):
     lieu = os.environ.get("TIRAGES_LIEU", "M")
     s["nom"] = f"invention {lieu}{sum(1 for x in specs if x['nom'].startswith('invention ' + lieu)) + 1}"
     txt, f = _construire(s); IDEES[s["nom"]] = (txt, f)
-    specs.append(s); json.dump(specs, open(_F_INV, "w"), ensure_ascii=False)
+    from . import config as _C        # écriture sûre : si le disque est plein, l'ancien fichier reste entier
+    specs.append(s); _C.ecrire_texte(_F_INV, json.dumps(specs, ensure_ascii=False))
     return s["nom"]
 
 

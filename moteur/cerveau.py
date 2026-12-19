@@ -575,7 +575,8 @@ def apprendre(ecrire=True, sequences_aussi=True):
     m["plan_final"] = plan[-1] if plan else {}
     from . import loterie as _L
     m["serie_rangs"] = _L.rang_stats(D)
-    m["lecons"] = [x.replace("de les ", "des ").replace("à les ", "aux ").replace("de le ", "du ").replace("à le ", "au ") for x in lecons(m)]
+    # ses leçons ne s'écrivent que quand il garde ce qu'il a appris : pendant un essai (ecrire=False) personne ne les lit,
+    # et les écrire relisait idees_rangs.json en entier (65 Mo) à chaque essai (jusqu'au 19/12/2026)
     if ecrire:
         C.ecrire(C.DONNEES / "notes_entrainement.json", notes_e); relire()
         m["lecons"] = [x.replace("de les ", "des ").replace("à les ", "aux ").replace("de le ", "du ").replace("à le ", "au ") for x in lecons(m)]
@@ -1019,7 +1020,10 @@ def ameliorer(essais=20, inventions=10):
     mesurees = C.charger(RANGS, {})          # lu une seule fois (46 Mo) : relu pour chaque idée, il perdait près de 2 h par passage
     if not any(n not in mesurees for n in idees.IDEES):      # réserve finie : il invente
         adoptees = [nom for p in C.POS for nom, t, n in (C.charger(MODELE, {}) or {}).get("plan_final", {}).get(p, [])[:6]]
-        for _ in range(inventions): idees.inventer(rng, adoptees)
+        try:
+            for _ in range(inventions): idees.inventer(rng, adoptees)
+        except RuntimeError as ex:      # fichier de ses inventions illisible : il n'invente rien ce passage, ses essais continuent
+            ANNONCES.append(f"ERREUR : {ex}")
     maj_rangs(); _PLAN.clear()
     maintenant = lambda: time.strftime("%d/%m %H:%M")
     mac = C.LIEU == "M"

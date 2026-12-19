@@ -14,6 +14,8 @@ JOURNAL = C.DONNEES / "auto.log"
 MAX_PASSE = 300
 PLANTAGE = ("ERREUR", "impossible", "me refuse")     # mêmes signes que la barre rouge du site (tirages.py)
 DISQUE_MIN_MO = 500                                  # en dessous, il risque de planter (disque plein en novembre)
+DISQUE_ARRET_MO = 200                                # en dessous, il ne travaille pas ce passage : écrire idees_rangs.json (65 Mo)
+#                                                      ou envoyer sa mémoire (23 Mo) le ferait planter (19/12/2026 : 81 Mo à 01 h 13, 47 Mo à 16 h 13)
 NOTIFICATION = C.DONNEES / "notification.json"
 _prevenu = False
 
@@ -44,22 +46,43 @@ def note(msg):
     try:
         with open(JOURNAL, "a") as f:
             f.write(time.strftime("%d/%m %H:%M ") + str(msg) + "\n")
+    except OSError: pass        # disque plein : le journal ne doit pas faire planter le passage (la notification part quand même)
     finally:
         if any(s in m for s in PLANTAGE):
             prevenir("Cerveau Tirages : problème", m + (" (disque plein)" if "Errno 28" in m else "") + ". Détails sur le site.")
 
 
+def libre_mo():
+    return shutil.disk_usage(C.RACINE).free // (1024 * 1024)
+
+
 def preparer_disque():
     """D'abord de la place : son historique jamais compressé avait rempli le disque (plantages des 17, 19 et 23/11).
-    Puis, si le disque reste presque plein, il prévient Moon par une notification du Mac."""
+    Disque presque plein : il compresse tout de suite, même sous le seuil habituel (le 19/12/2026, à 81 Mo libres,
+    il ne l'avait pas fait et il a planté). S'il reste presque plein, il prévient Moon par une notification du Mac.
+    Rend False s'il reste trop peu de place pour travailler sans planter (le passage est alors sauté)."""
     from . import synchro
     try:
-        if synchro.compacter(): note("historique compressé (rien n'est perdu), de la place libérée sur le disque")
+        seuil = 1024 if libre_mo() < DISQUE_MIN_MO else synchro.SEUIL_COMPACTER_KO     # presque plein : dès 1 Mo en vrac
+        if synchro.compacter(seuil): note("historique compressé (rien n'est perdu), de la place libérée sur le disque")
     except Exception as ex: note(f"compression de l'historique impossible : {ex}")
-    libre = shutil.disk_usage(C.RACINE).free // (1024 * 1024)
+    libre = libre_mo()
     if libre < DISQUE_MIN_MO:
         prevenir("Cerveau Tirages : disque presque plein", f"Plus que {libre} Mo libres sur le Mac : je risque de planter. Il faut faire de la place.")
         note(f"disque presque plein : {libre} Mo libres")
+    return libre >= DISQUE_ARRET_MO
+
+
+def rester_eveille():
+    """Le Mac se met en veille au bout d'1 minute sans rien faire : un passage restait figé pendant des heures
+    (16/12/2026 : de 04 h 25 à 13 h 44 ; 17/12 : de 02 h 05 à 16 h 14). Pendant un passage, il garde le Mac éveillé ;
+    caffeinate s'arrête tout seul à la fin du passage (-w : il attend la fin de ce programme)."""
+    if C.LIEU != "M": return None
+    try:
+        return subprocess.Popen(["/usr/bin/caffeinate", "-i", "-w", str(os.getpid())],
+                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except OSError as ex:
+        note(f"impossible de garder le Mac éveillé : {ex}"); return None
 
 
 def occupe():
@@ -78,7 +101,10 @@ def main():
     if occupe():
         note("un calcul tourne déjà, je passe"); return
     from . import synchro
-    if C.LIEU == "M": preparer_disque()
+    if C.LIEU == "M":
+        rester_eveille()
+        if not preparer_disque():
+            note(f"disque trop plein ({libre_mo()} Mo libres) : je ne travaille pas ce passage, pour ne pas planter au milieu"); return
     try:
         if synchro.recevoir(): note("j'ai repris ce que l'autre machine a appris")
     except Exception as ex: note(f"synchro (recevoir) impossible : {ex}")
@@ -131,7 +157,7 @@ def main():
          + (f"{avant} → {R['points']}" if avant is not None else f"{R['points']} (nouveau compte)"))
     if C.LIEU == "M":            # en ligne, c'est l'étape suivante du travail automatique qui envoie
         try:
-            if synchro.envoyer(): note("mémoire envoyée sur GitHub")
+            note("mémoire envoyée sur GitHub" if synchro.envoyer() else "mémoire pas envoyée sur GitHub (pas de réseau ?) : je réessaierai au prochain passage")
         except Exception as ex: note(f"synchro (envoyer) impossible : {ex}")
 
 
