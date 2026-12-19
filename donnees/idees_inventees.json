@@ -35336,5 +35336,85 @@
    ]
   ],
   "nom": "invention G1195"
+ },
+ {
+  "type": "cycle",
+  "K": 53,
+  "dec": 3,
+  "nom": "invention M2721"
+ },
+ {
+  "type": "cycle",
+  "K": 38,
+  "dec": 2,
+  "nom": "invention M2722"
+ },
+ {
+  "type": "fenetre",
+  "W": 250,
+  "demi": 12,
+  "nom": "invention M2723"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2091",
+   "Almanach semaine"
+  ],
+  "nom": "invention M2724"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1248",
+  "garde": "Familles de tirages 8",
+  "nom": "invention M2725"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M2726"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2693",
+   "Pont depuis e2",
+   "PPM 2"
+  ],
+  "nom": "invention M2727"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    6,
+    "parité",
+    1
+   ],
+   [
+    5,
+    "numéro",
+    1
+   ]
+  ],
+  "nom": "invention M2728"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G945",
+  "garde": "après le numéro de n2",
+  "nom": "invention M2729"
+ },
+ {
+  "type": "cycle",
+  "K": 30,
+  "dec": 1,
+  "nom": "invention M2730"
  }
 ]
