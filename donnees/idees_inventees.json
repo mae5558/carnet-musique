@@ -34252,5 +34252,83 @@
    ]
   ],
   "nom": "invention G1165"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -2,
+  "c": 1,
+  "d": -2,
+  "q": 3,
+  "nom": "invention G1166"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1771",
+   "Atlas pas doublé A"
+  ],
+  "nom": "invention G1167"
+ },
+ {
+  "type": "fenetre",
+  "W": 70,
+  "demi": 6,
+  "nom": "invention G1168"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M876",
+   "Bande serrée 3x+1y+1",
+   "Atlas même cap d'histoire A"
+  ],
+  "nom": "invention G1169"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G1050",
+  "garde": "les 25 plus proches sur 2 tirages",
+  "nom": "invention G1170"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1659",
+   "Graphe de visibilité 40",
+   "Kaprekar"
+  ],
+  "nom": "invention G1171"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2220",
+   "moins un",
+   "Atlas même trajet d'histoire 1 B"
+  ],
+  "nom": "invention G1172"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G945",
+   "moins n1"
+  ],
+  "nom": "invention G1173"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2005",
+  "garde": "Carte trajet habituel 5-0",
+  "nom": "invention G1174"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2005",
+   "Bande serrée 2x+2y+0"
+  ],
+  "nom": "invention G1175"
  }
 ]
