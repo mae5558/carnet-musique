@@ -35062,5 +35062,79 @@
    ]
   ],
   "nom": "invention M2700"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1900",
+   "après les chiffres de n4 et e1",
+   "Markov caché 2 états"
+  ],
+  "nom": "invention M2701"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "formule 2x+0y-2",
+   "après le chiffre de n3"
+  ],
+  "nom": "invention M2702"
+ },
+ {
+  "type": "cycle",
+  "K": 48,
+  "dec": 1,
+  "nom": "invention M2703"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1248",
+   "suite du chiffre"
+  ],
+  "nom": "invention M2704"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": -2,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M2705"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "cycle 16",
+  "nom": "invention M2706"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 50,
+  "nom": "invention M2707"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1786",
+  "garde": "formule 1x-2y+2",
+  "nom": "invention M2708"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G736",
+   "Portrait des extrêmes",
+   "Attention chiffres 2"
+  ],
+  "nom": "invention M2709"
+ },
+ {
+  "type": "cycle",
+  "K": 28,
+  "dec": 3,
+  "nom": "invention M2710"
  }
 ]
