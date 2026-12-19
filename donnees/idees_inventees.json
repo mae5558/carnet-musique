@@ -35136,5 +35136,105 @@
   "K": 28,
   "dec": 3,
   "nom": "invention M2710"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2100",
+   "Atlas pas doublé B"
+  ],
+  "nom": "invention M2711"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2665",
+   "Carte milieu",
+   "cycle 39"
+  ],
+  "nom": "invention M2712"
+ },
+ {
+  "type": "fenetre",
+  "W": 18,
+  "demi": 12,
+  "nom": "invention M2713"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1900",
+   "contraire de après la tranche de n1",
+   "Carte de Moon même trajet 5.0"
+  ],
+  "nom": "invention M2714"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "numéro",
+    0
+   ],
+   [
+    6,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M2715"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2091",
+  "garde": "formule 3x-1y-3",
+  "nom": "invention M2716"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    4,
+    "numéro",
+    0
+   ]
+  ],
+  "nom": "invention M2717"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    2,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "tranche",
+    0
+   ],
+   [
+    1,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention M2718"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2576",
+   "formule 3x-1y+3"
+  ],
+  "nom": "invention M2719"
+ },
+ {
+  "type": "cycle",
+  "K": 2,
+  "dec": 5,
+  "nom": "invention M2720"
  }
 ]
