@@ -35236,5 +35236,105 @@
   "K": 2,
   "dec": 5,
   "nom": "invention M2720"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    1
+   ],
+   [
+    0,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention G1186"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "tranche",
+    0
+   ],
+   [
+    5,
+    "parité",
+    0
+   ]
+  ],
+  "nom": "invention G1187"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention G130",
+  "garde": "Numéros chauds",
+  "nom": "invention G1188"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M629",
+  "garde": "Résonance mod 3 sur 2",
+  "nom": "invention G1189"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "formule 1x+0y+2"
+  ],
+  "nom": "invention G1190"
+ },
+ {
+  "type": "fenetre",
+  "W": 25,
+  "demi": 100,
+  "nom": "invention G1191"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "contraire de cycle 30",
+   "Carte de Moon trajet moyen 2"
+  ],
+  "nom": "invention G1192"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1659",
+  "garde": "Tiers",
+  "nom": "invention G1193"
+ },
+ {
+  "type": "cycle",
+  "K": 20,
+  "dec": 4,
+  "nom": "invention G1194"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    0,
+    "parité",
+    1
+   ],
+   [
+    3,
+    "numéro",
+    0
+   ],
+   [
+    2,
+    "parité",
+    1
+   ]
+  ],
+  "nom": "invention G1195"
  }
 ]
