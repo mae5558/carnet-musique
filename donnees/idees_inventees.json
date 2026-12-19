@@ -34669,5 +34669,89 @@
   "idee": "invention M1248",
   "garde": "il y a 10 tirages",
   "nom": "invention M2670"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M841",
+  "garde": "voisin de droite",
+  "nom": "invention M2671"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2593",
+   "contraire de mémoire courte 4",
+   "glisse -1 lag 2"
+  ],
+  "nom": "invention M2672"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M2005",
+   "absent 12"
+  ],
+  "nom": "invention M2673"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2491",
+  "garde": "pas encore dû",
+  "nom": "invention M2674"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1050",
+   "moins e2",
+   "répété 2 fois"
+  ],
+  "nom": "invention M2675"
+ },
+ {
+  "type": "cycle",
+  "K": 16,
+  "dec": 4,
+  "nom": "invention M2676"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M868",
+  "garde": "contraire de même jour",
+  "nom": "invention M2677"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    1,
+    "parité",
+    0
+   ],
+   [
+    5,
+    "chiffre",
+    0
+   ]
+  ],
+  "nom": "invention M2678"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": 1,
+  "c": 2,
+  "d": 2,
+  "q": 6,
+  "nom": "invention M2679"
+ },
+ {
+  "type": "formule",
+  "a": 3,
+  "b": -3,
+  "c": -3,
+  "d": 2,
+  "q": 0,
+  "nom": "invention M2680"
  }
 ]
