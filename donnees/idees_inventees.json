@@ -34502,5 +34502,95 @@
    "Bande serrée 2x+2y+0"
   ],
   "nom": "invention G1175"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M59",
+  "garde": "Bande serrée 2x+0y+1",
+  "nom": "invention M2651"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1859",
+   "le plus fréquent 8",
+   "Atlas girouette haut-bas 2 B"
+  ],
+  "nom": "invention M2652"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 0,
+  "c": 2,
+  "d": -1,
+  "q": 3,
+  "nom": "invention M2653"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "Produit des chiffres",
+   "Arbre de contextes 3"
+  ],
+  "nom": "invention M2654"
+ },
+ {
+  "type": "fenetre",
+  "W": 6,
+  "demi": 25,
+  "nom": "invention M2655"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1659",
+   "contraire de après les chiffres de n4 et e1"
+  ],
+  "nom": "invention M2656"
+ },
+ {
+  "type": "apres",
+  "conds": [
+   [
+    3,
+    "chiffre",
+    1
+   ],
+   [
+    3,
+    "parité",
+    0
+   ],
+   [
+    3,
+    "tranche",
+    0
+   ]
+  ],
+  "nom": "invention M2657"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention G1050",
+   "contraire de cycle 156"
+  ],
+  "nom": "invention M2658"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M2592",
+  "garde": "formule 1x+2y+1",
+  "nom": "invention M2659"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1248",
+   "contraire de cycle 156",
+   "après les chiffres de n4 et n5"
+  ],
+  "nom": "invention M2660"
  }
 ]
