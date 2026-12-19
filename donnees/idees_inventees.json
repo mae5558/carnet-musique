@@ -34592,5 +34592,82 @@
    "après les chiffres de n4 et n5"
   ],
   "nom": "invention M2660"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1786",
+   "même nombre de tranches",
+   "S-map fort"
+  ],
+  "nom": "invention M2661"
+ },
+ {
+  "type": "formule",
+  "a": 4,
+  "b": 3,
+  "c": -2,
+  "d": -1,
+  "q": 2,
+  "nom": "invention M2662"
+ },
+ {
+  "type": "cycle",
+  "K": 30,
+  "dec": 2,
+  "nom": "invention M2663"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": -2,
+  "c": -1,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M2664"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1859",
+  "garde": "Familles de tirages 8",
+  "nom": "invention M2665"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1385",
+   "Atlas boussole même distance 2 A",
+   "Prédiction linéaire 12"
+  ],
+  "nom": "invention M2666"
+ },
+ {
+  "type": "cycle",
+  "K": 43,
+  "dec": 5,
+  "nom": "invention M2667"
+ },
+ {
+  "type": "formule",
+  "a": 1,
+  "b": 2,
+  "c": 2,
+  "d": 2,
+  "q": 1,
+  "nom": "invention M2668"
+ },
+ {
+  "type": "fusion",
+  "idees": [
+   "invention M1900",
+   "Carte de Moon voisins"
+  ],
+  "nom": "invention M2669"
+ },
+ {
+  "type": "filtre",
+  "idee": "invention M1248",
+  "garde": "il y a 10 tirages",
+  "nom": "invention M2670"
  }
 ]
