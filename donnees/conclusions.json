@@ -30,20 +30,6 @@
  },
  {
   "pos": "n2",
-  "fait": "tranche",
-  "valeur": -1,
-  "fois": 3,
-  "dates": [
-   "08-12-2026",
-   "11-12-2026",
-   "15-12-2026"
-  ],
-  "gagne": 6,
-  "perd": 6,
-  "texte": "En n2, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 6 fois : je le garde dans mes notes."
- },
- {
-  "pos": "n2",
   "fait": "ecart",
   "valeur": -1,
   "fois": 4,
@@ -56,6 +42,20 @@
   "gagne": 54,
   "perd": 50,
   "texte": "En n2, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 54 fois et perdre 50 fois : je le garde dans mes notes."
+ },
+ {
+  "pos": "n2",
+  "fait": "tranche",
+  "valeur": -1,
+  "fois": 3,
+  "dates": [
+   "08-12-2026",
+   "11-12-2026",
+   "15-12-2026"
+  ],
+  "gagne": 6,
+  "perd": 6,
+  "texte": "En n2, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 6 fois : je le garde dans mes notes."
  },
  {
   "pos": "n3",
