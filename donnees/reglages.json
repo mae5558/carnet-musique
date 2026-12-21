@@ -27,7 +27,7 @@
   "p7": 0.0
  },
  "points": 37,
- "essais": 26957,
+ "essais": 27076,
  "journal": [
   "04/12 20:31 poids maximum d'un avis : 480 → 481 points, je garde",
   "04/12 20:36 prudence : 481 → 483 points, je garde",
@@ -89856,7 +89856,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=56.71|flou=0.35|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "correction par mes écarts habituels = 0.1 + correction par mes écarts habituels = 0.35 + expérience demandée",
+   "quoi": "expérience demandée + correction par mes écarts habituels = 0.35",
    "points": 27,
    "note": 13,
    "avant": 27,
@@ -89888,7 +89888,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0|k_idees=10|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "7 idées par position + 10 idées par position",
+   "quoi": "10 idées par position",
    "points": 27,
    "note": 13,
    "avant": 27,
@@ -90024,7 +90024,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0|k_idees=9|p2=1|p4=0|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "piste 4 du carnet = 0.0",
+   "quoi": "piste 4 du carnet = 1.0 + piste 4 du carnet = 0.0",
    "points": 22,
    "note": 15,
    "avant": 27,
@@ -90400,7 +90400,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.4|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "bonus d'affilée (serie_n) = 0.1 + bonus d'affilée (serie_n) = 0.4",
+   "quoi": "bonus d'affilée (serie_n) = 0.4",
    "points": 26,
    "note": 14,
    "avant": 27,
@@ -90448,7 +90448,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=162.04|flou=0.35|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "expérience demandée + correction par mes écarts habituels = 0.35",
+   "quoi": "correction par mes écarts habituels = 0.35 + expérience demandée",
    "points": 22,
    "note": 14,
    "avant": 27,
@@ -91184,7 +91184,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0.1|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=8|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "préférence pour les niches fiables + correction par mes écarts habituels = 0.1",
+   "quoi": "correction par mes écarts habituels = 0.1 + préférence pour les niches fiables",
    "points": 22,
    "note": 12,
    "avant": 27,
@@ -91456,7 +91456,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0|k_idees=9|p2=1|p4=2|p5=1|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "correction par mes écarts habituels = 0.1 + piste 5 du carnet = 1.0 + correction par mes écarts habituels = 0.0",
+   "quoi": "piste 5 du carnet = 1.0",
    "points": 26,
    "note": 14,
    "avant": 27,
@@ -91552,7 +91552,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0.35|k_idees=11|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "correction par mes écarts habituels = 0.35 + 11 idées par position",
+   "quoi": "11 idées par position + correction par mes écarts habituels = 0.35",
    "points": 27,
    "note": 13,
    "avant": 27,
@@ -91736,7 +91736,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0.5|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0.1|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "bonus d'affilée (serie) = 0.1 + correction par mes écarts habituels = 0.1 + correction par mes écarts habituels = 0.5",
+   "quoi": "correction par mes écarts habituels = 0.5 + bonus d'affilée (serie) = 0.1",
    "points": 26,
    "note": 14,
    "avant": 27,
@@ -91872,7 +91872,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0.35|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.4|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "correction par mes écarts habituels = 0.1 + correction par mes écarts habituels = 0.35 + bonus d'affilée (serie_n) = 0.4",
+   "quoi": "correction par mes écarts habituels = 0.35 + bonus d'affilée (serie_n) = 0.4",
    "points": 26,
    "note": 14,
    "avant": 27,
@@ -92496,7 +92496,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=113.43|flou=0.1|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "correction par mes écarts habituels = 0.5 + correction par mes écarts habituels = 0.1 + expérience demandée",
+   "quoi": "correction par mes écarts habituels = 0.1 + expérience demandée",
    "points": 26,
    "note": 14,
    "avant": 27,
@@ -92592,7 +92592,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.84|conf=81.02|flou=0|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=3|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "poids maximum d'un avis + préférence pour les niches fiables",
+   "quoi": "préférence pour les niches fiables + poids maximum d'un avis",
    "points": 23,
    "note": 13,
    "avant": 27,
@@ -92952,7 +92952,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0.1|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.1|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "bonus d'affilée (serie_n) = 0.1 + correction par mes écarts habituels = 0.1",
+   "quoi": "correction par mes écarts habituels = 0.1 + bonus d'affilée (serie_n) = 0.1",
    "points": 26,
    "note": 14,
    "avant": 27,
@@ -114782,10 +114782,82 @@
    "avant": 27,
    "garde": false,
    "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0.35|k_idees=9|p2=1|p4=2|p5=0.5|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.2|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
+   "quoi": "bonus d'affilée (serie_n) = 0.2 + correction par mes écarts habituels = 0.35 + piste 5 du carnet = 0.5",
+   "points": 26,
+   "note": 14,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=56.71|flou=0|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche après celle de n5,tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
+   "quoi": "expérience demandée + idée de tranche « tranche après celle de n5 »",
+   "points": 26,
+   "note": 14,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=40.51|flou=0|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100,tranche risque instantané": {
+   "quoi": "idée de tranche « tranche risque instantané » + expérience demandée",
+   "points": 26,
+   "note": 12,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=113.43|flou=0.35|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
+   "quoi": "expérience demandée + bonus d'affilée (serie_n) = 0.0 + correction par mes écarts habituels = 0.35",
+   "points": 23,
+   "note": 13,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=43.04|clip=1.15|conf=81.02|flou=0|k_idees=9|p2=1|p4=1|p5=2|p6=0|p7=0.2|rel=6|serie=0.2|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
+   "quoi": "piste 4 du carnet = 1.0 + prudence + bonus d'affilée (serie) = 0.2",
+   "points": 23,
+   "note": 11,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=21.52|clip=0.69|conf=81.02|flou=0.1|k_idees=9|p2=1|p4=0|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
+   "quoi": "piste 4 du carnet = 0.0 + correction par mes écarts habituels = 0.1 + poids maximum d'un avis",
+   "points": 22,
+   "note": 14,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=40.51|flou=0|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0|rel=6|serie=0.4|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
+   "quoi": "expérience demandée + piste 7 du carnet = 0.0 + bonus d'affilée (serie) = 0.4",
+   "points": 22,
+   "note": 13,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=81.02|flou=0|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche du voisin,tranche fréquente 100,tranche fréquente 20": {
+   "quoi": "idée de tranche « tranche fréquente 20 » + j'abandonne l'idée de tranche « tranche des proches »",
+   "points": 26,
+   "note": 14,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=113.42|flou=0|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=3|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
+   "quoi": "préférence pour les niches fiables + expérience demandée + expérience demandée",
+   "points": 23,
+   "note": 12,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
   }
  },
  "essais_lieux": {
-  "M": 20432,
+  "M": 20551,
   "G": 6525
  },
  "pistes_essayees": [
