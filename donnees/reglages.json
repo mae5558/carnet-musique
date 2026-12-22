@@ -27,7 +27,7 @@
   "p7": 0.0
  },
  "points": 37,
- "essais": 27813,
+ "essais": 27889,
  "journal": [
   "04/12 20:31 poids maximum d'un avis : 480 → 481 points, je garde",
   "04/12 20:36 prudence : 481 → 483 points, je garde",
@@ -90696,7 +90696,7 @@
    "mesure": "numeros_place_seq1_v3"
   },
   "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=162.04|flou=0.5|k_idees=9|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=6|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
-   "quoi": "correction par mes écarts habituels = 0.5 + expérience demandée",
+   "quoi": "expérience demandée + correction par mes écarts habituels = 0.5",
    "points": 22,
    "note": 13,
    "avant": 27,
@@ -115430,11 +115430,19 @@
    "avant": 27,
    "garde": false,
    "mesure": "numeros_place_seq1_v3"
+  },
+  "309:34-36-42-44-48-2-6|A=21.52|clip=1.15|conf=56.71|flou=0|k_idees=10|p2=1|p4=2|p5=2|p6=0|p7=0.2|rel=4.5|serie=0|serie_n=0.8|seuil=0.2|suite=0.5|tranches=tranche cycle 5,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100": {
+   "quoi": "préférence pour les niches fiables + expérience demandée + 10 idées par position",
+   "points": 24,
+   "note": 14,
+   "avant": 27,
+   "garde": false,
+   "mesure": "numeros_place_seq1_v3"
   }
  },
  "essais_lieux": {
-  "G": 6756,
-  "M": 21057
+  "M": 21133,
+  "G": 6756
  },
  "pistes_essayees": [
   "p2",
