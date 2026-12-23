@@ -3,116 +3,96 @@
   "pos": "n1",
   "fait": "ecart",
   "valeur": -1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "08-12-2026",
    "11-12-2026",
    "15-12-2026",
    "18-12-2026"
   ],
   "gagne": 138,
   "perd": 54,
-  "texte": "En n1, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 138 fois et perdre 54 fois : je le garde dans mes notes."
- },
- {
-  "pos": "n1",
-  "fait": "tranche",
-  "valeur": -1,
-  "fois": 3,
-  "dates": [
-   "08-12-2026",
-   "11-12-2026",
-   "15-12-2026"
-  ],
-  "gagne": 3,
-  "perd": 3,
-  "texte": "En n1, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 3 fois et perdre 3 fois : je le garde dans mes notes."
- },
- {
-  "pos": "n2",
-  "fait": "tranche",
-  "valeur": -1,
-  "fois": 3,
-  "dates": [
-   "08-12-2026",
-   "11-12-2026",
-   "15-12-2026"
-  ],
-  "gagne": 6,
-  "perd": 6,
-  "texte": "En n2, j'étais 1 tranche(s) trop bas les 08-12-2026, 11-12-2026, 15-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 6 fois et perdre 6 fois : je le garde dans mes notes."
+  "texte": "En n1, j'étais trop bas les 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 138 fois et perdre 54 fois : je le garde dans mes notes."
  },
  {
   "pos": "n2",
   "fait": "ecart",
   "valeur": -1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "08-12-2026",
    "11-12-2026",
    "15-12-2026",
    "18-12-2026"
   ],
-  "gagne": 54,
+  "gagne": 57,
   "perd": 50,
-  "texte": "En n2, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 54 fois et perdre 50 fois : je le garde dans mes notes."
+  "texte": "En n2, j'étais trop bas les 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 57 fois et perdre 50 fois : je le garde dans mes notes."
  },
  {
   "pos": "n3",
   "fait": "retire",
   "valeur": -1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "08-12-2026",
    "11-12-2026",
    "15-12-2026",
    "18-12-2026"
   ],
   "gagne": 28,
-  "perd": 45,
-  "texte": "En n3, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 45 fois : je le retire ici, seulement à cette place."
+  "perd": 46,
+  "texte": "En n3, j'étais trop bas les 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 28 fois et perdre 46 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": "n4",
   "fait": "retire",
   "valeur": -1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "08-12-2026",
    "11-12-2026",
    "15-12-2026",
    "18-12-2026"
   ],
   "gagne": 22,
-  "perd": 31,
-  "texte": "En n4, j'étais trop bas les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 22 fois et perdre 31 fois : je le retire ici, seulement à cette place."
+  "perd": 32,
+  "texte": "En n4, j'étais trop bas les 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 22 fois et perdre 32 fois : je le retire ici, seulement à cette place."
+ },
+ {
+  "pos": "n5",
+  "fait": "ecart",
+  "valeur": 1,
+  "fois": 3,
+  "dates": [
+   "11-12-2026",
+   "18-12-2026",
+   "22-12-2026"
+  ],
+  "gagne": 107,
+  "perd": 42,
+  "texte": "En n5, j'étais trop haut les 11-12-2026, 18-12-2026, 22-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 107 fois et perdre 42 fois : je le garde dans mes notes."
  },
  {
   "pos": "e2",
   "fait": "retire",
   "valeur": 1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "08-12-2026",
    "11-12-2026",
    "15-12-2026",
    "18-12-2026"
   ],
   "gagne": 25,
-  "perd": 38,
-  "texte": "En e2, j'étais trop haut les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 25 fois et perdre 38 fois : je le retire ici, seulement à cette place."
+  "perd": 39,
+  "texte": "En e2, j'étais trop haut les 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 25 fois et perdre 39 fois : je le retire ici, seulement à cette place."
  },
  {
   "pos": null,
   "fait": "somme",
   "valeur": -1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "08-12-2026",
    "11-12-2026",
    "15-12-2026",
    "18-12-2026"
   ],
-  "texte": "Sur le tirage entier, ma somme était trop basse les 08-12-2026, 11-12-2026, 15-12-2026, 18-12-2026 : je le garde dans mes notes."
+  "texte": "Sur le tirage entier, ma somme était trop basse les 11-12-2026, 15-12-2026, 18-12-2026 : je le garde dans mes notes."
  }
 ]

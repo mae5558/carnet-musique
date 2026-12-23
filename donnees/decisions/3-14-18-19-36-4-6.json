@@ -1,0 +1,254 @@
+[
+ {
+  "date": "23/12 02:41",
+  "sequences": [
+   [
+    4,
+    17,
+    27,
+    32,
+    49,
+    1,
+    6
+   ],
+   [
+    4,
+    7,
+    17,
+    32,
+    49,
+    1,
+    6
+   ],
+   [
+    14,
+    17,
+    27,
+    32,
+    47,
+    2,
+    6
+   ],
+   [
+    4,
+    17,
+    29,
+    32,
+    47,
+    3,
+    6
+   ],
+   [
+    14,
+    17,
+    29,
+    32,
+    49,
+    1,
+    6
+   ],
+   [
+    1,
+    17,
+    27,
+    32,
+    46,
+    2,
+    6
+   ]
+  ],
+  "reglages": {
+   "A": 3.84,
+   "conf": 115.74,
+   "clip": 0.7,
+   "rel": 5.66,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 9,
+   "seuil": 0.2,
+   "serie": 0.4,
+   "serie_n": 0.0,
+   "flou": 0.1,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 2.0,
+   "p6": 0.25,
+   "p7": 0.0
+  },
+  "pour": [
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "LOTERIE unité",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "LOTERIE unité"
+   ],
+   [
+    "EXPLORER",
+    "LOTERIE unité",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Niches"
+   ],
+   [
+    "Même chiffre",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "Niches"
+   ]
+  ]
+ },
+ {
+  "date": "23/12 02:42",
+  "sequences": [
+   [
+    14,
+    17,
+    25,
+    33,
+    37,
+    2,
+    6
+   ],
+   [
+    14,
+    17,
+    25,
+    32,
+    44,
+    1,
+    6
+   ],
+   [
+    11,
+    17,
+    25,
+    32,
+    37,
+    3,
+    6
+   ],
+   [
+    11,
+    12,
+    25,
+    33,
+    37,
+    2,
+    6
+   ],
+   [
+    11,
+    17,
+    25,
+    33,
+    44,
+    1,
+    6
+   ],
+   [
+    14,
+    16,
+    25,
+    32,
+    37,
+    3,
+    6
+   ]
+  ],
+  "reglages": {
+   "A": 3.84,
+   "conf": 115.74,
+   "clip": 0.7,
+   "rel": 5.66,
+   "suite": 0.5,
+   "ecarte": [],
+   "idees": [],
+   "tranches": [
+    "tranche après jumeaux",
+    "tranche du voisin",
+    "tranche cycle 52",
+    "tranche des proches",
+    "tranche après étoile",
+    "tranche fréquente 100"
+   ],
+   "k_idees": 9,
+   "seuil": 0.2,
+   "serie": 0.4,
+   "serie_n": 0.0,
+   "flou": 0.1,
+   "p2": 0.0,
+   "p4": 0.0,
+   "p5": 2.0,
+   "p6": 0.25,
+   "p7": 0.0
+  },
+  "pour": [
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "LOTERIE unité",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "EXPLORER",
+    "LOTERIE unité",
+    "Niches"
+   ],
+   [
+    "Tirage d'après",
+    "Niches"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après"
+   ],
+   [
+    "Place habituelle",
+    "Tirage d'après",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "Niches"
+   ],
+   [
+    "Même chiffre",
+    "Chiffre d'il y a 2 tirages",
+    "EXPLORER",
+    "Niches"
+   ]
+  ]
+ }
+]
