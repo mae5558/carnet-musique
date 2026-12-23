@@ -14017,6 +14017,40 @@
     7
    ],
    [
+    "invention M3186",
+    [
+     [
+      1,
+      5
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      245
+     ]
+    ],
+    5
+   ],
+   [
     "invention M2876",
     [
      [
@@ -14222,40 +14256,6 @@
    ],
    [
     "invention M1883",
-    [
-     [
-      2,
-      12
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      23,
-      238
-     ]
-    ],
-    12
-   ],
-   [
-    "invention M1559",
     [
      [
       2,
@@ -14786,7 +14786,7 @@
   "En n3, mon idée la mieux prouvée : « invention M24 », mais seulement les chiffres que « Markov caché 2 états » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 10.",
   "En n4, mon idée la mieux prouvée : « plus e2 », mais seulement les chiffres que « frequent 30 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 11.",
   "En n5, mon idée la mieux prouvée : « invention M24 », mais seulement les chiffres que « Markov caché 2 états » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 11.",
-  "En e1, mon idée la mieux prouvée : « invention M392 », mais seulement les chiffres que « Savitzky-Golay » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 12.",
+  "En e1, mon idée la mieux prouvée : « invention M720 », mais seulement les chiffres que « Extrapolation de Newton 4 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 1 fois sur 12.",
   "Quand 3 tests mettent le même chiffre en 1er que moi, ce chiffre est sorti 10 fois sur 38.",
   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 10 fois sur 38.",
   "En relisant mes notes : En n1, j'étais trop bas les 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 138 fois et perdre 54 fois : je le garde dans mes notes.",
@@ -14796,8 +14796,8 @@
   "En relisant mes notes : En n5, j'étais trop haut les 11-12-2026, 18-12-2026, 22-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 107 fois et perdre 42 fois : je le garde dans mes notes.",
   "En relisant mes notes : En e2, j'étais trop haut les 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 25 fois et perdre 39 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 11-12-2026, 15-12-2026, 18-12-2026 : je le garde dans mes notes.",
-  "Mon registre : 311 changements essayés et notés, 2 m'ont aidé, 309 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 5644 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mon registre : 410 changements essayés et notés, 2 m'ont aidé, 408 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+  "Mes idées : 5654 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 8 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 4 et retiré 4. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",
