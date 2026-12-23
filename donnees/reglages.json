@@ -26,10 +26,9 @@
   "p6": 0.25,
   "p7": 0.0
  },
- "points": 37,
- "essais": 28343,
+ "points": 38,
+ "essais": 28369,
  "journal": [
-  "04/12 20:31 poids maximum d'un avis : 480 → 481 points, je garde",
   "04/12 20:36 prudence : 481 → 483 points, je garde",
   "05/12 14:11 piste 2 du carnet = 0.5 : 474 → 477 points, je garde",
   "05/12 16:32 bonus d'affilée (serie) = 0.8 : 477 → 481 points, je garde",
@@ -68,7 +67,8 @@
   "12/12 00:47 mon ancien réglage du 11/12 17:12 : 22 → 23 numéros à leur place sur mes 25 tirages de réglage (sur les 25 récents jamais vus : 17), je continue avec lui",
   "12/12 04:13 piste 4 du carnet = 2.0 : 23 → 24 numéros à leur place sur mes 25 tirages de réglage (sur les 25 récents jamais vus : 15), je continue avec lui",
   "12/12 20:38 correction par mes écarts habituels = 0.0 + bonus d'affilée (serie) = 0.0 + bonus d'affilée (serie_n) = 0.8 : 25 → 26 numéros à leur place sur mes 25 tirages de réglage (sur les 25 récents jamais vus : 13), je continue avec lui",
-  "15/12 22:31 réglage du 04/12 15:32 abandonné pour de bon : 0 numéros à leur place contre 1 pour celui affiché sur les mêmes 4 vrais tirages sortis après lui"
+  "15/12 22:31 réglage du 04/12 15:32 abandonné pour de bon : 0 numéros à leur place contre 1 pour celui affiché sur les mêmes 4 vrais tirages sortis après lui",
+  "23/12 04:05 réglage du 09/12 03:55 abandonné pour de bon : 1 numéros à leur place contre 2 pour celui affiché sur les mêmes 4 vrais tirages sortis après lui"
  ],
  "idees": {
   "voisin de droite": {
@@ -116698,7 +116698,7 @@
  },
  "essais_lieux": {
   "G": 7110,
-  "M": 21233
+  "M": 21259
  },
  "pistes_essayees": [
   "p2",
@@ -116715,7 +116715,8 @@
   "p7"
  ],
  "rejetes": [
-  "A=5.38|clip=0.54|conf=29.53|flou=0.35|k_idees=8|p2=1|p4=0.5|p5=2|p6=0.5|p7=0.5|rel=0.56|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=tranche analogues,tranche après celle de n1,tranche après jumeaux,tranche cycle 4,tranche du voisin,tranche fréquente 40"
+  "A=5.38|clip=0.54|conf=29.53|flou=0.35|k_idees=8|p2=1|p4=0.5|p5=2|p6=0.5|p7=0.5|rel=0.56|serie=0.2|serie_n=0.2|seuil=0.2|suite=0.5|tranches=tranche analogues,tranche après celle de n1,tranche après jumeaux,tranche cycle 4,tranche du voisin,tranche fréquente 40",
+  "A=5.38|clip=1.44|conf=81.02|flou=0.1|k_idees=9|p2=1|p4=0|p5=1|p6=0.25|p7=0.2|rel=8|serie=0.8|serie_n=0.2|seuil=0.2|suite=0.5|tranches=tranche après jumeaux,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100"
  ],
  "archive": [
   {
@@ -118559,6 +118560,16 @@
     "points_affiche": 1,
     "verdict": "abandonné",
     "mesure": "numeros_place_seq1_v3"
+   },
+   {
+    "date": "23/12 04:05",
+    "reglage_du": "09/12 03:55",
+    "affiche_du": "04/12 20:09",
+    "tirages": 4,
+    "points": 1,
+    "points_affiche": 2,
+    "verdict": "abandonné",
+    "mesure": "numeros_place_seq1_v3"
    }
   ],
   "participants": [
@@ -118598,49 +118609,14 @@
      "11-22-24-26-36-5-8": 1,
      "22-25-32-37-39-3-4": 0,
      "11-19-25-43-50-2-6": 0,
-     "34-36-42-44-48-2-6": 1
-    }
-   },
-   {
-    "reglages": {
-     "A": 5.38,
-     "conf": 81.02,
-     "clip": 1.44,
-     "rel": 8.0,
-     "suite": 0.5,
-     "ecarte": [],
-     "idees": [],
-     "tranches": [
-      "tranche après jumeaux",
-      "tranche du voisin",
-      "tranche cycle 52",
-      "tranche des proches",
-      "tranche fréquente 100"
-     ],
-     "k_idees": 9,
-     "seuil": 0.2,
-     "serie": 0.8,
-     "serie_n": 0.2,
-     "flou": 0.1,
-     "p2": 1.0,
-     "p4": 0.0,
-     "p5": 1.0,
-     "p6": 0.25,
-     "p7": 0.2
-    },
-    "date": "09/12 03:55",
-    "cle": "11-22-24-26-36-5-8",
-    "origine": "mes dernières retouches",
-    "points": {
-     "22-25-32-37-39-3-4": 0,
-     "11-19-25-43-50-2-6": 0,
-     "34-36-42-44-48-2-6": 0
+     "34-36-42-44-48-2-6": 1,
+     "3-14-18-19-36-4-6": 1
     }
    }
   ],
   "affiche": "A=3.84|clip=0.7|conf=115.74|flou=0.1|k_idees=9|p2=0|p4=0|p5=2|p6=0.25|p7=0|rel=5.66|serie=0.4|serie_n=0|seuil=0.2|suite=0.5|tranches=tranche après jumeaux,tranche après étoile,tranche cycle 52,tranche des proches,tranche du voisin,tranche fréquente 100",
-  "version": 8,
-  "fenetre": "309:34-36-42-44-48-2-6",
+  "version": 9,
+  "fenetre": "310:3-14-18-19-36-4-6",
   "mesure": "numeros_place_seq1_v3"
  },
  "recherche": {
