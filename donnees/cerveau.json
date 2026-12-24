@@ -11865,6 +11865,40 @@
     8
    ],
    [
+    "invention G1403",
+    [
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      25,
+      242
+     ]
+    ],
+    8
+   ],
+   [
     "invention M1385",
     [
      [
@@ -12203,40 +12237,6 @@
      ]
     ],
     9
-   ],
-   [
-    "invention M1557",
-    [
-     [
-      1,
-      5
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      24,
-      245
-     ]
-    ],
-    5
    ]
   ],
   "n2": [
@@ -12821,6 +12821,40 @@
     3
    ],
    [
+    "invention G1398",
+    [
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      246
+     ]
+    ],
+    4
+   ],
+   [
     "invention M1732",
     [
      [
@@ -13019,40 +13053,6 @@
      ],
      [
       22,
-      225
-     ]
-    ],
-    25
-   ],
-   [
-    "invention M2562",
-    [
-     [
-      5,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      20,
       225
      ]
     ],
@@ -14221,6 +14221,40 @@
     7
    ],
    [
+    "invention G1405",
+    [
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      247
+     ]
+    ],
+    3
+   ],
+   [
     "invention G1326",
     [
      [
@@ -14253,40 +14287,6 @@
      ]
     ],
     6
-   ],
-   [
-    "Produit des chiffres",
-    [
-     [
-      2,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      23,
-      225
-     ]
-    ],
-    25
    ]
   ],
   "e2": [
@@ -14796,8 +14796,8 @@
   "En relisant mes notes : En n5, j'étais trop haut les 11-12-2026, 18-12-2026, 22-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 107 fois et perdre 42 fois : je le garde dans mes notes.",
   "En relisant mes notes : En e2, j'étais trop haut les 11-12-2026, 15-12-2026, 18-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 25 fois et perdre 39 fois : je le retire ici, seulement à cette place.",
   "En relisant mes notes : Sur le tirage entier, ma somme était trop basse les 11-12-2026, 15-12-2026, 18-12-2026 : je le garde dans mes notes.",
-  "Mon registre : 1455 changements essayés et notés, 4 m'ont aidé, 1451 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 5794 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mon registre : 1569 changements essayés et notés, 4 m'ont aidé, 1565 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+  "Mes idées : 5804 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 8 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 4 et retiré 4. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",
