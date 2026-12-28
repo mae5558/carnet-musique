@@ -12515,6 +12515,40 @@
     25
    ],
    [
+    "invention M3458",
+    [
+     [
+      0,
+      25
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      25,
+      225
+     ]
+    ],
+    25
+   ],
+   [
     "invention G516",
     [
      [
@@ -12611,40 +12645,6 @@
      ],
      [
       25,
-      225
-     ]
-    ],
-    25
-   ],
-   [
-    "formule 2x+1y-2",
-    [
-     [
-      1,
-      25
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      0,
-      0
-     ],
-     [
-      24,
       225
      ]
     ],
@@ -14785,7 +14785,7 @@
   "Pour la dizaine en n4, je me fie d'abord à la place habituelle : bon numéro 134 fois sur 311 (contre 83 sur 311 pour Idée : tranche du voisin).",
   "Pour la dizaine en n5, je me fie d'abord à la place habituelle : bon numéro 227 fois sur 311 (contre 162 sur 311 pour Idée : tranche du voisin).",
   "En n1, mon idée la mieux prouvée : « invention M435 », mais seulement les chiffres que « Prédiction linéaire 6 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 14.",
-  "En n2, mon idée la mieux prouvée : le dernier chiffre de 1 × dernier numéro -1 × avant-dernier +2 × n3 +2. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 25.",
+  "En n2, mon idée la mieux prouvée : la somme des chiffres de tous les numéros du dernier tirage, réduite à un chiffre. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 25.",
   "En n3, mon idée la mieux prouvée : « invention M24 », mais seulement les chiffres que « Markov caché 2 états » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 10.",
   "En n4, mon idée la mieux prouvée : « plus e2 », mais seulement les chiffres que « frequent 30 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 2 fois sur 11.",
   "En n5, mon idée la mieux prouvée : « formule 3x-1y+0 », mais seulement les chiffres que « Résonance mod 3 sur 4 » garde aussi. Sur la moitié de ma mémoire qui sert de preuve, son 1er chiffre est sorti 3 fois sur 14.",
@@ -14794,8 +14794,8 @@
   "Quand 4 tests ou plus mettent le même chiffre en 1er que moi, ce chiffre est sorti 9 fois sur 40.",
   "En relisant mes notes : En n5, j'étais trop haut les 18-12-2026, 22-12-2026, 25-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 108 fois et perdre 42 fois : je le garde dans mes notes.",
   "En relisant mes notes : En e2, j'étais trop haut les 15-12-2026, 18-12-2026, 25-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 26 fois et perdre 39 fois : je le retire ici, seulement à cette place.",
-  "Mon registre : 2479 changements essayés et notés, 2 m'ont aidé, 2477 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
-  "Mes idées : 6114 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
+  "Mon registre : 2570 changements essayés et notés, 2 m'ont aidé, 2568 ne m'ont pas aidé. Je ne réessaie jamais la même chose tant que ma mémoire n'a pas grandi.",
+  "Mes idées : 6124 mesurées et notées tirage par tirage. Celles qui n'ont pas passé la preuve restent notées comme inutiles pour l'instant, je ne les écoute pas.",
   "Sur les vrais tirages, j'ai trouvé 10 bon(s) numéro(s) à la bonne place à un moment : j'en ai gardé 4 et retiré 6. Je ne dois pas lâcher un numéro sans une preuve plus forte.",
   "En n3, mes bons numéros étaient surtout soutenus par : Place habituelle.",
   "En n5, mes bons numéros étaient surtout soutenus par : Place habituelle.",
