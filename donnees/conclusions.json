@@ -3,28 +3,15 @@
   "pos": "n5",
   "fait": "ecart",
   "valeur": 1,
-  "fois": 3,
+  "fois": 4,
   "dates": [
    "18-12-2026",
    "22-12-2026",
-   "25-12-2026"
+   "25-12-2026",
+   "29-12-2026"
   ],
-  "gagne": 108,
+  "gagne": 109,
   "perd": 42,
-  "texte": "En n5, j'étais trop haut les 18-12-2026, 22-12-2026, 25-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 108 fois et perdre 42 fois : je le garde dans mes notes."
- },
- {
-  "pos": "e2",
-  "fait": "retire",
-  "valeur": 1,
-  "fois": 3,
-  "dates": [
-   "15-12-2026",
-   "18-12-2026",
-   "25-12-2026"
-  ],
-  "gagne": 26,
-  "perd": 39,
-  "texte": "En e2, j'étais trop haut les 15-12-2026, 18-12-2026, 25-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 26 fois et perdre 39 fois : je le retire ici, seulement à cette place."
+  "texte": "En n5, j'étais trop haut les 18-12-2026, 22-12-2026, 25-12-2026, 29-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 109 fois et perdre 42 fois : je le garde dans mes notes."
  }
 ]
