@@ -1,17 +1,44 @@
 [
  {
+  "pos": "n1",
+  "fait": "chiffre_ailleurs",
+  "valeur": 1,
+  "fois": 3,
+  "dates": [
+   "22-12-2026",
+   "29-12-2026",
+   "01-01-2027"
+  ],
+  "gagne": 13,
+  "perd": 0,
+  "texte": "En n1, mon chiffre est sorti à une autre place les 22-12-2026, 29-12-2026, 01-01-2027. Dans mes notes, suivre ça à cette place m'aurait fait gagner 13 fois et perdre 0 fois : je le garde dans mes notes."
+ },
+ {
+  "pos": "n1",
+  "fait": "retire",
+  "valeur": 1,
+  "fois": 3,
+  "dates": [
+   "22-12-2026",
+   "25-12-2026",
+   "01-01-2027"
+  ],
+  "gagne": 1,
+  "perd": 5,
+  "texte": "En n1, j'étais trop haut les 22-12-2026, 25-12-2026, 01-01-2027. Dans mes notes, suivre ça à cette place m'aurait fait gagner 1 fois et perdre 5 fois : je le retire ici, seulement à cette place."
+ },
+ {
   "pos": "n5",
   "fait": "ecart",
   "valeur": 1,
-  "fois": 4,
+  "fois": 3,
   "dates": [
-   "18-12-2026",
    "22-12-2026",
    "25-12-2026",
    "29-12-2026"
   ],
-  "gagne": 109,
-  "perd": 42,
-  "texte": "En n5, j'étais trop haut les 18-12-2026, 22-12-2026, 25-12-2026, 29-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 109 fois et perdre 42 fois : je le garde dans mes notes."
+  "gagne": 107,
+  "perd": 43,
+  "texte": "En n5, j'étais trop haut les 22-12-2026, 25-12-2026, 29-12-2026. Dans mes notes, suivre ça à cette place m'aurait fait gagner 107 fois et perdre 43 fois : je le garde dans mes notes."
  }
 ]
